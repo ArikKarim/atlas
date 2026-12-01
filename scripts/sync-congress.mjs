@@ -19,7 +19,9 @@ export function officialRecord(source,bill,cosponsors,summaries,now){
  if(!Number.isInteger(count)||count<0||active.length!==count)throw Error('Incomplete cosponsor response');
  const summary=[...summaries].sort((a,b)=>String(b.updateDate||b.actionDate||'').localeCompare(String(a.updateDate||a.actionDate||'')))[0];
  return {id:source.id,status:'verified',sourceTitle:source.title,officialTitle:bill.title,introduced:bill.introducedDate,
-  sponsor:(bill.sponsors||[]).map(person).filter(Boolean).join('; '),cosponsors:active.map(person).filter(Boolean).join('; '),cosponsorCount:count,
+  sponsor:(bill.sponsors||[]).map(person).filter(Boolean).join('; '),
+  sponsorNames:[...new Set((bill.sponsors||[]).flatMap(p=>[p.fullName,[p.firstName,p.lastName].filter(Boolean).join(' '),[p.firstName,p.middleName,p.lastName].filter(Boolean).join(' ')]).filter(Boolean))],
+  cosponsors:active.map(person).filter(Boolean).join('; '),cosponsorCount:count,
   action:bill.latestAction?.text?`${bill.latestAction.text}${bill.latestAction.actionDate?' ('+bill.latestAction.actionDate+')':''}`:'',
   latestActionDate:bill.latestAction?.actionDate||null,officialSummary:plainText(summary?.text),summaryDate:summary?.updateDate||summary?.actionDate||null,
   congressUpdatedAt:bill.updateDateIncludingText||bill.updateDate||null,verifiedAt:now};

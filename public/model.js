@@ -1,4 +1,31 @@
 import { csvRows } from "./format.js";
+
+function sponsorSearchText(value) {
+  let text = String(value || "")
+    .normalize("NFKD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .trim()
+    .replace(
+      /^(?:(?:senator|sen|representative|rep|delegate|del|resident commissioner|honorable|hon|mr|mrs|ms|dr)\.?\s+)+/,
+      "",
+    )
+    .replace(/\s*[[(].*?[\])]/g, "");
+  // Congress.gov also supplies names in "Sen. Last, First [party-state]" form.
+  const parts = text.split(",");
+  if (parts.length === 2) text = parts[1] + " " + parts[0];
+  return text.replace(/['’]/g, "").replace(/[^a-z0-9]+/g, " ").trim();
+}
+
+function matchesSponsor(bill, query) {
+  const needle = sponsorSearchText(query);
+  return (
+    !!needle &&
+    [bill.sponsor, ...(bill.congressData?.sponsorNames || [])].some((name) =>
+      sponsorSearchText(name).includes(needle),
+    )
+  );
+}
 export function normalize(rows) {
   const map = new Map();
   for (const source of rows) {
@@ -32,7 +59,8 @@ export function filterBills(
         ]
           .join(" ")
           .toLowerCase()
-          .includes(q.toLowerCase())) &&
+          .includes(q.toLowerCase()) ||
+        matchesSponsor(b, q)) &&
       (!chamber || b.chamber === chamber) &&
       (!topic || b.primary === topic || b.secondary === topic) &&
       (!engagement ||

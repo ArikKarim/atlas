@@ -102,3 +102,9 @@ The browser entry point coordinates navigation and data loading. Tracker, Trends
 Run `npm run build` to prepare `dist/` for GitHub Pages. The build automatically versions the entire JavaScript and CSS dependency graph from its contents; source imports do not need manual cache-version edits. `npm start` continues to serve the source locally, and `npm run start:secure` retains the prepared server-protected deployment.
 
 The scope rules and review checklist in `public/scope.js` also appear in the candidate review page, so inclusion decisions use the same criteria as the published documentation. SIIA engagement does not determine inclusion.
+
+## Lead sponsor search
+
+The tracker searches the displayed `sponsor` field and full-name aliases in each identity-verified Congress snapshot record's `sponsorNames` array. Name matching accepts case-insensitive partial names, common congressional titles, reversed `Last, First` names, accents, and spacing. Existing text search and combined filters remain available; chart sponsor selections continue to use the exact displayed sponsor.
+
+The initial full-name backfill (2026-12-01) covers all 202 records. Names came from the [current](https://unitedstates.github.io/congress-legislators/legislators-current.json) and [historical](https://unitedstates.github.io/congress-legislators/legislators-historical.json) congress-legislators datasets, matched uniquely by surname, party, state, chamber, and term covering the introduction date. The Puerto Rico delegate's official full name supplies his displayed surname Hernández. Future Congress.gov syncs retain sponsor `firstName`, `middleName`, `lastName`, and `fullName` as search aliases while keeping the abbreviated display format.

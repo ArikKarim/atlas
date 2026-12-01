@@ -35,7 +35,7 @@ export function renderTracker({
   ].sort();
   const filterLabel = (id, label, choices) =>
     `<label>${label}<select id="${id}" aria-label="${label}">${options(choices, filters[id])}</select></label>`;
-  main.innerHTML = `<section class="page-heading"><div><h1>119th Congress AI bills</h1><p>2025–2026 · ${bills.length} bills · ${bills.filter((b) => b.chamber === "House").length} House · ${bills.filter((b) => b.chamber === "Senate").length} Senate</p></div></section><div id="chart-return"></div><form class="toolbar expanded-toolbar" id="filters"><label class="search-field">Search bills<input id="search" type="search" placeholder="Bill number, title, sponsor or text" value="${esc(filters.q)}"></label>${filterLabel(
+  main.innerHTML = `<section class="page-heading"><div><h1>119th Congress AI bills</h1><p>2025–2026 · ${bills.length} bills · ${bills.filter((b) => b.chamber === "House").length} House · ${bills.filter((b) => b.chamber === "Senate").length} Senate</p></div></section><div id="chart-return"></div><form class="toolbar expanded-toolbar" id="filters"><label class="search-field">Search bills and lead sponsors<input id="search" type="search" placeholder="Bill number, title, lead sponsor name or text" value="${esc(filters.q)}"></label>${filterLabel(
     "chamber",
     "Chamber",
     [
