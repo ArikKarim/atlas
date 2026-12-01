@@ -51,6 +51,53 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-01T21:48:27.501Z",
+      "changes": [
+        {
+          "id": "H.R.3562",
+          "fields": [
+            "cosponsors",
+            "cosponsorCount"
+          ],
+          "before": {
+            "cosponsors": "Lee (R-FL); Cammack (R-FL); Deluzio (D-PA); Dingell (D-MI); Lawler (R-NY); Lieu (D-CA); Mace (R-SC); Miller (R-OH); Raskin (D-MD); Pettersen (D-CO); Van Drew (R-NJ); Velázquez (D-NY); Fitzpatrick (R-PA); Tenney (R-NY); Crockett (D-TX); Malliotakis (R-NY); Gottheimer (D-NJ); Edwards (R-NC); Correa (D-CA); Carey (R-OH); Harder (D-CA); Gooden (R-TX); Grijalva (D-AZ); Luna (R-FL); Ansari (D-AZ); Kean (R-NJ); Tlaib (D-MI); Evans (D-PA); McBride (D-DE); Moran (R-TX); Moskowitz (D-FL); Houchin (R-IN); Landsman (D-OH); Bost (R-IL); Norton (D-DC); De La Cruz (R-TX); Costa (D-CA); Letlow (R-LA); Khanna (D-CA); Timmons (R-SC); Auchincloss (D-MA); Buchanan (R-FL); Davis (D-NC); Miller-Meeks (R-IA); Watson Coleman (D-NJ); Wagner (R-MO); Titus (D-NV); Bresnahan (R-PA); Panetta (D-CA); LaLota (R-NY); Foushee (D-NC); Steube (R-FL); Dean (D-PA); Garbarino (R-NY); Suozzi (D-NY); Moore (R-UT); Ross (D-NC); Salazar (R-FL); Meng (D-NY); Fuller (R-GA); McGarvey (D-KY); Baird (R-IN); Omar (D-MN); Joyce (R-OH); DelBene (D-WA); Balint (D-VT); Turner (R-OH); Miller (R-WV); Subramanyam (D-VA); Sykes (D-OH); Moolenaar (R-MI); Elfreth (D-MD); Carter (R-GA); Wilson (R-SC); Dexter (D-OR); Fry (R-SC); Soto (D-FL)",
+            "cosponsorCount": 77
+          },
+          "after": {
+            "cosponsors": "Lee (R-FL); Cammack (R-FL); Deluzio (D-PA); Dingell (D-MI); Lawler (R-NY); Lieu (D-CA); Mace (R-SC); Miller (R-OH); Raskin (D-MD); Pettersen (D-CO); Van Drew (R-NJ); Velázquez (D-NY); Fitzpatrick (R-PA); Tenney (R-NY); Crockett (D-TX); Malliotakis (R-NY); Gottheimer (D-NJ); Edwards (R-NC); Correa (D-CA); Carey (R-OH); Harder (D-CA); Gooden (R-TX); Grijalva (D-AZ); Luna (R-FL); Ansari (D-AZ); Kean (R-NJ); Tlaib (D-MI); Evans (D-PA); McBride (D-DE); Moran (R-TX); Moskowitz (D-FL); Houchin (R-IN); Landsman (D-OH); Bost (R-IL); Norton (D-DC); De La Cruz (R-TX); Costa (D-CA); Letlow (R-LA); Khanna (D-CA); Timmons (R-SC); Auchincloss (D-MA); Buchanan (R-FL); Davis (D-NC); Miller-Meeks (R-IA); Watson Coleman (D-NJ); Wagner (R-MO); Titus (D-NV); Bresnahan (R-PA); Panetta (D-CA); LaLota (R-NY); Foushee (D-NC); Steube (R-FL); Dean (D-PA); Garbarino (R-NY); Suozzi (D-NY); Moore (R-UT); Ross (D-NC); Salazar (R-FL); Meng (D-NY); Fuller (R-GA); McGarvey (D-KY); Baird (R-IN); Omar (D-MN); Joyce (R-OH); DelBene (D-WA); Balint (D-VT); Turner (R-OH); Miller (R-WV); Subramanyam (D-VA); Sykes (D-OH); Moolenaar (R-MI); Elfreth (D-MD); Carter (R-GA); Wilson (R-SC); Dexter (D-OR); Fry (R-SC); Soto (D-FL); Harshbarger (R-TN); Liccardo (D-CA)",
+            "cosponsorCount": 79
+          }
+        },
+        {
+          "id": "S.5171",
+          "fields": [
+            "action"
+          ],
+          "before": {
+            "action": "Committee on Commerce, Science, and Transportation. Ordered to be reported with an amendment in the nature of a substitute favorably. (2026-08-05)"
+          },
+          "after": {
+            "action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 737. (2026-11-30)"
+          }
+        },
+        {
+          "id": "S.4762",
+          "fields": [
+            "cosponsors",
+            "cosponsorCount"
+          ],
+          "before": {
+            "cosponsors": "Lummis (R-WY); Blackburn (R-TN)",
+            "cosponsorCount": 2
+          },
+          "after": {
+            "cosponsors": "Lummis (R-WY); Blackburn (R-TN); McCormick (R-PA)",
+            "cosponsorCount": 3
+          }
+        }
+      ]
     }
   ]
 }

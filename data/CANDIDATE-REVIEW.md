@@ -1,6 +1,6 @@
 # Atlas candidate review
 
-Generated 2026-12-01T00:19:25.921Z. 389 candidates; 202 tracked bills remain unchanged.
+Generated 2026-12-01T21:51:55.427Z. 393 candidates; 202 tracked bills remain unchanged.
 
 Open `candidate-review.html` for filters, evidence, and Include / Exclude / Defer decisions. Export your decisions and import them with `npm run review:candidates -- --import path/to/decisions.json`. Included candidates still require an explicit reviewed change to the Tracker.
 
@@ -193,7 +193,7 @@ Coverage: titles, available summary versions, and related bills. Full bill text 
 | [S.5518](https://www.congress.gov/bill/119th-congress/senate-bill/5518) | Make AI Work for Americans Act | Direct AI reference | AI & automation | Kelly (D-AZ) |  | pending |
 | [S.5541](https://www.congress.gov/bill/119th-congress/senate-bill/5541) | Cybersecurity and AI Board of Investigations Act of 2026 | Direct AI reference | AI & automation | Markey (D-MA) |  | pending |
 | [S.5576](https://www.congress.gov/bill/119th-congress/senate-bill/5576) | Artificial Intelligence Risk Management and Security Act of 2026 | Direct AI reference | AI & automation | Warner (D-VA) |  | pending |
-| [S.5785](https://www.congress.gov/bill/119th-congress/senate-bill/5785) | A bill to require the Securities and Exchange Commission to issue rules relating to the use of artificial intelligence by public companies, and for other purposes. | Direct AI reference | AI & automation | Warner (D-VA) |  | pending |
+| [S.5785](https://www.congress.gov/bill/119th-congress/senate-bill/5785) | Advancing Uniform Disclosure of Investments and Transparency of Artificial Intelligence Act | Direct AI reference | AI & automation | Warner (D-VA) |  | pending |
 | [H.R.1768](https://www.congress.gov/bill/119th-congress/house-bill/1768) | Lower Costs for Everyday Americans Act | Related to tracked bill | Algorithms & platforms | Pallone (D-NJ) | H.R.633, S.146 | pending |
 | [H.R.3690](https://www.congress.gov/bill/119th-congress/house-bill/3690) | Securing Innovation in Financial Regulation Act | Related to tracked bill |  | Lucas (R-OK) | H.R.3633 | pending |
 | [H.R.3707](https://www.congress.gov/bill/119th-congress/house-bill/3707) | NSF and USDA Interagency Research Act | Related to tracked bill |  | Baird (R-IN) | H.R.8516 | pending |
@@ -207,6 +207,7 @@ Coverage: titles, available summary versions, and related bills. Full bill text 
 | [H.R.10322](https://www.congress.gov/bill/119th-congress/house-bill/10322) | Data Center Fair Share Act | Related to tracked bill | Data centers & compute | Subramanyam (D-VA) | H.R.9340 | pending |
 | [S.3847](https://www.congress.gov/bill/119th-congress/senate-bill/3847) | Stop Corporate Inversions Act of 2026 | Related to tracked bill |  | Durbin (D-IL) | S.4825 | pending |
 | [S.4351](https://www.congress.gov/bill/119th-congress/senate-bill/4351) | Energy Consumer Protection Act of 2026 | Related to tracked bill |  | Cortez Masto (D-NV) | H.R.7977 | pending |
+| [S.5733](https://www.congress.gov/bill/119th-congress/senate-bill/5733) | High-Capacity Grid Act | Related to tracked bill |  | Cortez Masto (D-NV) | H.R.6633 | pending |
 | [H.R.169](https://www.congress.gov/bill/119th-congress/house-bill/169) | Prevent Family Fire Act of 2025 | Broader policy scope | Privacy & data governance | Levin (D-CA) |  | pending |
 | [H.R.185](https://www.congress.gov/bill/119th-congress/house-bill/185) | Responsible Legislating Act | Broader policy scope | Semiconductors & export controls | McGovern (D-MA) |  | pending |
 | [H.R.310](https://www.congress.gov/bill/119th-congress/house-bill/310) | Restoring Energy Market Freedom Act | Broader policy scope | Semiconductors & export controls | Perry (R-PA) |  | pending |
@@ -397,3 +398,6 @@ Coverage: titles, available summary versions, and related bills. Full bill text 
 | [S.5645](https://www.congress.gov/bill/119th-congress/senate-bill/5645) | Data Center Community Empowerment Act of 2026 | Broader policy scope | Data centers & compute | Curtis (R-UT) |  | pending |
 | [S.5653](https://www.congress.gov/bill/119th-congress/senate-bill/5653) | Bipartisan American Affordability and Jobs Act of 2026 | Broader policy scope | Data centers & compute; Energy & grid | Capito (R-WV) |  | pending |
 | [S.5658](https://www.congress.gov/bill/119th-congress/senate-bill/5658) | A bill to prohibit the construction of data centers on Federal land, and for other purposes. | Broader policy scope | Data centers & compute | Wyden (D-OR) |  | pending |
+| [S.5827](https://www.congress.gov/bill/119th-congress/senate-bill/5827) | A bill to prohibit data brokers from selling geolocation information on Department of Defense locations. | Broader policy scope | Privacy & data governance | Slotkin (D-MI) |  | pending |
+| [S.5829](https://www.congress.gov/bill/119th-congress/senate-bill/5829) | A bill to require the use by the Department of Defense in cryptographic solutions of asymmetric post-quantum cryptography algorithms approved by the National Institute of Standards and Technology for key establishment and digital signatures. | Broader policy scope | Algorithms & platforms; Quantum technology | Slotkin (D-MI) |  | pending |
+| [S.5830](https://www.congress.gov/bill/119th-congress/senate-bill/5830) | A bill to require an expedited determination regarding the inclusion of Megaspeed International on the Entity List, to establish interim export controls, and for other purposes. | Broader policy scope | Semiconductors & export controls | Ricketts (R-NE) |  | pending |
