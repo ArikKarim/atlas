@@ -1,6 +1,6 @@
 # Atlas candidate review
 
-Generated 2026-12-01T21:51:55.427Z. 393 candidates; 202 tracked bills remain unchanged.
+Generated 2026-12-02T09:11:19.289Z. 393 candidates; 202 tracked bills remain unchanged.
 
 Open `candidate-review.html` for filters, evidence, and Include / Exclude / Defer decisions. Export your decisions and import them with `npm run review:candidates -- --import path/to/decisions.json`. Included candidates still require an explicit reviewed change to the Tracker.
 
@@ -209,7 +209,7 @@ Coverage: titles, available summary versions, and related bills. Full bill text 
 | [S.4351](https://www.congress.gov/bill/119th-congress/senate-bill/4351) | Energy Consumer Protection Act of 2026 | Related to tracked bill |  | Cortez Masto (D-NV) | H.R.7977 | pending |
 | [S.5733](https://www.congress.gov/bill/119th-congress/senate-bill/5733) | High-Capacity Grid Act | Related to tracked bill |  | Cortez Masto (D-NV) | H.R.6633 | pending |
 | [H.R.169](https://www.congress.gov/bill/119th-congress/house-bill/169) | Prevent Family Fire Act of 2025 | Broader policy scope | Privacy & data governance | Levin (D-CA) |  | pending |
-| [H.R.185](https://www.congress.gov/bill/119th-congress/house-bill/185) | Responsible Legislating Act | Broader policy scope | Semiconductors & export controls | McGovern (D-MA) |  | pending |
+| [H.R.185](https://www.congress.gov/bill/119th-congress/house-bill/185) | Epstein Files Transparency Act II | Broader policy scope | Semiconductors & export controls | McGovern (D-MA) |  | pending |
 | [H.R.310](https://www.congress.gov/bill/119th-congress/house-bill/310) | Restoring Energy Market Freedom Act | Broader policy scope | Semiconductors & export controls | Perry (R-PA) |  | pending |
 | [H.R.488](https://www.congress.gov/bill/119th-congress/house-bill/488) | Combating Cartels on Social Media Act of 2025 | Broader policy scope | Algorithms & platforms | Ciscomani (R-AZ) |  | pending |
 | [H.R.564](https://www.congress.gov/bill/119th-congress/house-bill/564) | Repeal the TikTok Ban Act | Broader policy scope | Algorithms & platforms | Khanna (D-CA) |  | pending |
