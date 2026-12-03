@@ -98,6 +98,26 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-03T13:34:46.155Z",
+      "changes": [
+        {
+          "id": "S.4407",
+          "fields": [
+            "cosponsors",
+            "cosponsorCount"
+          ],
+          "before": {
+            "cosponsors": "Schatz (D-HI); Curtis (R-UT); Schiff (D-CA)",
+            "cosponsorCount": 3
+          },
+          "after": {
+            "cosponsors": "Schatz (D-HI); Curtis (R-UT); Schiff (D-CA); McCormick (R-PA)",
+            "cosponsorCount": 4
+          }
+        }
+      ]
     }
   ]
 }

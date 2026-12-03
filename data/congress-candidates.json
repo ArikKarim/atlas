@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T09:11:19.289Z",
+  "generatedAt": "2026-12-03T13:41:16.138Z",
   "congress": 119,
   "coverage": {
     "warnings": [
@@ -12,8 +12,8 @@
         "message": "API supplied fewer related bills than its count, without another page."
       }
     ],
-    "billCount": 16984,
-    "summaryVersions": 5479,
+    "billCount": 17029,
+    "summaryVersions": 5500,
     "trackedBills": 202,
     "relatedBillChecks": 202,
     "fields": [
@@ -53,7 +53,7 @@
       "pattern": "\\b(?:data privacy|consumer privacy|personal data|data protection|data brokers?|biometric|privacy protections?)\\b"
     }
   ],
-  "candidateCount": 393,
+  "candidateCount": 395,
   "candidates": [
     {
       "id": "H.R.1",
@@ -1225,8 +1225,8 @@
       "introduced": "2025-05-20",
       "sponsor": "Kelly (R-PA)",
       "latestAction": {
-        "date": "2026-07-15",
-        "text": "Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 42 - 0."
+        "date": "2026-12-02",
+        "text": "Motion to reconsider laid on the table Agreed to without objection."
       },
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/3514",
       "subjects": [
@@ -7929,8 +7929,8 @@
       "introduced": "2025-01-03",
       "sponsor": "McGovern (D-MA)",
       "latestAction": {
-        "date": "2025-03-14",
-        "text": "Referred to the Subcommittee on Livestock, Dairy, and Poultry."
+        "date": "2026-12-02",
+        "text": "Passed Senate without amendment by Unanimous Consent."
       },
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/185",
       "subjects": [
@@ -7988,7 +7988,7 @@
         "Veterans' education, employment, rehabilitation",
         "Wages and earnings"
       ],
-      "policyArea": "Government Operations and Politics"
+      "policyArea": "Law"
     },
     {
       "id": "H.R.310",
@@ -8794,8 +8794,8 @@
       "introduced": "2025-03-25",
       "sponsor": "Smucker (R-PA)",
       "latestAction": {
-        "date": "2026-11-24",
-        "text": "Message on Senate action sent to the House."
+        "date": "2026-12-01",
+        "text": "Motion to reconsider laid on the table Agreed to without objection."
       },
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/2347",
       "subjects": [
@@ -12646,6 +12646,37 @@
       "policyArea": ""
     },
     {
+      "id": "H.R.11175",
+      "title": "Federal Data Center Bill of Rights Act",
+      "chamber": "House",
+      "evidence": [
+        {
+          "area": "Data centers & compute",
+          "field": "title",
+          "term": "Data Center",
+          "excerpt": "Federal Data Center Bill of Rights Act"
+        }
+      ],
+      "relatedTo": [],
+      "summary": "",
+      "summaryDate": null,
+      "areas": [
+        "Data centers & compute"
+      ],
+      "reviewGroup": "Broader policy scope",
+      "decision": "pending",
+      "note": "",
+      "introduced": "2026-12-01",
+      "sponsor": "Dingell (D-MI)",
+      "latestAction": {
+        "date": "2026-12-01",
+        "text": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Natural Resources, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned."
+      },
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11175",
+      "subjects": [],
+      "policyArea": ""
+    },
+    {
       "id": "S.66",
       "title": "Transparency in Bureaucratic Communications Act",
       "chamber": "Senate",
@@ -15197,6 +15228,37 @@
         "text": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs."
       },
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5830",
+      "subjects": [],
+      "policyArea": ""
+    },
+    {
+      "id": "S.5835",
+      "title": "A bill to require SelectUSA to coordinate with State-level economic development organizations to increase foreign direct investment in semiconductor-related manufacturing and production.",
+      "chamber": "Senate",
+      "evidence": [
+        {
+          "area": "Semiconductors & export controls",
+          "field": "title",
+          "term": "semiconductor",
+          "excerpt": "h State-level economic development organizations to increase foreign direct investment in semiconductor-related manufacturing and production."
+        }
+      ],
+      "relatedTo": [],
+      "summary": "",
+      "summaryDate": null,
+      "areas": [
+        "Semiconductors & export controls"
+      ],
+      "reviewGroup": "Broader policy scope",
+      "decision": "pending",
+      "note": "",
+      "introduced": "2026-12-01",
+      "sponsor": "Peters (D-MI)",
+      "latestAction": {
+        "date": "2026-12-01",
+        "text": "Read twice and referred to the Committee on Commerce, Science, and Transportation."
+      },
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5835",
       "subjects": [],
       "policyArea": ""
     }

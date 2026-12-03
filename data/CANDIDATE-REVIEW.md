@@ -1,6 +1,6 @@
 # Atlas candidate review
 
-Generated 2026-12-02T09:11:19.289Z. 393 candidates; 202 tracked bills remain unchanged.
+Generated 2026-12-03T13:41:16.138Z. 395 candidates; 202 tracked bills remain unchanged.
 
 Open `candidate-review.html` for filters, evidence, and Include / Exclude / Defer decisions. Export your decisions and import them with `npm run review:candidates -- --import path/to/decisions.json`. Included candidates still require an explicit reviewed change to the Tracker.
 
@@ -332,6 +332,7 @@ Coverage: titles, available summary versions, and related bills. Full bill text 
 | [H.R.11002](https://www.congress.gov/bill/119th-congress/house-bill/11002) | Protecting Our Public Lands from Data Centers Act of 2026 | Broader policy scope | Data centers & compute | Dexter (D-OR) |  | pending |
 | [H.R.11064](https://www.congress.gov/bill/119th-congress/house-bill/11064) | Data Center Community Empowerment Act of 2026 | Broader policy scope | Data centers & compute | Liccardo (D-CA) |  | pending |
 | [H.R.11122](https://www.congress.gov/bill/119th-congress/house-bill/11122) | To direct the Secretary of Energy to develop and maintain a website containing information regarding data centers and LEED certifications, and for other purposes. | Broader policy scope | Data centers & compute | Soto (D-FL) |  | pending |
+| [H.R.11175](https://www.congress.gov/bill/119th-congress/house-bill/11175) | Federal Data Center Bill of Rights Act | Broader policy scope | Data centers & compute | Dingell (D-MI) |  | pending |
 | [S.66](https://www.congress.gov/bill/119th-congress/senate-bill/66) | Transparency in Bureaucratic Communications Act | Broader policy scope | Algorithms & platforms | Schmitt (R-MO) |  | pending |
 | [S.69](https://www.congress.gov/bill/119th-congress/senate-bill/69) | COLLUDE Act | Broader policy scope | Algorithms & platforms | Schmitt (R-MO) |  | pending |
 | [S.97](https://www.congress.gov/bill/119th-congress/senate-bill/97) | Securing Semiconductor Supply Chains Act | Broader policy scope | Semiconductors & export controls | Peters (D-MI) |  | pending |
@@ -401,3 +402,4 @@ Coverage: titles, available summary versions, and related bills. Full bill text 
 | [S.5827](https://www.congress.gov/bill/119th-congress/senate-bill/5827) | A bill to prohibit data brokers from selling geolocation information on Department of Defense locations. | Broader policy scope | Privacy & data governance | Slotkin (D-MI) |  | pending |
 | [S.5829](https://www.congress.gov/bill/119th-congress/senate-bill/5829) | A bill to require the use by the Department of Defense in cryptographic solutions of asymmetric post-quantum cryptography algorithms approved by the National Institute of Standards and Technology for key establishment and digital signatures. | Broader policy scope | Algorithms & platforms; Quantum technology | Slotkin (D-MI) |  | pending |
 | [S.5830](https://www.congress.gov/bill/119th-congress/senate-bill/5830) | A bill to require an expedited determination regarding the inclusion of Megaspeed International on the Entity List, to establish interim export controls, and for other purposes. | Broader policy scope | Semiconductors & export controls | Ricketts (R-NE) |  | pending |
+| [S.5835](https://www.congress.gov/bill/119th-congress/senate-bill/5835) | A bill to require SelectUSA to coordinate with State-level economic development organizations to increase foreign direct investment in semiconductor-related manufacturing and production. | Broader policy scope | Semiconductors & export controls | Peters (D-MI) |  | pending |

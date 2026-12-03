@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-02T09:07:50.086Z",
+  "checkedAt": "2026-12-03T13:34:45.949Z",
   "added": [
     "H.R.2794",
     "H.R.5885",
@@ -58,29 +58,8 @@
     },
     {
       "ids": [
-        "H.R.3434",
-        "S.1775"
-      ],
-      "relationship": "Identical bill"
-    },
-    {
-      "ids": [
         "H.R.1734",
         "S.2117"
-      ],
-      "relationship": "Related bill"
-    },
-    {
-      "ids": [
-        "H.R.3460",
-        "S.1792"
-      ],
-      "relationship": "Identical bill"
-    },
-    {
-      "ids": [
-        "H.R.3220",
-        "S.1344"
       ],
       "relationship": "Related bill"
     },
@@ -100,22 +79,22 @@
     },
     {
       "ids": [
-        "H.R.3447",
-        "S.1705"
-      ],
-      "relationship": "Related bill"
-    },
-    {
-      "ids": [
-        "H.R.4801",
-        "S.2528"
+        "H.R.3434",
+        "S.1775"
       ],
       "relationship": "Identical bill"
     },
     {
       "ids": [
-        "H.R.5511",
-        "S.2164"
+        "H.R.3460",
+        "S.1792"
+      ],
+      "relationship": "Identical bill"
+    },
+    {
+      "ids": [
+        "H.R.3220",
+        "S.1344"
       ],
       "relationship": "Related bill"
     },
@@ -128,6 +107,13 @@
     },
     {
       "ids": [
+        "H.R.3447",
+        "S.1705"
+      ],
+      "relationship": "Related bill"
+    },
+    {
+      "ids": [
         "H.R.6621",
         "S.3319"
       ],
@@ -135,10 +121,24 @@
     },
     {
       "ids": [
+        "H.R.4801",
+        "S.2528"
+      ],
+      "relationship": "Identical bill"
+    },
+    {
+      "ids": [
         "H.R.633",
         "S.146"
       ],
       "relationship": "Contained in public law"
+    },
+    {
+      "ids": [
+        "H.R.5511",
+        "S.2164"
+      ],
+      "relationship": "Related bill"
     },
     {
       "ids": [
@@ -177,15 +177,15 @@
     },
     {
       "ids": [
-        "H.R.6425",
-        "S.3355"
+        "H.R.6426",
+        "S.4821"
       ],
       "relationship": "Identical bill"
     },
     {
       "ids": [
-        "H.R.6426",
-        "S.4821"
+        "H.R.6425",
+        "S.3355"
       ],
       "relationship": "Identical bill"
     },
@@ -247,17 +247,17 @@
     },
     {
       "ids": [
-        "H.R.8623",
-        "S.3062"
-      ],
-      "relationship": "Related bill"
-    },
-    {
-      "ids": [
         "H.R.7434",
         "S.3809"
       ],
       "relationship": "Identical bill"
+    },
+    {
+      "ids": [
+        "H.R.8623",
+        "S.3062"
+      ],
+      "relationship": "Related bill"
     },
     {
       "ids": [
