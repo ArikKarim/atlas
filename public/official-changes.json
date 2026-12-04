@@ -118,6 +118,62 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-04T19:48:23.360Z",
+      "changes": [
+        {
+          "id": "H.R.3447",
+          "fields": [
+            "cosponsors",
+            "cosponsorCount"
+          ],
+          "before": {
+            "cosponsors": "Foster (D-IL); Moolenaar (R-MI); Krishnamoorthi (D-IL); Crawford (R-AR); Lieu (D-CA); LaHood (R-IL); Gottheimer (D-NJ); Lawler (R-NY); Sherman (D-CA); Shreve (R-IN); Harder (D-CA); Tokuda (D-HI); Harrigan (R-NC); Obernolte (R-CA); Fitzpatrick (R-PA); McClain Delaney (D-MD); Carter (R-TX); Dunn (R-FL); Veasey (D-TX); Carson (D-IN); Stefanik (R-NY); Cohen (D-TN); Kean (R-NJ); Cherfilus-McCormick (D-FL); Bilirakis (R-FL); Self (R-TX); Case (D-HI); Fleischmann (R-TN); Moran (R-TX); Miller (R-OH); Cline (R-VA); Landsman (D-OH); Barr (R-KY); Fine (R-FL); Kiggans (R-VA); Bacon (R-NE); Messmer (R-IN); Fuller (R-GA); Whitesides (D-CA); Latta (R-OH); Suozzi (D-NY); Ryan (D-NY); Goodlander (D-NH)",
+            "cosponsorCount": 43
+          },
+          "after": {
+            "cosponsors": "Foster (D-IL); Moolenaar (R-MI); Krishnamoorthi (D-IL); Crawford (R-AR); Lieu (D-CA); LaHood (R-IL); Gottheimer (D-NJ); Lawler (R-NY); Sherman (D-CA); Shreve (R-IN); Harder (D-CA); Tokuda (D-HI); Harrigan (R-NC); Obernolte (R-CA); Fitzpatrick (R-PA); McClain Delaney (D-MD); Carter (R-TX); Dunn (R-FL); Veasey (D-TX); Carson (D-IN); Stefanik (R-NY); Cohen (D-TN); Kean (R-NJ); Cherfilus-McCormick (D-FL); Bilirakis (R-FL); Self (R-TX); Case (D-HI); Fleischmann (R-TN); Moran (R-TX); Miller (R-OH); Cline (R-VA); Landsman (D-OH); Barr (R-KY); Fine (R-FL); Kiggans (R-VA); Bacon (R-NE); Messmer (R-IN); Fuller (R-GA); Whitesides (D-CA); Latta (R-OH); Suozzi (D-NY); Ryan (D-NY); Goodlander (D-NH); Khanna (D-CA)",
+            "cosponsorCount": 44
+          }
+        },
+        {
+          "id": "S.4407",
+          "fields": [
+            "action"
+          ],
+          "before": {
+            "action": "Committee on Commerce, Science, and Transportation. Ordered to be reported with an amendment in the nature of a substitute favorably. (2026-08-05)"
+          },
+          "after": {
+            "action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 754. (2026-12-03)"
+          }
+        },
+        {
+          "id": "S.4199",
+          "fields": [
+            "action"
+          ],
+          "before": {
+            "action": "Committee on Commerce, Science, and Transportation. Ordered to be reported with an amendment in the nature of a substitute favorably. (2026-08-05)"
+          },
+          "after": {
+            "action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 753. (2026-12-03)"
+          }
+        },
+        {
+          "id": "S.1748",
+          "fields": [
+            "action"
+          ],
+          "before": {
+            "action": "Committee on Commerce, Science, and Transportation. Ordered to be reported with an amendment in the nature of a substitute favorably. (2026-08-05)"
+          },
+          "after": {
+            "action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 751. (2026-12-03)"
+          }
+        }
+      ]
     }
   ]
 }

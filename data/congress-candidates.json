@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T13:41:16.138Z",
+  "generatedAt": "2026-12-04T19:58:25.977Z",
   "congress": 119,
   "coverage": {
     "warnings": [
@@ -12,8 +12,8 @@
         "message": "API supplied fewer related bills than its count, without another page."
       }
     ],
-    "billCount": 17029,
-    "summaryVersions": 5500,
+    "billCount": 17084,
+    "summaryVersions": 5539,
     "trackedBills": 202,
     "relatedBillChecks": 202,
     "fields": [
@@ -53,7 +53,7 @@
       "pattern": "\\b(?:data privacy|consumer privacy|personal data|data protection|data brokers?|biometric|privacy protections?)\\b"
     }
   ],
-  "candidateCount": 395,
+  "candidateCount": 397,
   "candidates": [
     {
       "id": "H.R.1",
@@ -1195,7 +1195,7 @@
     },
     {
       "id": "H.R.3514",
-      "title": "Improving Seniors’ Timely Access to Care Act of 2025",
+      "title": "Improving Seniors’ Timely Access to Care Act of 2026",
       "chamber": "House",
       "evidence": [
         {
@@ -1225,8 +1225,8 @@
       "introduced": "2025-05-20",
       "sponsor": "Kelly (R-PA)",
       "latestAction": {
-        "date": "2026-12-02",
-        "text": "Motion to reconsider laid on the table Agreed to without objection."
+        "date": "2026-12-03",
+        "text": "Received in the Senate and Read twice and referred to the Committee on Finance."
       },
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/3514",
       "subjects": [
@@ -3252,58 +3252,6 @@
       "policyArea": "Finance and Financial Sector"
     },
     {
-      "id": "H.R.8730",
-      "title": "Connected Vehicle Security Act of 2026",
-      "chamber": "House",
-      "evidence": [
-        {
-          "area": "AI & automation",
-          "field": "summary",
-          "term": "artificial intelligence",
-          "excerpt": "Current BIS regulations apply only to China and Russia.); and (2) specifying that certain artificial intelligence components are covered by the prohibition. By January 1, 2027, BIS must publish a list of items that are authorized for the importation, manufacture, sale, ",
-          "versionDate": "2026-08-31T19:05:22Z"
-        }
-      ],
-      "relatedTo": [],
-      "summary": "Connected Vehicle Security Act of 2026 This bill prohibits the importation, manufacture, sale, resale, or introduction into U.S. interstate commerce of connected vehicles and related software and hardware components associated with China, Russia, Iran, or North Korea. Connected vehicle means a vehicle that (1) integrates onboard networked hardware with automotive software systems to communicate with any other network or device using certain methods (e.g., wireless spectrum connectivity); or (2) is designed, manufactured, or originally equipped to communicate via such methods, regardless of whether such capability is enabled, disabled, or removed at the time the vehicle enters the United States. Current regulations administered by the Department of Commerce's Bureau of Industry and Security (BIS) prohibit transactions involving vehicle connectivity system hardware and covered software designed, developed, manufactured, or supplied by persons owned by, controlled by, or subject to the jurisdiction or direction of China or Russia. The bill expands the BIS regulatory framework, including by (1) expanding the countries covered by the prohibition to include China, Russia, Iran, and North Korea (Current BIS regulations apply only to China and Russia.); and (2) specifying that certain artificial intelligence components are covered by the prohibition. By January 1, 2027, BIS must publish a list of items that are authorized for the importation, manufacture, sale, resale, or introduction into U.S. interstate commerce and would otherwise be subject to the bill's prohibition. The bill also includes enforcement mechanisms, including that BIS must assess civil penalties for violations of the prohibition.",
-      "summaryDate": "2026-08-31T19:05:22Z",
-      "areas": [
-        "AI & automation"
-      ],
-      "reviewGroup": "Direct AI reference",
-      "decision": "pending",
-      "note": "",
-      "introduced": "2026-05-11",
-      "sponsor": "Moolenaar (R-MI)",
-      "latestAction": {
-        "date": "2026-05-11",
-        "text": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on Ways and Means, and Foreign Affairs, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned."
-      },
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730",
-      "subjects": [
-        "Administrative law and regulatory procedures",
-        "Advanced technology and technological innovations",
-        "Advisory bodies",
-        "Asia",
-        "China",
-        "Civil actions and liability",
-        "Computers and information technology",
-        "Congressional oversight",
-        "Department of Commerce",
-        "Europe",
-        "Government information and archives",
-        "Hybrid, electric, and advanced technology vehicles",
-        "Iran",
-        "Manufacturing",
-        "Middle East",
-        "Motor vehicles",
-        "North Korea",
-        "Retail and wholesale trades",
-        "Russia"
-      ],
-      "policyArea": "Foreign Trade and International Finance"
-    },
-    {
       "id": "H.R.8747",
       "title": "K–12 AI Literacy and Readiness Act of 2026",
       "chamber": "House",
@@ -4960,6 +4908,37 @@
         "text": "Referred to the Committee on Homeland Security, and in addition to the Committee on Oversight and Government Reform, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned."
       },
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11076",
+      "subjects": [],
+      "policyArea": ""
+    },
+    {
+      "id": "H.R.11216",
+      "title": "To require the Secretary of Defense to assess the effects of artificial intelligence integration on warfighter effectiveness, skill retention, and operational readiness, and for other purposes.",
+      "chamber": "House",
+      "evidence": [
+        {
+          "area": "AI & automation",
+          "field": "title",
+          "term": "artificial intelligence",
+          "excerpt": "To require the Secretary of Defense to assess the effects of artificial intelligence integration on warfighter effectiveness, skill retention, and operational readiness, and for other purposes."
+        }
+      ],
+      "relatedTo": [],
+      "summary": "",
+      "summaryDate": null,
+      "areas": [
+        "AI & automation"
+      ],
+      "reviewGroup": "Direct AI reference",
+      "decision": "pending",
+      "note": "",
+      "introduced": "2026-12-03",
+      "sponsor": "Houlahan (D-PA)",
+      "latestAction": {
+        "date": "2026-12-03",
+        "text": "Referred to the House Committee on Armed Services."
+      },
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11216",
       "subjects": [],
       "policyArea": ""
     },
@@ -7301,6 +7280,68 @@
       "policyArea": "Finance and Financial Sector"
     },
     {
+      "id": "S.5824",
+      "title": "Defense Artificial Intelligence Oversight Act of 2026",
+      "chamber": "Senate",
+      "evidence": [
+        {
+          "area": "AI & automation",
+          "field": "title",
+          "term": "Artificial Intelligence",
+          "excerpt": "Defense Artificial Intelligence Oversight Act of 2026"
+        }
+      ],
+      "relatedTo": [],
+      "summary": "",
+      "summaryDate": null,
+      "areas": [
+        "AI & automation"
+      ],
+      "reviewGroup": "Direct AI reference",
+      "decision": "pending",
+      "note": "",
+      "introduced": "2026-11-30",
+      "sponsor": "Slotkin (D-MI)",
+      "latestAction": {
+        "date": "2026-11-30",
+        "text": "Read twice and referred to the Committee on Armed Services."
+      },
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5824",
+      "subjects": [],
+      "policyArea": ""
+    },
+    {
+      "id": "S.5856",
+      "title": "A bill to incorporate independent monitors within artificial intelligence companies to evaluate and report risks relating to artificial intelligence and ensure transparency, and for other purposes.",
+      "chamber": "Senate",
+      "evidence": [
+        {
+          "area": "AI & automation",
+          "field": "title",
+          "term": "artificial intelligence",
+          "excerpt": "A bill to incorporate independent monitors within artificial intelligence companies to evaluate and report risks relating to artificial intelligence and ensure transparency, and for other purposes."
+        }
+      ],
+      "relatedTo": [],
+      "summary": "",
+      "summaryDate": null,
+      "areas": [
+        "AI & automation"
+      ],
+      "reviewGroup": "Direct AI reference",
+      "decision": "pending",
+      "note": "",
+      "introduced": "2026-12-03",
+      "sponsor": "Schiff (D-CA)",
+      "latestAction": {
+        "date": "2026-12-03",
+        "text": "Read twice and referred to the Committee on Commerce, Science, and Transportation."
+      },
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5856",
+      "subjects": [],
+      "policyArea": ""
+    },
+    {
       "id": "H.R.1768",
       "title": "Lower Costs for Everyday Americans Act",
       "chamber": "House",
@@ -7929,8 +7970,8 @@
       "introduced": "2025-01-03",
       "sponsor": "McGovern (D-MA)",
       "latestAction": {
-        "date": "2026-12-02",
-        "text": "Passed Senate without amendment by Unanimous Consent."
+        "date": "2026-12-03",
+        "text": "Message on Senate action sent to the House."
       },
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/185",
       "subjects": [
@@ -8794,8 +8835,8 @@
       "introduced": "2025-03-25",
       "sponsor": "Smucker (R-PA)",
       "latestAction": {
-        "date": "2026-12-01",
-        "text": "Motion to reconsider laid on the table Agreed to without objection."
+        "date": "2026-12-03",
+        "text": "Became Public Law No: 119-155."
       },
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/2347",
       "subjects": [
@@ -10780,8 +10821,8 @@
       "introduced": "2026-01-27",
       "sponsor": "Latta (R-OH)",
       "latestAction": {
-        "date": "2026-09-30",
-        "text": "Committee on Energy and Natural Resources. Ordered to be reported without amendment favorably."
+        "date": "2026-12-03",
+        "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 768."
       },
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/7257",
       "subjects": [
@@ -12675,6 +12716,37 @@
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11175",
       "subjects": [],
       "policyArea": ""
+    },
+    {
+      "id": "H.R.11193",
+      "title": "Patients Before Algorithms Act of 2026",
+      "chamber": "House",
+      "evidence": [
+        {
+          "area": "Algorithms & platforms",
+          "field": "title",
+          "term": "Algorithms",
+          "excerpt": "Patients Before Algorithms Act of 2026"
+        }
+      ],
+      "relatedTo": [],
+      "summary": "",
+      "summaryDate": null,
+      "areas": [
+        "Algorithms & platforms"
+      ],
+      "reviewGroup": "Broader policy scope",
+      "decision": "pending",
+      "note": "",
+      "introduced": "2026-12-02",
+      "sponsor": "Menendez (D-NJ)",
+      "latestAction": {
+        "date": "2026-12-02",
+        "text": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on Ways and Means, and Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned."
+      },
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11193",
+      "subjects": [],
+      "policyArea": "Health"
     },
     {
       "id": "S.66",
@@ -15164,27 +15236,20 @@
     },
     {
       "id": "S.5829",
-      "title": "A bill to require the use by the Department of Defense in cryptographic solutions of asymmetric post-quantum cryptography algorithms approved by the National Institute of Standards and Technology for key establishment and digital signatures.",
+      "title": "Quantum Defense Readiness Act",
       "chamber": "Senate",
       "evidence": [
         {
-          "area": "Algorithms & platforms",
-          "field": "title",
-          "term": "algorithms",
-          "excerpt": " Department of Defense in cryptographic solutions of asymmetric post-quantum cryptography algorithms approved by the National Institute of Standards and Technology for key establishment and digital signatures."
-        },
-        {
           "area": "Quantum technology",
           "field": "title",
-          "term": "quantum",
-          "excerpt": "equire the use by the Department of Defense in cryptographic solutions of asymmetric post-quantum cryptography algorithms approved by the National Institute of Standards and Technology for key establishment and digital signatures."
+          "term": "Quantum",
+          "excerpt": "Quantum Defense Readiness Act"
         }
       ],
       "relatedTo": [],
       "summary": "",
       "summaryDate": null,
       "areas": [
-        "Algorithms & platforms",
         "Quantum technology"
       ],
       "reviewGroup": "Broader policy scope",
@@ -15197,37 +15262,6 @@
         "text": "Read twice and referred to the Committee on Armed Services."
       },
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5829",
-      "subjects": [],
-      "policyArea": ""
-    },
-    {
-      "id": "S.5830",
-      "title": "A bill to require an expedited determination regarding the inclusion of Megaspeed International on the Entity List, to establish interim export controls, and for other purposes.",
-      "chamber": "Senate",
-      "evidence": [
-        {
-          "area": "Semiconductors & export controls",
-          "field": "title",
-          "term": "export controls",
-          "excerpt": "garding the inclusion of Megaspeed International on the Entity List, to establish interim export controls, and for other purposes."
-        }
-      ],
-      "relatedTo": [],
-      "summary": "",
-      "summaryDate": null,
-      "areas": [
-        "Semiconductors & export controls"
-      ],
-      "reviewGroup": "Broader policy scope",
-      "decision": "pending",
-      "note": "",
-      "introduced": "2026-11-30",
-      "sponsor": "Ricketts (R-NE)",
-      "latestAction": {
-        "date": "2026-11-30",
-        "text": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs."
-      },
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5830",
       "subjects": [],
       "policyArea": ""
     },
