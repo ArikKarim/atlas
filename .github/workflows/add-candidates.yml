@@ -1,0 +1,45 @@
+name: Expand Atlas approved shortlist
+on:
+  push:
+    branches: [main]
+    paths: [data/candidate-additions.json, scripts/add-candidates.mjs, .github/workflows/add-candidates.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: congress-data-sync
+  cancel-in-progress: false
+jobs:
+  expand:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Verify and add the approved bills
+        run: node scripts/add-candidates.mjs
+        env:
+          CONGRESS_GOV_API_KEY: ${{ secrets.CONGRESS_GOV_API_KEY }}
+      - name: Reconcile official companion relationships
+        run: node scripts/add-companions.mjs
+        env:
+          CONGRESS_GOV_API_KEY: ${{ secrets.CONGRESS_GOV_API_KEY }}
+      - name: Validate the expanded tracker and all chart scopes
+        run: |
+          npm test
+          node scripts/audit-trends.mjs --write
+          npm run build
+      - name: Save verified additions
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add public/bills.json public/congress-data.json public/lifecycle.json public/research.json data/focus-area-review.json data/candidate-decisions.json data/congress-candidates.json data/CANDIDATE-REVIEW.md data/candidate-review.html data/candidate-additions-audit.json data/companion-audit.json data/trends-audit.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Add 158 approved AI-impact bills with reviewed summaries'
+            git pull --rebase origin main
+            git push
+          fi

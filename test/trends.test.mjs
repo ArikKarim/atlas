@@ -6,15 +6,17 @@ import {normalize} from '../public/model.js';
 import {applyCongressData} from '../public/congress.js';
 
 test('all Trends scopes and chart exports include the reviewed companion additions',async()=>{
- const report=await auditTrends();assert.equal(report.billCount,202);assert.equal(report.originalBillCount,170);assert.equal(report.addedCompanions,32);assert.deepEqual(report.missingAdditions,[]);
+ const raw=normalize(JSON.parse(await readFile(new URL('../public/bills.json',import.meta.url),'utf8'))),plan=JSON.parse(await readFile(new URL('../data/candidate-additions.json',import.meta.url),'utf8')),approved=new Set(plan.additions.map(b=>b.id)),imported=raw.filter(b=>approved.has(b.id));
+ assert.ok(imported.length===0||imported.length===158,'approved additions must be published together');
+ const report=await auditTrends();assert.equal(report.billCount,202+imported.length);assert.equal(report.originalBillCount,170);assert.equal(report.addedCompanions,32);assert.equal(report.addedCandidates,imported.length);assert.deepEqual(report.missingAdditions,[]);assert.deepEqual(report.missingCandidateAdditions,[]);
  for(const [scope,data] of Object.entries(report.scopes)){
-  assert.equal(data.billCount,{'All chambers':202,House:110,Senate:92}[scope]);
+  assert.equal(data.billCount,raw.filter(b=>scope==='All chambers'||b.chamber===scope).length);
   assert.equal(data.monthlyTotal,data.billCount);assert.equal(data.focusAreaTotal,data.billCount);assert.equal(data.cosponsorBandTotal,data.billCount);assert.equal(Object.values(data.engagement).reduce((a,b)=>a+b,0),data.billCount);
   assert.equal(data.charts.length,scope==='All chambers'?12:10);
   for(const chart of data.charts){if(chart.id!=='most-cosponsors')assert.ok(chart.updatedByCompanions,scope+' '+chart.id+' still reflects the original dataset');for(const row of chart.rows)for(const value of row.values)assert.ok(Number.isFinite(value)&&value>=0);}
  }
- assert.equal(report.coverage[0].total,87);assert.equal(report.coverage[1].total,115);assert.equal(report.companionFamilies,42);assert.equal(report.introductionGaps.reduce((n,b)=>n+b.count,0),42);
- assert.deepEqual(report.scopes['All chambers'].engagement,{endorsed:25,engaged:19,unrecorded:158});
+ assert.equal(report.coverage.reduce((n,b)=>n+b.total,0),raw.length);assert.ok(report.companionFamilies>=42);assert.equal(report.introductionGaps.reduce((n,b)=>n+b.count,0),report.companionFamilies);
+ assert.deepEqual(report.scopes['All chambers'].engagement,{endorsed:25,engaged:19,unrecorded:158+imported.length});
 });
 
 test('top cosponsor charts rank the complete official dataset, even when the top ten stay unchanged',async()=>{

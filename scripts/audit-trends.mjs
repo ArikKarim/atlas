@@ -10,10 +10,13 @@ export async function auditTrends() {
     JSON.parse(await readFile(new URL("../" + name, import.meta.url), "utf8"));
   const raw = await json("public/bills.json"),
     snapshot = await json("public/congress-data.json"),
-    plan = await json("data/companion-additions.json");
+    plan = await json("data/companion-additions.json"),
+    candidatePlan = await json("data/candidate-additions.json");
   const bills = buildBills(raw, snapshot),
     added = new Set(plan.additions.map((b) => b.id)),
-    original = bills.filter((b) => !added.has(b.id)),
+    approvedCandidates = new Set(candidatePlan.additions.map(b => b.id)),
+    importedCandidates = bills.filter(b => approvedCandidates.has(b.id)),
+    original = bills.filter((b) => !added.has(b.id) && !approvedCandidates.has(b.id)),
     companions = companionStats(bills);
   const scopes = Object.fromEntries(
     ["", "House", "Senate"].map((chamber) => {
@@ -48,6 +51,8 @@ export async function auditTrends() {
     billCount: bills.length,
     originalBillCount: original.length,
     addedCompanions: plan.additions.length,
+    addedCandidates: importedCandidates.length,
+    missingCandidateAdditions: importedCandidates.length ? [...approvedCandidates].filter(id => !bills.some(b => b.id === id)) : [],
     missingAdditions: [...added].filter(
       (id) => !bills.some((b) => b.id === id),
     ),
