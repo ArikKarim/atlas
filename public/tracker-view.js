@@ -189,7 +189,6 @@ export function renderTracker({
         badge,
         onState,
         onChart,
-        onBill,
       });
     };
     main.querySelector("#export").onclick = () =>
@@ -266,7 +265,6 @@ export function renderTracker({
         badge,
         onState,
         onChart,
-        onBill,
       });
     };
   renderResults();
