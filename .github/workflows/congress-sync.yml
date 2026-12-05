@@ -7,6 +7,9 @@ on:
       - scripts/add-companions.mjs
       - data/companion-additions.json
       - scripts/discover-congress.mjs
+      - scripts/candidate-scope.mjs
+      - public/scope.js
+      - public/research.json
       - scripts/review-page.mjs
       - data/candidate-decisions.json
       - public/bills.json
