@@ -40,20 +40,20 @@ export function verifiedRows(additions, snapshot) {
   });
 }
 
-export async function addCandidates(apiKey) {
+export async function addCandidates(apiKey, { verifiedSnapshot, actionHistories } = {}) {
   const plan = await read("data/candidate-additions.json"), raw = await read("public/bills.json");
   const additions = selectAdditions(plan, raw);
   if (!additions.length) { console.log("Approved candidates already tracked; no duplicate identities added."); return; }
   const now = new Date().toISOString(), previous = await read("public/congress-data.json");
-  const result = await buildSnapshot(additions.map(({ id, title }) => ({ id, title })), { apiKey });
+  const result = verifiedSnapshot ? { snapshot: verifiedSnapshot } : await buildSnapshot(additions.map(({ id, title }) => ({ id, title })), { apiKey });
   if (result.snapshot.reviewCount || result.snapshot.verifiedCount !== additions.length) throw Error("Not all approved candidates verified; no additions saved");
-  const rows = verifiedRows(additions, result.snapshot), lifecycle = await read("public/lifecycle.json"), client = congressClient(apiKey);
+  const rows = verifiedRows(additions, result.snapshot), lifecycle = await read("public/lifecycle.json"), client = actionHistories ? null : congressClient(apiKey);
   const histories = {};
   let next = 0;
   await Promise.all(Array.from({ length: 3 }, async () => {
     while (next < additions.length) {
       const b = additions[next++], id = billIdentity(b.id);
-      const actions = await client.collection(`bill/119/${id.type}/${id.number}/actions`, "actions");
+      const actions = actionHistories ? actionHistories[b.id] : await client.collection(`bill/119/${id.type}/${id.number}/actions`, "actions");
       if (!actions.length) throw Error("Missing official action history: " + b.id);
       const clean = actions.map(a => ({ date: a.actionDate, text: a.text, type: a.type || "", code: a.actionCode || "", source: a.sourceSystem?.name || "" })).sort((a, b) => a.date.localeCompare(b.date));
       histories[b.id] = { id: b.id, stage: legislativeStage(clean), checkedAt: now, latestActionDate: clean.at(-1).date, actions: clean };

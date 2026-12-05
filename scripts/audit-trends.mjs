@@ -77,6 +77,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
       {
         bills: report.billCount,
         companionsAdded: report.addedCompanions,
+        candidatesAdded: report.addedCandidates,
         missing: report.missingAdditions,
         coverage: report.coverage,
         families: report.companionFamilies,

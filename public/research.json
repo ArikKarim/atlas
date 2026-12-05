@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "focusReviewedAt": "2026-11-24T21:06:37.865Z",
+  "focusReviewedAt": "2026-12-05T22:57:49.576Z",
   "definitions": {
     "AI Economy, Competition & Innovation": "Competition, market access, commercial innovation, investment, and economic incentives related to AI or the broader digital economy.",
     "AI Regulation & Governance": "Cross-sector AI regulatory frameworks, liability, preemption, regulatory sandboxes, and public oversight or ethical governance.",
@@ -45,9 +45,1435 @@
     "S.1378": "2026-11-24T02:27:37.020Z",
     "S.1344": "2026-11-24T02:27:37.020Z",
     "S.438": "2026-11-24T02:27:37.020Z",
-    "S.2528": "2026-11-24T02:27:37.020Z"
+    "S.2528": "2026-11-24T02:27:37.020Z",
+    "H.R.238": "2026-12-05T22:57:49.576Z",
+    "H.R.334": "2026-12-05T22:57:49.576Z",
+    "H.R.1027": "2026-12-05T22:57:49.576Z",
+    "H.R.1121": "2026-12-05T22:57:49.576Z",
+    "H.R.1692": "2026-12-05T22:57:49.576Z",
+    "H.R.1941": "2026-12-05T22:57:49.576Z",
+    "H.R.1985": "2026-12-05T22:57:49.576Z",
+    "H.R.3029": "2026-12-05T22:57:49.576Z",
+    "H.R.3303": "2026-12-05T22:57:49.576Z",
+    "H.R.3514": "2026-12-05T22:57:49.576Z",
+    "H.R.3679": "2026-12-05T22:57:49.576Z",
+    "H.R.3919": "2026-12-05T22:57:49.576Z",
+    "H.R.4142": "2026-12-05T22:57:49.576Z",
+    "H.R.4628": "2026-12-05T22:57:49.576Z",
+    "H.R.4640": "2026-12-05T22:57:49.576Z",
+    "H.R.4873": "2026-12-05T22:57:49.576Z",
+    "H.R.4894": "2026-12-05T22:57:49.576Z",
+    "H.R.4974": "2026-12-05T22:57:49.576Z",
+    "H.R.5045": "2026-12-05T22:57:49.576Z",
+    "H.R.5078": "2026-12-05T22:57:49.576Z",
+    "H.R.5227": "2026-12-05T22:57:49.576Z",
+    "H.R.5288": "2026-12-05T22:57:49.576Z",
+    "H.R.5332": "2026-12-05T22:57:49.576Z",
+    "H.R.5764": "2026-12-05T22:57:49.576Z",
+    "H.R.5784": "2026-12-05T22:57:49.576Z",
+    "H.R.6077": "2026-12-05T22:57:49.576Z",
+    "H.R.6159": "2026-12-05T22:57:49.576Z",
+    "H.R.6275": "2026-12-05T22:57:49.576Z",
+    "H.R.6304": "2026-12-05T22:57:49.576Z",
+    "H.R.6306": "2026-12-05T22:57:49.576Z",
+    "H.R.6334": "2026-12-05T22:57:49.576Z",
+    "H.R.6356": "2026-12-05T22:57:49.576Z",
+    "H.R.6361": "2026-12-05T22:57:49.576Z",
+    "H.R.6402": "2026-12-05T22:57:49.576Z",
+    "H.R.6530": "2026-12-05T22:57:49.576Z",
+    "H.R.6573": "2026-12-05T22:57:49.576Z",
+    "H.R.6909": "2026-12-05T22:57:49.576Z",
+    "H.R.7158": "2026-12-05T22:57:49.576Z",
+    "H.R.7226": "2026-12-05T22:57:49.576Z",
+    "H.R.7294": "2026-12-05T22:57:49.576Z",
+    "H.R.7576": "2026-12-05T22:57:49.576Z",
+    "H.R.7696": "2026-12-05T22:57:49.576Z",
+    "H.R.7697": "2026-12-05T22:57:49.576Z",
+    "H.R.7783": "2026-12-05T22:57:49.576Z",
+    "H.R.7786": "2026-12-05T22:57:49.576Z",
+    "H.R.7826": "2026-12-05T22:57:49.576Z",
+    "H.R.7907": "2026-12-05T22:57:49.576Z",
+    "H.R.7968": "2026-12-05T22:57:49.576Z",
+    "H.R.7972": "2026-12-05T22:57:49.576Z",
+    "H.R.7997": "2026-12-05T22:57:49.576Z",
+    "H.R.8382": "2026-12-05T22:57:49.576Z",
+    "H.R.8479": "2026-12-05T22:57:49.576Z",
+    "H.R.8488": "2026-12-05T22:57:49.576Z",
+    "H.R.8526": "2026-12-05T22:57:49.576Z",
+    "H.R.8664": "2026-12-05T22:57:49.576Z",
+    "H.R.8671": "2026-12-05T22:57:49.576Z",
+    "H.R.8747": "2026-12-05T22:57:49.576Z",
+    "H.R.8881": "2026-12-05T22:57:49.576Z",
+    "H.R.9125": "2026-12-05T22:57:49.576Z",
+    "H.R.9183": "2026-12-05T22:57:49.576Z",
+    "H.R.9279": "2026-12-05T22:57:49.576Z",
+    "H.R.9285": "2026-12-05T22:57:49.576Z",
+    "H.R.9323": "2026-12-05T22:57:49.576Z",
+    "H.R.9363": "2026-12-05T22:57:49.576Z",
+    "H.R.9427": "2026-12-05T22:57:49.576Z",
+    "H.R.9501": "2026-12-05T22:57:49.576Z",
+    "H.R.9506": "2026-12-05T22:57:49.576Z",
+    "H.R.9566": "2026-12-05T22:57:49.576Z",
+    "H.R.9619": "2026-12-05T22:57:49.576Z",
+    "H.R.9686": "2026-12-05T22:57:49.576Z",
+    "H.R.9757": "2026-12-05T22:57:49.576Z",
+    "H.R.9862": "2026-12-05T22:57:49.576Z",
+    "H.R.9907": "2026-12-05T22:57:49.576Z",
+    "H.R.9922": "2026-12-05T22:57:49.576Z",
+    "H.R.9939": "2026-12-05T22:57:49.576Z",
+    "H.R.9965": "2026-12-05T22:57:49.576Z",
+    "H.R.9985": "2026-12-05T22:57:49.576Z",
+    "H.R.10025": "2026-12-05T22:57:49.576Z",
+    "H.R.10042": "2026-12-05T22:57:49.576Z",
+    "H.R.10044": "2026-12-05T22:57:49.576Z",
+    "H.R.10146": "2026-12-05T22:57:49.576Z",
+    "H.R.10152": "2026-12-05T22:57:49.576Z",
+    "H.R.10180": "2026-12-05T22:57:49.576Z",
+    "H.R.10189": "2026-12-05T22:57:49.576Z",
+    "H.R.10210": "2026-12-05T22:57:49.576Z",
+    "H.R.10315": "2026-12-05T22:57:49.576Z",
+    "H.R.10417": "2026-12-05T22:57:49.576Z",
+    "H.R.10418": "2026-12-05T22:57:49.576Z",
+    "H.R.10484": "2026-12-05T22:57:49.576Z",
+    "H.R.10502": "2026-12-05T22:57:49.576Z",
+    "H.R.10515": "2026-12-05T22:57:49.576Z",
+    "H.R.10519": "2026-12-05T22:57:49.576Z",
+    "H.R.10567": "2026-12-05T22:57:49.576Z",
+    "H.R.10578": "2026-12-05T22:57:49.576Z",
+    "H.R.10594": "2026-12-05T22:57:49.576Z",
+    "H.R.10719": "2026-12-05T22:57:49.576Z",
+    "H.R.10752": "2026-12-05T22:57:49.576Z",
+    "H.R.10768": "2026-12-05T22:57:49.576Z",
+    "H.R.10841": "2026-12-05T22:57:49.576Z",
+    "H.R.10981": "2026-12-05T22:57:49.576Z",
+    "H.R.11046": "2026-12-05T22:57:49.576Z",
+    "H.R.11055": "2026-12-05T22:57:49.576Z",
+    "H.R.11076": "2026-12-05T22:57:49.576Z",
+    "H.R.11216": "2026-12-05T22:57:49.576Z",
+    "S.168": "2026-12-05T22:57:49.576Z",
+    "S.501": "2026-12-05T22:57:49.576Z",
+    "S.507": "2026-12-05T22:57:49.576Z",
+    "S.1053": "2026-12-05T22:57:49.576Z",
+    "S.1110": "2026-12-05T22:57:49.576Z",
+    "S.1816": "2026-12-05T22:57:49.576Z",
+    "S.2177": "2026-12-05T22:57:49.576Z",
+    "S.2346": "2026-12-05T22:57:49.576Z",
+    "S.2495": "2026-12-05T22:57:49.576Z",
+    "S.2606": "2026-12-05T22:57:49.576Z",
+    "S.2912": "2026-12-05T22:57:49.576Z",
+    "S.2937": "2026-12-05T22:57:49.576Z",
+    "S.2997": "2026-12-05T22:57:49.576Z",
+    "S.3063": "2026-12-05T22:57:49.576Z",
+    "S.3202": "2026-12-05T22:57:49.576Z",
+    "S.3269": "2026-12-05T22:57:49.576Z",
+    "S.3308": "2026-12-05T22:57:49.576Z",
+    "S.3336": "2026-12-05T22:57:49.576Z",
+    "S.3339": "2026-12-05T22:57:49.576Z",
+    "S.3354": "2026-12-05T22:57:49.576Z",
+    "S.3410": "2026-12-05T22:57:49.576Z",
+    "S.3495": "2026-12-05T22:57:49.576Z",
+    "S.3557": "2026-12-05T22:57:49.576Z",
+    "S.3586": "2026-12-05T22:57:49.576Z",
+    "S.3888": "2026-12-05T22:57:49.576Z",
+    "S.3982": "2026-12-05T22:57:49.576Z",
+    "S.4069": "2026-12-05T22:57:49.576Z",
+    "S.4098": "2026-12-05T22:57:49.576Z",
+    "S.4113": "2026-12-05T22:57:49.576Z",
+    "S.4154": "2026-12-05T22:57:49.576Z",
+    "S.4402": "2026-12-05T22:57:49.576Z",
+    "S.4627": "2026-12-05T22:57:49.576Z",
+    "S.4707": "2026-12-05T22:57:49.576Z",
+    "S.4727": "2026-12-05T22:57:49.576Z",
+    "S.4742": "2026-12-05T22:57:49.576Z",
+    "S.4743": "2026-12-05T22:57:49.576Z",
+    "S.4774": "2026-12-05T22:57:49.576Z",
+    "S.4916": "2026-12-05T22:57:49.576Z",
+    "S.5047": "2026-12-05T22:57:49.576Z",
+    "S.5050": "2026-12-05T22:57:49.576Z",
+    "S.5117": "2026-12-05T22:57:49.576Z",
+    "S.5135": "2026-12-05T22:57:49.576Z",
+    "S.5225": "2026-12-05T22:57:49.576Z",
+    "S.5307": "2026-12-05T22:57:49.576Z",
+    "S.5345": "2026-12-05T22:57:49.576Z",
+    "S.5382": "2026-12-05T22:57:49.576Z",
+    "S.5417": "2026-12-05T22:57:49.576Z",
+    "S.5471": "2026-12-05T22:57:49.576Z",
+    "S.5518": "2026-12-05T22:57:49.576Z",
+    "S.5541": "2026-12-05T22:57:49.576Z",
+    "S.5576": "2026-12-05T22:57:49.576Z",
+    "S.5785": "2026-12-05T22:57:49.576Z",
+    "S.5824": "2026-12-05T22:57:49.576Z",
+    "S.5856": "2026-12-05T22:57:49.576Z"
   },
   "events": [
+    {
+      "date": "2026-12-05T22:57:49.576Z",
+      "kind": "Coverage expansion",
+      "title": "158 approved AI-impact bills added",
+      "description": "Expanded Atlas to 360 distinct bills with concise policy summaries, official facts, action histories, and existing focus-area labels. Separately introduced bills remain distinct; no SIIA engagement is inferred.",
+      "changes": [
+        {
+          "id": "H.R.238",
+          "reason": "Allows AI and machine-learning technologies to qualify as drug-prescribing practitioners when authorized by state law and approved, cleared, or authorized by the Food and Drug Administration.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/238",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr238ih/xml/BILLS-119hr238ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.334",
+          "reason": "Requires technical and procedural standards for artificial or prerecorded voice systems created using generative AI.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/334",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr334ih/xml/BILLS-119hr334ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.1027",
+          "reason": "Requires disclosures for AI-generated robocalls and increases penalties for unlawful AI voice or text impersonation.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/1027",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr1027ih/xml/BILLS-119hr1027ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.1121",
+          "reason": "Prohibits executive agencies from using DeepSeek, with specified exceptions and implementation requirements.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/1121",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr1121ih/xml/BILLS-119hr1121ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.1692",
+          "reason": "Extends the Department of Homeland Security’s research and development acquisition pilot and requires congressional notification and an offered briefing when its other transaction authority involves AI technology.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/1692",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr1692ih/xml/BILLS-119hr1692ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.1941",
+          "reason": "Prohibits the unauthorized disclosure of intimate digital depictions, including deepfakes, and establishes civil and criminal remedies.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/1941",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr1941ih/xml/BILLS-119hr1941ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.1985",
+          "reason": "Directs the Department of Agriculture to develop voluntary interoperability standards for precision agriculture, considering connectivity, cybersecurity, and AI. Requires recurring assessments of those standards.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/1985",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr1985ih/xml/BILLS-119hr1985ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.3029",
+          "reason": "Expands NIST’s engineering-biology risk-management work to cover AI-related risks and supports technical standards and screening tools for synthetic nucleic acids.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/3029",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr3029ih/xml/BILLS-119hr3029ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.3303",
+          "reason": "Requires an exception to export-license requirements for specified advanced integrated circuits exported to Israel.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/3303",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr3303ih/xml/BILLS-119hr3303ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.3514",
+          "reason": "Establishes electronic prior-authorization, transparency, and patient-protection requirements for Medicare Advantage plans. Requires reporting on automated and AI-supported approvals and their effects on access to care.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/3514",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr3514ih/xml/BILLS-119hr3514ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.3679",
+          "reason": "Directs NIST to develop resources that help small businesses evaluate and use AI.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/3679",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr3679ih/xml/BILLS-119hr3679ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.3919",
+          "reason": "Directs the National Security Agency’s AI Security Center to develop a security playbook for protecting AI technologies against theft by threat actors.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/3919",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr3919ih/xml/BILLS-119hr3919ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.4142",
+          "reason": "Requires identification of AI developed or controlled by foreign adversaries and restricts federal acquisition and use of covered AI.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/4142",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr4142ih/xml/BILLS-119hr4142ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.4628",
+          "reason": "Creates a federal criminal prohibition on using AI to impersonate federal officials.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/4628",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr4628ih/xml/BILLS-119hr4628ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.4640",
+          "reason": "Prohibits surveillance-based pricing and wage setting using algorithmic decision systems and personal data. Preserves collective-bargaining rights and addresses conflicting state laws.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/4640",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr4640ih/xml/BILLS-119hr4640ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.4873",
+          "reason": "Codifies Executive Order 14319 concerning federal procurement of AI systems and requirements relating to ideological neutrality.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/4873",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr4873ih/xml/BILLS-119hr4873ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.4894",
+          "reason": "Prohibits deceptive election communications, including covered AI-generated content, and voter intimidation. Provides corrective-action requirements and civil enforcement mechanisms.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/4894",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr4894ih/xml/BILLS-119hr4894ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.4974",
+          "reason": "Requires a Government Accountability Office report on using AI to help the Internal Revenue Service detect tax fraud.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/4974",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr4974ih/xml/BILLS-119hr4974ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.5045",
+          "reason": "Establishes a Department of Health and Human Services grant program for research on generative AI in health care.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/5045",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr5045ih/xml/BILLS-119hr5045ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.5078",
+          "reason": "Reauthorizes CISA’s state and local cybersecurity grant program and extends covered cybersecurity planning and protections to systems using AI.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/5078",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr5078ih/xml/BILLS-119hr5078ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.5227",
+          "reason": "Requires a study of how AI and data-center expansion affect U.S. energy supply resources.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/5227",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr5227ih/xml/BILLS-119hr5227ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.5288",
+          "reason": "Requires Department of Commerce reports on strategies for developing and researching critical AI technologies.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/5288",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr5288ih/xml/BILLS-119hr5288ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.5332",
+          "reason": "Requires a technology assessment of liquid cooling for AI compute clusters and high-performance computing facilities and government-wide guidance on deployment and scalability.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/5332",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr5332ih/xml/BILLS-119hr5332ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.5764",
+          "reason": "Requires small business development centers to help small businesses evaluate, adopt, and use AI.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/5764",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr5764ih/xml/BILLS-119hr5764ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.5784",
+          "reason": "Requires the Small Business Administration to provide educational resources that help small businesses critically evaluate AI tools.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/5784",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr5784ih/xml/BILLS-119hr5784ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.6077",
+          "reason": "Supports AI education and training for medical students, residents, and faculty in the use of AI in medical practice.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/6077",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr6077ih/xml/BILLS-119hr6077ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.6159",
+          "reason": "Creates an AI Literacy and Education Commission within the Office of Science and Technology Policy to develop educational materials and a national AI-literacy strategy.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/6159",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr6159ih/xml/BILLS-119hr6159ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.6275",
+          "reason": "Requires annual Department of Commerce reporting on China’s advanced AI capabilities.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/6275",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr6275ih/xml/BILLS-119hr6275ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.6304",
+          "reason": "Codifies a national AI action plan and requires a NIST report on AI security risks and ideological bias.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/6304",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr6304ih/xml/BILLS-119hr6304ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.6306",
+          "reason": "Increases penalties for financial crimes committed using AI and addresses AI-based impersonation of federal officials.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/6306",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr6306ih/xml/BILLS-119hr6306ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.6334",
+          "reason": "Amends Section 230 and the TAKE IT DOWN Act to address intimate-privacy violations and cyberstalking involving deepfakes and other covered content.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/6334",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr6334ih/xml/BILLS-119hr6334ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.6356",
+          "reason": "Establishes civil-rights protections for consequential decisions made using covered algorithms, including assessment, notice, data-use, and enforcement requirements.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/6356",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr6356ih/xml/BILLS-119hr6356ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.6361",
+          "reason": "Prohibits the WISeR model and other traditional Medicare payment models that test prior authorization, limiting the use of those models for automated coverage review.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/6361",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr6361ih/xml/BILLS-119hr6361ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.6402",
+          "reason": "Creates a National Academy of Sciences grant program to support safe AI models and AI-safety research.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/6402",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr6402ih/xml/BILLS-119hr6402ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.6530",
+          "reason": "Requires Department of Defense cybersecurity training to address AI-related cybersecurity issues for military personnel and civilian employees.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/6530",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr6530ih/xml/BILLS-119hr6530ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.6573",
+          "reason": "Establishes federal technology and AI talent teams to improve recruitment and competitive-service hiring.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/6573",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr6573ih/xml/BILLS-119hr6573ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.6909",
+          "reason": "Requires a National Intelligence Estimate on AI systems developed or deployed by entities in China.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/6909",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr6909ih/xml/BILLS-119hr6909ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.7158",
+          "reason": "Supports interdisciplinary AI research partnerships and capacity building at higher-education and other institutions serving populations historically underrepresented in STEM.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/7158",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr7158ih/xml/BILLS-119hr7158ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.7226",
+          "reason": "Requires annual AI-assisted reviews of federal regulations and establishes expedited procedures for rescinding or amending redundant or outdated rules.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/7226",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr7226ih/xml/BILLS-119hr7226ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.7294",
+          "reason": "Requires a study of AI’s effects on telecommunications-network security.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/7294",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr7294ih/xml/BILLS-119hr7294ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.7576",
+          "reason": "Creates a tax credit for workforce AI training and requires public outreach and congressional reporting.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/7576",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr7576ih/xml/BILLS-119hr7576ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.7696",
+          "reason": "Establishes grants for national laboratories and universities to develop secure AI cyber-physical testbeds that simulate grid-scale cyberattacks.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/7696",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr7696ih/xml/BILLS-119hr7696ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.7697",
+          "reason": "Requires an international strategy for AI research and development to modernize electrical grids, with reporting to Congress.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/7697",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr7697ih/xml/BILLS-119hr7697ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.7783",
+          "reason": "Requires a report on integrating AI into U.S. commercial telecommunications infrastructure.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/7783",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr7783ih/xml/BILLS-119hr7783ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.7786",
+          "reason": "Creates protections against digital impersonation fraud, including criminal prohibitions, a federal working group, and cooperation with foreign law-enforcement agencies.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/7786",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr7786ih/xml/BILLS-119hr7786ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.7826",
+          "reason": "Reserves a portion of financial assistance for national AI research institutes for historically Black colleges and universities.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/7826",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr7826ih/xml/BILLS-119hr7826ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.7907",
+          "reason": "Directs NIST to facilitate definitions, standards, resources, and frameworks that prepare biological datasets for use in AI models.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/7907",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr7907ih/xml/BILLS-119hr7907ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.7968",
+          "reason": "Authorizes a Department of Commerce study of challenges facing U.S. small AI businesses.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/7968",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr7968ih/xml/BILLS-119hr7968ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.7972",
+          "reason": "Establishes an Internal Revenue Service fellowship and task force for data scientists and tax specialists to improve tax administration, including AI and analytics use cases.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/7972",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr7972ih/xml/BILLS-119hr7972ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.7997",
+          "reason": "Creates a task force to examine legal and ethical issues in courts’ use of AI speech-to-text and automatic speech-recognition technologies.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/7997",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr7997ih/xml/BILLS-119hr7997ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.8382",
+          "reason": "Prohibits the manufacture and distribution of specified children’s products that incorporate AI chatbots.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/8382",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr8382ih/xml/BILLS-119hr8382ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.8479",
+          "reason": "Directs NIST to develop standards and guidelines for identifying generative-AI content and requires disclosures on covered AI-generated or substantially modified audiovisual content.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/8479",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr8479ih/xml/BILLS-119hr8479ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.8488",
+          "reason": "Requires developers to disclose specified information before developing AI-focused data centers.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/8488",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr8488ih/xml/BILLS-119hr8488ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.8526",
+          "reason": "Updates federal mammography quality standards to address the use of AI systems in mammography facilities.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/8526",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr8526ih/xml/BILLS-119hr8526ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.8664",
+          "reason": "Requires the Small Business Administration to implement GAO recommendations on AI use and risk and establish policies for collecting and disclosing agency AI use cases.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/8664",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr8664ih/xml/BILLS-119hr8664ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.8671",
+          "reason": "Requires federal banking agencies to study advanced technologies for fraud detection and prevention and establishes a pilot program focused on community banks.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/8671",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr8671ih/xml/BILLS-119hr8671ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.8747",
+          "reason": "Allows specified federal education funds to support AI curricula in elementary and secondary schools.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/8747",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr8747ih/xml/BILLS-119hr8747ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.8881",
+          "reason": "Requires the Small Business Administration to report on its use of AI and machine learning.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/8881",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr8881ih/xml/BILLS-119hr8881ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.9125",
+          "reason": "Authorizes federal agencies to regulate algorithmic decision systems likely to materially contribute to violations of laws those agencies enforce.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/9125",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr9125ih/xml/BILLS-119hr9125ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.9183",
+          "reason": "Requires an EPA study of AI data centers’ environmental and energy impacts, a NIST stakeholder consortium, and a system for reporting those impacts.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/9183",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr9183ih/xml/BILLS-119hr9183ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.9279",
+          "reason": "Creates a right of action against federal employees for First Amendment violations involving the use or development of AI.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/9279",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr9279ih/xml/BILLS-119hr9279ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.9285",
+          "reason": "Directs the Department of Health and Human Services to study heat-related illness and establish an AI-assisted surveillance and response pilot.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/9285",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr9285ih/xml/BILLS-119hr9285ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.9323",
+          "reason": "Establishes a federal department to coordinate AI policy, agency adoption, research, safety standards, and workforce initiatives.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/9323",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr9323ih/xml/BILLS-119hr9323ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.9363",
+          "reason": "Establishes an AI center within the National AI Initiative framework to support research, development, and evaluation of AI systems.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/9363",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr9363ih/xml/BILLS-119hr9363ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.9427",
+          "reason": "Requires a Government Accountability Office study of AI’s effects on the U.S. workforce.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/9427",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr9427ih/xml/BILLS-119hr9427ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.9501",
+          "reason": "Establishes an Internal Revenue Service pilot program using AI to detect tax fraud.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/9501",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr9501ih/xml/BILLS-119hr9501ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.9506",
+          "reason": "Requires the Office of Science and Technology Policy to establish a prize competition program addressing grand challenges in AI.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/9506",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr9506ih/xml/BILLS-119hr9506ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.9566",
+          "reason": "Establishes a Customs and Border Protection pilot at Arizona land ports of entry to evaluate AI-based anomaly detection.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/9566",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr9566ih/xml/BILLS-119hr9566ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.9619",
+          "reason": "Establishes privacy and security obligations for AI chatbot providers, with rulemaking and enforcement provisions.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/9619",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr9619ih/xml/BILLS-119hr9619ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.9686",
+          "reason": "Makes AI a priority in Department of Agriculture research and extension programs and creates an AI Agriculture Advisor.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/9686",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr9686ih/xml/BILLS-119hr9686ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.9757",
+          "reason": "Establishes requirements for conversational AI services used by minors.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/9757",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr9757ih/xml/BILLS-119hr9757ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.9862",
+          "reason": "Requires an independent evaluation of AI systems used by the Veterans Health Administration through an agreement with a federally funded research and development center.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/9862",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr9862ih/xml/BILLS-119hr9862ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.9907",
+          "reason": "Directs the Department of Labor to promote AI education and training in apprenticeship programs.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/9907",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr9907ih/xml/BILLS-119hr9907ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.9922",
+          "reason": "Requires disclaimers when political advertisements contain images, audio, or video substantially generated by AI.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/9922",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr9922ih/xml/BILLS-119hr9922ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.9939",
+          "reason": "Prohibits AI data centers on federal land.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/9939",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr9939ih/xml/BILLS-119hr9939ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.9965",
+          "reason": "Establishes a National Nuclear Security Administration program to evaluate advanced AI’s nuclear-security risks.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/9965",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr9965ih/xml/BILLS-119hr9965ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.9985",
+          "reason": "Extends federal campaign-law prohibitions on fraudulent misrepresentation to AI-generated content and broadens covered impersonation of candidates and political committees.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/9985",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr9985ih/xml/BILLS-119hr9985ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.10025",
+          "reason": "Clarifies how federal trademark protections apply to digital replicas of individuals’ identifying characteristics.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/10025",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr10025ih/xml/BILLS-119hr10025ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.10042",
+          "reason": "Requires National Science Foundation workshops on integrating AI into classrooms.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/10042",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr10042ih/xml/BILLS-119hr10042ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.10044",
+          "reason": "Imposes an excise tax on covered AI usage and transactions and uses revenues to support worker protection, job creation, and workforce programs.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/10044",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr10044ih/xml/BILLS-119hr10044ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.10146",
+          "reason": "Requires covered AI tools to disclose sponsored content and establishes related advertising prohibitions.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/10146",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr10146ih/xml/BILLS-119hr10146ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.10152",
+          "reason": "Directs the Department of Commerce to support adoption of qualifying American open AI models and assess foreign-adversary models.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/10152",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr10152ih/xml/BILLS-119hr10152ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.10180",
+          "reason": "Authorizes NIST assessments of AI self-improvement capabilities and establishes requirements for related AI memoranda of understanding.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/10180",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr10180ih/xml/BILLS-119hr10180ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.10189",
+          "reason": "Establishes a Department of Defense program for reporting AI incidents and vulnerabilities.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/10189",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr10189ih/xml/BILLS-119hr10189ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.10210",
+          "reason": "Regulates the use of AI in health-insurance claims review under federal health, employee-benefits, and tax laws.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/10210",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr10210ih/xml/BILLS-119hr10210ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.10315",
+          "reason": "Establishes grants to states to develop and expand AI curricula in elementary and secondary schools.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/10315",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr10315ih/xml/BILLS-119hr10315ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.10417",
+          "reason": "Requires the Department of Veterans Affairs to disclose covered uses of AI when interacting with individuals.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/10417",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr10417ih/xml/BILLS-119hr10417ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.10418",
+          "reason": "Requires modernization of the Veterans Benefits Administration’s disability-claims technology, with AI governance, congressional oversight, and independent evaluation requirements.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/10418",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr10418ih/xml/BILLS-119hr10418ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.10484",
+          "reason": "Requires Department of Defense guidance identifying covered AI products and excluding or removing them from departmental systems and devices.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/10484",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr10484ih/xml/BILLS-119hr10484ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.10502",
+          "reason": "Requires the Director of National Intelligence to report on AI systems used to access or process information under Section 702 of the Foreign Intelligence Surveillance Act.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/10502",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr10502ih/xml/BILLS-119hr10502ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.10515",
+          "reason": "Establishes a federal framework for responsible AI use in education and workforce development, including interagency coordination and student and worker data protections.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/10515",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr10515ih/xml/BILLS-119hr10515ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.10519",
+          "reason": "Directs CISA to establish a pilot program using AI for critical-infrastructure cyber defense.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/10519",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr10519ih/xml/BILLS-119hr10519ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.10567",
+          "reason": "Requires AI systems to include human-controlled shutdown mechanisms.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/10567",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr10567ih/xml/BILLS-119hr10567ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.10578",
+          "reason": "Expands federal labor-market data collection and reporting to measure AI’s effects on employment, workforce transitions, and time use.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/10578",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr10578ih/xml/BILLS-119hr10578ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.10594",
+          "reason": "Requires Department of Homeland Security prize competitions for AI interpretability and adversarial-robustness research, with tracking and reporting requirements.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/10594",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr10594ih/xml/BILLS-119hr10594ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.10719",
+          "reason": "Requires chatbots accessible to minors to default to a non-personified mode and establishes parental controls and safeguards governing changes to that setting.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/10719",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr10719ih/xml/BILLS-119hr10719ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.10752",
+          "reason": "Establishes a CISA task force focused on securing AI.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/10752",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr10752ih/xml/BILLS-119hr10752ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.10768",
+          "reason": "Establishes an Office of Artificial Intelligence and Emerging Technology Threats within the Executive Office of the President.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/10768"
+          ]
+        },
+        {
+          "id": "H.R.10841",
+          "reason": "Prohibits using AI to deprive or defraud people of voting rights and requires disclaimers and a duty of care for covered AI-generated election content.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/10841",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr10841ih/xml/BILLS-119hr10841ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.10981",
+          "reason": "Requires federal rules identifying covered foundation models and security evaluations before their deployment, including safeguards addressing national-security and weapons-related risks.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/10981",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr10981ih/xml/BILLS-119hr10981ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.11046",
+          "reason": "Establishes a National Cyber and AI Investigations Board within CISA to investigate covered incidents, identify root causes, and recommend preventive measures.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/11046"
+          ]
+        },
+        {
+          "id": "H.R.11055",
+          "reason": "Creates a CISA pilot program to recruit AI and emerging-technology professionals for temporary assignments supporting the agency’s mission.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/11055",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr11055ih/xml/BILLS-119hr11055ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.11076",
+          "reason": "Directs CISA to lead federal efforts to identify, authorize, monitor, and manage security risks from AI agents on executive-agency information systems.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/11076",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr11076ih/xml/BILLS-119hr11076ih.xml"
+          ]
+        },
+        {
+          "id": "H.R.11216",
+          "reason": "Requires the Department of Defense to assess AI integration’s effects on warfighter effectiveness, skill retention, and operational readiness.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/11216"
+          ]
+        },
+        {
+          "id": "S.168",
+          "reason": "Directs a portion of federal oil and gas revenues and revenues associated with the federal AI-infrastructure executive order into a fund dedicated to reducing federal debt.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/168",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s168is/xml/BILLS-119s168is.xml"
+          ]
+        },
+        {
+          "id": "S.501",
+          "reason": "Requires a Department of Health and Human Services strategy for public-health preparedness and response to AI-related threats.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/501",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s501is/xml/BILLS-119s501is.xml"
+          ]
+        },
+        {
+          "id": "S.507",
+          "reason": "Directs the Department of Agriculture to develop voluntary interoperability standards for precision agriculture, considering connectivity, cybersecurity, and AI. Requires recurring assessments of those standards.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/507",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s507is/xml/BILLS-119s507is.xml"
+          ]
+        },
+        {
+          "id": "S.1053",
+          "reason": "Restricts specified U.S. investments in China and requires notifications concerning covered technology investments, including AI, alongside targeted sanctions.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/1053",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s1053is/xml/BILLS-119s1053is.xml"
+          ]
+        },
+        {
+          "id": "S.1110",
+          "reason": "Requires annual AI-assisted reviews of federal regulations and establishes expedited procedures for rescinding or amending redundant or outdated rules.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/1110",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s1110is/xml/BILLS-119s1110is.xml"
+          ]
+        },
+        {
+          "id": "S.1816",
+          "reason": "Establishes electronic prior-authorization, transparency, and patient-protection requirements for Medicare Advantage plans. Requires reporting on automated and AI-supported approvals and their effects on access to care.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/1816",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s1816is/xml/BILLS-119s1816is.xml"
+          ]
+        },
+        {
+          "id": "S.2177",
+          "reason": "Requires identification of AI developed or controlled by foreign adversaries and restricts federal acquisition and use of covered AI.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/2177",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s2177is/xml/BILLS-119s2177is.xml"
+          ]
+        },
+        {
+          "id": "S.2346",
+          "reason": "Directs the Election Assistance Commission to develop voluntary guidance addressing AI’s uses and risks in election administration and study its use in the 2024 elections.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/2346",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s2346is/xml/BILLS-119s2346is.xml"
+          ]
+        },
+        {
+          "id": "S.2495",
+          "reason": "Requires disclosures about overseas call-center work and AI customer-service agents and allows consumers to request a U.S.-based human operator. Restricts federal support for covered employers that offshore call-center work.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/2495",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s2495is/xml/BILLS-119s2495is.xml"
+          ]
+        },
+        {
+          "id": "S.2606",
+          "reason": "Requires U.S. Cyber Command to complete a roadmap for industry collaboration on AI-enabled cyber capabilities for Defense Department cyberspace operations.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/2606",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s2606is/xml/BILLS-119s2606is.xml"
+          ]
+        },
+        {
+          "id": "S.2912",
+          "reason": "Prohibits deceptive election communications, including covered AI-generated content, and voter intimidation. Provides corrective-action requirements and civil enforcement mechanisms.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/2912",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s2912is/xml/BILLS-119s2912is.xml"
+          ]
+        },
+        {
+          "id": "S.2937",
+          "reason": "Establishes federal liability standards for AI developers and deployers, limits certain liability waivers, and creates enforcement and registration requirements for covered foreign AI providers.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/2937",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s2937is/xml/BILLS-119s2937is.xml"
+          ]
+        },
+        {
+          "id": "S.2997",
+          "reason": "Protects health professionals’ independent judgment when overriding AI or clinical decision-support outputs and establishes related workplace, whistleblower, and enforcement protections.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/2997",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s2997is/xml/BILLS-119s2997is.xml"
+          ]
+        },
+        {
+          "id": "S.3063",
+          "reason": "Strengthens student-privacy and parental-choice requirements for educational technology and supports responsible AI integration and personalized learning in schools.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/3063",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s3063is/xml/BILLS-119s3063is.xml"
+          ]
+        },
+        {
+          "id": "S.3202",
+          "reason": "Directs the National Security Agency to develop guidance for securing AI technologies.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/3202",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s3202is/xml/BILLS-119s3202is.xml"
+          ]
+        },
+        {
+          "id": "S.3269",
+          "reason": "Requires a technology assessment of liquid cooling for AI compute clusters and high-performance computing facilities, including deployment and scalability considerations.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/3269",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s3269is/xml/BILLS-119s3269is.xml"
+          ]
+        },
+        {
+          "id": "S.3308",
+          "reason": "Establishes civil-rights protections for consequential decisions made using covered algorithms, including assessment, notice, data-use, and enforcement requirements.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/3308",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s3308is/xml/BILLS-119s3308is.xml"
+          ]
+        },
+        {
+          "id": "S.3336",
+          "reason": "Requires Department of Homeland Security prize competitions for AI interpretability and adversarial-robustness research, with tracking and reporting requirements.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/3336",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s3336is/xml/BILLS-119s3336is.xml"
+          ]
+        },
+        {
+          "id": "S.3339",
+          "reason": "Improves federal forecasting and planning for AI’s workforce effects and uses labor-market data to inform training for in-demand industries and occupations.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/3339",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s3339is/xml/BILLS-119s3339is.xml"
+          ]
+        },
+        {
+          "id": "S.3354",
+          "reason": "Requires disclosures for AI-generated robocalls and increases penalties for unlawful AI voice or text impersonation.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/3354",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s3354is/xml/BILLS-119s3354is.xml"
+          ]
+        },
+        {
+          "id": "S.3410",
+          "reason": "Establishes federal technology and AI talent teams to improve recruitment and competitive-service hiring.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/3410",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s3410is/xml/BILLS-119s3410is.xml"
+          ]
+        },
+        {
+          "id": "S.3495",
+          "reason": "Establishes protections against AI-enabled impersonation fraud across covered communications, including text messaging and video conferencing, and requires related reporting.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/3495",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s3495is/xml/BILLS-119s3495is.xml"
+          ]
+        },
+        {
+          "id": "S.3557",
+          "reason": "Prohibits federal funds from being used to implement the executive order establishing a national AI policy framework affecting state AI regulation.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/3557",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s3557is/xml/BILLS-119s3557is.xml"
+          ]
+        },
+        {
+          "id": "S.3586",
+          "reason": "Requires small business development centers to help small businesses evaluate, adopt, and use AI.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/3586",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s3586is/xml/BILLS-119s3586is.xml"
+          ]
+        },
+        {
+          "id": "S.3888",
+          "reason": "Directs the Department of Commerce to develop AI training resources and toolkits for U.S. small businesses.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/3888",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s3888is/xml/BILLS-119s3888is.xml"
+          ]
+        },
+        {
+          "id": "S.3982",
+          "reason": "Creates protections against digital impersonation fraud, including criminal prohibitions, a federal working group, and cooperation with foreign law-enforcement agencies.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/3982",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s3982is/xml/BILLS-119s3982is.xml"
+          ]
+        },
+        {
+          "id": "S.4069",
+          "reason": "Directs NIST to establish definitions, standards, resources, and frameworks that prepare biological datasets for use in AI models.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/4069",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s4069is/xml/BILLS-119s4069is.xml"
+          ]
+        },
+        {
+          "id": "S.4098",
+          "reason": "Establishes standards and implementation requirements for AI-ready open government data, including NOAA data used in operational forecasting.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/4098",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s4098is/xml/BILLS-119s4098is.xml"
+          ]
+        },
+        {
+          "id": "S.4113",
+          "reason": "Prohibits specified military AI uses involving nuclear weapons and domestic surveillance and requires human judgment over autonomous lethal force, with limited waiver and reporting provisions.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/4113",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s4113is/xml/BILLS-119s4113is.xml"
+          ]
+        },
+        {
+          "id": "S.4154",
+          "reason": "Creates a task force to examine legal and ethical issues in courts’ use of AI speech-to-text and automatic speech-recognition technologies.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/4154",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s4154is/xml/BILLS-119s4154is.xml"
+          ]
+        },
+        {
+          "id": "S.4402",
+          "reason": "Requires reporting on AI use involving access to unminimized Foreign Intelligence Surveillance Act information and establishes related requirements.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/4402",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s4402is/xml/BILLS-119s4402is.xml"
+          ]
+        },
+        {
+          "id": "S.4627",
+          "reason": "Makes AI a priority in Department of Agriculture research and extension programs and creates an AI Agriculture Advisor.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/4627",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s4627is/xml/BILLS-119s4627is.xml"
+          ]
+        },
+        {
+          "id": "S.4707",
+          "reason": "Establishes Defense Department policy for AI and autonomous systems and requires review and verification of autonomous weapons and AI capabilities.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/4707",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s4707is/xml/BILLS-119s4707is.xml"
+          ]
+        },
+        {
+          "id": "S.4727",
+          "reason": "Requires an EPA study of AI data centers’ environmental and energy impacts, a NIST stakeholder consortium, and a system for reporting those impacts.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/4727",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s4727is/xml/BILLS-119s4727is.xml"
+          ]
+        },
+        {
+          "id": "S.4742",
+          "reason": "Expands federal labor-market data collection and reporting to measure AI’s effects on employment, workforce transitions, and time use.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/4742",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s4742is/xml/BILLS-119s4742is.xml"
+          ]
+        },
+        {
+          "id": "S.4743",
+          "reason": "Requires the Office of Financial Research to collect information on AI-development financing and recommend measures addressing financial-stability risks.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/4743",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s4743is/xml/BILLS-119s4743is.xml"
+          ]
+        },
+        {
+          "id": "S.4774",
+          "reason": "Prohibits false AI-generated election media and certain voter-roll removals based on unverified challenge databases. Creates related enforcement and study requirements.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/4774",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s4774is/xml/BILLS-119s4774is.xml"
+          ]
+        },
+        {
+          "id": "S.4916",
+          "reason": "Requires research on the effects of AI systems and chatbots on older adults and supports aging research to improve care and health outcomes.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/4916",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s4916is/xml/BILLS-119s4916is.xml"
+          ]
+        },
+        {
+          "id": "S.5047",
+          "reason": "Creates a NIST working group to coordinate work on compound risks from AI-enabled physical systems.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/5047",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s5047is/xml/BILLS-119s5047is.xml"
+          ]
+        },
+        {
+          "id": "S.5050",
+          "reason": "Supports interdisciplinary AI research partnerships and institutional capacity building to expand participation in AI research and innovation.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/5050",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s5050is/xml/BILLS-119s5050is.xml"
+          ]
+        },
+        {
+          "id": "S.5117",
+          "reason": "Establishes AI-chatbot consumer transparency and protection requirements, including recordkeeping, incident information, enforcement, and NIST guidance.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/5117",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s5117is/xml/BILLS-119s5117is.xml"
+          ]
+        },
+        {
+          "id": "S.5135",
+          "reason": "Extends federal campaign-law prohibitions on fraudulent misrepresentation to AI-generated content and broadens covered impersonation of candidates and political committees.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/5135",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s5135is/xml/BILLS-119s5135is.xml"
+          ]
+        },
+        {
+          "id": "S.5225",
+          "reason": "Allows specified federal education funds to support AI curricula in elementary and secondary schools.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/5225",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s5225is/xml/BILLS-119s5225is.xml"
+          ]
+        },
+        {
+          "id": "S.5307",
+          "reason": "Requires a strategy aligning immigration policies with U.S. AI leadership and the broader science, technology, and entrepreneurship ecosystem while protecting national security.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/5307",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s5307is/xml/BILLS-119s5307is.xml"
+          ]
+        },
+        {
+          "id": "S.5345",
+          "reason": "Requires Defense Department AI contractors to provide machine-readable inventories of software, data, and hardware components and maintain updated inventories for security and risk assessments.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/5345",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s5345is/xml/BILLS-119s5345is.xml"
+          ]
+        },
+        {
+          "id": "S.5382",
+          "reason": "Requires a report on China’s AI capabilities.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/5382",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s5382is/xml/BILLS-119s5382is.xml"
+          ]
+        },
+        {
+          "id": "S.5417",
+          "reason": "Requires AI systems to include human-controlled shutdown mechanisms.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/5417",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s5417is/xml/BILLS-119s5417is.xml"
+          ]
+        },
+        {
+          "id": "S.5471",
+          "reason": "Establishes AI model-versioning guidance and disclosure requirements for covered developers and deployers, with enforcement provisions.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/5471",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s5471is/xml/BILLS-119s5471is.xml"
+          ]
+        },
+        {
+          "id": "S.5518",
+          "reason": "Creates an AI Horizon Fund financed through specified industry-related taxes to support workforce adjustment, entrepreneurship, public-service, and AI-education programs.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/5518",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s5518is/xml/BILLS-119s5518is.xml"
+          ]
+        },
+        {
+          "id": "S.5541",
+          "reason": "Establishes a Cybersecurity and AI Board of Investigations to investigate covered incidents and develop recommendations.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/5541",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s5541is/xml/BILLS-119s5541is.xml"
+          ]
+        },
+        {
+          "id": "S.5576",
+          "reason": "Creates an AI Safety Board, requires safety plans, and establishes incident reporting and trust-and-verification measures for agentic AI.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/5576",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s5576is/xml/BILLS-119s5576is.xml"
+          ]
+        },
+        {
+          "id": "S.5785",
+          "reason": "Requires SEC rules and studies on public companies’ AI governance, AI-infrastructure financing, AI-related financial reporting and risk disclosure, and automated investment strategies.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/5785",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s5785is/xml/BILLS-119s5785is.xml"
+          ]
+        },
+        {
+          "id": "S.5824",
+          "reason": "Establishes human-oversight requirements for the Department of Defense’s use of force involving AI.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/5824",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s5824is/xml/BILLS-119s5824is.xml"
+          ]
+        },
+        {
+          "id": "S.5856",
+          "reason": "Requires independent monitors within AI companies to evaluate and report AI-related risks and support transparency.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/5856"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-11-23T03:52:21.369Z",
       "kind": "Scope and companions",

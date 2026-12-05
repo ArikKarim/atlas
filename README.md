@@ -4,7 +4,7 @@ I built Atlas to make the AI legislation I tracked during my Fall 2026 fellowshi
 
 ## What's in it
 
-The **Tracker** includes the original 202 bills and 158 approved AI-impact additions, sorted by bill number by default. You can search by bill number, title, sponsor, or text; filter by chamber, focus area, and SIIA engagement; and open summaries and Congress.gov records. Green labels mark bills SIIA endorsed, and yellow labels mark bills SIIA engaged on without endorsing. Where public materials are available, the labels link to them.
+The **Tracker** has 360 distinct bills, sorted by bill number by default. You can search by bill number, title, sponsor, or text; filter by chamber, focus area, and SIIA engagement; and open summaries and Congress.gov records. Green labels mark bills SIIA endorsed, and yellow labels mark bills SIIA engaged on without endorsing. Where public materials are available, the labels link to them.
 
 The **Trends** tab looks at introductions over time, policy focus areas, lead sponsors, cosponsors, sponsor party, and SIIA engagement. You can switch between chambers and expand exact counts. Two companion charts show coverage across the House and Senate and the time between the first introduction in each chamber. Bill details link to tracked companions. The SIIA engagement card also has an expandable list of endorsed and engaged bills, with links to bill details and public SIIA materials. Each chart has a Share button for PNG, SVG, CSV, or a link to that chart.
 
@@ -34,13 +34,13 @@ Chart links use the address where you're running Atlas, so a localhost link only
 
 ## About the data
 
-I started with the spreadsheet I maintained during my fellowship. The imported data contains 173 records, representing 170 distinct bills: 94 in the House and 76 in the Senate. The app combines duplicate bill records for the tracker and charts. I subsequently added 32 reviewed House–Senate companion bills, bringing that baseline to 202 bills. A further 158 bills from the user-approved AI-impact shortlist expand the tracker to 360 distinct bills once their official facts and action histories pass verification. Bill identity is Congress, chamber, and bill number: separate introductions remain separate, even when titles match. Other discovery candidates stay in the review queue.
+I started with the spreadsheet I maintained during my fellowship. The imported data contains 173 records, representing 170 distinct bills: 94 in the House and 76 in the Senate. The app combines duplicate bill records for the tracker and charts. I subsequently added 32 reviewed House–Senate companion bills, bringing that baseline to 202 bills. A further 158 bills from the user-approved AI-impact shortlist expanded the tracker to 360 distinct bills, with official facts and complete action histories verified against official GovInfo BILLSTATUS records. Bill identity is Congress, chamber, and bill number: separate introductions remain separate, even when titles match. Other discovery candidates stay in the review queue.
 
 I keep the original tracker as my research dataset. Atlas supplements it with official Congress.gov titles, dates, sponsors, cosponsors, and legislative actions. Bill details show my research summary. Public SIIA materials are linked for 42 of the 44 bills with recorded engagement. Companion bills receive their own engagement labels only when there is bill-specific evidence.
 
 ## Focus areas
 
-I reviewed all 202 bills and corrected 11 primary or secondary assignments. I classify bills by what their provisions address, rather than by a title keyword or the agency involved. The taxonomy now distinguishes national security, wireless connectivity, digital-asset regulation, and online speech from the existing AI categories. [Focus-area definitions and review notes](docs/FOCUS-AREAS.md) explain the decisions; the full record-by-record audit is in `data/focus-area-review.json`.
+I reviewed the original 202 bills and corrected 11 primary or secondary assignments. I classify bills by what their provisions address, rather than by a title keyword or the agency involved. The taxonomy now distinguishes national security, wireless connectivity, digital-asset regulation, and online speech from the existing AI categories. [Focus-area definitions and review notes](docs/FOCUS-AREAS.md) explain the decisions; the full record-by-record audit is in `data/focus-area-review.json`.
 
 ## Working on the code
 
@@ -54,7 +54,7 @@ npm test
 
 They cover the bill data, filters, counts, engagement links, exports, chart links, and server.
 
-`npm run start:secure` starts the protected server after `ATLAS_PASSWORD` is set in its environment. `npm start` remains the local static preview. `npm run audit:trends` checks all chart scopes against the expanded 202-bill dataset, including reviewed companions and approved candidate additions; the last audit is saved in `data/trends-audit.json`.
+`npm run start:secure` starts the protected server after `ATLAS_PASSWORD` is set in its environment. `npm start` remains the local static preview. `npm run audit:trends` checks all chart scopes against the expanded 360-bill dataset, including reviewed companions and approved candidate additions; the last audit is saved in `data/trends-audit.json`.
 
 © 2026 Arik Karim
 

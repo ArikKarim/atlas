@@ -406,12 +406,7 @@
     "sourceSheet": "House",
     "sourceRow": 21,
     "url": "https://www.congress.gov/bill/119th-congress/house-bill/3447",
-    "companions": [
-      {
-        "id": "S.1705",
-        "relationship": "Related bill"
-      }
-    ]
+    "companions": []
   },
   {
     "id": "H.R.3562",
@@ -2020,12 +2015,7 @@
     "sourceSheet": "Senate",
     "sourceRow": 9,
     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1705",
-    "companions": [
-      {
-        "id": "H.R.3447",
-        "relationship": "Related bill"
-      }
-    ]
+    "companions": []
   },
   {
     "id": "S.1638",
@@ -3308,12 +3298,7 @@
     "sourceSheet": "Senate",
     "sourceRow": 74,
     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1705",
-    "companions": [
-      {
-        "id": "H.R.3447",
-        "relationship": "Related bill"
-      }
-    ]
+    "companions": []
   },
   {
     "id": "S.4281",
@@ -4091,5 +4076,3335 @@
         "relationship": "Reviewed companion"
       }
     ]
+  },
+  {
+    "id": "H.R.238",
+    "title": "Healthy Technology Act of 2025",
+    "chamber": "House",
+    "primary": "Sector-Specific AI",
+    "secondary": "",
+    "sponsor": "Schweikert (R-AZ)",
+    "cosponsors": "",
+    "cosponsorCount": "0",
+    "introduced": "2025-01-07",
+    "action": "Referred to the House Committee on Energy and Commerce. (2025-01-07)",
+    "summary": "Allows AI and machine-learning technologies to qualify as drug-prescribing practitioners when authorized by state law and approved, cleared, or authorized by the Food and Drug Administration.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/238",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/238",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr238ih/xml/BILLS-119hr238ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.334",
+    "title": "To amend the Communications Act of 1934 to establish technical and procedural standards for artificial or prerecorded voice systems created through generative artificial intelligence, and for other purposes.",
+    "chamber": "House",
+    "primary": "Synthetic Media & Content",
+    "secondary": "Telecommunications & Connectivity",
+    "sponsor": "Allen (R-GA)",
+    "cosponsors": "",
+    "cosponsorCount": "0",
+    "introduced": "2025-01-13",
+    "action": "Referred to the House Committee on Energy and Commerce. (2025-01-13)",
+    "summary": "Requires technical and procedural standards for artificial or prerecorded voice systems created using generative AI.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/334",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/334",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr334ih/xml/BILLS-119hr334ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.1027",
+    "title": "QUIET Act",
+    "chamber": "House",
+    "primary": "Fraud & Scams",
+    "secondary": "Synthetic Media & Content",
+    "sponsor": "Sorensen (D-IL)",
+    "cosponsors": "Ciscomani (R-AZ); Swalwell (D-CA); Fitzpatrick (R-PA); Soto (D-FL); Norton (D-DC); Grijalva (D-AZ); Vindman (D-VA); Cisneros (D-CA); Nunn (R-IA); Suozzi (D-NY); McBride (D-DE); Stansbury (D-NM); McDonald Rivet (D-MI); Lieu (D-CA); Van Drew (R-NJ); Hernández (D-PR); Bynum (D-OR); Craig (D-MN); Morrison (D-MN); Gottheimer (D-NJ); Deluzio (D-PA); Escobar (D-TX); Grijalva (D-AZ); Ansari (D-AZ); Subramanyam (D-VA); Bresnahan (R-PA); Latimer (D-NY); Scholten (D-MI)",
+    "cosponsorCount": "28",
+    "introduced": "2025-02-05",
+    "action": "Sponsor introductory remarks on measure. (CR H519) (2025-02-06)",
+    "summary": "Requires disclosures for AI-generated robocalls and increases penalties for unlawful AI voice or text impersonation.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/1027",
+    "companions": [
+      {
+        "id": "S.3354",
+        "relationship": "Related bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/1027",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr1027ih/xml/BILLS-119hr1027ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.1121",
+    "title": "No DeepSeek on Government Devices Act",
+    "chamber": "House",
+    "primary": "Government & Public-Sector AI",
+    "secondary": "National Security & Defense",
+    "sponsor": "Gottheimer (D-NJ)",
+    "cosponsors": "LaHood (R-IL); Moolenaar (R-MI); Krishnamoorthi (D-IL); Stevens (D-MI); Vindman (D-VA); Fitzpatrick (R-PA); Deluzio (D-PA); Tenney (R-NY); Moskowitz (D-FL); Moulton (D-MA); Cherfilus-McCormick (D-FL); Davis (D-NC); LaLota (R-NY); Landsman (D-OH); Wasserman Schultz (D-FL); Moore (R-UT); Torres (D-NY); Barr (R-KY); Dingell (D-MI); Dunn (R-FL); Friedman (D-CA); Wittman (R-VA); Gimenez (R-FL); McCormick (R-GA); McClain Delaney (D-MD); McBride (D-DE); Nunn (R-IA); Bell (D-MO); Brown (D-OH); Hinson (R-IA); Moran (R-TX); Meng (D-NY)",
+    "cosponsorCount": "32",
+    "introduced": "2025-02-07",
+    "action": "Referred to the House Committee on Oversight and Government Reform. (2025-02-07)",
+    "summary": "Prohibits executive agencies from using DeepSeek, with specified exceptions and implementation requirements.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/1121",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/1121",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr1121ih/xml/BILLS-119hr1121ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.1692",
+    "title": "PATHS Act",
+    "chamber": "House",
+    "primary": "Government & Public-Sector AI",
+    "secondary": "Transparency & Accountability",
+    "sponsor": "Guest (R-MS)",
+    "cosponsors": "Thanedar (D-MI)",
+    "cosponsorCount": "1",
+    "introduced": "2025-02-27",
+    "action": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs. (2025-03-12)",
+    "summary": "Extends the Department of Homeland Security’s research and development acquisition pilot and requires congressional notification and an offered briefing when its other transaction authority involves AI technology.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/1692",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/1692",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr1692ih/xml/BILLS-119hr1692ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.1941",
+    "title": "Preventing Deepfakes of Intimate Images Act",
+    "chamber": "House",
+    "primary": "Synthetic Media & Content",
+    "secondary": "",
+    "sponsor": "Morelle (D-NY)",
+    "cosponsors": "Kean (R-NJ); Fitzpatrick (R-PA); Dingell (D-MI); Langworthy (R-NY); McIver (D-NJ); Mrvan (D-IN); Magaziner (D-RI); Gottheimer (D-NJ); Kennedy (D-NY); Courtney (D-CT); Dean (D-PA); Carter (D-LA)",
+    "cosponsorCount": "12",
+    "introduced": "2025-03-06",
+    "action": "Referred to the House Committee on the Judiciary. (2025-03-06)",
+    "summary": "Prohibits the unauthorized disclosure of intimate digital depictions, including deepfakes, and establishes civil and criminal remedies.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/1941",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/1941",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr1941ih/xml/BILLS-119hr1941ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.1985",
+    "title": "Promoting Precision Agriculture Act",
+    "chamber": "House",
+    "primary": "Standards, Testing & Research",
+    "secondary": "Sector-Specific AI",
+    "sponsor": "Davis (D-NC)",
+    "cosponsors": "Mann (R-KS); Fitzpatrick (R-PA)",
+    "cosponsorCount": "2",
+    "introduced": "2025-03-10",
+    "action": "Referred to the Subcommittee on Commodity Markets, Digital Assets, and Rural Development. (2025-03-28)",
+    "summary": "Directs the Department of Agriculture to develop voluntary interoperability standards for precision agriculture, considering connectivity, cybersecurity, and AI. Requires recurring assessments of those standards.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/1985",
+    "companions": [
+      {
+        "id": "S.507",
+        "relationship": "Related bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/1985",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr1985ih/xml/BILLS-119hr1985ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.3029",
+    "title": "To amend the Research and Development, Competition, and Innovation Act to support nucleic acid screening, and for other purposes.",
+    "chamber": "House",
+    "primary": "Standards, Testing & Research",
+    "secondary": "Sector-Specific AI",
+    "sponsor": "Salinas (D-OR)",
+    "cosponsors": "McCormick (R-GA); McBride (D-DE); Riley (D-NY)",
+    "cosponsorCount": "3",
+    "introduced": "2025-04-28",
+    "action": "Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation. (2026-07-21)",
+    "summary": "Expands NIST’s engineering-biology risk-management work to cover AI-related risks and supports technical standards and screening tools for synthetic nucleic acids.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/3029",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/3029",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr3029ih/xml/BILLS-119hr3029ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.3303",
+    "title": "America—Israel AI Cooperation Act",
+    "chamber": "House",
+    "primary": "Trade & Export Controls",
+    "secondary": "Semiconductors & Advanced Tech",
+    "sponsor": "Ogles (R-TN)",
+    "cosponsors": "",
+    "cosponsorCount": "0",
+    "introduced": "2025-05-08",
+    "action": "Referred to the House Committee on Foreign Affairs. (2025-05-08)",
+    "summary": "Requires an exception to export-license requirements for specified advanced integrated circuits exported to Israel.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/3303",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/3303",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr3303ih/xml/BILLS-119hr3303ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.3514",
+    "title": "Improving Seniors’ Timely Access to Care Act of 2026",
+    "chamber": "House",
+    "primary": "Sector-Specific AI",
+    "secondary": "Transparency & Accountability",
+    "sponsor": "Kelly (R-PA)",
+    "cosponsors": "DelBene (D-WA); Joyce (R-PA); Bera (D-CA); Van Duyne (R-TX); Chu (D-CA); Crenshaw (R-TX); Clarke (D-NY); Murphy (R-NC); Moore (D-WI); Balderson (R-OH); Schrier (D-WA); Yakym (R-IN); Sewell (D-AL); Harshbarger (R-TN); Larson (D-CT); Carey (R-OH); Evans (D-PA); Malliotakis (R-NY); Beyer (D-VA); Tenney (R-NY); Tokuda (D-HI); Miller (R-WV); Stevens (D-MI); Fitzpatrick (R-PA); Costa (D-CA); Smucker (R-PA); Pressley (D-MA); LaHood (R-IL); Davis (D-NC); Meuser (R-PA); Pocan (D-WI); Salazar (R-FL); Fields (D-LA); Bacon (R-NE); Foster (D-IL); Mann (R-KS); Brownley (D-CA); Ciscomani (R-AZ); Conaway (D-NJ); Finstad (R-MN); Bonamici (D-OR); Shreve (R-IN); Norton (D-DC); Kiggans (R-VA); Deluzio (D-PA); Thompson (R-PA); Mrvan (D-IN); Moulton (D-MA); Case (D-HI); McBride (D-DE); Ross (D-NC); Budzinski (D-IL); Quigley (D-IL); Sorensen (D-IL); McGarvey (D-KY); Davids (D-KS); Brown (D-OH); Crow (D-CO); Torres (D-NY); Wasserman Schultz (D-FL); Stanton (D-AZ); Levin (D-CA); Keating (D-MA); Johnson (D-TX); Gonzalez (D-TX); Goodlander (D-NH); Craig (D-MN); Goldman (D-NY); Barragán (D-CA); Balint (D-VT); Ryan (D-NY); Houlahan (D-PA); Miller-Meeks (R-IA); Peters (D-CA); Kim (R-CA); Panetta (D-CA); Nadler (D-NY); Feenstra (R-IA); Perez (D-WA); Moore (R-UT); Matsui (D-CA); Steube (R-FL); Harder (D-CA); Arrington (R-TX); McClellan (D-VA); Lieu (D-CA); Auchincloss (D-MA); Cohen (D-TN); Lynch (D-MA); Smith (D-WA); Krishnamoorthi (D-IL); Mannion (D-NY); Carbajal (D-CA); Amo (D-RI); Moolenaar (R-MI); Onder (R-MO); McClain Delaney (D-MD); Sánchez (D-CA); Wittman (R-VA); Castor (D-FL); Flood (R-NE); Grothman (R-WI); Bost (R-IL); Scott (D-GA); Gomez (D-CA); Rutherford (R-FL); Smith (R-NE); Aderholt (R-AL); Strickland (D-WA); McCollum (D-MN); Vasquez (D-NM); Meng (D-NY); Rouzer (R-NC); Aguilar (D-CA); Thanedar (D-MI); Thompson (D-MS); Fischbach (R-MN); Dingell (D-MI); Vindman (D-VA); Baumgartner (R-WA); Stansbury (D-NM); Himes (D-CT); Subramanyam (D-VA); Kennedy (R-UT); Kelly (D-IL); Pappas (D-NH); Dexter (D-OR); Gottheimer (D-NJ); Boyle (D-PA); Frankel (D-FL); Randall (D-WA); Messmer (R-IN); Castro (D-TX); Correa (D-CA); Norcross (D-NJ); Veasey (D-TX); Adams (D-NC); Hayes (D-CT); Carter (R-GA); Pou (D-NJ); Pfluger (R-TX); Schneider (D-IL); Scanlon (D-PA); Bilirakis (R-FL); Gillen (D-NY); Cole (R-OK); Foushee (D-NC); Fleischmann (R-TN); Morelle (D-NY); Courtney (D-CT); Miller (R-OH); Latimer (D-NY); Ruiz (D-CA); Cherfilus-McCormick (D-FL); Landsman (D-OH); Beatty (D-OH); Newhouse (R-WA); Allen (R-GA); Jackson (D-IL); Goldman (R-TX); Suozzi (D-NY); Dunn (R-FL); Obernolte (R-CA); Mullin (D-CA); Soto (D-FL); Dean (D-PA); Schakowsky (D-IL); Mackenzie (R-PA); Garamendi (D-CA); Van Drew (R-NJ); Sherman (D-CA); Trahan (D-MA); Walberg (R-MI); Lawler (R-NY); Raskin (D-MD); Cisneros (D-CA); Salinas (D-OR); Fletcher (D-TX); Latta (R-OH); Thompson (D-CA); Sykes (D-OH); Guest (R-MS); Frost (D-FL); Bynum (D-OR); Loudermilk (R-GA); Owens (R-UT); Moore (R-NC); Hinson (R-IA); McDonald Rivet (D-MI); Rulli (R-OH); Tlaib (D-MI); Joyce (R-OH); Neguse (D-CO); Kennedy (D-NY); Johnson (R-SD); Sessions (R-TX); Wilson (R-SC); Morrison (D-MN); Zinke (R-MT); Larsen (D-WA); Magaziner (D-RI); Lee (R-FL); Houchin (R-IN); Omar (D-MN); Ivey (D-MD); Carter (D-LA); Hoyle (D-OR); Horsford (D-NV); Bresnahan (R-PA); Kean (R-NJ); Escobar (D-TX); Womack (R-AR); Tonko (D-NY); Walkinshaw (D-VA); Cammack (R-FL); Smith (R-NJ); Davis (D-IL); Hernández (D-PR); Harris (R-MD); Bice (R-OK); Harrigan (R-NC); Baird (R-IN); Schmidt (R-KS); Scholten (D-MI); Riley (D-NY); Barr (R-KY); DeSaulnier (D-CA); Taylor (R-OH); Graves (R-MO); Pingree (D-ME); Nunn (R-IA); Jackson (R-TX); Simon (D-CA); Bishop (D-GA); Mfume (D-MD); Valadao (R-CA); Titus (D-NV); Bentz (R-OR); Letlow (R-LA); Underwood (D-IL); Van Orden (R-WI); Menendez (D-NJ); McGuire (R-VA); McBath (D-GA); Figures (D-AL); Estes (R-KS); Cleaver (D-MO); Cline (R-VA); Rose (R-TN); Espaillat (D-NY); Langworthy (R-NY); Huizenga (R-MI); Crockett (D-TX); Wilson (D-FL); Khanna (D-CA); Moskowitz (D-FL); Green (D-TX); Schweikert (R-AZ); LaLota (R-NY); Gonzales (R-TX); Leger Fernandez (D-NM); Hern (R-OK); Stauber (R-MN); Gooden (R-TX); Bean (R-FL); McGovern (D-MA); Steil (R-WI); Olszewski (D-MD); Lofgren (D-CA); Amodei (R-NV); Edwards (R-NC); Weber (R-TX); Alford (R-MO); Calvert (R-CA); Grijalva (D-AZ); Hill (R-AR); Wagner (R-MO); Hudson (R-NC); Bergman (R-MI); McIver (D-NJ); Simpson (R-ID); Biggs (R-SC); Babin (R-TX); Barrett (R-MI); Moran (R-TX); Evans (R-CO); Ellzey (R-TX); Diaz-Balart (R-FL); Whitesides (D-CA); Mace (R-SC); Turner (R-OH); Mills (R-FL); De La Cruz (R-TX); Luna (R-FL); Crank (R-CO); Foxx (R-NC); Gray (D-CA); Fitzgerald (R-WI); McCormick (R-GA); Cuellar (D-TX); Timmons (R-SC); Franklin (R-FL); Patronis (R-FL); Knott (R-NC); McDowell (R-NC); Bell (D-MO); Moylan (R-GU); Fry (R-SC); Williams (D-GA); Torres (D-CA); Mejia (D-NJ); Scott (R-GA); Min (D-CA); Kaptur (D-OH)",
+    "cosponsorCount": "314",
+    "introduced": "2025-05-20",
+    "action": "Received in the Senate and Read twice and referred to the Committee on Finance. (2026-12-03)",
+    "summary": "Establishes electronic prior-authorization, transparency, and patient-protection requirements for Medicare Advantage plans. Requires reporting on automated and AI-supported approvals and their effects on access to care.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/3514",
+    "companions": [
+      {
+        "id": "S.1816",
+        "relationship": "Identical bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/3514",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr3514ih/xml/BILLS-119hr3514ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.3679",
+    "title": "Small Business Artificial Intelligence Advancement Act",
+    "chamber": "House",
+    "primary": "AI Economy, Competition & Innovation",
+    "secondary": "Education, Workforce & Literacy",
+    "sponsor": "Collins (R-GA)",
+    "cosponsors": "Stevens (D-MI); Gillen (D-NY); Vindman (D-VA); Gottheimer (D-NJ)",
+    "cosponsorCount": "4",
+    "introduced": "2025-06-03",
+    "action": "Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation. (2026-02-24)",
+    "summary": "Directs NIST to develop resources that help small businesses evaluate and use AI.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/3679",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/3679",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr3679ih/xml/BILLS-119hr3679ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.3919",
+    "title": "Advanced AI Security Readiness Act",
+    "chamber": "House",
+    "primary": "Cybersecurity",
+    "secondary": "National Security & Defense",
+    "sponsor": "LaHood (R-IL)",
+    "cosponsors": "Moolenaar (R-MI); Gottheimer (D-NJ); Krishnamoorthi (D-IL); Vindman (D-VA); Harder (D-CA); Min (D-CA); Hoyle (D-OR); Pappas (D-NH)",
+    "cosponsorCount": "8",
+    "introduced": "2025-06-11",
+    "action": "Referred to the House Committee on Intelligence (Permanent Select). (2025-06-11)",
+    "summary": "Directs the National Security Agency’s AI Security Center to develop a security playbook for protecting AI technologies against theft by threat actors.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/3919",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/3919",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr3919ih/xml/BILLS-119hr3919ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.4142",
+    "title": "No Adversarial AI Act",
+    "chamber": "House",
+    "primary": "Government & Public-Sector AI",
+    "secondary": "National Security & Defense",
+    "sponsor": "Moolenaar (R-MI)",
+    "cosponsors": "Krishnamoorthi (D-IL); LaHood (R-IL); Torres (D-NY)",
+    "cosponsorCount": "3",
+    "introduced": "2025-06-25",
+    "action": "Referred to the House Committee on Oversight and Government Reform. (2025-06-25)",
+    "summary": "Requires identification of AI developed or controlled by foreign adversaries and restricts federal acquisition and use of covered AI.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/4142",
+    "companions": [
+      {
+        "id": "S.2177",
+        "relationship": "Identical bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/4142",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr4142ih/xml/BILLS-119hr4142ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.4628",
+    "title": "AI Impersonation Prevention Act of 2025",
+    "chamber": "House",
+    "primary": "Fraud & Scams",
+    "secondary": "Synthetic Media & Content",
+    "sponsor": "Ansari (D-AZ)",
+    "cosponsors": "Bonamici (D-OR); Clarke (D-NY); Deluzio (D-PA); Horsford (D-NV); Morrison (D-MN); Hamadeh (R-AZ)",
+    "cosponsorCount": "6",
+    "introduced": "2025-07-23",
+    "action": "Referred to the House Committee on the Judiciary. (2025-07-23)",
+    "summary": "Creates a federal criminal prohibition on using AI to impersonate federal officials.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/4628",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/4628",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr4628ih/xml/BILLS-119hr4628ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.4640",
+    "title": "Stop AI Price Gouging and Wage Fixing Act of 2025",
+    "chamber": "House",
+    "primary": "AI Economy, Competition & Innovation",
+    "secondary": "Privacy & Data Governance",
+    "sponsor": "Casar (D-TX)",
+    "cosponsors": "Tlaib (D-MI); Johnson (D-GA); Norton (D-DC); McGovern (D-MA); Simon (D-CA); Lee (D-PA); McCollum (D-MN); Lynch (D-MA); Ansari (D-AZ); Garcia (D-TX); Ramirez (D-IL); Pocan (D-WI); García (D-IL); Takano (D-CA); Huffman (D-CA); Deluzio (D-PA); Tran (D-CA); McClain Delaney (D-MD); Chu (D-CA); Omar (D-MN); Carson (D-IN); Evans (D-PA); Frost (D-FL); McGarvey (D-KY); Balint (D-VT); DeLauro (D-CT); Dingell (D-MI); Goldman (D-NY); Ocasio-Cortez (D-NY); Craig (D-MN); Foushee (D-NC); Hoyle (D-OR); Randall (D-WA); Pappas (D-NH); Green (D-TX); Meng (D-NY); Wilson (D-FL); Grijalva (D-AZ); Gomez (D-CA); Castor (D-FL); Mannion (D-NY); Khanna (D-CA); Watson Coleman (D-NJ); Pingree (D-ME); Williams (D-GA)",
+    "cosponsorCount": "45",
+    "introduced": "2025-07-23",
+    "action": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on the Judiciary, and Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned. (2025-07-23)",
+    "summary": "Prohibits surveillance-based pricing and wage setting using algorithmic decision systems and personal data. Preserves collective-bargaining rights and addresses conflicting state laws.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/4640",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/4640",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr4640ih/xml/BILLS-119hr4640ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.4873",
+    "title": "To codify Executive Order 14319 (relating to preventing woke AI in the Federal Government).",
+    "chamber": "House",
+    "primary": "Government & Public-Sector AI",
+    "secondary": "Online Speech & Platform Governance",
+    "sponsor": "Patronis (R-FL)",
+    "cosponsors": "Collins (R-GA); Tenney (R-NY); Houchin (R-IN); Stefanik (R-NY); Biggs (R-SC); Luna (R-FL)",
+    "cosponsorCount": "6",
+    "introduced": "2025-08-05",
+    "action": "Referred to the House Committee on Oversight and Government Reform. (2025-08-05)",
+    "summary": "Codifies Executive Order 14319 concerning federal procurement of AI systems and requirements relating to ideological neutrality.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/4873",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/4873",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr4873ih/xml/BILLS-119hr4873ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.4894",
+    "title": "Deceptive Practices and Voter Intimidation Prevention Act of 2025",
+    "chamber": "House",
+    "primary": "Synthetic Media & Content",
+    "secondary": "Fraud & Scams",
+    "sponsor": "McClellan (D-VA)",
+    "cosponsors": "Sewell (D-AL); Amo (D-RI); Brown (D-OH); Carter (D-LA); Foushee (D-NC); Clarke (D-NY); Fields (D-LA); Figures (D-AL); Horsford (D-NV); Johnson (D-GA); Kamlager-Dove (D-CA); Kelly (D-IL); McBath (D-GA); McIver (D-NJ); Meeks (D-NY); Mfume (D-MD); Thompson (D-MS); Watson Coleman (D-NJ); Williams (D-GA); Wilson (D-FL); Moulton (D-MA); Davis (D-IL); Simon (D-CA); Lee (D-PA); Ramirez (D-IL); Tlaib (D-MI); Pettersen (D-CO); Huffman (D-CA); Carson (D-IN); Evans (D-PA); Norton (D-DC); Thanedar (D-MI); Lynch (D-MA); Latimer (D-NY)",
+    "cosponsorCount": "34",
+    "introduced": "2025-08-05",
+    "action": "Referred to the House Committee on the Judiciary. (2025-08-05)",
+    "summary": "Prohibits deceptive election communications, including covered AI-generated content, and voter intimidation. Provides corrective-action requirements and civil enforcement mechanisms.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/4894",
+    "companions": [
+      {
+        "id": "S.2912",
+        "relationship": "Related bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/4894",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr4894ih/xml/BILLS-119hr4894ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.4974",
+    "title": "DETECT Act of 2025",
+    "chamber": "House",
+    "primary": "Government & Public-Sector AI",
+    "secondary": "Fraud & Scams",
+    "sponsor": "Buchanan (R-FL)",
+    "cosponsors": "Schweikert (R-AZ); Tenney (R-NY); Bean (R-FL); Feenstra (R-IA); Smith (D-WA); Moran (R-TX); Smith (R-NE)",
+    "cosponsorCount": "7",
+    "introduced": "2025-08-15",
+    "action": "Referred to the House Committee on Ways and Means. (2025-08-15)",
+    "summary": "Requires a Government Accountability Office report on using AI to help the Internal Revenue Service detect tax fraud.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/4974",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/4974",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr4974ih/xml/BILLS-119hr4974ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.5045",
+    "title": "HEALTH AI Act",
+    "chamber": "House",
+    "primary": "Sector-Specific AI",
+    "secondary": "Standards, Testing & Research",
+    "sponsor": "Lieu (D-CA)",
+    "cosponsors": "Bera (D-CA)",
+    "cosponsorCount": "1",
+    "introduced": "2025-08-26",
+    "action": "Referred to the House Committee on Energy and Commerce. (2025-08-26)",
+    "summary": "Establishes a Department of Health and Human Services grant program for research on generative AI in health care.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/5045",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/5045",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr5045ih/xml/BILLS-119hr5045ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.5078",
+    "title": "PILLAR Act",
+    "chamber": "House",
+    "primary": "Cybersecurity",
+    "secondary": "Government & Public-Sector AI",
+    "sponsor": "Ogles (R-TN)",
+    "cosponsors": "Garbarino (R-NY); Swalwell (D-CA); Evans (R-CO); Vindman (D-VA)",
+    "cosponsorCount": "4",
+    "introduced": "2025-09-02",
+    "action": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs. (2025-11-18)",
+    "summary": "Reauthorizes CISA’s state and local cybersecurity grant program and extends covered cybersecurity planning and protections to systems using AI.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/5078",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/5078",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr5078ih/xml/BILLS-119hr5078ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.5227",
+    "title": "Unleashing Low-Cost Rural AI Act",
+    "chamber": "House",
+    "primary": "Data Centers, Energy & Infrastructure",
+    "secondary": "",
+    "sponsor": "Costa (D-CA)",
+    "cosponsors": "Moore (R-UT); Fitzpatrick (R-PA); Harder (D-CA); Gray (D-CA); Van Drew (R-NJ); Lawler (R-NY)",
+    "cosponsorCount": "6",
+    "introduced": "2025-09-09",
+    "action": "Referred to the House Committee on Science, Space, and Technology. (2025-09-09)",
+    "summary": "Requires a study of how AI and data-center expansion affect U.S. energy supply resources.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/5227",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/5227",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr5227ih/xml/BILLS-119hr5227ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.5288",
+    "title": "AI Sovereignty Act",
+    "chamber": "House",
+    "primary": "AI Economy, Competition & Innovation",
+    "secondary": "Standards, Testing & Research",
+    "sponsor": "Vindman (D-VA)",
+    "cosponsors": "Moylan (R-GU); Fitzpatrick (R-PA)",
+    "cosponsorCount": "2",
+    "introduced": "2025-09-10",
+    "action": "Referred to the Committee on Foreign Affairs, and in addition to the Committees on Energy and Commerce, and Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned. (2025-09-10)",
+    "summary": "Requires Department of Commerce reports on strategies for developing and researching critical AI technologies.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/5288",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/5288",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr5288ih/xml/BILLS-119hr5288ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.5332",
+    "title": "Liquid Cooling for AI Act of 2025",
+    "chamber": "House",
+    "primary": "Data Centers, Energy & Infrastructure",
+    "secondary": "Standards, Testing & Research",
+    "sponsor": "Obernolte (R-CA)",
+    "cosponsors": "Gottheimer (D-NJ); McBride (D-DE); Lieu (D-CA); Houchin (R-IN); Vindman (D-VA); Harder (D-CA); Foushee (D-NC); Fong (R-CA); Tran (D-CA); Van Drew (R-NJ); Costa (D-CA)",
+    "cosponsorCount": "11",
+    "introduced": "2025-09-11",
+    "action": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned. (2025-09-11)",
+    "summary": "Requires a technology assessment of liquid cooling for AI compute clusters and high-performance computing facilities and government-wide guidance on deployment and scalability.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/5332",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/5332",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr5332ih/xml/BILLS-119hr5332ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.5764",
+    "title": "AI for Main Street Act",
+    "chamber": "House",
+    "primary": "AI Economy, Competition & Innovation",
+    "secondary": "Education, Workforce & Literacy",
+    "sponsor": "Alford (R-MO)",
+    "cosponsors": "Scholten (D-MI); Vindman (D-VA); Harder (D-CA); Cisneros (D-CA)",
+    "cosponsorCount": "4",
+    "introduced": "2025-10-17",
+    "action": "Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship. (2026-01-26)",
+    "summary": "Requires small business development centers to help small businesses evaluate, adopt, and use AI.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/5764",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/5764",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr5764ih/xml/BILLS-119hr5764ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.5784",
+    "title": "AI–WISE Act",
+    "chamber": "House",
+    "primary": "AI Economy, Competition & Innovation",
+    "secondary": "Education, Workforce & Literacy",
+    "sponsor": "Scholten (D-MI)",
+    "cosponsors": "Downing (R-MT); Gottheimer (D-NJ); Fitzpatrick (R-PA); Cisneros (D-CA); Goodlander (D-NH); Amo (D-RI)",
+    "cosponsorCount": "6",
+    "introduced": "2025-10-17",
+    "action": "Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship. (2026-01-26)",
+    "summary": "Requires the Small Business Administration to provide educational resources that help small businesses critically evaluate AI tools.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/5784",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/5784",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr5784ih/xml/BILLS-119hr5784ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.6077",
+    "title": "HEAL-AI Act",
+    "chamber": "House",
+    "primary": "Education, Workforce & Literacy",
+    "secondary": "Sector-Specific AI",
+    "sponsor": "Barragán (D-CA)",
+    "cosponsors": "Lieu (D-CA); Gottheimer (D-NJ)",
+    "cosponsorCount": "2",
+    "introduced": "2025-11-18",
+    "action": "Referred to the House Committee on Energy and Commerce. (2025-11-18)",
+    "summary": "Supports AI education and training for medical students, residents, and faculty in the use of AI in medical practice.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6077",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/6077",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr6077ih/xml/BILLS-119hr6077ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.6159",
+    "title": "AI for ALL Act",
+    "chamber": "House",
+    "primary": "Education, Workforce & Literacy",
+    "secondary": "Government & Public-Sector AI",
+    "sponsor": "Rivas (D-CA)",
+    "cosponsors": "Fields (D-LA); Walkinshaw (D-VA); Thanedar (D-MI)",
+    "cosponsorCount": "3",
+    "introduced": "2025-11-19",
+    "action": "Referred to the House Committee on Science, Space, and Technology. (2025-11-19)",
+    "summary": "Creates an AI Literacy and Education Commission within the Office of Science and Technology Policy to develop educational materials and a national AI-literacy strategy.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6159",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/6159",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr6159ih/xml/BILLS-119hr6159ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.6275",
+    "title": "China AI Power Report Act",
+    "chamber": "House",
+    "primary": "National Security & Defense",
+    "secondary": "Transparency & Accountability",
+    "sponsor": "Moylan (R-GU)",
+    "cosponsors": "Vindman (D-VA); Huizenga (R-MI); Shreve (R-IN); Tran (D-CA); Lawler (R-NY); Sherman (D-CA); Lee (D-NV); Gottheimer (D-NJ)",
+    "cosponsorCount": "8",
+    "introduced": "2025-11-21",
+    "action": "Ordered to be Reported (Amended) by the Yeas and Nays: 47 - 0. (2026-01-21)",
+    "summary": "Requires annual Department of Commerce reporting on China’s advanced AI capabilities.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6275",
+    "companions": [
+      {
+        "id": "S.5382",
+        "relationship": "Related bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/6275",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr6275ih/xml/BILLS-119hr6275ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.6304",
+    "title": "AI for America Act",
+    "chamber": "House",
+    "primary": "AI Regulation & Governance",
+    "secondary": "Government & Public-Sector AI",
+    "sponsor": "Kiggans (R-VA)",
+    "cosponsors": "LaLota (R-NY); Begich (R-AK)",
+    "cosponsorCount": "2",
+    "introduced": "2025-11-25",
+    "action": "Referred to the Committee on Science, Space, and Technology, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned. (2025-11-25)",
+    "summary": "Codifies a national AI action plan and requires a NIST report on AI security risks and ideological bias.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6304",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/6304",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr6304ih/xml/BILLS-119hr6304ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.6306",
+    "title": "AI Fraud Deterrence Act",
+    "chamber": "House",
+    "primary": "Fraud & Scams",
+    "secondary": "Synthetic Media & Content",
+    "sponsor": "Lieu (D-CA)",
+    "cosponsors": "Dunn (R-FL)",
+    "cosponsorCount": "1",
+    "introduced": "2025-11-25",
+    "action": "Referred to the House Committee on the Judiciary. (2025-11-25)",
+    "summary": "Increases penalties for financial crimes committed using AI and addresses AI-based impersonation of federal officials.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6306",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/6306",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr6306ih/xml/BILLS-119hr6306ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.6334",
+    "title": "Deepfake Liability Act",
+    "chamber": "House",
+    "primary": "Synthetic Media & Content",
+    "secondary": "Online Speech & Platform Governance",
+    "sponsor": "Auchincloss (D-MA)",
+    "cosponsors": "Maloy (R-UT)",
+    "cosponsorCount": "1",
+    "introduced": "2025-12-01",
+    "action": "Referred to the House Committee on Energy and Commerce. (2025-12-01)",
+    "summary": "Amends Section 230 and the TAKE IT DOWN Act to address intimate-privacy violations and cyberstalking involving deepfakes and other covered content.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6334",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/6334",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr6334ih/xml/BILLS-119hr6334ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.6356",
+    "title": "Artificial Intelligence Civil Rights Act of 2025",
+    "chamber": "House",
+    "primary": "AI Regulation & Governance",
+    "secondary": "Privacy & Data Governance",
+    "sponsor": "Clarke (D-NY)",
+    "cosponsors": "Lee (D-PA); Pressley (D-MA); Jayapal (D-WA); Bell (D-MO); Carson (D-IN); Chu (D-CA); Davis (D-IL); Deluzio (D-PA); Jackson (D-IL); Kelly (D-IL); McGovern (D-MA); Norton (D-DC); Ocasio-Cortez (D-NY); Pocan (D-WI); Ramirez (D-IL); Thompson (D-MS); Tlaib (D-MI); Watson Coleman (D-NJ); Wilson (D-FL); García (D-IL); Foushee (D-NC); Brown (D-OH); Mfume (D-MD); Hayes (D-CT); DeSaulnier (D-CA); Green (D-TX); Grijalva (D-AZ); McClellan (D-VA); Beatty (D-OH)",
+    "cosponsorCount": "29",
+    "introduced": "2025-12-02",
+    "action": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Oversight and Government Reform, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned. (2025-12-02)",
+    "summary": "Establishes civil-rights protections for consequential decisions made using covered algorithms, including assessment, notice, data-use, and enforcement requirements.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6356",
+    "companions": [
+      {
+        "id": "S.3308",
+        "relationship": "Identical bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/6356",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr6356ih/xml/BILLS-119hr6356ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.6361",
+    "title": "Ban AI Denials in Medicare Act",
+    "chamber": "House",
+    "primary": "Sector-Specific AI",
+    "secondary": "Government & Public-Sector AI",
+    "sponsor": "Landsman (D-OH)",
+    "cosponsors": "Watson Coleman (D-NJ); Costa (D-CA); Grijalva (D-AZ); Foushee (D-NC)",
+    "cosponsorCount": "4",
+    "introduced": "2025-12-02",
+    "action": "Referred to the Committee on Ways and Means, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned. (2025-12-02)",
+    "summary": "Prohibits the WISeR model and other traditional Medicare payment models that test prior authorization, limiting the use of those models for automated coverage review.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6361",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/6361",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr6361ih/xml/BILLS-119hr6361ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.6402",
+    "title": "Ensuring Safe and Ethical AI Development Through SAFE AI Research Grants",
+    "chamber": "House",
+    "primary": "Standards, Testing & Research",
+    "secondary": "Frontier AI Safety & Security",
+    "sponsor": "Kiley (R-CA)",
+    "cosponsors": "",
+    "cosponsorCount": "0",
+    "introduced": "2025-12-03",
+    "action": "Referred to the House Committee on Science, Space, and Technology. (2025-12-03)",
+    "summary": "Creates a National Academy of Sciences grant program to support safe AI models and AI-safety research.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6402",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/6402",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr6402ih/xml/BILLS-119hr6402ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.6530",
+    "title": "AI Training for National Security Act",
+    "chamber": "House",
+    "primary": "National Security & Defense",
+    "secondary": "Cybersecurity",
+    "sponsor": "Larsen (D-WA)",
+    "cosponsors": "Elfreth (D-MD)",
+    "cosponsorCount": "1",
+    "introduced": "2025-12-09",
+    "action": "Referred to the House Committee on Armed Services. (2025-12-09)",
+    "summary": "Requires Department of Defense cybersecurity training to address AI-related cybersecurity issues for military personnel and civilian employees.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6530",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/6530",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr6530ih/xml/BILLS-119hr6530ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.6573",
+    "title": "AI Talent Act",
+    "chamber": "House",
+    "primary": "Government & Public-Sector AI",
+    "secondary": "Education, Workforce & Literacy",
+    "sponsor": "Jacobs (D-CA)",
+    "cosponsors": "Obernolte (R-CA); Brown (D-OH); Fallon (R-TX); Thanedar (D-MI)",
+    "cosponsorCount": "4",
+    "introduced": "2025-12-10",
+    "action": "Referred to the House Committee on Oversight and Government Reform. (2025-12-10)",
+    "summary": "Establishes federal technology and AI talent teams to improve recruitment and competitive-service hiring.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6573",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/6573",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr6573ih/xml/BILLS-119hr6573ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.6909",
+    "title": "China AI Threat Assessment Act",
+    "chamber": "House",
+    "primary": "National Security & Defense",
+    "secondary": "Transparency & Accountability",
+    "sponsor": "Vindman (D-VA)",
+    "cosponsors": "Pfluger (R-TX)",
+    "cosponsorCount": "1",
+    "introduced": "2025-12-18",
+    "action": "Referred to the House Permanent Select Committee on Intelligence. (2025-12-18)",
+    "summary": "Requires a National Intelligence Estimate on AI systems developed or deployed by entities in China.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6909",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/6909",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr6909ih/xml/BILLS-119hr6909ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.7158",
+    "title": "Expanding AI Voices Act",
+    "chamber": "House",
+    "primary": "Standards, Testing & Research",
+    "secondary": "Education, Workforce & Literacy",
+    "sponsor": "Foushee (D-NC)",
+    "cosponsors": "Nunn (R-IA); Ross (D-NC); Gottheimer (D-NJ); Thanedar (D-MI); Lieu (D-CA)",
+    "cosponsorCount": "5",
+    "introduced": "2026-01-20",
+    "action": "Referred to the House Committee on Science, Space, and Technology. (2026-01-20)",
+    "summary": "Supports interdisciplinary AI research partnerships and capacity building at higher-education and other institutions serving populations historically underrepresented in STEM.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/7158",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/7158",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr7158ih/xml/BILLS-119hr7158ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.7226",
+    "title": "Leveraging Artificial Intelligence to Streamline the Code of Federal Regulations Act of 2026",
+    "chamber": "House",
+    "primary": "Government & Public-Sector AI",
+    "secondary": "AI Regulation & Governance",
+    "sponsor": "Moore (R-UT)",
+    "cosponsors": "Bean (R-FL); Hurd (R-CO)",
+    "cosponsorCount": "2",
+    "introduced": "2026-01-22",
+    "action": "Referred to the Committee on the Judiciary, and in addition to the Committee on Oversight and Government Reform, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned. (2026-01-22)",
+    "summary": "Requires annual AI-assisted reviews of federal regulations and establishes expedited procedures for rescinding or amending redundant or outdated rules.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/7226",
+    "companions": [
+      {
+        "id": "S.1110",
+        "relationship": "Related bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/7226",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr7226ih/xml/BILLS-119hr7226ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.7294",
+    "title": "AI for Secure Networks Act",
+    "chamber": "House",
+    "primary": "Telecommunications & Connectivity",
+    "secondary": "Cybersecurity",
+    "sponsor": "Menendez (D-NJ)",
+    "cosponsors": "Pfluger (R-TX); McClellan (D-VA); Landsman (D-OH); Carter (D-LA); Vindman (D-VA)",
+    "cosponsorCount": "5",
+    "introduced": "2026-01-30",
+    "action": "Ordered to be Reported by the Yeas and Nays: 37 - 0. (2026-09-16)",
+    "summary": "Requires a study of AI’s effects on telecommunications-network security.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/7294",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/7294",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr7294ih/xml/BILLS-119hr7294ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.7576",
+    "title": "AI Workforce Training Act",
+    "chamber": "House",
+    "primary": "Education, Workforce & Literacy",
+    "secondary": "AI Economy, Competition & Innovation",
+    "sponsor": "Gottheimer (D-NJ)",
+    "cosponsors": "Lawler (R-NY); Green (D-TX); Thanedar (D-MI); Walkinshaw (D-VA)",
+    "cosponsorCount": "4",
+    "introduced": "2026-02-13",
+    "action": "Referred to the House Committee on Ways and Means. (2026-02-13)",
+    "summary": "Creates a tax credit for workforce AI training and requires public outreach and congressional reporting.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/7576",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/7576",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr7576ih/xml/BILLS-119hr7576ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.7696",
+    "title": "AI Cyber Grid Protection Resilient Development Act of 2026",
+    "chamber": "House",
+    "primary": "Cybersecurity",
+    "secondary": "Data Centers, Energy & Infrastructure",
+    "sponsor": "Hernández (D-PR)",
+    "cosponsors": "Liccardo (D-CA); Grijalva (D-AZ)",
+    "cosponsorCount": "2",
+    "introduced": "2026-02-25",
+    "action": "Referred to the Subcommittee on Cybersecurity and Infrastructure Protection. (2026-02-26)",
+    "summary": "Establishes grants for national laboratories and universities to develop secure AI cyber-physical testbeds that simulate grid-scale cyberattacks.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/7696",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/7696",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr7696ih/xml/BILLS-119hr7696ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.7697",
+    "title": "International AI Energy Grid Modernization Strategy Act",
+    "chamber": "House",
+    "primary": "Data Centers, Energy & Infrastructure",
+    "secondary": "Standards, Testing & Research",
+    "sponsor": "Hernández (D-PR)",
+    "cosponsors": "Liccardo (D-CA); Grijalva (D-AZ)",
+    "cosponsorCount": "2",
+    "introduced": "2026-02-25",
+    "action": "Referred to the House Committee on Foreign Affairs. (2026-02-25)",
+    "summary": "Requires an international strategy for AI research and development to modernize electrical grids, with reporting to Congress.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/7697",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/7697",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr7697ih/xml/BILLS-119hr7697ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.7783",
+    "title": "AI-Ready Networks Act",
+    "chamber": "House",
+    "primary": "Telecommunications & Connectivity",
+    "secondary": "Transparency & Accountability",
+    "sponsor": "McClellan (D-VA)",
+    "cosponsors": "Obernolte (R-CA)",
+    "cosponsorCount": "1",
+    "introduced": "2026-03-04",
+    "action": "Referred to the House Committee on Energy and Commerce. (2026-03-04)",
+    "summary": "Requires a report on integrating AI into U.S. commercial telecommunications infrastructure.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/7783",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/7783",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr7783ih/xml/BILLS-119hr7783ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.7786",
+    "title": "AI Fraud Accountability Act",
+    "chamber": "House",
+    "primary": "Fraud & Scams",
+    "secondary": "Synthetic Media & Content",
+    "sponsor": "Buchanan (R-FL)",
+    "cosponsors": "Soto (D-FL); Van Drew (R-NJ)",
+    "cosponsorCount": "2",
+    "introduced": "2026-03-04",
+    "action": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on the Judiciary, Science, Space, and Technology, and Foreign Affairs, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned. (2026-03-04)",
+    "summary": "Creates protections against digital impersonation fraud, including criminal prohibitions, a federal working group, and cooperation with foreign law-enforcement agencies.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/7786",
+    "companions": [
+      {
+        "id": "S.3982",
+        "relationship": "Related bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/7786",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr7786ih/xml/BILLS-119hr7786ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.7826",
+    "title": "HBCU AI Research Leadership Act",
+    "chamber": "House",
+    "primary": "Standards, Testing & Research",
+    "secondary": "Education, Workforce & Literacy",
+    "sponsor": "Foushee (D-NC)",
+    "cosponsors": "Gottheimer (D-NJ); Thompson (D-MS)",
+    "cosponsorCount": "2",
+    "introduced": "2026-03-05",
+    "action": "Referred to the House Committee on Science, Space, and Technology. (2026-03-05)",
+    "summary": "Reserves a portion of financial assistance for national AI research institutes for historically Black colleges and universities.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/7826",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/7826",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr7826ih/xml/BILLS-119hr7826ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.7907",
+    "title": "AI-Ready Bio-Data Standards Act",
+    "chamber": "House",
+    "primary": "Standards, Testing & Research",
+    "secondary": "Privacy & Data Governance",
+    "sponsor": "Khanna (D-CA)",
+    "cosponsors": "Obernolte (R-CA); Houlahan (D-PA); Vindman (D-VA); Auchincloss (D-MA)",
+    "cosponsorCount": "4",
+    "introduced": "2026-03-12",
+    "action": "Referred to the House Committee on Science, Space, and Technology. (2026-03-12)",
+    "summary": "Directs NIST to facilitate definitions, standards, resources, and frameworks that prepare biological datasets for use in AI models.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/7907",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/7907",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr7907ih/xml/BILLS-119hr7907ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.7968",
+    "title": "Small AI Innovators Empowerment Act",
+    "chamber": "House",
+    "primary": "AI Economy, Competition & Innovation",
+    "secondary": "",
+    "sponsor": "Subramanyam (D-VA)",
+    "cosponsors": "Obernolte (R-CA); Gottheimer (D-NJ); Fedorchak (R-ND); Hernández (D-PR); Cherfilus-McCormick (D-FL); Lieu (D-CA); Cisneros (D-CA)",
+    "cosponsorCount": "7",
+    "introduced": "2026-03-17",
+    "action": "Referred to the House Committee on Science, Space, and Technology. (2026-03-17)",
+    "summary": "Authorizes a Department of Commerce study of challenges facing U.S. small AI businesses.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/7968",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/7968",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr7968ih/xml/BILLS-119hr7968ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.7972",
+    "title": "Taxpayer Workforce Modernization Act",
+    "chamber": "House",
+    "primary": "Government & Public-Sector AI",
+    "secondary": "Education, Workforce & Literacy",
+    "sponsor": "Schweikert (R-AZ)",
+    "cosponsors": "",
+    "cosponsorCount": "0",
+    "introduced": "2026-03-18",
+    "action": "Placed on the Union Calendar, Calendar No. 706. (2026-09-08)",
+    "summary": "Establishes an Internal Revenue Service fellowship and task force for data scientists and tax specialists to improve tax administration, including AI and analytics use cases.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/7972",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/7972",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr7972ih/xml/BILLS-119hr7972ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.7997",
+    "title": "Research and Oversight of AI in Courts Act of 2026",
+    "chamber": "House",
+    "primary": "Government & Public-Sector AI",
+    "secondary": "Sector-Specific AI",
+    "sponsor": "Hageman (R-WY)",
+    "cosponsors": "Stauber (R-MN); Norton (D-DC); Schmidt (R-KS); Grothman (R-WI)",
+    "cosponsorCount": "4",
+    "introduced": "2026-03-19",
+    "action": "Referred to the House Committee on the Judiciary. (2026-03-19)",
+    "summary": "Creates a task force to examine legal and ethical issues in courts’ use of AI speech-to-text and automatic speech-recognition technologies.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/7997",
+    "companions": [
+      {
+        "id": "S.4154",
+        "relationship": "Identical bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/7997",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr7997ih/xml/BILLS-119hr7997ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.8382",
+    "title": "To prohibit the manufacture and conveyance of certain products for children that incorporate an artificial intelligence chatbot, and for other purposes.",
+    "chamber": "House",
+    "primary": "Children & Youth",
+    "secondary": "Sector-Specific AI",
+    "sponsor": "Moore (R-UT)",
+    "cosponsors": "Foushee (D-NC)",
+    "cosponsorCount": "1",
+    "introduced": "2026-04-20",
+    "action": "Sponsor introductory remarks on measure. (CR H3000-3001) (2026-04-21)",
+    "summary": "Prohibits the manufacture and distribution of specified children’s products that incorporate AI chatbots.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/8382",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/8382",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr8382ih/xml/BILLS-119hr8382ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.8479",
+    "title": "Protecting Consumers from Deceptive AI Act",
+    "chamber": "House",
+    "primary": "Synthetic Media & Content",
+    "secondary": "Standards, Testing & Research",
+    "sponsor": "Foushee (D-NC)",
+    "cosponsors": "Beyer (D-VA); Moylan (R-GU); Fitzpatrick (R-PA)",
+    "cosponsorCount": "3",
+    "introduced": "2026-04-23",
+    "action": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned. (2026-04-23)",
+    "summary": "Directs NIST to develop standards and guidelines for identifying generative-AI content and requires disclosures on covered AI-generated or substantially modified audiovisual content.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/8479",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/8479",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr8479ih/xml/BILLS-119hr8479ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.8488",
+    "title": "AI Data Center Site Selection Transparency Act of 2026",
+    "chamber": "House",
+    "primary": "Data Centers, Energy & Infrastructure",
+    "secondary": "Transparency & Accountability",
+    "sponsor": "McIver (D-NJ)",
+    "cosponsors": "Foushee (D-NC); Carson (D-IN); Norton (D-DC); Grijalva (D-AZ); Tlaib (D-MI); Escobar (D-TX); Cohen (D-TN); McGovern (D-MA); Quigley (D-IL); Simon (D-CA)",
+    "cosponsorCount": "10",
+    "introduced": "2026-04-23",
+    "action": "Referred to the House Committee on Energy and Commerce. (2026-04-23)",
+    "summary": "Requires developers to disclose specified information before developing AI-focused data centers.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/8488",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/8488",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr8488ih/xml/BILLS-119hr8488ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.8526",
+    "title": "To amend the Public Health Service Act to update quality standards for mammography facilities for the use of AI systems, and for other purposes.",
+    "chamber": "House",
+    "primary": "Sector-Specific AI",
+    "secondary": "Standards, Testing & Research",
+    "sponsor": "Schweikert (R-AZ)",
+    "cosponsors": "",
+    "cosponsorCount": "0",
+    "introduced": "2026-04-27",
+    "action": "Referred to the House Committee on Energy and Commerce. (2026-04-27)",
+    "summary": "Updates federal mammography quality standards to address the use of AI systems in mammography facilities.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/8526",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/8526",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr8526ih/xml/BILLS-119hr8526ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.8664",
+    "title": "SBA AI Adoption Reporting Act of 2026",
+    "chamber": "House",
+    "primary": "Government & Public-Sector AI",
+    "secondary": "Transparency & Accountability",
+    "sponsor": "Scholten (D-MI)",
+    "cosponsors": "Cisneros (D-CA)",
+    "cosponsorCount": "1",
+    "introduced": "2026-05-04",
+    "action": "Referred to the House Committee on Small Business. (2026-05-04)",
+    "summary": "Requires the Small Business Administration to implement GAO recommendations on AI use and risk and establish policies for collecting and disclosing agency AI use cases.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/8664",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/8664",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr8664ih/xml/BILLS-119hr8664ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.8671",
+    "title": "Bank Fraud Technology Advancement Act of 2026",
+    "chamber": "House",
+    "primary": "Fraud & Scams",
+    "secondary": "Sector-Specific AI",
+    "sponsor": "Flood (R-NE)",
+    "cosponsors": "Pettersen (D-CO)",
+    "cosponsorCount": "1",
+    "introduced": "2026-05-07",
+    "action": "Placed on the Union Calendar, Calendar No. 612. (2026-06-18)",
+    "summary": "Requires federal banking agencies to study advanced technologies for fraud detection and prevention and establishes a pilot program focused on community banks.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/8671",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/8671",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr8671ih/xml/BILLS-119hr8671ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.8747",
+    "title": "K–12 AI Literacy and Readiness Act of 2026",
+    "chamber": "House",
+    "primary": "Education, Workforce & Literacy",
+    "secondary": "",
+    "sponsor": "Fine (R-FL)",
+    "cosponsors": "",
+    "cosponsorCount": "0",
+    "introduced": "2026-05-12",
+    "action": "Ordered to be Reported (Amended) by the Yeas and Nays: 18 - 15. (2026-07-21)",
+    "summary": "Allows specified federal education funds to support AI curricula in elementary and secondary schools.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/8747",
+    "companions": [
+      {
+        "id": "S.5225",
+        "relationship": "Related bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/8747",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr8747ih/xml/BILLS-119hr8747ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.8881",
+    "title": "SBA Artificial Intelligence Utilization Act of 2026",
+    "chamber": "House",
+    "primary": "Government & Public-Sector AI",
+    "secondary": "Transparency & Accountability",
+    "sponsor": "Finstad (R-MN)",
+    "cosponsors": "Latimer (D-NY)",
+    "cosponsorCount": "1",
+    "introduced": "2026-05-19",
+    "action": "Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship. (2026-06-24)",
+    "summary": "Requires the Small Business Administration to report on its use of AI and machine learning.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/8881",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/8881",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr8881ih/xml/BILLS-119hr8881ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.9125",
+    "title": "Sectoral AI Governance Act of 2026",
+    "chamber": "House",
+    "primary": "AI Regulation & Governance",
+    "secondary": "",
+    "sponsor": "Jacobs (D-CA)",
+    "cosponsors": "Foushee (D-NC); Lieu (D-CA); Walkinshaw (D-VA); Whitesides (D-CA)",
+    "cosponsorCount": "4",
+    "introduced": "2026-06-03",
+    "action": "Referred to the Committee on the Judiciary, and in addition to the Committee on Oversight and Government Reform, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned. (2026-06-03)",
+    "summary": "Authorizes federal agencies to regulate algorithmic decision systems likely to materially contribute to violations of laws those agencies enforce.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/9125",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/9125",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr9125ih/xml/BILLS-119hr9125ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.9183",
+    "title": "Artificial Intelligence Environmental Impacts Act of 2026",
+    "chamber": "House",
+    "primary": "Data Centers, Energy & Infrastructure",
+    "secondary": "Transparency & Accountability",
+    "sponsor": "Beyer (D-VA)",
+    "cosponsors": "Barragán (D-CA); Adams (D-NC); Espaillat (D-NY); Levin (D-CA); Quigley (D-IL); Bonamici (D-OR); Cohen (D-TN); Goldman (D-NY); Norton (D-DC); Scanlon (D-PA); Subramanyam (D-VA); Tlaib (D-MI); McGovern (D-MA); Salinas (D-OR); Casten (D-IL); Grijalva (D-AZ); Garamendi (D-CA); Crockett (D-TX); Huffman (D-CA); Schneider (D-IL); Scholten (D-MI); Dean (D-PA)",
+    "cosponsorCount": "22",
+    "introduced": "2026-06-08",
+    "action": "Referred to the Committee on Science, Space, and Technology, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned. (2026-06-08)",
+    "summary": "Requires an EPA study of AI data centers’ environmental and energy impacts, a NIST stakeholder consortium, and a system for reporting those impacts.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/9183",
+    "companions": [
+      {
+        "id": "S.4727",
+        "relationship": "Identical bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/9183",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr9183ih/xml/BILLS-119hr9183ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.9279",
+    "title": "Preventing AI Censorship Act",
+    "chamber": "House",
+    "primary": "Online Speech & Platform Governance",
+    "secondary": "AI Regulation & Governance",
+    "sponsor": "Hageman (R-WY)",
+    "cosponsors": "",
+    "cosponsorCount": "0",
+    "introduced": "2026-06-11",
+    "action": "Referred to the House Committee on the Judiciary. (2026-06-11)",
+    "summary": "Creates a right of action against federal employees for First Amendment violations involving the use or development of AI.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/9279",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/9279",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr9279ih/xml/BILLS-119hr9279ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.9285",
+    "title": "Heat Emergency Assessment and Tracking using AI Act",
+    "chamber": "House",
+    "primary": "Sector-Specific AI",
+    "secondary": "Government & Public-Sector AI",
+    "sponsor": "Lawler (R-NY)",
+    "cosponsors": "Stanton (D-AZ)",
+    "cosponsorCount": "1",
+    "introduced": "2026-06-11",
+    "action": "Referred to the House Committee on Energy and Commerce. (2026-06-11)",
+    "summary": "Directs the Department of Health and Human Services to study heat-related illness and establish an AI-assisted surveillance and response pilot.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/9285",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/9285",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr9285ih/xml/BILLS-119hr9285ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.9323",
+    "title": "Department of Advanced Technology and Artificial Intelligence Act",
+    "chamber": "House",
+    "primary": "Government & Public-Sector AI",
+    "secondary": "AI Regulation & Governance",
+    "sponsor": "Rivas (D-CA)",
+    "cosponsors": "Khanna (D-CA)",
+    "cosponsorCount": "1",
+    "introduced": "2026-06-15",
+    "action": "Referred to the House Committee on Oversight and Government Reform. (2026-06-15)",
+    "summary": "Establishes a federal department to coordinate AI policy, agency adoption, research, safety standards, and workforce initiatives.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/9323",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/9323",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr9323ih/xml/BILLS-119hr9323ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.9363",
+    "title": "AI Security and Innovation Act",
+    "chamber": "House",
+    "primary": "Standards, Testing & Research",
+    "secondary": "Frontier AI Safety & Security",
+    "sponsor": "Obernolte (R-CA)",
+    "cosponsors": "Foushee (D-NC); Babin (R-TX); Mann (R-KS); Franklin (R-FL); Trahan (D-MA); Houchin (R-IN); Crawford (R-AR)",
+    "cosponsorCount": "7",
+    "introduced": "2026-06-18",
+    "action": "Ordered to be Reported in the Nature of a Substitute (Amended) by the Yeas and Nays: 29 - 0. (2026-06-25)",
+    "summary": "Establishes an AI center within the National AI Initiative framework to support research, development, and evaluation of AI systems.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/9363",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/9363",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr9363ih/xml/BILLS-119hr9363ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.9427",
+    "title": "AI Workforce Impact Study Act of 2026",
+    "chamber": "House",
+    "primary": "Education, Workforce & Literacy",
+    "secondary": "Transparency & Accountability",
+    "sponsor": "Foushee (D-NC)",
+    "cosponsors": "Casar (D-TX)",
+    "cosponsorCount": "1",
+    "introduced": "2026-06-24",
+    "action": "Referred to the House Committee on Education and Workforce. (2026-06-24)",
+    "summary": "Requires a Government Accountability Office study of AI’s effects on the U.S. workforce.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/9427",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/9427",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr9427ih/xml/BILLS-119hr9427ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.9501",
+    "title": "AI Tax Integrity Act of 2026",
+    "chamber": "House",
+    "primary": "Government & Public-Sector AI",
+    "secondary": "Fraud & Scams",
+    "sponsor": "Buchanan (R-FL)",
+    "cosponsors": "Bean (R-FL); Schweikert (R-AZ); Horsford (D-NV)",
+    "cosponsorCount": "3",
+    "introduced": "2026-06-29",
+    "action": "Placed on the Union Calendar, Calendar No. 701. (2026-09-08)",
+    "summary": "Establishes an Internal Revenue Service pilot program using AI to detect tax fraud.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/9501",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/9501",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr9501ih/xml/BILLS-119hr9501ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.9506",
+    "title": "To amend the National Artificial Intelligence Initiative Act of 2020 to require the Director of the Office of Science and Technology Policy to establish a prize competition program relating to artificial intelligence, and for other purposes.",
+    "chamber": "House",
+    "primary": "Standards, Testing & Research",
+    "secondary": "AI Economy, Competition & Innovation",
+    "sponsor": "Begich (R-AK)",
+    "cosponsors": "Obernolte (R-CA)",
+    "cosponsorCount": "1",
+    "introduced": "2026-06-29",
+    "action": "Referred to the House Committee on Science, Space, and Technology. (2026-06-29)",
+    "summary": "Requires the Office of Science and Technology Policy to establish a prize competition program addressing grand challenges in AI.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/9506",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/9506",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr9506ih/xml/BILLS-119hr9506ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.9566",
+    "title": "To establish a pilot program for use by U.S. Customs and Border Protection at land ports of entry along the Arizona border to assess the use of artificial intelligence through an anomaly detection algorithm, and for other purposes.",
+    "chamber": "House",
+    "primary": "Government & Public-Sector AI",
+    "secondary": "National Security & Defense",
+    "sponsor": "Schweikert (R-AZ)",
+    "cosponsors": "",
+    "cosponsorCount": "0",
+    "introduced": "2026-06-30",
+    "action": "Referred to the Subcommittee on Border Security and Enforcement. (2026-07-07)",
+    "summary": "Establishes a Customs and Border Protection pilot at Arizona land ports of entry to evaluate AI-based anomaly detection.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/9566",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/9566",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr9566ih/xml/BILLS-119hr9566ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.9619",
+    "title": "People-First Chatbot Act",
+    "chamber": "House",
+    "primary": "Privacy & Data Governance",
+    "secondary": "Sector-Specific AI",
+    "sponsor": "Foushee (D-NC)",
+    "cosponsors": "Casar (D-TX); Huffman (D-CA); Costa (D-CA)",
+    "cosponsorCount": "3",
+    "introduced": "2026-07-09",
+    "action": "Referred to the House Committee on Energy and Commerce. (2026-07-09)",
+    "summary": "Establishes privacy and security obligations for AI chatbot providers, with rulemaking and enforcement provisions.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/9619",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/9619",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr9619ih/xml/BILLS-119hr9619ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.9686",
+    "title": "FARM AI Act of 2026",
+    "chamber": "House",
+    "primary": "Sector-Specific AI",
+    "secondary": "Standards, Testing & Research",
+    "sponsor": "Nunn (R-IA)",
+    "cosponsors": "Davis (D-NC); Gottheimer (D-NJ)",
+    "cosponsorCount": "2",
+    "introduced": "2026-07-14",
+    "action": "Referred to the House Committee on Agriculture. (2026-07-14)",
+    "summary": "Makes AI a priority in Department of Agriculture research and extension programs and creates an AI Agriculture Advisor.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/9686",
+    "companions": [
+      {
+        "id": "S.4627",
+        "relationship": "Identical bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/9686",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr9686ih/xml/BILLS-119hr9686ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.9757",
+    "title": "Conversational AI Services Act",
+    "chamber": "House",
+    "primary": "Children & Youth",
+    "secondary": "Sector-Specific AI",
+    "sponsor": "Miller-Meeks (R-IA)",
+    "cosponsors": "",
+    "cosponsorCount": "0",
+    "introduced": "2026-07-16",
+    "action": "Referred to the House Committee on Energy and Commerce. (2026-07-16)",
+    "summary": "Establishes requirements for conversational AI services used by minors.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/9757",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/9757",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr9757ih/xml/BILLS-119hr9757ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.9862",
+    "title": "Responsible Artificial Intelligence for Veterans Act of 2026",
+    "chamber": "House",
+    "primary": "Sector-Specific AI",
+    "secondary": "Transparency & Accountability",
+    "sponsor": "Murphy (R-NC)",
+    "cosponsors": "Van Orden (R-WI)",
+    "cosponsorCount": "1",
+    "introduced": "2026-07-22",
+    "action": "Referred to the Subcommittee on Oversight and Investigations. (2026-07-29)",
+    "summary": "Requires an independent evaluation of AI systems used by the Veterans Health Administration through an agreement with a federally funded research and development center.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/9862",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/9862",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr9862ih/xml/BILLS-119hr9862ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.9907",
+    "title": "LEARN AI Act",
+    "chamber": "House",
+    "primary": "Education, Workforce & Literacy",
+    "secondary": "",
+    "sponsor": "Haridopolos (R-FL)",
+    "cosponsors": "",
+    "cosponsorCount": "0",
+    "introduced": "2026-07-23",
+    "action": "Referred to the House Committee on Education and Workforce. (2026-07-23)",
+    "summary": "Directs the Department of Labor to promote AI education and training in apprenticeship programs.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/9907",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/9907",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr9907ih/xml/BILLS-119hr9907ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.9922",
+    "title": "AI Transparency in Elections Act of 2026",
+    "chamber": "House",
+    "primary": "Synthetic Media & Content",
+    "secondary": "Transparency & Accountability",
+    "sponsor": "Morelle (D-NY)",
+    "cosponsors": "Larsen (D-WA); Sewell (D-AL); Torres (D-CA); Johnson (D-TX); Case (D-HI)",
+    "cosponsorCount": "5",
+    "introduced": "2026-07-23",
+    "action": "Referred to the House Committee on House Administration. (2026-07-23)",
+    "summary": "Requires disclaimers when political advertisements contain images, audio, or video substantially generated by AI.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/9922",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/9922",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr9922ih/xml/BILLS-119hr9922ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.9939",
+    "title": "No AI Data Centers on Federal Lands Act",
+    "chamber": "House",
+    "primary": "Data Centers, Energy & Infrastructure",
+    "secondary": "",
+    "sponsor": "Tlaib (D-MI)",
+    "cosponsors": "McGovern (D-MA); Grijalva (D-AZ); Ramirez (D-IL); Pocan (D-WI); Watson Coleman (D-NJ); Chu (D-CA); Carson (D-IN); Frost (D-FL); Lee (D-PA)",
+    "cosponsorCount": "9",
+    "introduced": "2026-07-23",
+    "action": "Referred to the House Committee on Natural Resources. (2026-07-23)",
+    "summary": "Prohibits AI data centers on federal land.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/9939",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/9939",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr9939ih/xml/BILLS-119hr9939ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.9965",
+    "title": "AI Threat Output and Monitoring Incident Containment Act",
+    "chamber": "House",
+    "primary": "Frontier AI Safety & Security",
+    "secondary": "National Security & Defense",
+    "sponsor": "Maloy (R-UT)",
+    "cosponsors": "Jacobs (D-CA); Barrett (R-MI)",
+    "cosponsorCount": "2",
+    "introduced": "2026-07-27",
+    "action": "Referred to the House Committee on Science, Space, and Technology. (2026-07-27)",
+    "summary": "Establishes a National Nuclear Security Administration program to evaluate advanced AI’s nuclear-security risks.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/9965",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/9965",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr9965ih/xml/BILLS-119hr9965ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.9985",
+    "title": "AI Ads Act",
+    "chamber": "House",
+    "primary": "Synthetic Media & Content",
+    "secondary": "Fraud & Scams",
+    "sponsor": "Khanna (D-CA)",
+    "cosponsors": "Escobar (D-TX)",
+    "cosponsorCount": "1",
+    "introduced": "2026-07-30",
+    "action": "Referred to the House Committee on House Administration. (2026-07-30)",
+    "summary": "Extends federal campaign-law prohibitions on fraudulent misrepresentation to AI-generated content and broadens covered impersonation of candidates and political committees.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/9985",
+    "companions": [
+      {
+        "id": "S.5135",
+        "relationship": "Identical bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/9985",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr9985ih/xml/BILLS-119hr9985ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.10025",
+    "title": "Preventing Abuse of Digital Replicas Act",
+    "chamber": "House",
+    "primary": "Intellectual Property",
+    "secondary": "Synthetic Media & Content",
+    "sponsor": "Issa (R-CA)",
+    "cosponsors": "",
+    "cosponsorCount": "0",
+    "introduced": "2026-08-03",
+    "action": "Referred to the House Committee on the Judiciary. (2026-08-03)",
+    "summary": "Clarifies how federal trademark protections apply to digital replicas of individuals’ identifying characteristics.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10025",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/10025",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr10025ih/xml/BILLS-119hr10025ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.10042",
+    "title": "Understanding AI in the Classroom Act",
+    "chamber": "House",
+    "primary": "Education, Workforce & Literacy",
+    "secondary": "Standards, Testing & Research",
+    "sponsor": "Whitesides (D-CA)",
+    "cosponsors": "McClain Delaney (D-MD); Salinas (D-OR)",
+    "cosponsorCount": "2",
+    "introduced": "2026-08-03",
+    "action": "Referred to the House Committee on Science, Space, and Technology. (2026-08-03)",
+    "summary": "Requires National Science Foundation workshops on integrating AI into classrooms.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10042",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/10042",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr10042ih/xml/BILLS-119hr10042ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.10044",
+    "title": "AI Tax and Work Protection Act",
+    "chamber": "House",
+    "primary": "AI Economy, Competition & Innovation",
+    "secondary": "Education, Workforce & Literacy",
+    "sponsor": "Casar (D-TX)",
+    "cosponsors": "Foushee (D-NC); Jacobs (D-CA); Khanna (D-CA); Hoyle (D-OR); Frost (D-FL)",
+    "cosponsorCount": "5",
+    "introduced": "2026-08-06",
+    "action": "Referred to the Committee on Education and Workforce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned. (2026-08-06)",
+    "summary": "Imposes an excise tax on covered AI usage and transactions and uses revenues to support worker protection, job creation, and workforce programs.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10044",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/10044",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr10044ih/xml/BILLS-119hr10044ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.10146",
+    "title": "AI Advertising Disclosure Act",
+    "chamber": "House",
+    "primary": "Transparency & Accountability",
+    "secondary": "Sector-Specific AI",
+    "sponsor": "Magaziner (D-RI)",
+    "cosponsors": "Norton (D-DC); Chu (D-CA); Scholten (D-MI); Grijalva (D-AZ); McGovern (D-MA); Crockett (D-TX); Krishnamoorthi (D-IL); Huffman (D-CA); Carson (D-IN); Hayes (D-CT)",
+    "cosponsorCount": "10",
+    "introduced": "2026-08-24",
+    "action": "Referred to the House Committee on Energy and Commerce. (2026-08-24)",
+    "summary": "Requires covered AI tools to disclose sponsored content and establishes related advertising prohibitions.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10146",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/10146",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr10146ih/xml/BILLS-119hr10146ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.10152",
+    "title": "Open-Source AI Leadership Act",
+    "chamber": "House",
+    "primary": "AI Economy, Competition & Innovation",
+    "secondary": "Government & Public-Sector AI",
+    "sponsor": "Evans (R-CO)",
+    "cosponsors": "",
+    "cosponsorCount": "0",
+    "introduced": "2026-08-27",
+    "action": "Ordered to be Reported by the Yeas and Nays: 26 - 21. (2026-09-16)",
+    "summary": "Directs the Department of Commerce to support adoption of qualifying American open AI models and assess foreign-adversary models.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10152",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/10152",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr10152ih/xml/BILLS-119hr10152ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.10180",
+    "title": "Self-Improving AI Monitoring Act",
+    "chamber": "House",
+    "primary": "Standards, Testing & Research",
+    "secondary": "Frontier AI Safety & Security",
+    "sponsor": "Whitesides (D-CA)",
+    "cosponsors": "Harrigan (R-NC); Huffman (D-CA)",
+    "cosponsorCount": "2",
+    "introduced": "2026-08-27",
+    "action": "Referred to the House Committee on Science, Space, and Technology. (2026-08-27)",
+    "summary": "Authorizes NIST assessments of AI self-improvement capabilities and establishes requirements for related AI memoranda of understanding.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10180",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/10180",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr10180ih/xml/BILLS-119hr10180ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.10189",
+    "title": "Defense AI Reliability and Reporting Act",
+    "chamber": "House",
+    "primary": "National Security & Defense",
+    "secondary": "Transparency & Accountability",
+    "sponsor": "Jacobs (D-CA)",
+    "cosponsors": "Moran (R-TX); Whitesides (D-CA)",
+    "cosponsorCount": "2",
+    "introduced": "2026-08-31",
+    "action": "Referred to the House Committee on Armed Services. (2026-08-31)",
+    "summary": "Establishes a Department of Defense program for reporting AI incidents and vulnerabilities.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10189",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/10189",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr10189ih/xml/BILLS-119hr10189ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.10210",
+    "title": "Doctors Not AI Act of 2026",
+    "chamber": "House",
+    "primary": "Sector-Specific AI",
+    "secondary": "AI Regulation & Governance",
+    "sponsor": "Landsman (D-OH)",
+    "cosponsors": "Carter (R-GA); Schrier (D-WA); Barrett (R-MI); McClain Delaney (D-MD); Stanton (D-AZ); Huffman (D-CA); Dingell (D-MI)",
+    "cosponsorCount": "7",
+    "introduced": "2026-09-01",
+    "action": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on Ways and Means, and Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned. (2026-09-01)",
+    "summary": "Regulates the use of AI in health-insurance claims review under federal health, employee-benefits, and tax laws.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10210",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/10210",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr10210ih/xml/BILLS-119hr10210ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.10315",
+    "title": "AI LABS Act",
+    "chamber": "House",
+    "primary": "Education, Workforce & Literacy",
+    "secondary": "",
+    "sponsor": "Gottheimer (D-NJ)",
+    "cosponsors": "Obernolte (R-CA)",
+    "cosponsorCount": "1",
+    "introduced": "2026-09-08",
+    "action": "Referred to the House Committee on Education and Workforce. (2026-09-08)",
+    "summary": "Establishes grants to states to develop and expand AI curricula in elementary and secondary schools.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10315",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/10315",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr10315ih/xml/BILLS-119hr10315ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.10417",
+    "title": "VA AI Transparency Act of 2026",
+    "chamber": "House",
+    "primary": "Government & Public-Sector AI",
+    "secondary": "Transparency & Accountability",
+    "sponsor": "Barrett (R-MI)",
+    "cosponsors": "",
+    "cosponsorCount": "0",
+    "introduced": "2026-09-16",
+    "action": "Referred to the Subcommittee on Oversight and Investigations. (2026-09-29)",
+    "summary": "Requires the Department of Veterans Affairs to disclose covered uses of AI when interacting with individuals.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10417",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/10417",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr10417ih/xml/BILLS-119hr10417ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.10418",
+    "title": "VA Claims AI Accountability Act",
+    "chamber": "House",
+    "primary": "Government & Public-Sector AI",
+    "secondary": "Transparency & Accountability",
+    "sponsor": "Barrett (R-MI)",
+    "cosponsors": "",
+    "cosponsorCount": "0",
+    "introduced": "2026-09-16",
+    "action": "Referred to the Subcommittee on Oversight and Investigations. (2026-09-23)",
+    "summary": "Requires modernization of the Veterans Benefits Administration’s disability-claims technology, with AI governance, congressional oversight, and independent evaluation requirements.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10418",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/10418",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr10418ih/xml/BILLS-119hr10418ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.10484",
+    "title": "Covered AI Prohibition Act",
+    "chamber": "House",
+    "primary": "National Security & Defense",
+    "secondary": "Government & Public-Sector AI",
+    "sponsor": "Bacon (R-NE)",
+    "cosponsors": "",
+    "cosponsorCount": "0",
+    "introduced": "2026-09-17",
+    "action": "Referred to the House Committee on Armed Services. (2026-09-17)",
+    "summary": "Requires Department of Defense guidance identifying covered AI products and excluding or removing them from departmental systems and devices.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10484",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/10484",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr10484ih/xml/BILLS-119hr10484ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.10502",
+    "title": "To direct the Director of National Intelligence to submit to Congress a report on the use of artificial intelligence systems to acquire, analyze, query, disseminate, or otherwise access information under section 702 of the Foreign Intelligence Surveillance Act of 1978.",
+    "chamber": "House",
+    "primary": "National Security & Defense",
+    "secondary": "Transparency & Accountability",
+    "sponsor": "McDowell (R-NC)",
+    "cosponsors": "Walkinshaw (D-VA); Davidson (R-OH)",
+    "cosponsorCount": "2",
+    "introduced": "2026-09-17",
+    "action": "Referred to the Committee on the Judiciary, and in addition to the Committee on Intelligence (Permanent Select), for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned. (2026-09-17)",
+    "summary": "Requires the Director of National Intelligence to report on AI systems used to access or process information under Section 702 of the Foreign Intelligence Surveillance Act.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10502",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/10502",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr10502ih/xml/BILLS-119hr10502ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.10515",
+    "title": "Artificial Intelligence Education and Workforce Readiness Act of 2026",
+    "chamber": "House",
+    "primary": "Education, Workforce & Literacy",
+    "secondary": "Privacy & Data Governance",
+    "sponsor": "Bonamici (D-OR)",
+    "cosponsors": "Lieu (D-CA); Foushee (D-NC); Gottheimer (D-NJ); Krishnamoorthi (D-IL); Panetta (D-CA); Thompson (D-MS); Wilson (D-FL); Landsman (D-OH)",
+    "cosponsorCount": "8",
+    "introduced": "2026-09-21",
+    "action": "Referred to the Committee on Education and Workforce, and in addition to the Committees on Science, Space, and Technology, and Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned. (2026-09-21)",
+    "summary": "Establishes a federal framework for responsible AI use in education and workforce development, including interagency coordination and student and worker data protections.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10515",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/10515",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr10515ih/xml/BILLS-119hr10515ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.10519",
+    "title": "To direct the Secretary of Homeland Security, acting through the Director of the Cybersecurity and Infrastructure Security Agency, to establish a Critical Infrastructure AI Cyber Defense Pilot Program, and for other purposes.",
+    "chamber": "House",
+    "primary": "Cybersecurity",
+    "secondary": "Government & Public-Sector AI",
+    "sponsor": "Gottheimer (D-NJ)",
+    "cosponsors": "Bacon (R-NE); Nunn (R-IA); Scholten (D-MI); Landsman (D-OH)",
+    "cosponsorCount": "4",
+    "introduced": "2026-09-21",
+    "action": "Referred to the Subcommittee on Cybersecurity and Infrastructure Protection. (2026-09-22)",
+    "summary": "Directs CISA to establish a pilot program using AI for critical-infrastructure cyber defense.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10519",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/10519",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr10519ih/xml/BILLS-119hr10519ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.10567",
+    "title": "AI Emergency Button Act",
+    "chamber": "House",
+    "primary": "Frontier AI Safety & Security",
+    "secondary": "AI Regulation & Governance",
+    "sponsor": "Kean (R-NJ)",
+    "cosponsors": "",
+    "cosponsorCount": "0",
+    "introduced": "2026-09-24",
+    "action": "Referred to the House Committee on Science, Space, and Technology. (2026-09-24)",
+    "summary": "Requires AI systems to include human-controlled shutdown mechanisms.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10567",
+    "companions": [
+      {
+        "id": "S.5417",
+        "relationship": "Identical bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/10567",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr10567ih/xml/BILLS-119hr10567ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.10578",
+    "title": "AI DATA Act",
+    "chamber": "House",
+    "primary": "Education, Workforce & Literacy",
+    "secondary": "Transparency & Accountability",
+    "sponsor": "Min (D-CA)",
+    "cosponsors": "Obernolte (R-CA); Stanton (D-AZ); Shreve (R-IN)",
+    "cosponsorCount": "3",
+    "introduced": "2026-09-24",
+    "action": "Referred to the Committee on Education and Workforce, and in addition to the Committee on Oversight and Government Reform, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned. (2026-09-24)",
+    "summary": "Expands federal labor-market data collection and reporting to measure AI’s effects on employment, workforce transitions, and time use.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10578",
+    "companions": [
+      {
+        "id": "S.4742",
+        "relationship": "Related bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/10578",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr10578ih/xml/BILLS-119hr10578ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.10594",
+    "title": "Reliable Artificial Intelligence Research Act of 2026",
+    "chamber": "House",
+    "primary": "Standards, Testing & Research",
+    "secondary": "Frontier AI Safety & Security",
+    "sponsor": "Pfluger (R-TX)",
+    "cosponsors": "Harder (D-CA); King-Hinds (R-MP); Downing (R-MT); Webster (R-FL); Newhouse (R-WA); Gottheimer (D-NJ); Magaziner (D-RI)",
+    "cosponsorCount": "7",
+    "introduced": "2026-09-24",
+    "action": "Referred to the Subcommittee on Cybersecurity and Infrastructure Protection. (2026-09-25)",
+    "summary": "Requires Department of Homeland Security prize competitions for AI interpretability and adversarial-robustness research, with tracking and reporting requirements.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10594",
+    "companions": [
+      {
+        "id": "S.3336",
+        "relationship": "Related bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/10594",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr10594ih/xml/BILLS-119hr10594ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.10719",
+    "title": "Protecting Kids from Human-Like Chatbots Act",
+    "chamber": "House",
+    "primary": "Children & Youth",
+    "secondary": "Sector-Specific AI",
+    "sponsor": "Whitesides (D-CA)",
+    "cosponsors": "Kennedy (R-UT); Matsui (D-CA); Miller-Meeks (R-IA); Gottheimer (D-NJ)",
+    "cosponsorCount": "4",
+    "introduced": "2026-10-01",
+    "action": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned. (2026-10-01)",
+    "summary": "Requires chatbots accessible to minors to default to a non-personified mode and establishes parental controls and safeguards governing changes to that setting.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10719",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/10719",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr10719ih/xml/BILLS-119hr10719ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.10752",
+    "title": "CISA Securing AI Task Force Act",
+    "chamber": "House",
+    "primary": "Cybersecurity",
+    "secondary": "Government & Public-Sector AI",
+    "sponsor": "Carter (D-LA)",
+    "cosponsors": "Thompson (D-MS)",
+    "cosponsorCount": "1",
+    "introduced": "2026-10-06",
+    "action": "Referred to the Subcommittee on Cybersecurity and Infrastructure Protection. (2026-10-07)",
+    "summary": "Establishes a CISA task force focused on securing AI.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10752",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/10752",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr10752ih/xml/BILLS-119hr10752ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.10768",
+    "title": "To establish the Office of Artificial Intelligence and Emerging Technology Threats within the Executive Office of the President, and for other purposes.",
+    "chamber": "House",
+    "primary": "Government & Public-Sector AI",
+    "secondary": "National Security & Defense",
+    "sponsor": "Barrett (R-MI)",
+    "cosponsors": "",
+    "cosponsorCount": "0",
+    "introduced": "2026-10-09",
+    "action": "Referred to the House Committee on Energy and Commerce. (2026-10-09)",
+    "summary": "Establishes an Office of Artificial Intelligence and Emerging Technology Threats within the Executive Office of the President.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10768",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/10768"
+    ],
+    "summarySourceNote": "Summary based on the official bill title; full text and a CRS summary were not available at review."
+  },
+  {
+    "id": "H.R.10841",
+    "title": "Securing Elections From AI Deception Act",
+    "chamber": "House",
+    "primary": "Synthetic Media & Content",
+    "secondary": "Fraud & Scams",
+    "sponsor": "Brown (D-OH)",
+    "cosponsors": "Strickland (D-WA); Magaziner (D-RI); Veasey (D-TX); Crockett (D-TX); Lee (D-PA); Evans (D-PA); Garcia (D-CA); Krishnamoorthi (D-IL); Carson (D-IN); Hayes (D-CT); Scholten (D-MI); Ansari (D-AZ); Craig (D-MN); Williams (D-GA); Foushee (D-NC); Watson Coleman (D-NJ); Bishop (D-GA); Tonko (D-NY); Dingell (D-MI); McGarvey (D-KY); Sykes (D-OH); Goldman (D-NY); Deluzio (D-PA); Case (D-HI); Gottheimer (D-NJ); Grijalva (D-AZ); Wilson (D-FL); Pressley (D-MA); Stansbury (D-NM); Huffman (D-CA); Titus (D-NV); Pocan (D-WI); Lynch (D-MA); Carbajal (D-CA)",
+    "cosponsorCount": "34",
+    "introduced": "2026-10-19",
+    "action": "Referred to the House Committee on Energy and Commerce. (2026-10-19)",
+    "summary": "Prohibits using AI to deprive or defraud people of voting rights and requires disclaimers and a duty of care for covered AI-generated election content.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10841",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/10841",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr10841ih/xml/BILLS-119hr10841ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.10981",
+    "title": "American AI Security Act",
+    "chamber": "House",
+    "primary": "Frontier AI Safety & Security",
+    "secondary": "National Security & Defense",
+    "sponsor": "Gottheimer (D-NJ)",
+    "cosponsors": "Lawler (R-NY)",
+    "cosponsorCount": "1",
+    "introduced": "2026-11-10",
+    "action": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Intelligence (Permanent Select), for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned. (2026-11-10)",
+    "summary": "Requires federal rules identifying covered foundation models and security evaluations before their deployment, including safeguards addressing national-security and weapons-related risks.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10981",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/10981",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr10981ih/xml/BILLS-119hr10981ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.11046",
+    "title": "To amend the Homeland Security Act of 2002 to establish within the Cybersecurity and Infrastructure Security Agency the National Cyber and AI Investigations Board to investigate significant cyber incidents, cyber incidents involving terrorism, and cyber incidents involving artificial intelligence, to determine root causes and develop recommendations to prevent similar incidents and address terrorism threats to the United States, including threats relating to the malicious use of information systems or artificial intelligence by covered foreign adversaries, including terrorist organizations, and for other purposes.",
+    "chamber": "House",
+    "primary": "Cybersecurity",
+    "secondary": "National Security & Defense",
+    "sponsor": "Luttrell (R-TX)",
+    "cosponsors": "Torres (D-NY)",
+    "cosponsorCount": "1",
+    "introduced": "2026-11-17",
+    "action": "Referred to the House Committee on Homeland Security. (2026-11-17)",
+    "summary": "Establishes a National Cyber and AI Investigations Board within CISA to investigate covered incidents, identify root causes, and recommend preventive measures.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11046",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/11046"
+    ],
+    "summarySourceNote": "Summary based on the official bill title; full text and a CRS summary were not available at review."
+  },
+  {
+    "id": "H.R.11055",
+    "title": "BRIDGE AI Act",
+    "chamber": "House",
+    "primary": "Cybersecurity",
+    "secondary": "Education, Workforce & Literacy",
+    "sponsor": "Fong (R-CA)",
+    "cosponsors": "Gottheimer (D-NJ)",
+    "cosponsorCount": "1",
+    "introduced": "2026-11-18",
+    "action": "Referred to the House Committee on Homeland Security. (2026-11-18)",
+    "summary": "Creates a CISA pilot program to recruit AI and emerging-technology professionals for temporary assignments supporting the agency’s mission.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11055",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/11055",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr11055ih/xml/BILLS-119hr11055ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.11076",
+    "title": "AI INSIGHT Act",
+    "chamber": "House",
+    "primary": "Cybersecurity",
+    "secondary": "Government & Public-Sector AI",
+    "sponsor": "Van Epps (R-TN)",
+    "cosponsors": "",
+    "cosponsorCount": "0",
+    "introduced": "2026-11-18",
+    "action": "Referred to the Committee on Homeland Security, and in addition to the Committee on Oversight and Government Reform, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned. (2026-11-18)",
+    "summary": "Directs CISA to lead federal efforts to identify, authorize, monitor, and manage security risks from AI agents on executive-agency information systems.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11076",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/11076",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr11076ih/xml/BILLS-119hr11076ih.xml"
+    ]
+  },
+  {
+    "id": "H.R.11216",
+    "title": "To require the Secretary of Defense to assess the effects of artificial intelligence integration on warfighter effectiveness, skill retention, and operational readiness, and for other purposes.",
+    "chamber": "House",
+    "primary": "National Security & Defense",
+    "secondary": "Transparency & Accountability",
+    "sponsor": "Houlahan (D-PA)",
+    "cosponsors": "",
+    "cosponsorCount": "0",
+    "introduced": "2026-12-03",
+    "action": "Referred to the House Committee on Armed Services. (2026-12-03)",
+    "summary": "Requires the Department of Defense to assess AI integration’s effects on warfighter effectiveness, skill retention, and operational readiness.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11216",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/11216"
+    ],
+    "summarySourceNote": "Summary based on the official bill title; full text and a CRS summary were not available at review."
+  },
+  {
+    "id": "S.168",
+    "title": "Energy for America’s Economic Future Act",
+    "chamber": "Senate",
+    "primary": "Data Centers, Energy & Infrastructure",
+    "secondary": "AI Economy, Competition & Innovation",
+    "sponsor": "Schmitt (R-MO)",
+    "cosponsors": "",
+    "cosponsorCount": "0",
+    "introduced": "2025-01-21",
+    "action": "Read twice and referred to the Committee on Energy and Natural Resources. (2025-01-21)",
+    "summary": "Directs a portion of federal oil and gas revenues and revenues associated with the federal AI-infrastructure executive order into a fund dedicated to reducing federal debt.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/168",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/168",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s168is/xml/BILLS-119s168is.xml"
+    ]
+  },
+  {
+    "id": "S.501",
+    "title": "Strategy for Public Health Preparedness and Response to Artificial Intelligence Threats",
+    "chamber": "Senate",
+    "primary": "Sector-Specific AI",
+    "secondary": "National Security & Defense",
+    "sponsor": "Budd (R-NC)",
+    "cosponsors": "Markey (D-MA)",
+    "cosponsorCount": "1",
+    "introduced": "2025-02-10",
+    "action": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions. (2025-02-10)",
+    "summary": "Requires a Department of Health and Human Services strategy for public-health preparedness and response to AI-related threats.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/501",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/501",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s501is/xml/BILLS-119s501is.xml"
+    ]
+  },
+  {
+    "id": "S.507",
+    "title": "Promoting Precision Agriculture Act of 2025",
+    "chamber": "Senate",
+    "primary": "Standards, Testing & Research",
+    "secondary": "Sector-Specific AI",
+    "sponsor": "Thune (R-SD)",
+    "cosponsors": "Warnock (D-GA)",
+    "cosponsorCount": "1",
+    "introduced": "2025-02-11",
+    "action": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry. (text: CR S861-862) (2025-02-11)",
+    "summary": "Directs the Department of Agriculture to develop voluntary interoperability standards for precision agriculture, considering connectivity, cybersecurity, and AI. Requires recurring assessments of those standards.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/507",
+    "companions": [
+      {
+        "id": "H.R.1985",
+        "relationship": "Related bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/507",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s507is/xml/BILLS-119s507is.xml"
+    ]
+  },
+  {
+    "id": "S.1053",
+    "title": "FIGHT China Act of 2025",
+    "chamber": "Senate",
+    "primary": "Trade & Export Controls",
+    "secondary": "National Security & Defense",
+    "sponsor": "Cornyn (R-TX)",
+    "cosponsors": "Cortez Masto (D-NV); Scott (R-SC); Schumer (D-NY); Sullivan (R-AK); Warren (D-MA); Hagerty (R-TN); Kim (D-NJ); Ricketts (R-NE); Slotkin (D-MI); Banks (R-IN); Bennet (D-CO); McCormick (R-PA); Fetterman (D-PA)",
+    "cosponsorCount": "13",
+    "introduced": "2025-03-13",
+    "action": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs. (Sponsor introductory remarks on measure: CR S1746-1747) (2025-03-13)",
+    "summary": "Restricts specified U.S. investments in China and requires notifications concerning covered technology investments, including AI, alongside targeted sanctions.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1053",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/1053",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s1053is/xml/BILLS-119s1053is.xml"
+    ]
+  },
+  {
+    "id": "S.1110",
+    "title": "Leveraging Artificial Intelligence to Streamline the Code of Federal Regulations Act of 2025",
+    "chamber": "Senate",
+    "primary": "Government & Public-Sector AI",
+    "secondary": "AI Regulation & Governance",
+    "sponsor": "Husted (R-OH)",
+    "cosponsors": "Ernst (R-IA); Blackburn (R-TN); Budd (R-NC); Banks (R-IN); Ricketts (R-NE); Mullin (R-OK); McCormick (R-PA)",
+    "cosponsorCount": "7",
+    "introduced": "2025-03-25",
+    "action": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs. (2025-03-25)",
+    "summary": "Requires annual AI-assisted reviews of federal regulations and establishes expedited procedures for rescinding or amending redundant or outdated rules.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1110",
+    "companions": [
+      {
+        "id": "H.R.7226",
+        "relationship": "Related bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/1110",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s1110is/xml/BILLS-119s1110is.xml"
+    ]
+  },
+  {
+    "id": "S.1816",
+    "title": "Improving Seniors’ Timely Access to Care Act of 2025",
+    "chamber": "Senate",
+    "primary": "Sector-Specific AI",
+    "secondary": "Transparency & Accountability",
+    "sponsor": "Marshall (R-KS)",
+    "cosponsors": "Warner (D-VA); Hassan (D-NH); Fetterman (D-PA); Klobuchar (D-MN); Cassidy (R-LA); Capito (R-WV); Hickenlooper (D-CO); Lankford (R-OK); Merkley (D-OR); Blackburn (R-TN); Lummis (R-WY); Hyde-Smith (R-MS); Kaine (D-VA); Shaheen (D-NH); Rounds (R-SD); Padilla (D-CA); Hagerty (R-TN); Kim (D-NJ); Boozman (R-AR); Durbin (D-IL); Cornyn (R-TX); Murray (D-WA); Moran (R-KS); Gillibrand (D-NY); Cantwell (D-WA); Hirono (D-HI); Tillis (R-NC); Booker (D-NJ); Smith (D-MN); Welch (D-VT); Whitehouse (D-RI); Budd (R-NC); Cortez Masto (D-NV); Sheehy (R-MT); Baldwin (D-WI); Ricketts (R-NE); Blumenthal (D-CT); Warren (D-MA); Duckworth (D-IL); Hoeven (R-ND); Scott (R-FL); Kelly (D-AZ); Rosen (D-NV); Heinrich (D-NM); Fischer (R-NE); Coons (D-DE); Hawley (R-MO); Collins (R-ME); Warnock (D-GA); Gallego (D-AZ); Mullin (R-OK); Banks (R-IN); Peters (D-MI); Cramer (R-ND); Schiff (D-CA); Bennet (D-CO); Schmitt (R-MO); Moreno (R-OH); Justice (R-WV); Luján (D-NM); Ernst (R-IA); Kennedy (R-LA); Husted (R-OH); Slotkin (D-MI); Van Hollen (D-MD); Moody (R-FL); McCormick (R-PA); Tuberville (R-AL); King (I-ME); Blunt Rochester (D-DE); Alsobrooks (D-MD)",
+    "cosponsorCount": "71",
+    "introduced": "2025-05-20",
+    "action": "Read twice and referred to the Committee on Finance. (2025-05-20)",
+    "summary": "Establishes electronic prior-authorization, transparency, and patient-protection requirements for Medicare Advantage plans. Requires reporting on automated and AI-supported approvals and their effects on access to care.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1816",
+    "companions": [
+      {
+        "id": "H.R.3514",
+        "relationship": "Identical bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/1816",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s1816is/xml/BILLS-119s1816is.xml"
+    ]
+  },
+  {
+    "id": "S.2177",
+    "title": "No Adversarial AI Act",
+    "chamber": "Senate",
+    "primary": "Government & Public-Sector AI",
+    "secondary": "National Security & Defense",
+    "sponsor": "Scott (R-FL)",
+    "cosponsors": "Peters (D-MI); McCormick (R-PA)",
+    "cosponsorCount": "2",
+    "introduced": "2025-06-25",
+    "action": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs. (2025-06-25)",
+    "summary": "Requires identification of AI developed or controlled by foreign adversaries and restricts federal acquisition and use of covered AI.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2177",
+    "companions": [
+      {
+        "id": "H.R.4142",
+        "relationship": "Identical bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/2177",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s2177is/xml/BILLS-119s2177is.xml"
+    ]
+  },
+  {
+    "id": "S.2346",
+    "title": "Preparing Election Administrators for AI Act",
+    "chamber": "Senate",
+    "primary": "Government & Public-Sector AI",
+    "secondary": "Synthetic Media & Content",
+    "sponsor": "Klobuchar (D-MN)",
+    "cosponsors": "Collins (R-ME); Kelly (D-AZ); Slotkin (D-MI)",
+    "cosponsorCount": "3",
+    "introduced": "2025-07-17",
+    "action": "Read twice and referred to the Committee on Rules and Administration. (2025-07-17)",
+    "summary": "Directs the Election Assistance Commission to develop voluntary guidance addressing AI’s uses and risks in election administration and study its use in the 2024 elections.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2346",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/2346",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s2346is/xml/BILLS-119s2346is.xml"
+    ]
+  },
+  {
+    "id": "S.2495",
+    "title": "Keep Call Centers in America Act of 2025",
+    "chamber": "Senate",
+    "primary": "Education, Workforce & Literacy",
+    "secondary": "Transparency & Accountability",
+    "sponsor": "Gallego (D-AZ)",
+    "cosponsors": "Justice (R-WV)",
+    "cosponsorCount": "1",
+    "introduced": "2025-07-29",
+    "action": "Read twice and referred to the Committee on Commerce, Science, and Transportation. (2025-07-29)",
+    "summary": "Requires disclosures about overseas call-center work and AI customer-service agents and allows consumers to request a U.S.-based human operator. Restricts federal support for covered employers that offshore call-center work.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2495",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/2495",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s2495is/xml/BILLS-119s2495is.xml"
+    ]
+  },
+  {
+    "id": "S.2606",
+    "title": "A bill to require the Commander of United States Cyber Command to complete development of a roadmap for industry collaboration on artificial intelligence-enabled cyber capabilities for cyberspace operations of the Department of Defense, and for other purposes.",
+    "chamber": "Senate",
+    "primary": "National Security & Defense",
+    "secondary": "Cybersecurity",
+    "sponsor": "Rounds (R-SD)",
+    "cosponsors": "",
+    "cosponsorCount": "0",
+    "introduced": "2025-07-31",
+    "action": "Read twice and referred to the Committee on Armed Services. (2025-07-31)",
+    "summary": "Requires U.S. Cyber Command to complete a roadmap for industry collaboration on AI-enabled cyber capabilities for Defense Department cyberspace operations.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2606",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/2606",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s2606is/xml/BILLS-119s2606is.xml"
+    ]
+  },
+  {
+    "id": "S.2912",
+    "title": "Deceptive Practices and Voter Intimidation Prevention Act of 2025",
+    "chamber": "Senate",
+    "primary": "Synthetic Media & Content",
+    "secondary": "Fraud & Scams",
+    "sponsor": "Alsobrooks (D-MD)",
+    "cosponsors": "Schiff (D-CA); Blumenthal (D-CT); Padilla (D-CA); Hirono (D-HI); Van Hollen (D-MD); Cantwell (D-WA); Merkley (D-OR); Gillibrand (D-NY)",
+    "cosponsorCount": "8",
+    "introduced": "2025-09-18",
+    "action": "Read twice and referred to the Committee on the Judiciary. (2025-09-18)",
+    "summary": "Prohibits deceptive election communications, including covered AI-generated content, and voter intimidation. Provides corrective-action requirements and civil enforcement mechanisms.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2912",
+    "companions": [
+      {
+        "id": "H.R.4894",
+        "relationship": "Related bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/2912",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s2912is/xml/BILLS-119s2912is.xml"
+    ]
+  },
+  {
+    "id": "S.2937",
+    "title": "AI LEAD Act",
+    "chamber": "Senate",
+    "primary": "AI Regulation & Governance",
+    "secondary": "",
+    "sponsor": "Durbin (D-IL)",
+    "cosponsors": "Hawley (R-MO); Welch (D-VT); King (I-ME); Blackburn (R-TN); Kaine (D-VA)",
+    "cosponsorCount": "5",
+    "introduced": "2025-09-29",
+    "action": "Read twice and referred to the Committee on the Judiciary. (text: CR S6836-6838) (2025-09-29)",
+    "summary": "Establishes federal liability standards for AI developers and deployers, limits certain liability waivers, and creates enforcement and registration requirements for covered foreign AI providers.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2937",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/2937",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s2937is/xml/BILLS-119s2937is.xml"
+    ]
+  },
+  {
+    "id": "S.2997",
+    "title": "Right to Override Act",
+    "chamber": "Senate",
+    "primary": "Sector-Specific AI",
+    "secondary": "Transparency & Accountability",
+    "sponsor": "Markey (D-MA)",
+    "cosponsors": "Blumenthal (D-CT); Smith (D-MN)",
+    "cosponsorCount": "2",
+    "introduced": "2025-10-09",
+    "action": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions. (2025-10-09)",
+    "summary": "Protects health professionals’ independent judgment when overriding AI or clinical decision-support outputs and establishes related workplace, whistleblower, and enforcement protections.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2997",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/2997",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s2997is/xml/BILLS-119s2997is.xml"
+    ]
+  },
+  {
+    "id": "S.3063",
+    "title": "LIFE with AI Act",
+    "chamber": "Senate",
+    "primary": "Education, Workforce & Literacy",
+    "secondary": "Privacy & Data Governance",
+    "sponsor": "Cassidy (R-LA)",
+    "cosponsors": "",
+    "cosponsorCount": "0",
+    "introduced": "2025-10-28",
+    "action": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions. (2025-10-28)",
+    "summary": "Strengthens student-privacy and parental-choice requirements for educational technology and supports responsible AI integration and personalized learning in schools.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3063",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/3063",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s3063is/xml/BILLS-119s3063is.xml"
+    ]
+  },
+  {
+    "id": "S.3202",
+    "title": "Advanced Artificial Intelligence Security Readiness Act of 2025",
+    "chamber": "Senate",
+    "primary": "Cybersecurity",
+    "secondary": "National Security & Defense",
+    "sponsor": "Young (R-IN)",
+    "cosponsors": "Kelly (D-AZ)",
+    "cosponsorCount": "1",
+    "introduced": "2025-11-19",
+    "action": "Read twice and referred to the Select Committee on Intelligence. (2025-11-19)",
+    "summary": "Directs the National Security Agency to develop guidance for securing AI technologies.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3202",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/3202",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s3202is/xml/BILLS-119s3202is.xml"
+    ]
+  },
+  {
+    "id": "S.3269",
+    "title": "Liquid Cooling for AI Act of 2025",
+    "chamber": "Senate",
+    "primary": "Data Centers, Energy & Infrastructure",
+    "secondary": "Standards, Testing & Research",
+    "sponsor": "McCormick (R-PA)",
+    "cosponsors": "Coons (D-DE); Budd (R-NC); Schiff (D-CA)",
+    "cosponsorCount": "3",
+    "introduced": "2025-11-20",
+    "action": "Committee on Energy and Natural Resources Subcommittee on Energy. Hearings held. With printed Hearing: S.Hrg. 119-366. (2026-04-15)",
+    "summary": "Requires a technology assessment of liquid cooling for AI compute clusters and high-performance computing facilities, including deployment and scalability considerations.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3269",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/3269",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s3269is/xml/BILLS-119s3269is.xml"
+    ]
+  },
+  {
+    "id": "S.3308",
+    "title": "Artificial Intelligence Civil Rights Act of 2025",
+    "chamber": "Senate",
+    "primary": "AI Regulation & Governance",
+    "secondary": "Privacy & Data Governance",
+    "sponsor": "Markey (D-MA)",
+    "cosponsors": "Booker (D-NJ); Merkley (D-OR); Warren (D-MA); Hirono (D-HI)",
+    "cosponsorCount": "4",
+    "introduced": "2025-12-02",
+    "action": "Read twice and referred to the Committee on Commerce, Science, and Transportation. (2025-12-02)",
+    "summary": "Establishes civil-rights protections for consequential decisions made using covered algorithms, including assessment, notice, data-use, and enforcement requirements.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3308",
+    "companions": [
+      {
+        "id": "H.R.6356",
+        "relationship": "Identical bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/3308",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s3308is/xml/BILLS-119s3308is.xml"
+    ]
+  },
+  {
+    "id": "S.3336",
+    "title": "Reliable Artificial Intelligence Research Act of 2025",
+    "chamber": "Senate",
+    "primary": "Standards, Testing & Research",
+    "secondary": "Frontier AI Safety & Security",
+    "sponsor": "Hassan (D-NH)",
+    "cosponsors": "Banks (R-IN)",
+    "cosponsorCount": "1",
+    "introduced": "2025-12-03",
+    "action": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs. (2025-12-03)",
+    "summary": "Requires Department of Homeland Security prize competitions for AI interpretability and adversarial-robustness research, with tracking and reporting requirements.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3336",
+    "companions": [
+      {
+        "id": "H.R.10594",
+        "relationship": "Related bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/3336",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s3336is/xml/BILLS-119s3336is.xml"
+    ]
+  },
+  {
+    "id": "S.3339",
+    "title": "AI Workforce PREPARE Act",
+    "chamber": "Senate",
+    "primary": "Education, Workforce & Literacy",
+    "secondary": "Transparency & Accountability",
+    "sponsor": "Banks (R-IN)",
+    "cosponsors": "Hassan (D-NH); Hickenlooper (D-CO); Husted (R-OH); Marshall (R-KS)",
+    "cosponsorCount": "4",
+    "introduced": "2025-12-03",
+    "action": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions. (2025-12-03)",
+    "summary": "Improves federal forecasting and planning for AI’s workforce effects and uses labor-market data to inform training for in-demand industries and occupations.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3339",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/3339",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s3339is/xml/BILLS-119s3339is.xml"
+    ]
+  },
+  {
+    "id": "S.3354",
+    "title": "QUIET Act",
+    "chamber": "Senate",
+    "primary": "Fraud & Scams",
+    "secondary": "Synthetic Media & Content",
+    "sponsor": "Curtis (R-UT)",
+    "cosponsors": "Blumenthal (D-CT)",
+    "cosponsorCount": "1",
+    "introduced": "2025-12-04",
+    "action": "Read twice and referred to the Committee on Commerce, Science, and Transportation. (2025-12-04)",
+    "summary": "Requires disclosures for AI-generated robocalls and increases penalties for unlawful AI voice or text impersonation.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3354",
+    "companions": [
+      {
+        "id": "H.R.1027",
+        "relationship": "Related bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/3354",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s3354is/xml/BILLS-119s3354is.xml"
+    ]
+  },
+  {
+    "id": "S.3410",
+    "title": "A bill to establish Federal agency technology and artificial intelligence talent teams to improve competitive service hiring practices, and for other purposes.",
+    "chamber": "Senate",
+    "primary": "Government & Public-Sector AI",
+    "secondary": "Education, Workforce & Literacy",
+    "sponsor": "Kim (D-NJ)",
+    "cosponsors": "Husted (R-OH)",
+    "cosponsorCount": "1",
+    "introduced": "2025-12-10",
+    "action": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs. (2025-12-10)",
+    "summary": "Establishes federal technology and AI talent teams to improve recruitment and competitive-service hiring.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3410",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/3410",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s3410is/xml/BILLS-119s3410is.xml"
+    ]
+  },
+  {
+    "id": "S.3495",
+    "title": "Artificial Intelligence Scam Prevention Act",
+    "chamber": "Senate",
+    "primary": "Fraud & Scams",
+    "secondary": "Synthetic Media & Content",
+    "sponsor": "Klobuchar (D-MN)",
+    "cosponsors": "Capito (R-WV)",
+    "cosponsorCount": "1",
+    "introduced": "2025-12-16",
+    "action": "Read twice and referred to the Committee on Commerce, Science, and Transportation. (2025-12-16)",
+    "summary": "Establishes protections against AI-enabled impersonation fraud across covered communications, including text messaging and video conferencing, and requires related reporting.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3495",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/3495",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s3495is/xml/BILLS-119s3495is.xml"
+    ]
+  },
+  {
+    "id": "S.3557",
+    "title": "States' Right to Regulate AI Act",
+    "chamber": "Senate",
+    "primary": "AI Regulation & Governance",
+    "secondary": "Government & Public-Sector AI",
+    "sponsor": "Markey (D-MA)",
+    "cosponsors": "Van Hollen (D-MD); Welch (D-VT); Wyden (D-OR); Sanders (I-VT); Schiff (D-CA); Booker (D-NJ); Luján (D-NM); Klobuchar (D-MN); Padilla (D-CA); Durbin (D-IL)",
+    "cosponsorCount": "10",
+    "introduced": "2025-12-17",
+    "action": "Read twice and referred to the Committee on Commerce, Science, and Transportation. (2025-12-17)",
+    "summary": "Prohibits federal funds from being used to implement the executive order establishing a national AI policy framework affecting state AI regulation.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3557",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/3557",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s3557is/xml/BILLS-119s3557is.xml"
+    ]
+  },
+  {
+    "id": "S.3586",
+    "title": "AI for Mainstreet Act",
+    "chamber": "Senate",
+    "primary": "AI Economy, Competition & Innovation",
+    "secondary": "Education, Workforce & Literacy",
+    "sponsor": "Young (R-IN)",
+    "cosponsors": "Cantwell (D-WA); Husted (R-OH); Kelly (D-AZ); Slotkin (D-MI); Sheehy (R-MT); Warnock (D-GA); Justice (R-WV)",
+    "cosponsorCount": "7",
+    "introduced": "2026-01-07",
+    "action": "Read twice and referred to the Committee on Small Business and Entrepreneurship. (2026-01-07)",
+    "summary": "Requires small business development centers to help small businesses evaluate, adopt, and use AI.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3586",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/3586",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s3586is/xml/BILLS-119s3586is.xml"
+    ]
+  },
+  {
+    "id": "S.3888",
+    "title": "Small Business Artificial Intelligence Training Act of 2026",
+    "chamber": "Senate",
+    "primary": "AI Economy, Competition & Innovation",
+    "secondary": "Education, Workforce & Literacy",
+    "sponsor": "Moran (R-KS)",
+    "cosponsors": "Cantwell (D-WA)",
+    "cosponsorCount": "1",
+    "introduced": "2026-02-12",
+    "action": "Read twice and referred to the Committee on Commerce, Science, and Transportation. (2026-02-12)",
+    "summary": "Directs the Department of Commerce to develop AI training resources and toolkits for U.S. small businesses.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3888",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/3888",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s3888is/xml/BILLS-119s3888is.xml"
+    ]
+  },
+  {
+    "id": "S.3982",
+    "title": "AI Fraud Accountability Act of 2026",
+    "chamber": "Senate",
+    "primary": "Fraud & Scams",
+    "secondary": "Synthetic Media & Content",
+    "sponsor": "Sheehy (R-MT)",
+    "cosponsors": "Blunt Rochester (D-DE); Wicker (R-MS); Luján (D-NM)",
+    "cosponsorCount": "3",
+    "introduced": "2026-03-04",
+    "action": "Read twice and referred to the Committee on Commerce, Science, and Transportation. (2026-03-04)",
+    "summary": "Creates protections against digital impersonation fraud, including criminal prohibitions, a federal working group, and cooperation with foreign law-enforcement agencies.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3982",
+    "companions": [
+      {
+        "id": "H.R.7786",
+        "relationship": "Related bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/3982",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s3982is/xml/BILLS-119s3982is.xml"
+    ]
+  },
+  {
+    "id": "S.4069",
+    "title": "AI-Ready Bio-Data Standards Act",
+    "chamber": "Senate",
+    "primary": "Standards, Testing & Research",
+    "secondary": "Privacy & Data Governance",
+    "sponsor": "Young (R-IN)",
+    "cosponsors": "Luján (D-NM)",
+    "cosponsorCount": "1",
+    "introduced": "2026-03-12",
+    "action": "Read twice and referred to the Committee on Commerce, Science, and Transportation. (2026-03-12)",
+    "summary": "Directs NIST to establish definitions, standards, resources, and frameworks that prepare biological datasets for use in AI models.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4069",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/4069",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s4069is/xml/BILLS-119s4069is.xml"
+    ]
+  },
+  {
+    "id": "S.4098",
+    "title": "Artificial Intelligence-Ready Data Act",
+    "chamber": "Senate",
+    "primary": "Privacy & Data Governance",
+    "secondary": "Government & Public-Sector AI",
+    "sponsor": "Budd (R-NC)",
+    "cosponsors": "Kim (D-NJ); McCormick (R-PA)",
+    "cosponsorCount": "2",
+    "introduced": "2026-03-16",
+    "action": "Read twice and referred to the Committee on Commerce, Science, and Transportation. (2026-03-16)",
+    "summary": "Establishes standards and implementation requirements for AI-ready open government data, including NOAA data used in operational forecasting.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4098",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/4098",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s4098is/xml/BILLS-119s4098is.xml"
+    ]
+  },
+  {
+    "id": "S.4113",
+    "title": "AI Guardrails Act of 2026",
+    "chamber": "Senate",
+    "primary": "National Security & Defense",
+    "secondary": "AI Regulation & Governance",
+    "sponsor": "Slotkin (D-MI)",
+    "cosponsors": "",
+    "cosponsorCount": "0",
+    "introduced": "2026-03-17",
+    "action": "Read twice and referred to the Committee on Armed Services. (2026-03-17)",
+    "summary": "Prohibits specified military AI uses involving nuclear weapons and domestic surveillance and requires human judgment over autonomous lethal force, with limited waiver and reporting provisions.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4113",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/4113",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s4113is/xml/BILLS-119s4113is.xml"
+    ]
+  },
+  {
+    "id": "S.4154",
+    "title": "Research and Oversight of AI in Courts Act of 2026",
+    "chamber": "Senate",
+    "primary": "Government & Public-Sector AI",
+    "secondary": "Sector-Specific AI",
+    "sponsor": "Wicker (R-MS)",
+    "cosponsors": "Welch (D-VT); Hyde-Smith (R-MS); Warnock (D-GA)",
+    "cosponsorCount": "3",
+    "introduced": "2026-03-19",
+    "action": "Read twice and referred to the Committee on the Judiciary. (2026-03-19)",
+    "summary": "Creates a task force to examine legal and ethical issues in courts’ use of AI speech-to-text and automatic speech-recognition technologies.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4154",
+    "companions": [
+      {
+        "id": "H.R.7997",
+        "relationship": "Identical bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/4154",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s4154is/xml/BILLS-119s4154is.xml"
+    ]
+  },
+  {
+    "id": "S.4402",
+    "title": "A bill to require a report on the use of artificial intelligence with respect to access to unminimized information collected pursuant to the Foreign Intelligence Surveillance Act of 1978, and for other purposes.",
+    "chamber": "Senate",
+    "primary": "National Security & Defense",
+    "secondary": "Transparency & Accountability",
+    "sponsor": "Schiff (D-CA)",
+    "cosponsors": "",
+    "cosponsorCount": "0",
+    "introduced": "2026-04-27",
+    "action": "Read twice and referred to the Committee on the Judiciary. (2026-04-27)",
+    "summary": "Requires reporting on AI use involving access to unminimized Foreign Intelligence Surveillance Act information and establishes related requirements.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4402",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/4402",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s4402is/xml/BILLS-119s4402is.xml"
+    ]
+  },
+  {
+    "id": "S.4627",
+    "title": "FARM AI Act of 2026",
+    "chamber": "Senate",
+    "primary": "Sector-Specific AI",
+    "secondary": "Standards, Testing & Research",
+    "sponsor": "Budd (R-NC)",
+    "cosponsors": "Schiff (D-CA); Banks (R-IN); Cortez Masto (D-NV); Rounds (R-SD); Blunt Rochester (D-DE)",
+    "cosponsorCount": "5",
+    "introduced": "2026-05-21",
+    "action": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry. (2026-05-21)",
+    "summary": "Makes AI a priority in Department of Agriculture research and extension programs and creates an AI Agriculture Advisor.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4627",
+    "companions": [
+      {
+        "id": "H.R.9686",
+        "relationship": "Identical bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/4627",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s4627is/xml/BILLS-119s4627is.xml"
+    ]
+  },
+  {
+    "id": "S.4707",
+    "title": "Responsible Artificial Intelligence Defense Act of 2026",
+    "chamber": "Senate",
+    "primary": "National Security & Defense",
+    "secondary": "AI Regulation & Governance",
+    "sponsor": "Coons (D-DE)",
+    "cosponsors": "Reed (D-RI)",
+    "cosponsorCount": "1",
+    "introduced": "2026-06-08",
+    "action": "Read twice and referred to the Committee on Armed Services. (2026-06-08)",
+    "summary": "Establishes Defense Department policy for AI and autonomous systems and requires review and verification of autonomous weapons and AI capabilities.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4707",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/4707",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s4707is/xml/BILLS-119s4707is.xml"
+    ]
+  },
+  {
+    "id": "S.4727",
+    "title": "Artificial Intelligence Environmental Impacts Act of 2026",
+    "chamber": "Senate",
+    "primary": "Data Centers, Energy & Infrastructure",
+    "secondary": "Transparency & Accountability",
+    "sponsor": "Markey (D-MA)",
+    "cosponsors": "Van Hollen (D-MD); Wyden (D-OR); Booker (D-NJ); Welch (D-VT)",
+    "cosponsorCount": "4",
+    "introduced": "2026-06-09",
+    "action": "Read twice and referred to the Committee on Environment and Public Works. (2026-06-09)",
+    "summary": "Requires an EPA study of AI data centers’ environmental and energy impacts, a NIST stakeholder consortium, and a system for reporting those impacts.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4727",
+    "companions": [
+      {
+        "id": "H.R.9183",
+        "relationship": "Identical bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/4727",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s4727is/xml/BILLS-119s4727is.xml"
+    ]
+  },
+  {
+    "id": "S.4742",
+    "title": "AI DATA Act",
+    "chamber": "Senate",
+    "primary": "Education, Workforce & Literacy",
+    "secondary": "Transparency & Accountability",
+    "sponsor": "Kelly (D-AZ)",
+    "cosponsors": "Banks (R-IN); Young (R-IN)",
+    "cosponsorCount": "2",
+    "introduced": "2026-06-10",
+    "action": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions. (2026-06-10)",
+    "summary": "Expands federal labor-market data collection and reporting to measure AI’s effects on employment, workforce transitions, and time use.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4742",
+    "companions": [
+      {
+        "id": "H.R.10578",
+        "relationship": "Related bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/4742",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s4742is/xml/BILLS-119s4742is.xml"
+    ]
+  },
+  {
+    "id": "S.4743",
+    "title": "AI Bubble Transparency Act",
+    "chamber": "Senate",
+    "primary": "AI Economy, Competition & Innovation",
+    "secondary": "Transparency & Accountability",
+    "sponsor": "Warren (D-MA)",
+    "cosponsors": "Blumenthal (D-CT)",
+    "cosponsorCount": "1",
+    "introduced": "2026-06-10",
+    "action": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs. (2026-06-10)",
+    "summary": "Requires the Office of Financial Research to collect information on AI-development financing and recommend measures addressing financial-stability risks.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4743",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/4743",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s4743is/xml/BILLS-119s4743is.xml"
+    ]
+  },
+  {
+    "id": "S.4774",
+    "title": "Fraudulent Artificial Intelligence Regulations (FAIR) Elections Act of 2026",
+    "chamber": "Senate",
+    "primary": "Synthetic Media & Content",
+    "secondary": "Privacy & Data Governance",
+    "sponsor": "Merkley (D-OR)",
+    "cosponsors": "Padilla (D-CA); Hirono (D-HI); Whitehouse (D-RI); Welch (D-VT); Sanders (I-VT)",
+    "cosponsorCount": "5",
+    "introduced": "2026-06-11",
+    "action": "Read twice and referred to the Committee on Rules and Administration. (2026-06-11)",
+    "summary": "Prohibits false AI-generated election media and certain voter-roll removals based on unverified challenge databases. Creates related enforcement and study requirements.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4774",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/4774",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s4774is/xml/BILLS-119s4774is.xml"
+    ]
+  },
+  {
+    "id": "S.4916",
+    "title": "Aging with Artificial Intelligence Act of 2026",
+    "chamber": "Senate",
+    "primary": "Sector-Specific AI",
+    "secondary": "Standards, Testing & Research",
+    "sponsor": "Kelly (D-AZ)",
+    "cosponsors": "Scott (R-FL); Marshall (R-KS); Gillibrand (D-NY)",
+    "cosponsorCount": "3",
+    "introduced": "2026-06-24",
+    "action": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions. (2026-06-24)",
+    "summary": "Requires research on the effects of AI systems and chatbots on older adults and supports aging research to improve care and health outcomes.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4916",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/4916",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s4916is/xml/BILLS-119s4916is.xml"
+    ]
+  },
+  {
+    "id": "S.5047",
+    "title": "Artificial Intelligence Physical Systems Coordination Act of 2026",
+    "chamber": "Senate",
+    "primary": "Standards, Testing & Research",
+    "secondary": "Frontier AI Safety & Security",
+    "sponsor": "Sheehy (R-MT)",
+    "cosponsors": "Kim (D-NJ)",
+    "cosponsorCount": "1",
+    "introduced": "2026-07-21",
+    "action": "Read twice and referred to the Committee on Commerce, Science, and Transportation. (2026-07-21)",
+    "summary": "Creates a NIST working group to coordinate work on compound risks from AI-enabled physical systems.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5047",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/5047",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s5047is/xml/BILLS-119s5047is.xml"
+    ]
+  },
+  {
+    "id": "S.5050",
+    "title": "Expanding AI Voices Act",
+    "chamber": "Senate",
+    "primary": "Standards, Testing & Research",
+    "secondary": "Education, Workforce & Literacy",
+    "sponsor": "Blunt Rochester (D-DE)",
+    "cosponsors": "Sheehy (R-MT)",
+    "cosponsorCount": "1",
+    "introduced": "2026-07-21",
+    "action": "Read twice and referred to the Committee on Commerce, Science, and Transportation. (2026-07-21)",
+    "summary": "Supports interdisciplinary AI research partnerships and institutional capacity building to expand participation in AI research and innovation.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5050",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/5050",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s5050is/xml/BILLS-119s5050is.xml"
+    ]
+  },
+  {
+    "id": "S.5117",
+    "title": "Senior Chatbot Protection Act of 2026",
+    "chamber": "Senate",
+    "primary": "Sector-Specific AI",
+    "secondary": "Transparency & Accountability",
+    "sponsor": "Kelly (D-AZ)",
+    "cosponsors": "Justice (R-WV)",
+    "cosponsorCount": "1",
+    "introduced": "2026-07-23",
+    "action": "Read twice and referred to the Committee on Commerce, Science, and Transportation. (2026-07-23)",
+    "summary": "Establishes AI-chatbot consumer transparency and protection requirements, including recordkeeping, incident information, enforcement, and NIST guidance.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5117",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/5117",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s5117is/xml/BILLS-119s5117is.xml"
+    ]
+  },
+  {
+    "id": "S.5135",
+    "title": "AI Ads Act",
+    "chamber": "Senate",
+    "primary": "Synthetic Media & Content",
+    "secondary": "Fraud & Scams",
+    "sponsor": "Schiff (D-CA)",
+    "cosponsors": "",
+    "cosponsorCount": "0",
+    "introduced": "2026-07-27",
+    "action": "Read twice and referred to the Committee on Rules and Administration. (2026-07-27)",
+    "summary": "Extends federal campaign-law prohibitions on fraudulent misrepresentation to AI-generated content and broadens covered impersonation of candidates and political committees.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5135",
+    "companions": [
+      {
+        "id": "H.R.9985",
+        "relationship": "Identical bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/5135",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s5135is/xml/BILLS-119s5135is.xml"
+    ]
+  },
+  {
+    "id": "S.5225",
+    "title": "K–12 AI Literacy and Readiness Act of 2026",
+    "chamber": "Senate",
+    "primary": "Education, Workforce & Literacy",
+    "secondary": "",
+    "sponsor": "Sheehy (R-MT)",
+    "cosponsors": "Budd (R-NC); Tuberville (R-AL); Blackburn (R-TN); McCormick (R-PA)",
+    "cosponsorCount": "4",
+    "introduced": "2026-08-04",
+    "action": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions. (2026-08-04)",
+    "summary": "Allows specified federal education funds to support AI curricula in elementary and secondary schools.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5225",
+    "companions": [
+      {
+        "id": "H.R.8747",
+        "relationship": "Related bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/5225",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s5225is/xml/BILLS-119s5225is.xml"
+    ]
+  },
+  {
+    "id": "S.5307",
+    "title": "Artificial Intelligence and Innovation Talent Act",
+    "chamber": "Senate",
+    "primary": "Education, Workforce & Literacy",
+    "secondary": "AI Economy, Competition & Innovation",
+    "sponsor": "Coons (D-DE)",
+    "cosponsors": "Rounds (R-SD)",
+    "cosponsorCount": "1",
+    "introduced": "2026-08-06",
+    "action": "Read twice and referred to the Committee on the Judiciary. (2026-08-06)",
+    "summary": "Requires a strategy aligning immigration policies with U.S. AI leadership and the broader science, technology, and entrepreneurship ecosystem while protecting national security.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5307",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/5307",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s5307is/xml/BILLS-119s5307is.xml"
+    ]
+  },
+  {
+    "id": "S.5345",
+    "title": "A bill to provide for the delivery of artificial intelligence functional bills of materials, and for other purposes.",
+    "chamber": "Senate",
+    "primary": "National Security & Defense",
+    "secondary": "Transparency & Accountability",
+    "sponsor": "Slotkin (D-MI)",
+    "cosponsors": "",
+    "cosponsorCount": "0",
+    "introduced": "2026-08-06",
+    "action": "Read twice and referred to the Committee on Armed Services. (2026-08-06)",
+    "summary": "Requires Defense Department AI contractors to provide machine-readable inventories of software, data, and hardware components and maintain updated inventories for security and risk assessments.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5345",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/5345",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s5345is/xml/BILLS-119s5345is.xml"
+    ]
+  },
+  {
+    "id": "S.5382",
+    "title": "China AI Power Report Act",
+    "chamber": "Senate",
+    "primary": "National Security & Defense",
+    "secondary": "Transparency & Accountability",
+    "sponsor": "Husted (R-OH)",
+    "cosponsors": "Warner (D-VA)",
+    "cosponsorCount": "1",
+    "introduced": "2026-08-07",
+    "action": "Read twice and referred to the Committee on Foreign Relations. (2026-08-07)",
+    "summary": "Requires a report on China’s AI capabilities.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5382",
+    "companions": [
+      {
+        "id": "H.R.6275",
+        "relationship": "Related bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/5382",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s5382is/xml/BILLS-119s5382is.xml"
+    ]
+  },
+  {
+    "id": "S.5417",
+    "title": "AI Emergency Button Act",
+    "chamber": "Senate",
+    "primary": "Frontier AI Safety & Security",
+    "secondary": "AI Regulation & Governance",
+    "sponsor": "Kennedy (R-LA)",
+    "cosponsors": "",
+    "cosponsorCount": "0",
+    "introduced": "2026-09-16",
+    "action": "Read twice and referred to the Committee on Commerce, Science, and Transportation. (2026-09-16)",
+    "summary": "Requires AI systems to include human-controlled shutdown mechanisms.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5417",
+    "companions": [
+      {
+        "id": "H.R.10567",
+        "relationship": "Identical bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/5417",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s5417is/xml/BILLS-119s5417is.xml"
+    ]
+  },
+  {
+    "id": "S.5471",
+    "title": "AI Systems Transparency Act",
+    "chamber": "Senate",
+    "primary": "Transparency & Accountability",
+    "secondary": "Standards, Testing & Research",
+    "sponsor": "Coons (D-DE)",
+    "cosponsors": "Britt (R-AL); Schatz (D-HI); Lankford (R-OK)",
+    "cosponsorCount": "3",
+    "introduced": "2026-09-23",
+    "action": "Read twice and referred to the Committee on Commerce, Science, and Transportation. (2026-09-23)",
+    "summary": "Establishes AI model-versioning guidance and disclosure requirements for covered developers and deployers, with enforcement provisions.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5471",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/5471",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s5471is/xml/BILLS-119s5471is.xml"
+    ]
+  },
+  {
+    "id": "S.5518",
+    "title": "Make AI Work for Americans Act",
+    "chamber": "Senate",
+    "primary": "AI Economy, Competition & Innovation",
+    "secondary": "Education, Workforce & Literacy",
+    "sponsor": "Kelly (D-AZ)",
+    "cosponsors": "",
+    "cosponsorCount": "0",
+    "introduced": "2026-09-24",
+    "action": "Read twice and referred to the Committee on Finance. (2026-09-24)",
+    "summary": "Creates an AI Horizon Fund financed through specified industry-related taxes to support workforce adjustment, entrepreneurship, public-service, and AI-education programs.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5518",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/5518",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s5518is/xml/BILLS-119s5518is.xml"
+    ]
+  },
+  {
+    "id": "S.5541",
+    "title": "Cybersecurity and AI Board of Investigations Act of 2026",
+    "chamber": "Senate",
+    "primary": "Cybersecurity",
+    "secondary": "Transparency & Accountability",
+    "sponsor": "Markey (D-MA)",
+    "cosponsors": "",
+    "cosponsorCount": "0",
+    "introduced": "2026-09-24",
+    "action": "Read twice and referred to the Committee on Commerce, Science, and Transportation. (2026-09-24)",
+    "summary": "Establishes a Cybersecurity and AI Board of Investigations to investigate covered incidents and develop recommendations.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5541",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/5541",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s5541is/xml/BILLS-119s5541is.xml"
+    ]
+  },
+  {
+    "id": "S.5576",
+    "title": "Artificial Intelligence Risk Management and Security Act of 2026",
+    "chamber": "Senate",
+    "primary": "Frontier AI Safety & Security",
+    "secondary": "AI Regulation & Governance",
+    "sponsor": "Warner (D-VA)",
+    "cosponsors": "Schatz (D-HI); Kim (D-NJ)",
+    "cosponsorCount": "2",
+    "introduced": "2026-09-29",
+    "action": "Read twice and referred to the Committee on Commerce, Science, and Transportation. (2026-09-29)",
+    "summary": "Creates an AI Safety Board, requires safety plans, and establishes incident reporting and trust-and-verification measures for agentic AI.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5576",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/5576",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s5576is/xml/BILLS-119s5576is.xml"
+    ]
+  },
+  {
+    "id": "S.5785",
+    "title": "Advancing Uniform Disclosure of Investments and Transparency of Artificial Intelligence Act",
+    "chamber": "Senate",
+    "primary": "Transparency & Accountability",
+    "secondary": "AI Economy, Competition & Innovation",
+    "sponsor": "Warner (D-VA)",
+    "cosponsors": "Kennedy (R-LA); Alsobrooks (D-MD); Rounds (R-SD)",
+    "cosponsorCount": "3",
+    "introduced": "2026-11-19",
+    "action": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs. (2026-11-19)",
+    "summary": "Requires SEC rules and studies on public companies’ AI governance, AI-infrastructure financing, AI-related financial reporting and risk disclosure, and automated investment strategies.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5785",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/5785",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s5785is/xml/BILLS-119s5785is.xml"
+    ]
+  },
+  {
+    "id": "S.5824",
+    "title": "Defense Artificial Intelligence Oversight Act of 2026",
+    "chamber": "Senate",
+    "primary": "National Security & Defense",
+    "secondary": "AI Regulation & Governance",
+    "sponsor": "Slotkin (D-MI)",
+    "cosponsors": "",
+    "cosponsorCount": "0",
+    "introduced": "2026-11-30",
+    "action": "Read twice and referred to the Committee on Armed Services. (2026-11-30)",
+    "summary": "Establishes human-oversight requirements for the Department of Defense’s use of force involving AI.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5824",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/5824",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s5824is/xml/BILLS-119s5824is.xml"
+    ]
+  },
+  {
+    "id": "S.5856",
+    "title": "A bill to incorporate independent monitors within artificial intelligence companies to evaluate and report risks relating to artificial intelligence and ensure transparency, and for other purposes.",
+    "chamber": "Senate",
+    "primary": "Transparency & Accountability",
+    "secondary": "Frontier AI Safety & Security",
+    "sponsor": "Schiff (D-CA)",
+    "cosponsors": "",
+    "cosponsorCount": "0",
+    "introduced": "2026-12-03",
+    "action": "Read twice and referred to the Committee on Commerce, Science, and Transportation. (2026-12-03)",
+    "summary": "Requires independent monitors within AI companies to evaluate and report AI-related risks and support transparency.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5856",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/5856"
+    ],
+    "summarySourceNote": "Summary based on the official bill title; full text and a CRS summary were not available at review."
   }
 ]
