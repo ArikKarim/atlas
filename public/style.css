@@ -717,26 +717,26 @@ th:nth-child(6) {
 
 .house-fill,
 .house-swatch {
-  background: #3974ad;
-  fill: #3974ad;
+  background: #315a86;
+  fill: #315a86;
 }
 
 .senate-fill,
 .senate-swatch {
-  background: #a765a5;
-  fill: #a765a5;
+  background: #a85f3e;
+  fill: #a85f3e;
 }
 
 :root[data-theme="dark"] .house-fill,
 :root[data-theme="dark"] .house-swatch {
-  background: #7ba7d2;
-  fill: #7ba7d2;
+  background: #88b1da;
+  fill: #88b1da;
 }
 
 :root[data-theme="dark"] .senate-fill,
 :root[data-theme="dark"] .senate-swatch {
-  background: #c79cc6;
-  fill: #c79cc6;
+  background: #dca17f;
+  fill: #dca17f;
 }
 
 .topic-bars {
@@ -2706,19 +2706,19 @@ a.tag:hover {
 }
 
 .chamber-label.house {
-  color: #3974ad;
+  color: #315a86;
 }
 
 .chamber-label.senate {
-  color: #a765a5;
+  color: #a85f3e;
 }
 
 :root[data-theme="dark"] .chamber-label.house {
-  color: #7ba7d2;
+  color: #88b1da;
 }
 
 :root[data-theme="dark"] .chamber-label.senate {
-  color: #c79cc6;
+  color: #dca17f;
 }
 
 @media (max-width: 1000px) {
