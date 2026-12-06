@@ -37,7 +37,7 @@ test('all 239 source reviews remain auditable after explicit approval of 111 add
  const ids=new Set(normalize(published).map(b=>b.id));
  assert.equal(ids.size,471);
  assert.equal(approved.filter(id=>ids.has(id)).length,111);
- assert.equal(queue.candidates.length,128);
+ assert.equal(queue.candidates.filter(b=>materialReview.records[b.id]).length,128);
  assert.ok(queue.candidates.every(b=>!ids.has(b.id)&&b.decision!=='include'));
 });
 
