@@ -647,7 +647,7 @@
         "ndaaLetter",
         "crossroads2025q4"
       ],
-      "locator": "Coalition letter, pages 1 and 4; LD-2 CPI",
+      "locator": "Coalition letter, page 1 and signatory list; LD-2 CPI",
       "note": "SIIA signed a coalition letter supporting selected procurement provisions in H.R.3838. This is provision-specific support, not endorsement of the entire FY2026 defense package.",
       "search": {
         "query": "site:siia.net (\"H.R.3838\" OR \"Streamlining Procurement for Effective Execution and Delivery and National Defense Authorization Act for Fiscal Year 2026\")",
