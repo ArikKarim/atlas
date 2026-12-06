@@ -7406,5 +7406,2567 @@
       "https://www.congress.gov/bill/119th-congress/senate-bill/5856"
     ],
     "summarySourceNote": "Summary based on the official bill title; full text and a CRS summary were not available at review."
+  },
+  {
+    "id": "H.R.1",
+    "title": "An act to provide for reconciliation pursuant to title II of H. Con. Res. 14.",
+    "chamber": "House",
+    "primary": "Government & Public-Sector AI",
+    "secondary": "Standards, Testing & Research",
+    "sponsor": "Arrington (R-TX)",
+    "cosponsors": "",
+    "cosponsorCount": "0",
+    "introduced": "2025-05-20",
+    "action": "Became Public Law No: 119-21. (2025-07-04)",
+    "summary": "Funds transformational AI models, scientific computing, and defense AI capabilities as part of a broader tax and spending package.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/1",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/1",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr1enr/xml/BILLS-119hr1enr.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1.xml"
+    ]
+  },
+  {
+    "id": "H.R.193",
+    "title": "Maintaining Innovation and Safe Technologies Act",
+    "chamber": "House",
+    "primary": "Sector-Specific AI",
+    "secondary": "AI Regulation & Governance",
+    "sponsor": "Schweikert (R-AZ)",
+    "cosponsors": "",
+    "cosponsorCount": "0",
+    "introduced": "2025-01-03",
+    "action": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned. (2025-01-03)",
+    "summary": "Requires Medicare payment guidance for remote-monitoring devices that use AI components.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/193",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/193",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr193ih/xml/BILLS-119hr193ih.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr193.xml"
+    ]
+  },
+  {
+    "id": "H.R.564",
+    "title": "Repeal the TikTok Ban Act",
+    "chamber": "House",
+    "primary": "Online Speech & Platform Governance",
+    "secondary": "",
+    "sponsor": "Khanna (D-CA)",
+    "cosponsors": "Massie (R-KY)",
+    "cosponsorCount": "1",
+    "introduced": "2025-01-20",
+    "action": "Referred to the House Committee on Energy and Commerce. (2025-01-20)",
+    "summary": "Repeals the Protecting Americans from Foreign Adversary Controlled Applications Act, including its divestiture requirements and restrictions on recommendation-algorithm and data-sharing relationships.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/564",
+    "companions": [
+      {
+        "id": "S.153",
+        "relationship": "Identical bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/564",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr564ih/xml/BILLS-119hr564ih.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr564.xml",
+      "https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap123.htm",
+      "https://www.congress.gov/crs-product/IF12462"
+    ]
+  },
+  {
+    "id": "H.R.908",
+    "title": "Stop the Censorship Act",
+    "chamber": "House",
+    "primary": "Online Speech & Platform Governance",
+    "secondary": "Transparency & Accountability",
+    "sponsor": "Gosar (R-AZ)",
+    "cosponsors": "Boebert (R-CO); Collins (R-GA); Hageman (R-WY); Miller (R-IL); Nehls (R-TX); Norman (R-SC); Tiffany (R-WI); Biggs (R-AZ); Owens (R-UT); Steube (R-FL)",
+    "cosponsorCount": "10",
+    "introduced": "2025-02-04",
+    "action": "Referred to the House Committee on Energy and Commerce. (2025-02-04)",
+    "summary": "Narrows Section 230 protections for platform content screening and protects user-controlled filtering tools.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/908",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/908",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr908ih/xml/BILLS-119hr908ih.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr908.xml",
+      "https://www.congress.gov/crs-product/IF12462"
+    ]
+  },
+  {
+    "id": "H.R.915",
+    "title": "Small Business Technological Advancement Act",
+    "chamber": "House",
+    "primary": "AI Economy, Competition & Innovation",
+    "secondary": "Sector-Specific AI",
+    "sponsor": "Alford (R-MO)",
+    "cosponsors": "Lee (D-NV); Mrvan (D-IN); McGarvey (D-KY)",
+    "cosponsorCount": "3",
+    "introduced": "2025-02-04",
+    "action": "Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship. (2026-07-13)",
+    "summary": "Makes AI software and other business technology tools eligible for Small Business Administration financing.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/915",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/915",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr915rfs/xml/BILLS-119hr915rfs.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr915.xml"
+    ]
+  },
+  {
+    "id": "H.R.993",
+    "title": "Emerging Innovative Border Technologies Act",
+    "chamber": "House",
+    "primary": "Government & Public-Sector AI",
+    "secondary": "National Security & Defense",
+    "sponsor": "Correa (D-CA)",
+    "cosponsors": "Luttrell (R-TX); Gillen (D-NY)",
+    "cosponsorCount": "2",
+    "introduced": "2025-02-05",
+    "action": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs. (2025-03-11)",
+    "summary": "Requires a plan to deploy emerging border-security technologies, including AI and machine learning.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/993",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/993",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr993rfs/xml/BILLS-119hr993rfs.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr993.xml"
+    ]
+  },
+  {
+    "id": "H.R.1122",
+    "title": "China Technology Transfer Control Act of 2025",
+    "chamber": "House",
+    "primary": "Trade & Export Controls",
+    "secondary": "National Security & Defense",
+    "sponsor": "Green (R-TN)",
+    "cosponsors": "",
+    "cosponsorCount": "0",
+    "introduced": "2025-02-07",
+    "action": "Referred to the Committee on Foreign Affairs, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned. (2025-02-07)",
+    "summary": "Restricts exports and transfers of covered national-interest technologies, including AI, and authorizes sanctions for prohibited transfers to China.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/1122",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/1122",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr1122ih/xml/BILLS-119hr1122ih.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1122.xml"
+    ]
+  },
+  {
+    "id": "H.R.1142",
+    "title": "To amend the Public Health Service Act to direct the Secretary of Health and Human Services to establish drug adherence guidelines, and for other purposes.",
+    "chamber": "House",
+    "primary": "Sector-Specific AI",
+    "secondary": "",
+    "sponsor": "Schweikert (R-AZ)",
+    "cosponsors": "",
+    "cosponsorCount": "0",
+    "introduced": "2025-02-07",
+    "action": "Referred to the House Committee on Energy and Commerce. (2025-02-07)",
+    "summary": "Requires federal drug-adherence guidelines to incorporate AI and machine learning.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/1142",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/1142",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr1142ih/xml/BILLS-119hr1142ih.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1142.xml"
+    ]
+  },
+  {
+    "id": "H.R.1215",
+    "title": "Semiconductor Supply Chain Security and Diversification Act of 2025",
+    "chamber": "House",
+    "primary": "Semiconductors & Advanced Tech",
+    "secondary": "",
+    "sponsor": "Stanton (D-AZ)",
+    "cosponsors": "Johnson (R-SD); Nunn (R-IA)",
+    "cosponsorCount": "2",
+    "introduced": "2025-02-11",
+    "action": "Referred to the House Committee on Foreign Affairs. (2025-02-11)",
+    "summary": "Directs federal support for semiconductor supply-chain security and diversification, including advanced testing and packaging.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/1215",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/1215",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr1215ih/xml/BILLS-119hr1215ih.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1215.xml",
+      "https://www.nist.gov/chips"
+    ]
+  },
+  {
+    "id": "H.R.1229",
+    "title": "United States-Israel Defense Partnership Act of 2025",
+    "chamber": "House",
+    "primary": "National Security & Defense",
+    "secondary": "Government & Public-Sector AI",
+    "sponsor": "Wilson (R-SC)",
+    "cosponsors": "Norcross (D-NJ); Nunn (R-IA); Gillen (D-NY); Tenney (R-NY); Gottheimer (D-NJ); Fitzpatrick (R-PA); Wilson (D-FL); Moskowitz (D-FL); Davis (D-NC); Reschenthaler (R-PA); Bishop (D-GA); Frankel (D-FL); Smith (R-NJ); Kiggans (R-VA); Scott (D-GA); Crenshaw (R-TX); Walberg (R-MI); McBride (D-DE); Wasserman Schultz (D-FL); Kean (R-NJ); Thanedar (D-MI); Sorensen (D-IL); Jack (R-GA); Ryan (D-NY); Van Drew (R-NJ); Ezell (R-MS); Williams (D-GA); Elfreth (D-MD); Lieu (D-CA); Hunt (R-TX); Morelle (D-NY); Lawler (R-NY); Boyle (D-PA); Haridopolos (R-FL); Strong (R-AL); Pallone (D-NJ); Kennedy (D-NY); Grothman (R-WI); Meng (D-NY); Bresnahan (R-PA); Harrigan (R-NC); Suozzi (D-NY); Rutherford (R-FL); LaLota (R-NY); Meeks (D-NY); Langworthy (R-NY); Wagner (R-MO); Wittman (R-VA); Smith (R-NE); Stauber (R-MN); LaMalfa (R-CA); Titus (D-NV); Miller (R-WV); Peters (D-CA); Pappas (D-NH); Kustoff (R-TN); Bera (D-CA); Garbarino (R-NY); Bilirakis (R-FL); Gonzales (R-TX); Valadao (R-CA); Bell (D-MO); Schneider (D-IL); Landsman (D-OH); Golden (D-ME); Moore (R-NC); Jackson (D-IL); Clarke (D-NY); Houlahan (D-PA); Barrett (R-MI); Auchincloss (D-MA); Brown (D-OH); Olszewski (D-MD); Neguse (D-CO); Lee (D-NV); Goldman (D-NY); Moulton (D-MA); Gooden (R-TX); Salazar (R-FL); Craig (D-MN); Van Orden (R-WI); Luttrell (R-TX); Keating (D-MA); Cuellar (D-TX); Schmidt (R-KS); Mrvan (D-IN); Feenstra (R-IA); Joyce (R-OH); Perez (D-WA); Green (R-TN); De La Cruz (R-TX); Evans (R-CO); Flood (R-NE); Sykes (D-OH); Kamlager-Dove (D-CA); Franklin (R-FL); Morrison (D-MN); Lee (R-FL); Torres (D-NY); Webster (R-FL); Gonzalez (D-TX); Mannion (D-NY); Subramanyam (D-VA); Steil (R-WI); Friedman (D-CA); Sherman (D-CA); Torres (D-CA); Hurd (R-CO); Meuser (R-PA); Gill (R-TX); Hudson (R-NC); Case (D-HI); DesJarlais (R-TN); Bynum (D-OR); Amo (D-RI); Gray (D-CA); Vindman (D-VA); Cisneros (D-CA); Cline (R-VA); Stefanik (R-NY); Levin (D-CA); Kiley (R-CA); Weber (R-TX); Johnson (D-TX); Baumgartner (R-WA); McBath (D-GA); Veasey (D-TX); Ciscomani (R-AZ); Yakym (R-IN); McDowell (R-NC); Carbajal (D-CA); Riley (D-NY); Rose (R-TN); McDonald Rivet (D-MI); Hinson (R-IA); Latimer (D-NY); Stevens (D-MI); McClain Delaney (D-MD); Goldman (R-TX); Soto (D-FL); Fine (R-FL); Rulli (R-OH); Hoyer (D-MD); Goodlander (D-NH); McGuire (R-VA); Crank (R-CO); Rivas (D-CA); Smith (R-MO); Quigley (D-IL); Carter (R-GA); Bergman (R-MI); Fallon (R-TX); Shreve (R-IN); Finstad (R-MN); Murphy (R-NC); Mfume (D-MD); Fleischmann (R-TN); Bost (R-IL); Bacon (R-NE); Fry (R-SC); Ivey (D-MD); Strickland (D-WA); Whitesides (D-CA); Messmer (R-IN); Swalwell (D-CA); Downing (R-MT); Menendez (D-NJ); Kim (R-CA); Estes (R-KS); Timmons (R-SC); Horsford (D-NV); Scholten (D-MI); Larson (D-CT); Walkinshaw (D-VA); Knott (R-NC); Castor (D-FL); Van Epps (R-TN); Malliotakis (R-NY)",
+    "cosponsorCount": "178",
+    "introduced": "2025-02-12",
+    "action": "Referred to the Committee on Armed Services, and in addition to the Committee on Foreign Affairs, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned. (2025-02-12)",
+    "summary": "Authorizes United States–Israel cooperation on emerging defense technologies, including AI, and expands related defense programs.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/1229",
+    "companions": [
+      {
+        "id": "S.554",
+        "relationship": "Identical bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/1229",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr1229ih/xml/BILLS-119hr1229ih.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1229.xml"
+    ]
+  },
+  {
+    "id": "H.R.1316",
+    "title": "Maintaining American Superiority by Improving Export Control Transparency Act",
+    "chamber": "House",
+    "primary": "Trade & Export Controls",
+    "secondary": "Transparency & Accountability",
+    "sponsor": "Jackson (R-TX)",
+    "cosponsors": "Jacobs (D-CA); Lawler (R-NY)",
+    "cosponsorCount": "2",
+    "introduced": "2025-02-13",
+    "action": "Became Public Law No: 119-34. (2025-08-19)",
+    "summary": "Expands congressional access to information about export-control licensing decisions.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/1316",
+    "companions": [
+      {
+        "id": "S.744",
+        "relationship": "Identical bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/1316",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr1316enr/xml/BILLS-119hr1316enr.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1316.xml",
+      "https://www.bis.gov/media/documents/si-policy-statement-training-si-models-may-13-2025"
+    ]
+  },
+  {
+    "id": "H.R.1326",
+    "title": "DOE and USDA Interagency Research Act",
+    "chamber": "House",
+    "primary": "Standards, Testing & Research",
+    "secondary": "Sector-Specific AI",
+    "sponsor": "Lucas (R-OK)",
+    "cosponsors": "Lofgren (D-CA); Tenney (R-NY)",
+    "cosponsorCount": "2",
+    "introduced": "2025-02-13",
+    "action": "Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources. (2025-03-25)",
+    "summary": "Authorizes coordinated Energy and Agriculture Department research, including AI and machine-learning applications in agriculture and energy.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/1326",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/1326",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr1326rfs/xml/BILLS-119hr1326rfs.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1326.xml"
+    ]
+  },
+  {
+    "id": "H.R.1328",
+    "title": "Supply Chain Security and Growth Act of 2025",
+    "chamber": "House",
+    "primary": "Semiconductors & Advanced Tech",
+    "secondary": "",
+    "sponsor": "Malliotakis (R-NY)",
+    "cosponsors": "Panetta (D-CA); Buchanan (R-FL); Velázquez (D-NY); Kelly (R-PA); Hernández (D-PR); Lawler (R-NY); Ramirez (D-IL); Costa (D-CA); Soto (D-FL); Tenney (R-NY); Fitzpatrick (R-PA); Vindman (D-VA)",
+    "cosponsorCount": "12",
+    "introduced": "2025-02-13",
+    "action": "Referred to the House Committee on Ways and Means. (2025-02-13)",
+    "summary": "Creates an investment tax credit for semiconductor and semiconductor-equipment manufacturing facilities.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/1328",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/1328",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr1328ih/xml/BILLS-119hr1328ih.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1328.xml",
+      "https://www.nist.gov/chips"
+    ]
+  },
+  {
+    "id": "H.R.1350",
+    "title": "DOE and NSF Interagency Research Act",
+    "chamber": "House",
+    "primary": "Standards, Testing & Research",
+    "secondary": "Government & Public-Sector AI",
+    "sponsor": "Stevens (D-MI)",
+    "cosponsors": "Baird (R-IN); McBride (D-DE)",
+    "cosponsorCount": "2",
+    "introduced": "2025-02-13",
+    "action": "Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation. (2025-03-25)",
+    "summary": "Authorizes coordinated Energy Department and National Science Foundation research, including AI, machine learning, and advanced computing.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/1350",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/1350",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr1350rfs/xml/BILLS-119hr1350rfs.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1350.xml"
+    ]
+  },
+  {
+    "id": "H.R.1569",
+    "title": "CATCH Fentanyl Act",
+    "chamber": "House",
+    "primary": "Government & Public-Sector AI",
+    "secondary": "Sector-Specific AI",
+    "sponsor": "Higgins (R-LA)",
+    "cosponsors": "Magaziner (D-RI); Gimenez (R-FL); Goldman (D-NY); Green (R-TN); Haridopolos (R-FL); Davis (D-NC); FIELDS (D-LA); Evans (R-CO); Riley (D-NY); Craig (D-MN); Garcia (D-CA); Baumgartner (R-WA); Guest (R-MS); Goldman (R-TX); Meuser (R-PA); Moskowitz (D-FL); Gottheimer (D-NJ); Calvert (R-CA); Tenney (R-NY); McDowell (R-NC); Bynum (D-OR)",
+    "cosponsorCount": "21",
+    "introduced": "2025-02-25",
+    "action": "Placed on the Union Calendar, Calendar No. 187. (2025-08-15)",
+    "summary": "Establishes cargo-inspection technology pilots to detect illicit drugs, including through AI and machine learning.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/1569",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/1569",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr1569rh/xml/BILLS-119hr1569rh.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1569.xml"
+    ]
+  },
+  {
+    "id": "H.R.1615",
+    "title": "Strengthening Exports Against China Act",
+    "chamber": "House",
+    "primary": "AI Economy, Competition & Innovation",
+    "secondary": "Trade & Export Controls",
+    "sponsor": "Kim (R-CA)",
+    "cosponsors": "Beatty (D-OH); Fitzpatrick (R-PA)",
+    "cosponsorCount": "2",
+    "introduced": "2025-02-26",
+    "action": "Referred to the House Committee on Financial Services. (2025-02-26)",
+    "summary": "Excludes certain Export-Import Bank financing under the China and Transformational Exports program from default-rate calculations that trigger lending restrictions.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/1615",
+    "companions": [
+      {
+        "id": "S.753",
+        "relationship": "Identical bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/1615",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr1615ih/xml/BILLS-119hr1615ih.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1615.xml",
+      "https://uscode.house.gov/us/usc/119-142/t12/s635/"
+    ]
+  },
+  {
+    "id": "H.R.1768",
+    "title": "Lower Costs for Everyday Americans Act",
+    "chamber": "House",
+    "primary": "Synthetic Media & Content",
+    "secondary": "Privacy & Data Governance",
+    "sponsor": "Pallone (D-NJ)",
+    "cosponsors": "",
+    "cosponsorCount": "0",
+    "introduced": "2025-03-03",
+    "action": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on Ways and Means, the Budget, the Judiciary, and Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned. (2025-03-03)",
+    "summary": "Criminalizes specified nonconsensual intimate depictions and digital forgeries and requires covered platforms to remove reported material as part of a broader legislative package.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/1768",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/1768",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr1768ih/xml/BILLS-119hr1768ih.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1768.xml"
+    ]
+  },
+  {
+    "id": "H.R.2347",
+    "title": "Bipartisan American Affordability and Jobs Act of 2026",
+    "chamber": "House",
+    "primary": "Government & Public-Sector AI",
+    "secondary": "Data Centers, Energy & Infrastructure",
+    "sponsor": "Smucker (R-PA)",
+    "cosponsors": "Moore (D-WI); Meeks (D-NY); Tenney (R-NY)",
+    "cosponsorCount": "3",
+    "introduced": "2025-03-25",
+    "action": "Became Public Law No: 119-155. (2026-12-03)",
+    "summary": "Establishes AI-supported environmental-review procedures and congressional access to agency-specific AI configurations, alongside permitting and data-center provisions.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/2347",
+    "companions": [
+      {
+        "id": "S.5653",
+        "relationship": "Related bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/2347",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/xml/BILLS-119hr2347enr.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2347.xml"
+    ]
+  },
+  {
+    "id": "H.R.2480",
+    "title": "Securing Semiconductor Supply Chains Act of 2025",
+    "chamber": "House",
+    "primary": "Semiconductors & Advanced Tech",
+    "secondary": "Trade & Export Controls",
+    "sponsor": "Landsman (D-OH)",
+    "cosponsors": "Bentz (R-OR); Fitzpatrick (R-PA)",
+    "cosponsorCount": "2",
+    "introduced": "2025-03-31",
+    "action": "Received in the Senate. (2025-04-29)",
+    "summary": "Requires SelectUSA to coordinate with state economic-development organizations to attract investment in semiconductor manufacturing and report on those efforts.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/2480",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/2480",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr2480eh/xml/BILLS-119hr2480eh.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2480.xml",
+      "https://www.nist.gov/chips"
+    ]
+  },
+  {
+    "id": "H.R.3060",
+    "title": "No Biometric Barriers to Housing Act of 2025",
+    "chamber": "House",
+    "primary": "Privacy & Data Governance",
+    "secondary": "Sector-Specific AI",
+    "sponsor": "Clarke (D-NY)",
+    "cosponsors": "Pressley (D-MA); Tlaib (D-MI); Balint (D-VT); Ramirez (D-IL)",
+    "cosponsorCount": "4",
+    "introduced": "2025-04-29",
+    "action": "Referred to the House Committee on Financial Services. (2025-04-29)",
+    "summary": "Prohibits facial-recognition and other physical-biometric recognition technology in federally assisted rental housing.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/3060",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/3060",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr3060ih/xml/BILLS-119hr3060ih.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3060.xml"
+    ]
+  },
+  {
+    "id": "H.R.3693",
+    "title": "To prohibit the Federal Government from establishing or maintaining a database that contains data collected through, or facilitates, the biometric identity verification of a citizen of the United States, and for other purposes.",
+    "chamber": "House",
+    "primary": "Privacy & Data Governance",
+    "secondary": "Government & Public-Sector AI",
+    "sponsor": "Ogles (R-TN)",
+    "cosponsors": "",
+    "cosponsorCount": "0",
+    "introduced": "2025-06-03",
+    "action": "Referred to the House Committee on Oversight and Government Reform. (2025-06-03)",
+    "summary": "Prohibits the federal government from establishing or maintaining biometric identity-verification databases and acquiring covered biometric data, subject to specified exceptions.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/3693",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/3693",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr3693ih/xml/BILLS-119hr3693ih.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3693.xml"
+    ]
+  },
+  {
+    "id": "H.R.3707",
+    "title": "NSF and USDA Interagency Research Act",
+    "chamber": "House",
+    "primary": "Standards, Testing & Research",
+    "secondary": "Sector-Specific AI",
+    "sponsor": "Baird (R-IN)",
+    "cosponsors": "Salinas (D-OR); Vindman (D-VA); Harder (D-CA); Neguse (D-CO)",
+    "cosponsorCount": "4",
+    "introduced": "2025-06-04",
+    "action": "Referred to the Committee on Science, Space, and Technology, and in addition to the Committee on Agriculture, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned. (2025-06-04)",
+    "summary": "Authorizes coordinated National Science Foundation and Agriculture Department research, including AI and machine-learning applications.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/3707",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/3707",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr3707ih/xml/BILLS-119hr3707ih.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3707.xml"
+    ]
+  },
+  {
+    "id": "H.R.3838",
+    "title": "Streamlining Procurement for Effective Execution and Delivery and National Defense Authorization Act for Fiscal Year 2026",
+    "chamber": "House",
+    "primary": "National Security & Defense",
+    "secondary": "Government & Public-Sector AI",
+    "sponsor": "Rogers (R-AL)",
+    "cosponsors": "Smith (D-WA)",
+    "cosponsorCount": "1",
+    "introduced": "2025-06-09",
+    "action": "Received in the Senate. (2025-09-30)",
+    "summary": "Authorizes a National Security and Defense AI Institute and changes AI and cloud procurement within a broader defense authorization package.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/3838",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/3838",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr3838eh/xml/BILLS-119hr3838eh.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3838.xml"
+    ]
+  },
+  {
+    "id": "H.R.3921",
+    "title": "STOP CSAM Act of 2025",
+    "chamber": "House",
+    "primary": "Children & Youth",
+    "secondary": "Synthetic Media & Content",
+    "sponsor": "Moore (R-AL)",
+    "cosponsors": "Garcia (D-TX); Gottheimer (D-NJ); Crenshaw (R-TX); Quigley (D-IL); Whitesides (D-CA); Burchett (R-TN); Craig (D-MN); Vindman (D-VA); Gillen (D-NY); Schmidt (R-KS); Nehls (R-TX); Van Drew (R-NJ); Gill (R-TX); Ezell (R-MS); Hunt (R-TX); Haridopolos (R-FL); Biggs (R-AZ); Grothman (R-WI); Timmons (R-SC); Wittman (R-VA); Subramanyam (D-VA); Krishnamoorthi (D-IL); Schweikert (R-AZ); Loudermilk (R-GA); Baird (R-IN); Stansbury (D-NM); Harris (R-MD); Valadao (R-CA); Landsman (D-OH); Van Epps (R-TN)",
+    "cosponsorCount": "30",
+    "introduced": "2025-06-11",
+    "action": "Referred to the House Committee on the Judiciary. (2025-06-11)",
+    "summary": "Expands protections and remedies for child sexual-exploitation victims and changes platform reporting, including identification of AI-generated abuse imagery.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/3921",
+    "companions": [
+      {
+        "id": "S.1829",
+        "relationship": "Identical bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/3921",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr3921ih/xml/BILLS-119hr3921ih.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3921.xml"
+    ]
+  },
+  {
+    "id": "H.R.4123",
+    "title": "FIT Procurement Act",
+    "chamber": "House",
+    "primary": "Government & Public-Sector AI",
+    "secondary": "Education, Workforce & Literacy",
+    "sponsor": "Burlison (R-MO)",
+    "cosponsors": "Subramanyam (D-VA); Luna (R-FL); Lynch (D-MA)",
+    "cosponsorCount": "3",
+    "introduced": "2025-06-25",
+    "action": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs. (2026-07-21)",
+    "summary": "Updates federal acquisition-workforce training, including AI applications, and revises administration of AI procurement training.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/4123",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/4123",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr4123rfs/xml/BILLS-119hr4123rfs.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr4123.xml"
+    ]
+  },
+  {
+    "id": "H.R.5022",
+    "title": "No Advanced Chips for the CCP Act of 2025.",
+    "chamber": "House",
+    "primary": "Trade & Export Controls",
+    "secondary": "Semiconductors & Advanced Tech",
+    "sponsor": "Krishnamoorthi (D-IL)",
+    "cosponsors": "Bera (D-CA); Tokuda (D-HI); Carson (D-IN); Moulton (D-MA); Gottheimer (D-NJ)",
+    "cosponsorCount": "5",
+    "introduced": "2025-08-22",
+    "action": "Referred to the House Committee on Foreign Affairs. (2025-08-22)",
+    "summary": "Requires congressional approval for exports of advanced AI chips to China.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/5022",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/5022",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr5022ih/xml/BILLS-119hr5022ih.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr5022.xml"
+    ]
+  },
+  {
+    "id": "H.R.5289",
+    "title": "Semiconductor Sovereignty Act",
+    "chamber": "House",
+    "primary": "Semiconductors & Advanced Tech",
+    "secondary": "",
+    "sponsor": "Vindman (D-VA)",
+    "cosponsors": "Moylan (R-GU); Fitzpatrick (R-PA)",
+    "cosponsorCount": "2",
+    "introduced": "2025-09-10",
+    "action": "Referred to the Committee on Foreign Affairs, and in addition to the Committees on Energy and Commerce, and Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned. (2025-09-10)",
+    "summary": "Requires a federal strategy for semiconductor manufacturing, research, and supply-chain security.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/5289",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/5289",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr5289ih/xml/BILLS-119hr5289ih.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr5289.xml",
+      "https://www.nist.gov/chips"
+    ]
+  },
+  {
+    "id": "H.R.5853",
+    "title": "To amend the Export Control Reform Act of 2018 to increase the civil penalties that may be imposed under such Act.",
+    "chamber": "House",
+    "primary": "Trade & Export Controls",
+    "secondary": "Transparency & Accountability",
+    "sponsor": "Self (R-TX)",
+    "cosponsors": "McCaul (R-TX); Lawler (R-NY)",
+    "cosponsorCount": "2",
+    "introduced": "2025-10-28",
+    "action": "Ordered to be Reported by the Yeas and Nays: 44 - 0. (2026-04-22)",
+    "summary": "Increases civil penalties for violations of the Export Control Reform Act.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/5853",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/5853",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr5853ih/xml/BILLS-119hr5853ih.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr5853.xml",
+      "https://www.bis.gov/media/documents/si-policy-statement-training-si-models-may-13-2025"
+    ]
+  },
+  {
+    "id": "H.R.6179",
+    "title": "Clean Cloud Act of 2025",
+    "chamber": "House",
+    "primary": "Data Centers, Energy & Infrastructure",
+    "secondary": "",
+    "sponsor": "Cohen (D-TN)",
+    "cosponsors": "Castor (D-FL); Dean (D-PA); Goldman (D-NY); Jayapal (D-WA); Morrison (D-MN); Norton (D-DC); Quigley (D-IL); Pingree (D-ME); Olszewski (D-MD)",
+    "cosponsorCount": "9",
+    "introduced": "2025-11-20",
+    "action": "Referred to the House Committee on Energy and Commerce. (2025-11-20)",
+    "summary": "Requires electricity-consumption reporting and establishes emissions standards for covered data centers and cryptocurrency-mining facilities.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6179",
+    "companions": [
+      {
+        "id": "S.1475",
+        "relationship": "Identical bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/6179",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr6179ih/xml/BILLS-119hr6179ih.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6179.xml",
+      "https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub"
+    ]
+  },
+  {
+    "id": "H.R.6207",
+    "title": "Chip EQUIP Act",
+    "chamber": "House",
+    "primary": "Semiconductors & Advanced Tech",
+    "secondary": "Trade & Export Controls",
+    "sponsor": "Lofgren (D-CA)",
+    "cosponsors": "Obernolte (R-CA); Krishnamoorthi (D-IL); Moolenaar (R-MI); Landsman (D-OH); Houchin (R-IN); Weber (R-TX); Peters (D-CA); Fitzpatrick (R-PA); Fedorchak (R-ND); Zinke (R-MT); Evans (R-CO)",
+    "cosponsorCount": "11",
+    "introduced": "2025-11-20",
+    "action": "Ordered to be Reported by the Yeas and Nays: 39 - 0. (2026-09-16)",
+    "summary": "Prohibits specified purchases of semiconductor manufacturing equipment from foreign entities of concern and their subsidiaries.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6207",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/6207",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr6207ih/xml/BILLS-119hr6207ih.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6207.xml",
+      "https://www.nist.gov/chips"
+    ]
+  },
+  {
+    "id": "H.R.6253",
+    "title": "Algorithmic Transparency and Choice Act",
+    "chamber": "House",
+    "primary": "Children & Youth",
+    "secondary": "Online Speech & Platform Governance",
+    "sponsor": "Cammack (R-FL)",
+    "cosponsors": "",
+    "cosponsorCount": "0",
+    "introduced": "2025-11-21",
+    "action": "Forwarded by Subcommittee to Full Committee by Voice Vote. (2025-12-11)",
+    "summary": "Requires covered online platforms to explain personalized recommendation systems to minors and offer options to control their use.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6253",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/6253",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr6253ih/xml/BILLS-119hr6253ih.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6253.xml",
+      "https://www.congress.gov/crs-product/IF12462"
+    ]
+  },
+  {
+    "id": "H.R.6266",
+    "title": "Algorithm Accountability Act",
+    "chamber": "House",
+    "primary": "Transparency & Accountability",
+    "secondary": "Online Speech & Platform Governance",
+    "sponsor": "Kennedy (R-UT)",
+    "cosponsors": "McClain Delaney (D-MD)",
+    "cosponsorCount": "1",
+    "introduced": "2025-11-21",
+    "action": "Referred to the House Committee on Energy and Commerce. (2025-11-21)",
+    "summary": "Creates a duty of care for social-media recommendation algorithms and limits Section 230 protections for covered platforms.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6266",
+    "companions": [
+      {
+        "id": "S.3193",
+        "relationship": "Identical bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/6266",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr6266ih/xml/BILLS-119hr6266ih.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6266.xml",
+      "https://www.congress.gov/crs-product/IF12462"
+    ]
+  },
+  {
+    "id": "H.R.6290",
+    "title": "Safe Social Media Act",
+    "chamber": "House",
+    "primary": "Children & Youth",
+    "secondary": "Online Speech & Platform Governance",
+    "sponsor": "Bentz (R-OR)",
+    "cosponsors": "Schrier (D-WA); Vindman (D-VA)",
+    "cosponsorCount": "2",
+    "introduced": "2025-11-25",
+    "action": "Forwarded by Subcommittee to Full Committee by Voice Vote. (2025-12-11)",
+    "summary": "Requires the Federal Trade Commission to study teenagers’ social-media use, including platform algorithms, personal-data practices, targeted advertising, and mental-health effects.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6290",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/6290",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr6290ih/xml/BILLS-119hr6290ih.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6290.xml",
+      "https://www.congress.gov/crs-product/IF12462"
+    ]
+  },
+  {
+    "id": "H.R.6291",
+    "title": "Children and Teens’ Online Privacy Protection Act",
+    "chamber": "House",
+    "primary": "Privacy & Data Governance",
+    "secondary": "Children & Youth",
+    "sponsor": "Walberg (R-MI)",
+    "cosponsors": "Lee (R-FL)",
+    "cosponsorCount": "1",
+    "introduced": "2025-11-25",
+    "action": "Forwarded by Subcommittee to Full Committee by the Yeas and Nays: 14 - 10. (2025-12-11)",
+    "summary": "Strengthens children’s and teens’ online privacy protections, including limits on personal-data use, profiling, and individual-specific advertising.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/6291",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/6291",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr6291ih/xml/BILLS-119hr6291ih.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6291.xml",
+      "https://www.congress.gov/crs-product/IF12462"
+    ]
+  },
+  {
+    "id": "H.R.7007",
+    "title": "Governing for the People Act",
+    "chamber": "House",
+    "primary": "Education, Workforce & Literacy",
+    "secondary": "",
+    "sponsor": "McGovern (D-MA)",
+    "cosponsors": "",
+    "cosponsorCount": "0",
+    "introduced": "2026-01-12",
+    "action": "Referred to the Subcommittee on Forestry and Horticulture. (2026-05-20)",
+    "summary": "Authorizes National Science Foundation grants for local AI-literacy programs, curricula, and community education within a broader legislative package.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/7007",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/7007",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr7007ih/xml/BILLS-119hr7007ih.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7007.xml"
+    ]
+  },
+  {
+    "id": "H.R.7110",
+    "title": "Eliminating Bias in Algorithmic Systems Act of 2026",
+    "chamber": "House",
+    "primary": "Transparency & Accountability",
+    "secondary": "Government & Public-Sector AI",
+    "sponsor": "Lee (D-PA)",
+    "cosponsors": "Norton (D-DC); Tlaib (D-MI); Ramirez (D-IL); Johnson (D-GA); Thanedar (D-MI); Thompson (D-MS); Evans (D-PA); Bonamici (D-OR); Watson Coleman (D-NJ); Foushee (D-NC); Green (D-TX); García (D-IL); Hayes (D-CT); Casar (D-TX); Carson (D-IN); Wilson (D-FL)",
+    "cosponsorCount": "16",
+    "introduced": "2026-01-15",
+    "action": "Referred to the House Committee on Oversight and Government Reform. (2026-01-15)",
+    "summary": "Requires covered federal agencies to maintain civil-rights expertise and report on bias, discrimination, and other harms from consequential algorithms, including AI systems.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/7110",
+    "companions": [
+      {
+        "id": "S.3680",
+        "relationship": "Identical bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/7110",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr7110ih/xml/BILLS-119hr7110ih.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7110.xml"
+    ]
+  },
+  {
+    "id": "H.R.7124",
+    "title": "Realigning Mobile Phone Biometrics for American Privacy Protection Act",
+    "chamber": "House",
+    "primary": "Privacy & Data Governance",
+    "secondary": "Government & Public-Sector AI",
+    "sponsor": "Thompson (D-MS)",
+    "cosponsors": "Correa (D-CA); Thanedar (D-MI); Clarke (D-NY); Meng (D-NY); Espaillat (D-NY)",
+    "cosponsorCount": "5",
+    "introduced": "2026-01-15",
+    "action": "Referred to the Subcommittee on Border Security and Enforcement. (2026-01-16)",
+    "summary": "Requires the Department of Homeland Security to prohibit specified facial-recognition mobile applications outside ports of entry.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/7124",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/7124",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr7124ih/xml/BILLS-119hr7124ih.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7124.xml"
+    ]
+  },
+  {
+    "id": "H.R.7203",
+    "title": "CHIPS Child Care Act",
+    "chamber": "House",
+    "primary": "Semiconductors & Advanced Tech",
+    "secondary": "Education, Workforce & Literacy",
+    "sponsor": "Bynum (D-OR)",
+    "cosponsors": "",
+    "cosponsorCount": "0",
+    "introduced": "2026-01-22",
+    "action": "Referred to the Committee on Education and Workforce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned. (2026-01-22)",
+    "summary": "Creates grants to help semiconductor workforce participants and construction workers obtain child care and support child-care providers in semiconductor manufacturing regions.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/7203",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/7203",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr7203ih/xml/BILLS-119hr7203ih.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7203.xml",
+      "https://www.nist.gov/chips"
+    ]
+  },
+  {
+    "id": "H.R.7734",
+    "title": "Land Grant Research Prioritization Act of 2026",
+    "chamber": "House",
+    "primary": "Sector-Specific AI",
+    "secondary": "Standards, Testing & Research",
+    "sponsor": "Franklin (R-FL)",
+    "cosponsors": "Bishop (D-GA); Castor (D-FL)",
+    "cosponsorCount": "2",
+    "introduced": "2026-02-26",
+    "action": "Referred to the Subcommittee on Conservation, Research, and Biotechnology. (2026-03-20)",
+    "summary": "Adds agricultural AI development and evaluation, including specialty-crop applications, to federal research-and-extension grant priorities.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/7734",
+    "companions": [
+      {
+        "id": "S.4067",
+        "relationship": "Identical bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/7734",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr7734ih/xml/BILLS-119hr7734ih.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7734.xml"
+    ]
+  },
+  {
+    "id": "H.R.7858",
+    "title": "Data Center Community Impact Act",
+    "chamber": "House",
+    "primary": "Data Centers, Energy & Infrastructure",
+    "secondary": "",
+    "sponsor": "Watson Coleman (D-NJ)",
+    "cosponsors": "Tlaib (D-MI); Norton (D-DC); Lee (D-PA); Foushee (D-NC); Cohen (D-TN); Menendez (D-NJ); Thanedar (D-MI); Grijalva (D-AZ); Goldman (D-NY); Jayapal (D-WA); Omar (D-MN); McCollum (D-MN); Simon (D-CA); Escobar (D-TX); Levin (D-CA); Wasserman Schultz (D-FL)",
+    "cosponsorCount": "16",
+    "introduced": "2026-03-05",
+    "action": "Referred to the House Committee on Energy and Commerce. (2026-03-05)",
+    "summary": "Requires the Energy Department to study data centers’ effects on communities of color and low-income communities.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/7858",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/7858",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr7858ih/xml/BILLS-119hr7858ih.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7858.xml",
+      "https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub"
+    ]
+  },
+  {
+    "id": "H.R.8036",
+    "title": "Interagency Coordination in Export Controls Act of 2026",
+    "chamber": "House",
+    "primary": "Trade & Export Controls",
+    "secondary": "National Security & Defense",
+    "sponsor": "Baird (R-IN)",
+    "cosponsors": "Lawler (R-NY); Messmer (R-IN)",
+    "cosponsorCount": "2",
+    "introduced": "2026-03-24",
+    "action": "Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 25 - 19. (2026-04-22)",
+    "summary": "Changes interagency export-control rulemaking and requires assessment of China’s military-civil fusion strategy, including military connections to AI and semiconductor sectors.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/8036",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/8036",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr8036ih/xml/BILLS-119hr8036ih.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8036.xml"
+    ]
+  },
+  {
+    "id": "H.R.8202",
+    "title": "To amend the Export Control Reform Act of 2018 to provide for a ten-year statute of limitations for export control violations.",
+    "chamber": "House",
+    "primary": "Trade & Export Controls",
+    "secondary": "Transparency & Accountability",
+    "sponsor": "Mackenzie (R-PA)",
+    "cosponsors": "Castro (D-TX); Lawler (R-NY); Sherman (D-CA)",
+    "cosponsorCount": "3",
+    "introduced": "2026-04-06",
+    "action": "Ordered to be Reported by the Yeas and Nays: 44 - 0. (2026-04-22)",
+    "summary": "Establishes a ten-year statute of limitations for export-control violations under the Export Control Reform Act.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/8202",
+    "companions": [
+      {
+        "id": "S.5380",
+        "relationship": "Identical bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/8202",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr8202ih/xml/BILLS-119hr8202ih.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8202.xml",
+      "https://www.bis.gov/media/documents/si-policy-statement-training-si-models-may-13-2025"
+    ]
+  },
+  {
+    "id": "H.R.8284",
+    "title": "Bureau of Industry and Security License Administration Enhancement Act",
+    "chamber": "House",
+    "primary": "Trade & Export Controls",
+    "secondary": "Semiconductors & Advanced Tech",
+    "sponsor": "McCaul (R-TX)",
+    "cosponsors": "Lawler (R-NY); Olszewski (D-MD)",
+    "cosponsorCount": "2",
+    "introduced": "2026-04-15",
+    "action": "Ordered to be Reported (Amended) by the Yeas and Nays: 43 - 1. (2026-04-22)",
+    "summary": "Changes export-license administration, establishes technical advisory committees covering AI and other technologies, and requires review of controlled integrated circuits.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/8284",
+    "companions": [
+      {
+        "id": "S.4835",
+        "relationship": "Related bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/8284",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr8284ih/xml/BILLS-119hr8284ih.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8284.xml"
+    ]
+  },
+  {
+    "id": "H.R.8288",
+    "title": "Strengthening Export Controls Compliance Act",
+    "chamber": "House",
+    "primary": "Trade & Export Controls",
+    "secondary": "Transparency & Accountability",
+    "sponsor": "Amo (D-RI)",
+    "cosponsors": "Shreve (R-IN); Meeks (D-NY); Lawler (R-NY); Kamlager-Dove (D-CA); Bera (D-CA); Sherman (D-CA)",
+    "cosponsorCount": "6",
+    "introduced": "2026-04-15",
+    "action": "Ordered to be Reported by the Yeas and Nays: 39 - 5. (2026-04-22)",
+    "summary": "Requires federal assistance for export-control compliance and expands related reporting requirements.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/8288",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/8288",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr8288ih/xml/BILLS-119hr8288ih.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8288.xml",
+      "https://www.bis.gov/media/documents/si-policy-statement-training-si-models-may-13-2025"
+    ]
+  },
+  {
+    "id": "H.R.8689",
+    "title": "Strategic Export Controls and Border Security Enhancement Act",
+    "chamber": "House",
+    "primary": "Government & Public-Sector AI",
+    "secondary": "Trade & Export Controls",
+    "sponsor": "Jackson (R-TX)",
+    "cosponsors": "Huizenga (R-MI); Salazar (R-FL)",
+    "cosponsorCount": "2",
+    "introduced": "2026-05-07",
+    "action": "Referred to the House Committee on Foreign Affairs. (2026-05-07)",
+    "summary": "Authorizes an export-controls and border-security office and requires a strategy addressing AI tools for risk identification and customs enforcement.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/8689",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/8689",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr8689ih/xml/BILLS-119hr8689ih.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8689.xml"
+    ]
+  },
+  {
+    "id": "H.R.8800",
+    "title": "National Defense Authorization Act for Fiscal Year 2027",
+    "chamber": "House",
+    "primary": "National Security & Defense",
+    "secondary": "Government & Public-Sector AI",
+    "sponsor": "Rogers (R-AL)",
+    "cosponsors": "Smith (D-WA)",
+    "cosponsorCount": "1",
+    "introduced": "2026-05-13",
+    "action": "Received in the Senate. (2026-09-14)",
+    "summary": "Authorizes defense AI-security pilots, joint AI research, and a secure AI data-center demonstration program within the fiscal year 2027 defense authorization package.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/8800",
+    "companions": [
+      {
+        "id": "S.4784",
+        "relationship": "Related bill; Related bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/8800",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr8800eh/xml/BILLS-119hr8800eh.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8800.xml"
+    ]
+  },
+  {
+    "id": "H.R.8959",
+    "title": "Semiconductor Superiority Act",
+    "chamber": "House",
+    "primary": "Semiconductors & Advanced Tech",
+    "secondary": "",
+    "sponsor": "Buchanan (R-FL)",
+    "cosponsors": "Sewell (D-AL); DelBene (D-WA); Steube (R-FL); Miller (R-WV); Fong (R-CA); Neguse (D-CO); Moolenaar (R-MI); Tenney (R-NY); Grothman (R-WI); Pettersen (D-CO)",
+    "cosponsorCount": "10",
+    "introduced": "2026-05-21",
+    "action": "Referred to the House Committee on Ways and Means. (2026-05-21)",
+    "summary": "Extends the advanced manufacturing investment-credit framework to semiconductor manufacturing facilities in outer space.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/8959",
+    "companions": [
+      {
+        "id": "S.4750",
+        "relationship": "Identical bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/8959",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr8959ih/xml/BILLS-119hr8959ih.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8959.xml",
+      "https://www.nist.gov/chips"
+    ]
+  },
+  {
+    "id": "H.R.8994",
+    "title": "Protect Working Musicians Act of 2026",
+    "chamber": "House",
+    "primary": "Intellectual Property",
+    "secondary": "AI Economy, Competition & Innovation",
+    "sponsor": "Ross (D-NC)",
+    "cosponsors": "Cohen (D-TN); Doggett (D-TX); Goldman (D-NY)",
+    "cosponsorCount": "3",
+    "introduced": "2026-05-21",
+    "action": "Referred to the House Committee on the Judiciary. (2026-05-21)",
+    "summary": "Allows independent music creators to negotiate collectively over licensing, including with generative-AI developers and deployers, subject to specified conditions.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/8994",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/8994",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr8994ih/xml/BILLS-119hr8994ih.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8994.xml"
+    ]
+  },
+  {
+    "id": "H.R.9482",
+    "title": "Health and Location Data Protection Act of 2026",
+    "chamber": "House",
+    "primary": "Privacy & Data Governance",
+    "secondary": "",
+    "sponsor": "Scanlon (D-PA)",
+    "cosponsors": "Velázquez (D-NY); Espaillat (D-NY); Jayapal (D-WA); Tlaib (D-MI); Beatty (D-OH); Thanedar (D-MI); Quigley (D-IL); Friedman (D-CA); Dexter (D-OR); Lofgren (D-CA); Deluzio (D-PA)",
+    "cosponsorCount": "11",
+    "introduced": "2026-06-25",
+    "action": "Referred to the House Committee on Energy and Commerce. (2026-06-25)",
+    "summary": "Prohibits data brokers from selling or transferring covered health and location data, including health inquiries entered into AI systems.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/9482",
+    "companions": [
+      {
+        "id": "S.4946",
+        "relationship": "Identical bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/9482",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr9482ih/xml/BILLS-119hr9482ih.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9482.xml"
+    ]
+  },
+  {
+    "id": "H.R.9629",
+    "title": "Protecting Communities from Data Center Impacts Act of 2026",
+    "chamber": "House",
+    "primary": "Data Centers, Energy & Infrastructure",
+    "secondary": "",
+    "sponsor": "Landsman (D-OH)",
+    "cosponsors": "Gonzalez (D-TX)",
+    "cosponsorCount": "1",
+    "introduced": "2026-07-09",
+    "action": "Referred to the House Committee on Energy and Commerce. (2026-07-09)",
+    "summary": "Requires a National Academies assessment of data centers’ environmental and public-health effects.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/9629",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/9629",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr9629ih/xml/BILLS-119hr9629ih.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9629.xml",
+      "https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub"
+    ]
+  },
+  {
+    "id": "H.R.9632",
+    "title": "Accelerating Innovation (AI) for Kids with Cancer Act",
+    "chamber": "House",
+    "primary": "Sector-Specific AI",
+    "secondary": "Standards, Testing & Research",
+    "sponsor": "McCaul (R-TX)",
+    "cosponsors": "Bera (D-CA); Kelly (R-PA)",
+    "cosponsorCount": "2",
+    "introduced": "2026-07-09",
+    "action": "Referred to the House Committee on Energy and Commerce. (2026-07-09)",
+    "summary": "Creates federal coordination to accelerate AI-driven pediatric-cancer research, diagnosis, treatment, and prevention, including work through the Childhood Cancer Data Initiative.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/9632",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/9632",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr9632ih/xml/BILLS-119hr9632ih.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9632.xml"
+    ]
+  },
+  {
+    "id": "H.R.10005",
+    "title": "Data Center Resource Disclosure Act",
+    "chamber": "House",
+    "primary": "Data Centers, Energy & Infrastructure",
+    "secondary": "Transparency & Accountability",
+    "sponsor": "Scholten (D-MI)",
+    "cosponsors": "Subramanyam (D-VA); Grijalva (D-AZ); Vindman (D-VA)",
+    "cosponsorCount": "3",
+    "introduced": "2026-07-30",
+    "action": "Referred to the House Committee on Energy and Commerce. (2026-07-30)",
+    "summary": "Requires annual federal surveys seeking voluntary data-center electricity and water consumption information and publication of the results.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10005",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/10005",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr10005ih/xml/BILLS-119hr10005ih.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10005.xml",
+      "https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub"
+    ]
+  },
+  {
+    "id": "H.R.10041",
+    "title": "Smart Data Center Policy Act",
+    "chamber": "House",
+    "primary": "Data Centers, Energy & Infrastructure",
+    "secondary": "",
+    "sponsor": "Vindman (D-VA)",
+    "cosponsors": "",
+    "cosponsorCount": "0",
+    "introduced": "2026-08-03",
+    "action": "Referred to the Committee on Transportation and Infrastructure, and in addition to the Committees on Armed Services, and Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned. (2026-08-03)",
+    "summary": "Requires a Commerce Department study of data-center siting near military installations, transportation facilities, and industrial zones.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10041",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/10041",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr10041ih/xml/BILLS-119hr10041ih.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10041.xml",
+      "https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub"
+    ]
+  },
+  {
+    "id": "H.R.10102",
+    "title": "Data Center Community Reinvestment Act of 2026",
+    "chamber": "House",
+    "primary": "Data Centers, Energy & Infrastructure",
+    "secondary": "",
+    "sponsor": "Salinas (D-OR)",
+    "cosponsors": "",
+    "cosponsorCount": "0",
+    "introduced": "2026-08-13",
+    "action": "Referred to the Committee on Ways and Means, and in addition to the Committees on Energy and Commerce, and Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned. (2026-08-13)",
+    "summary": "Creates an excise tax on covered data-center electricity consumption and establishes an Energy Technology Trust Fund.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10102",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/10102",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr10102ih/xml/BILLS-119hr10102ih.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10102.xml",
+      "https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub"
+    ]
+  },
+  {
+    "id": "H.R.10118",
+    "title": "No Data Center NDAs Act",
+    "chamber": "House",
+    "primary": "Data Centers, Energy & Infrastructure",
+    "secondary": "Transparency & Accountability",
+    "sponsor": "Barrett (R-MI)",
+    "cosponsors": "",
+    "cosponsorCount": "0",
+    "introduced": "2026-08-20",
+    "action": "Referred to the House Committee on House Administration. (2026-08-20)",
+    "summary": "Prohibits members of Congress from signing nondisclosure agreements as a condition of receiving data-center planning or development information.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10118",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/10118",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr10118ih/xml/BILLS-119hr10118ih.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10118.xml",
+      "https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub"
+    ]
+  },
+  {
+    "id": "H.R.10119",
+    "title": "Protecting Local Control of Data Centers Act",
+    "chamber": "House",
+    "primary": "Data Centers, Energy & Infrastructure",
+    "secondary": "",
+    "sponsor": "Barrett (R-MI)",
+    "cosponsors": "Moolenaar (R-MI); Shreve (R-IN); Wied (R-WI); Smith (R-NJ)",
+    "cosponsorCount": "4",
+    "introduced": "2026-08-20",
+    "action": "Referred to the House Committee on Energy and Commerce. (2026-08-20)",
+    "summary": "Prohibits federal agencies from overriding state and local data-center land-use, zoning, siting, or permitting authority on nonfederal land.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10119",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/10119",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr10119ih/xml/BILLS-119hr10119ih.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10119.xml",
+      "https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub"
+    ]
+  },
+  {
+    "id": "H.R.10130",
+    "title": "Army Quantum Readiness Act",
+    "chamber": "House",
+    "primary": "National Security & Defense",
+    "secondary": "Quantum Technology",
+    "sponsor": "Moore (R-NC)",
+    "cosponsors": "Harrigan (R-NC)",
+    "cosponsorCount": "1",
+    "introduced": "2026-08-20",
+    "action": "Referred to the House Committee on Armed Services. (2026-08-20)",
+    "summary": "Establishes an Army quantum-readiness initiative that evaluates quantum-enabled AI applications, infrastructure needs, and acquisition pathways.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10130",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/10130",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr10130ih/xml/BILLS-119hr10130ih.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10130.xml"
+    ]
+  },
+  {
+    "id": "H.R.10169",
+    "title": "To prohibit the provision of Federal financial benefit for the construction, expansion, or substantial rehabilitation of data centers on prime farmland and other certain farmland.",
+    "chamber": "House",
+    "primary": "Data Centers, Energy & Infrastructure",
+    "secondary": "",
+    "sponsor": "Miller (R-IL)",
+    "cosponsors": "",
+    "cosponsorCount": "0",
+    "introduced": "2026-08-27",
+    "action": "Referred to the House Committee on Energy and Commerce. (2026-08-27)",
+    "summary": "Prohibits federal financial benefits for data-center construction, expansion, or substantial rehabilitation on specified farmland.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10169",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/10169",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr10169ih/xml/BILLS-119hr10169ih.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10169.xml",
+      "https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub"
+    ]
+  },
+  {
+    "id": "H.R.10170",
+    "title": "Memory Chip Competitiveness Assessment Act of 2026",
+    "chamber": "House",
+    "primary": "Semiconductors & Advanced Tech",
+    "secondary": "Sector-Specific AI",
+    "sponsor": "Miller-Meeks (R-IA)",
+    "cosponsors": "Soto (D-FL)",
+    "cosponsorCount": "1",
+    "introduced": "2026-08-27",
+    "action": "Ordered to be Reported (Amended) by the Yeas and Nays: 45 - 0. (2026-09-16)",
+    "summary": "Requires a Commerce Department study of advanced-memory markets, including technologies that support AI, data centers, and autonomous vehicles.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10170",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/10170",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr10170ih/xml/BILLS-119hr10170ih.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10170.xml",
+      "https://www.nist.gov/chips"
+    ]
+  },
+  {
+    "id": "H.R.10321",
+    "title": "Responsible Data Center Siting Act of 2026",
+    "chamber": "House",
+    "primary": "Data Centers, Energy & Infrastructure",
+    "secondary": "",
+    "sponsor": "Subramanyam (D-VA)",
+    "cosponsors": "Quigley (D-IL); Carson (D-IN); Scholten (D-MI); Escobar (D-TX); Stanton (D-AZ); Levin (D-CA); Mrvan (D-IN)",
+    "cosponsorCount": "7",
+    "introduced": "2026-09-08",
+    "action": "Referred to the House Committee on Energy and Commerce. (2026-09-08)",
+    "summary": "Requires the Energy Department to establish best practices for data-center siting in consultation with other federal agencies.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10321",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/10321",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr10321ih/xml/BILLS-119hr10321ih.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10321.xml",
+      "https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub"
+    ]
+  },
+  {
+    "id": "H.R.10322",
+    "title": "Data Center Fair Share Act",
+    "chamber": "House",
+    "primary": "Data Centers, Energy & Infrastructure",
+    "secondary": "",
+    "sponsor": "Subramanyam (D-VA)",
+    "cosponsors": "",
+    "cosponsorCount": "0",
+    "introduced": "2026-09-08",
+    "action": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Transportation and Infrastructure, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned. (2026-09-08)",
+    "summary": "Requires large electricity customers to cover incremental infrastructure costs and withholds specified highway funds from states that do not adopt the federal standards.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10322",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/10322",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr10322ih/xml/BILLS-119hr10322ih.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10322.xml",
+      "https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub"
+    ]
+  },
+  {
+    "id": "H.R.10337",
+    "title": "16 & Up Social Media Act",
+    "chamber": "House",
+    "primary": "Children & Youth",
+    "secondary": "Online Speech & Platform Governance",
+    "sponsor": "Houchin (R-IN)",
+    "cosponsors": "Auchincloss (D-MA)",
+    "cosponsorCount": "1",
+    "introduced": "2026-09-10",
+    "action": "Referred to the House Committee on Energy and Commerce. (2026-09-10)",
+    "summary": "Prohibits covered social-media platforms from maintaining accounts for users under 16 and requires termination procedures and deletion of covered users’ data.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10337",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/10337",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr10337ih/xml/BILLS-119hr10337ih.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10337.xml",
+      "https://www.congress.gov/crs-product/IF12462"
+    ]
+  },
+  {
+    "id": "H.R.10448",
+    "title": "Reverse Big Ugly Tax Breaks for Data Centers Act",
+    "chamber": "House",
+    "primary": "Data Centers, Energy & Infrastructure",
+    "secondary": "",
+    "sponsor": "McDonald Rivet (D-MI)",
+    "cosponsors": "Davis (D-NC); Castor (D-FL); Davids (D-KS); Dean (D-PA); Deluzio (D-PA); Gonzalez (D-TX); Grijalva (D-AZ); Landsman (D-OH); Mannion (D-NY); Levin (D-CA); McClain Delaney (D-MD); McCollum (D-MN); Panetta (D-CA); Pappas (D-NH); Ross (D-NC); Stanton (D-AZ); Titus (D-NV); Torres (D-CA); Tran (D-CA); Vasquez (D-NM); Vindman (D-VA); Wasserman Schultz (D-FL); Salinas (D-OR); Larsen (D-WA); Houlahan (D-PA); Kaptur (D-OH); Sykes (D-OH); Foster (D-IL); Courtney (D-CT); DelBene (D-WA); Scholten (D-MI); Hoyle (D-OR); Schrier (D-WA)",
+    "cosponsorCount": "33",
+    "introduced": "2026-09-16",
+    "action": "Referred to the House Committee on Ways and Means. (2026-09-16)",
+    "summary": "Removes bonus-depreciation and opportunity-zone tax advantages for covered data-center property, expressly including AI facilities.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10448",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/10448",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr10448ih/xml/BILLS-119hr10448ih.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10448.xml",
+      "https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub"
+    ]
+  },
+  {
+    "id": "H.R.10467",
+    "title": "Data Center Fairness Fee Act of 2026",
+    "chamber": "House",
+    "primary": "Data Centers, Energy & Infrastructure",
+    "secondary": "",
+    "sponsor": "Tonko (D-NY)",
+    "cosponsors": "",
+    "cosponsorCount": "0",
+    "introduced": "2026-09-16",
+    "action": "Referred to the House Committee on Energy and Commerce. (2026-09-16)",
+    "summary": "Requires the Environmental Protection Agency to impose a charge on covered data centers’ annual electricity consumption.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10467",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/10467",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr10467ih/xml/BILLS-119hr10467ih.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10467.xml",
+      "https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub"
+    ]
+  },
+  {
+    "id": "H.R.10563",
+    "title": "Facial Recognition and Biometric Technology Moratorium Act of 2026",
+    "chamber": "House",
+    "primary": "Privacy & Data Governance",
+    "secondary": "Government & Public-Sector AI",
+    "sponsor": "Jayapal (D-WA)",
+    "cosponsors": "Tlaib (D-MI); Pressley (D-MA); Casar (D-TX); Chu (D-CA); McGovern (D-MA); Norton (D-DC); Ramirez (D-IL); Schakowsky (D-IL); DeSaulnier (D-CA); Lee (D-PA)",
+    "cosponsorCount": "10",
+    "introduced": "2026-09-24",
+    "action": "Referred to the Committee on the Judiciary, and in addition to the Committee on Oversight and Government Reform, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned. (2026-09-24)",
+    "summary": "Prohibits federal biometric surveillance without explicit statutory authorization and withholds specified public-safety grants from state and local governments using covered systems.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10563",
+    "companions": [
+      {
+        "id": "S.5544",
+        "relationship": "Related bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/10563",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr10563ih/xml/BILLS-119hr10563ih.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10563.xml"
+    ]
+  },
+  {
+    "id": "H.R.10570",
+    "title": "No Secrets for Data Centers Act of 2026",
+    "chamber": "House",
+    "primary": "Data Centers, Energy & Infrastructure",
+    "secondary": "",
+    "sponsor": "Landsman (D-OH)",
+    "cosponsors": "Barrett (R-MI); Raskin (D-MD); McGovern (D-MA)",
+    "cosponsorCount": "3",
+    "introduced": "2026-09-24",
+    "action": "Referred to the Committee on the Judiciary, and in addition to the Committees on Energy and Commerce, and Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned. (2026-09-24)",
+    "summary": "Limits enforceability of data-center nondisclosure clauses and bars public incentives conditioned on covered nondisclosure requirements.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10570",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/10570",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr10570ih/xml/BILLS-119hr10570ih.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10570.xml",
+      "https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub"
+    ]
+  },
+  {
+    "id": "H.R.10809",
+    "title": "Make Data Centers Pay Act",
+    "chamber": "House",
+    "primary": "Data Centers, Energy & Infrastructure",
+    "secondary": "",
+    "sponsor": "Vindman (D-VA)",
+    "cosponsors": "",
+    "cosponsorCount": "0",
+    "introduced": "2026-10-13",
+    "action": "Referred to the House Committee on Energy and Commerce. (2026-10-13)",
+    "summary": "Protects electricity ratepayers from costs associated with data-center and high-density computing loads, including AI training and inference.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10809",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/10809",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr10809ih/xml/BILLS-119hr10809ih.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10809.xml",
+      "https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub"
+    ]
+  },
+  {
+    "id": "H.R.10905",
+    "title": "No Personal Data in Grocery Pricing Act",
+    "chamber": "House",
+    "primary": "Sector-Specific AI",
+    "secondary": "Privacy & Data Governance",
+    "sponsor": "Vindman (D-VA)",
+    "cosponsors": "",
+    "cosponsorCount": "0",
+    "introduced": "2026-10-22",
+    "action": "Referred to the House Committee on Energy and Commerce. (2026-10-22)",
+    "summary": "Prohibits specified individualized, dynamic, and facial-recognition-based grocery pricing, including practices using AI and automated decision systems.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10905",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/10905",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr10905ih/xml/BILLS-119hr10905ih.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10905.xml"
+    ]
+  },
+  {
+    "id": "H.R.10950",
+    "title": "Data Center Oversight Act",
+    "chamber": "House",
+    "primary": "Data Centers, Energy & Infrastructure",
+    "secondary": "Transparency & Accountability",
+    "sponsor": "Vindman (D-VA)",
+    "cosponsors": "",
+    "cosponsorCount": "0",
+    "introduced": "2026-10-29",
+    "action": "Referred to the House Committee on Energy and Commerce. (2026-10-29)",
+    "summary": "Requires sponsors of large data centers to file public disclosures and directs the Energy Department to maintain a public database.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10950",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/10950",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr10950ih/xml/BILLS-119hr10950ih.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10950.xml",
+      "https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub"
+    ]
+  },
+  {
+    "id": "H.R.10976",
+    "title": "Community Control of Data Centers Act",
+    "chamber": "House",
+    "primary": "Data Centers, Energy & Infrastructure",
+    "secondary": "",
+    "sponsor": "Burchett (R-TN)",
+    "cosponsors": "",
+    "cosponsorCount": "0",
+    "introduced": "2026-11-10",
+    "action": "Referred to the House Committee on Energy and Commerce. (2026-11-10)",
+    "summary": "Conditions federal funding for data-center construction and operation on compliance with state and local approval requirements.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/10976",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/10976",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr10976ih/xml/BILLS-119hr10976ih.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10976.xml",
+      "https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub"
+    ]
+  },
+  {
+    "id": "H.R.11002",
+    "title": "Protecting Our Public Lands from Data Centers Act of 2026",
+    "chamber": "House",
+    "primary": "Data Centers, Energy & Infrastructure",
+    "secondary": "",
+    "sponsor": "Dexter (D-OR)",
+    "cosponsors": "Dean (D-PA); Randall (D-WA); Krishnamoorthi (D-IL); Stansbury (D-NM); Escobar (D-TX); Kamlager-Dove (D-CA); Grijalva (D-AZ); Scanlon (D-PA); Goodlander (D-NH); Pettersen (D-CO); Ocasio-Cortez (D-NY); Huffman (D-CA); Min (D-CA); Pingree (D-ME); Bonamici (D-OR); Garcia (D-TX)",
+    "cosponsorCount": "16",
+    "introduced": "2026-11-11",
+    "action": "Sponsor introductory remarks on measure. (CR H6202) (2026-11-12)",
+    "summary": "Prohibits construction of covered data centers on specified federal land.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11002",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/11002",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr11002ih/xml/BILLS-119hr11002ih.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11002.xml",
+      "https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub"
+    ]
+  },
+  {
+    "id": "H.R.11064",
+    "title": "Data Center Community Empowerment Act of 2026",
+    "chamber": "House",
+    "primary": "Data Centers, Energy & Infrastructure",
+    "secondary": "",
+    "sponsor": "Liccardo (D-CA)",
+    "cosponsors": "Begich (R-AK); Peters (D-CA); Houchin (R-IN)",
+    "cosponsorCount": "3",
+    "introduced": "2026-11-18",
+    "action": "Referred to the House Committee on Energy and Commerce. (2026-11-18)",
+    "summary": "Creates an Energy Department program providing communities with technical assistance on data-center development and its impacts.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11064",
+    "companions": [
+      {
+        "id": "S.5645",
+        "relationship": "Related bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/11064",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr11064ih/xml/BILLS-119hr11064ih.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11064.xml",
+      "https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub"
+    ]
+  },
+  {
+    "id": "H.R.11122",
+    "title": "To direct the Secretary of Energy to develop and maintain a website containing information regarding data centers and LEED certifications, and for other purposes.",
+    "chamber": "House",
+    "primary": "Data Centers, Energy & Infrastructure",
+    "secondary": "Transparency & Accountability",
+    "sponsor": "Soto (D-FL)",
+    "cosponsors": "",
+    "cosponsorCount": "0",
+    "introduced": "2026-11-19",
+    "action": "Referred to the House Committee on Energy and Commerce. (2026-11-19)",
+    "summary": "Requires an Energy Department website identifying LEED-certified data centers and explaining certification methodology.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11122",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/11122",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr11122ih/xml/BILLS-119hr11122ih.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11122.xml",
+      "https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub"
+    ]
+  },
+  {
+    "id": "H.R.11175",
+    "title": "Federal Data Center Bill of Rights Act",
+    "chamber": "House",
+    "primary": "Data Centers, Energy & Infrastructure",
+    "secondary": "",
+    "sponsor": "Dingell (D-MI)",
+    "cosponsors": "",
+    "cosponsorCount": "0",
+    "introduced": "2026-12-01",
+    "action": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Natural Resources, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned. (2026-12-01)",
+    "summary": "Establishes a federal data-center oversight office, changes permitting requirements, and requires assessments of water use and community impacts.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11175",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/11175",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr11175ih/xml/BILLS-119hr11175ih.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11175.xml",
+      "https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub"
+    ]
+  },
+  {
+    "id": "H.R.11193",
+    "title": "Patients Before Algorithms Act of 2026",
+    "chamber": "House",
+    "primary": "Sector-Specific AI",
+    "secondary": "Transparency & Accountability",
+    "sponsor": "Menendez (D-NJ)",
+    "cosponsors": "Chu (D-CA); Landsman (D-OH); Norton (D-DC)",
+    "cosponsorCount": "3",
+    "introduced": "2026-12-02",
+    "action": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on Ways and Means, and Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned. (2026-12-02)",
+    "summary": "Requires human review before specified AI-generated prior-authorization denials are issued and disclosure when AI initially denies a request.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/11193",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/11193",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr11193ih/xml/BILLS-119hr11193ih.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11193.xml"
+    ]
+  },
+  {
+    "id": "S.2",
+    "title": "Secure America Act",
+    "chamber": "Senate",
+    "primary": "Government & Public-Sector AI",
+    "secondary": "National Security & Defense",
+    "sponsor": "Graham (R-SC)",
+    "cosponsors": "",
+    "cosponsorCount": "0",
+    "introduced": "2026-05-20",
+    "action": "Became Public Law No: 119-98. (2026-06-10)",
+    "summary": "Funds border inspection and screening technologies, including AI, machine learning, and autonomous detection systems, within a broader homeland-security spending package.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/2",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s2enr/xml/BILLS-119s2enr.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2.xml"
+    ]
+  },
+  {
+    "id": "S.66",
+    "title": "Transparency in Bureaucratic Communications Act",
+    "chamber": "Senate",
+    "primary": "Online Speech & Platform Governance",
+    "secondary": "Transparency & Accountability",
+    "sponsor": "Schmitt (R-MO)",
+    "cosponsors": "",
+    "cosponsorCount": "0",
+    "introduced": "2025-01-09",
+    "action": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs. (2025-01-09)",
+    "summary": "Requires inspectors general to report on government communications concerning social-media platforms, including their data inputs, algorithms, and analysis tools.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/66",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/66",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s66is/xml/BILLS-119s66is.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s66.xml",
+      "https://www.congress.gov/crs-product/IF12462"
+    ]
+  },
+  {
+    "id": "S.97",
+    "title": "Securing Semiconductor Supply Chains Act",
+    "chamber": "Senate",
+    "primary": "Semiconductors & Advanced Tech",
+    "secondary": "Trade & Export Controls",
+    "sponsor": "Peters (D-MI)",
+    "cosponsors": "Blackburn (R-TN); Scott (R-FL)",
+    "cosponsorCount": "2",
+    "introduced": "2025-01-15",
+    "action": "Held at the desk. (2025-05-26)",
+    "summary": "Requires SelectUSA to coordinate with state economic-development organizations to attract investment in semiconductor manufacturing and report on those efforts.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/97",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/97",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s97es/xml/BILLS-119s97es.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s97.xml",
+      "https://www.nist.gov/chips"
+    ]
+  },
+  {
+    "id": "S.153",
+    "title": "Repeal the TikTok Ban Act",
+    "chamber": "Senate",
+    "primary": "Online Speech & Platform Governance",
+    "secondary": "",
+    "sponsor": "Paul (R-KY)",
+    "cosponsors": "",
+    "cosponsorCount": "0",
+    "introduced": "2025-01-20",
+    "action": "Read twice and referred to the Committee on Commerce, Science, and Transportation. (2025-01-20)",
+    "summary": "Repeals the Protecting Americans from Foreign Adversary Controlled Applications Act, including its divestiture requirements and restrictions on recommendation-algorithm and data-sharing relationships.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/153",
+    "companions": [
+      {
+        "id": "H.R.564",
+        "relationship": "Identical bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/153",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s153is/xml/BILLS-119s153is.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s153.xml",
+      "https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap123.htm",
+      "https://www.congress.gov/crs-product/IF12462"
+    ]
+  },
+  {
+    "id": "S.554",
+    "title": "United States-Israel Defense Partnership Act of 2025",
+    "chamber": "Senate",
+    "primary": "National Security & Defense",
+    "secondary": "Government & Public-Sector AI",
+    "sponsor": "Sullivan (R-AK)",
+    "cosponsors": "Peters (D-MI); Blumenthal (D-CT); Ricketts (R-NE); Rosen (D-NV); Budd (R-NC); Warner (D-VA); Hawley (R-MO); Banks (R-IN); Grassley (R-IA); Scott (R-FL); Fetterman (D-PA); Curtis (R-UT); Gallego (D-AZ); Kaine (D-VA); Gillibrand (D-NY); Ossoff (D-GA); McCormick (R-PA); Wyden (D-OR); Cortez Masto (D-NV); Cramer (R-ND); Lankford (R-OK); Collins (R-ME); Justice (R-WV); Booker (D-NJ); Blackburn (R-TN); Murkowski (R-AK); Crapo (R-ID); Cornyn (R-TX); Rounds (R-SD); Mullin (R-OK); Daines (R-MT); Cotton (R-AR)",
+    "cosponsorCount": "32",
+    "introduced": "2025-02-12",
+    "action": "Read twice and referred to the Committee on Foreign Relations. (2025-02-12)",
+    "summary": "Authorizes United States–Israel cooperation on emerging defense technologies, including AI, and expands related defense programs.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/554",
+    "companions": [
+      {
+        "id": "H.R.1229",
+        "relationship": "Identical bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/554",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s554is/xml/BILLS-119s554is.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s554.xml"
+    ]
+  },
+  {
+    "id": "S.652",
+    "title": "Protecting Patients from Deceptive Drug Ads Act",
+    "chamber": "Senate",
+    "primary": "Sector-Specific AI",
+    "secondary": "Government & Public-Sector AI",
+    "sponsor": "Durbin (D-IL)",
+    "cosponsors": "Marshall (R-KS)",
+    "cosponsorCount": "1",
+    "introduced": "2025-02-20",
+    "action": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions. (text: CR S1129-1130) (2025-02-20)",
+    "summary": "Changes oversight of prescription-drug communications and directs work on analytical tools, including potential AI applications for reviewing public drug communications.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/652",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/652",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s652is/xml/BILLS-119s652is.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s652.xml"
+    ]
+  },
+  {
+    "id": "S.744",
+    "title": "Maintaining American Superiority by Improving Export Control Transparency Act",
+    "chamber": "Senate",
+    "primary": "Trade & Export Controls",
+    "secondary": "Transparency & Accountability",
+    "sponsor": "Banks (R-IN)",
+    "cosponsors": "Warner (D-VA)",
+    "cosponsorCount": "1",
+    "introduced": "2025-02-26",
+    "action": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs. (2025-02-26)",
+    "summary": "Expands congressional access to information about export-control licensing decisions.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/744",
+    "companions": [
+      {
+        "id": "H.R.1316",
+        "relationship": "Identical bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/744",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s744is/xml/BILLS-119s744is.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s744.xml",
+      "https://www.bis.gov/media/documents/si-policy-statement-training-si-models-may-13-2025"
+    ]
+  },
+  {
+    "id": "S.753",
+    "title": "Strengthening Exports Against China Act",
+    "chamber": "Senate",
+    "primary": "AI Economy, Competition & Innovation",
+    "secondary": "Trade & Export Controls",
+    "sponsor": "Cortez Masto (D-NV)",
+    "cosponsors": "Rounds (R-SD)",
+    "cosponsorCount": "1",
+    "introduced": "2025-02-26",
+    "action": "Committee on Banking, Housing, and Urban Affairs. Hearings held. (2026-03-26)",
+    "summary": "Excludes certain Export-Import Bank financing under the China and Transformational Exports program from default-rate calculations that trigger lending restrictions.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/753",
+    "companions": [
+      {
+        "id": "H.R.1615",
+        "relationship": "Identical bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/753",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s753is/xml/BILLS-119s753is.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s753.xml",
+      "https://uscode.house.gov/us/usc/119-142/t12/s635/"
+    ]
+  },
+  {
+    "id": "S.836",
+    "title": "Children and Teens’ Online Privacy Protection Act",
+    "chamber": "Senate",
+    "primary": "Privacy & Data Governance",
+    "secondary": "Children & Youth",
+    "sponsor": "Markey (D-MA)",
+    "cosponsors": "Cassidy (R-LA); Cantwell (D-WA); Schatz (D-HI); Capito (R-WV); Klobuchar (D-MN); Crapo (R-ID); Wyden (D-OR); Grassley (R-IA); Luján (D-NM); Blumenthal (D-CT); Merkley (D-OR); Welch (D-VT); King (I-ME); Kelly (D-AZ); Britt (R-AL); Heinrich (D-NM); Ossoff (D-GA); Schumer (D-NY); Cornyn (R-TX); Kim (D-NJ); McCormick (R-PA)",
+    "cosponsorCount": "21",
+    "introduced": "2025-03-04",
+    "action": "Held at the desk. (2026-03-16)",
+    "summary": "Strengthens children’s and teens’ online privacy protections, including personal-data collection, use, deletion, profiling, and individual-specific advertising rules.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/836",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/836",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s836es/xml/BILLS-119s836es.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s836.xml",
+      "https://www.congress.gov/crs-product/IF12462"
+    ]
+  },
+  {
+    "id": "S.1071",
+    "title": "National Defense Authorization Act for Fiscal Year 2026",
+    "chamber": "Senate",
+    "primary": "National Security & Defense",
+    "secondary": "Government & Public-Sector AI",
+    "sponsor": "Cornyn (R-TX)",
+    "cosponsors": "Cruz (R-TX)",
+    "cosponsorCount": "1",
+    "introduced": "2025-03-14",
+    "action": "Became Public Law No: 119-60. (2025-12-18)",
+    "summary": "Authorizes a defense AI institute, biological data for AI, AI-enabled logistics, and generative-AI training pilots within the fiscal year 2026 defense authorization package.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1071",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/1071",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s1071enr/xml/BILLS-119s1071enr.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1071.xml"
+    ]
+  },
+  {
+    "id": "S.1475",
+    "title": "Clean Cloud Act of 2025",
+    "chamber": "Senate",
+    "primary": "Data Centers, Energy & Infrastructure",
+    "secondary": "",
+    "sponsor": "Whitehouse (D-RI)",
+    "cosponsors": "Fetterman (D-PA)",
+    "cosponsorCount": "1",
+    "introduced": "2025-04-10",
+    "action": "Read twice and referred to the Committee on Environment and Public Works. (2025-04-10)",
+    "summary": "Requires electricity-consumption reporting and establishes emissions standards for covered data centers and cryptocurrency-mining facilities.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1475",
+    "companions": [
+      {
+        "id": "H.R.6179",
+        "relationship": "Identical bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/1475",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s1475is/xml/BILLS-119s1475is.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1475.xml",
+      "https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub"
+    ]
+  },
+  {
+    "id": "S.1691",
+    "title": "Traveler Privacy Protection Act of 2025",
+    "chamber": "Senate",
+    "primary": "Privacy & Data Governance",
+    "secondary": "Government & Public-Sector AI",
+    "sponsor": "Merkley (D-OR)",
+    "cosponsors": "Kennedy (R-LA); Markey (D-MA); Marshall (R-KS); Van Hollen (D-MD); Daines (R-MT)",
+    "cosponsorCount": "5",
+    "introduced": "2025-05-08",
+    "action": "Read twice and referred to the Committee on Commerce, Science, and Transportation. (2025-05-08)",
+    "summary": "Limits airport facial-recognition technology and sets rules distinguishing identity verification from one-to-many biometric identification.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1691",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/1691",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s1691is/xml/BILLS-119s1691is.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1691.xml"
+    ]
+  },
+  {
+    "id": "S.1745",
+    "title": "Dismantling Ideological Policies for Semiconductors and Science Act",
+    "chamber": "Senate",
+    "primary": "Semiconductors & Advanced Tech",
+    "secondary": "Education, Workforce & Literacy",
+    "sponsor": "Cotton (R-AR)",
+    "cosponsors": "Blackburn (R-TN); Ricketts (R-NE); Young (R-IN); Schmitt (R-MO); Cornyn (R-TX)",
+    "cosponsorCount": "5",
+    "introduced": "2025-05-13",
+    "action": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions. (2025-05-13)",
+    "summary": "Repeals and revises specified CHIPS and science-program requirements, including microelectronics education eligibility and technology-research provisions.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1745",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/1745",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s1745is/xml/BILLS-119s1745is.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1745.xml",
+      "https://www.nist.gov/chips"
+    ]
+  },
+  {
+    "id": "S.1829",
+    "title": "STOP CSAM Act of 2025",
+    "chamber": "Senate",
+    "primary": "Children & Youth",
+    "secondary": "Synthetic Media & Content",
+    "sponsor": "Hawley (R-MO)",
+    "cosponsors": "Durbin (D-IL); Klobuchar (D-MN); Grassley (R-IA); Kelly (D-AZ); Britt (R-AL); Moody (R-FL); Hyde-Smith (R-MS); Blumenthal (D-CT); Kennedy (R-LA); Gallego (D-AZ); Shaheen (D-NH); Lankford (R-OK); Cortez Masto (D-NV); Justice (R-WV); Tillis (R-NC); Fetterman (D-PA); Blackburn (R-TN); Risch (R-ID); Cotton (R-AR); Collins (R-ME); Coons (D-DE); Luján (D-NM); King (I-ME); Schiff (D-CA); Armstrong (R-OK); Marshall (R-KS); Capito (R-WV); Reed (D-RI); Duckworth (D-IL); Barrasso (R-WY); Boozman (R-AR)",
+    "cosponsorCount": "31",
+    "introduced": "2025-05-21",
+    "action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 106. (2025-06-26)",
+    "summary": "Expands protections and remedies for child sexual-exploitation victims and changes platform reporting, including identification of AI-generated abuse imagery.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1829",
+    "companions": [
+      {
+        "id": "H.R.3921",
+        "relationship": "Identical bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/1829",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s1829rs/xml/BILLS-119s1829rs.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1829.xml"
+    ]
+  },
+  {
+    "id": "S.2262",
+    "title": "American Voices in Federal Lands Act",
+    "chamber": "Senate",
+    "primary": "Government & Public-Sector AI",
+    "secondary": "Online Speech & Platform Governance",
+    "sponsor": "Barrasso (R-WY)",
+    "cosponsors": "Lummis (R-WY); Crapo (R-ID); Risch (R-ID); Curtis (R-UT); Daines (R-MT); Sheehy (R-MT); Sullivan (R-AK)",
+    "cosponsorCount": "7",
+    "introduced": "2025-07-10",
+    "action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 701. (2026-11-12)",
+    "summary": "Limits consideration of public comments on Bureau of Land Management rules to United States citizens and requires CAPTCHA verification to deter AI-generated public participation.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2262",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/2262",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s2262rs/xml/BILLS-119s2262rs.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2262.xml"
+    ]
+  },
+  {
+    "id": "S.3193",
+    "title": "Algorithm Accountability Act",
+    "chamber": "Senate",
+    "primary": "Transparency & Accountability",
+    "secondary": "Online Speech & Platform Governance",
+    "sponsor": "Curtis (R-UT)",
+    "cosponsors": "Kelly (D-AZ)",
+    "cosponsorCount": "1",
+    "introduced": "2025-11-18",
+    "action": "Read twice and referred to the Committee on Commerce, Science, and Transportation. (2025-11-18)",
+    "summary": "Creates a duty of care for social-media recommendation algorithms and limits Section 230 protections for covered platforms.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3193",
+    "companions": [
+      {
+        "id": "H.R.6266",
+        "relationship": "Identical bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/3193",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s3193is/xml/BILLS-119s3193is.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3193.xml",
+      "https://www.congress.gov/crs-product/IF12462"
+    ]
+  },
+  {
+    "id": "S.3301",
+    "title": "Chip Equipment Quality, Usefulness, and Integrity Protection Act of 2026",
+    "chamber": "Senate",
+    "primary": "Semiconductors & Advanced Tech",
+    "secondary": "Trade & Export Controls",
+    "sponsor": "Kelly (D-AZ)",
+    "cosponsors": "Blackburn (R-TN); Sheehy (R-MT); Luján (D-NM)",
+    "cosponsorCount": "3",
+    "introduced": "2025-12-02",
+    "action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 727. (2026-11-20)",
+    "summary": "Prohibits specified purchases of semiconductor manufacturing equipment from foreign entities of concern and their subsidiaries.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3301",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/3301",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s3301rs/xml/BILLS-119s3301rs.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3301.xml",
+      "https://www.nist.gov/chips"
+    ]
+  },
+  {
+    "id": "S.3374",
+    "title": "SAFE Chips Act of 2025",
+    "chamber": "Senate",
+    "primary": "Trade & Export Controls",
+    "secondary": "Semiconductors & Advanced Tech",
+    "sponsor": "Ricketts (R-NE)",
+    "cosponsors": "Coons (D-DE); Cotton (R-AR); Shaheen (D-NH); McCormick (R-PA); Kim (D-NJ); Banks (R-IN); Warren (D-MA); Sullivan (R-AK); Kaine (D-VA)",
+    "cosponsorCount": "9",
+    "introduced": "2025-12-04",
+    "action": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs. (2025-12-04)",
+    "summary": "Restricts export licensing of advanced integrated circuits to foreign adversaries and requires assessment of effects on Chinese AI and military capabilities.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3374",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/3374",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s3374is/xml/BILLS-119s3374is.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3374.xml"
+    ]
+  },
+  {
+    "id": "S.3680",
+    "title": "Eliminating Bias in Algorithmic Systems Act of 2026",
+    "chamber": "Senate",
+    "primary": "Transparency & Accountability",
+    "secondary": "Government & Public-Sector AI",
+    "sponsor": "Markey (D-MA)",
+    "cosponsors": "Merkley (D-OR); Welch (D-VT); Warren (D-MA); Schiff (D-CA); Wyden (D-OR); Booker (D-NJ)",
+    "cosponsorCount": "6",
+    "introduced": "2026-01-15",
+    "action": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs. (2026-01-15)",
+    "summary": "Requires covered federal agencies to maintain civil-rights expertise and report on bias, discrimination, and other harms from consequential algorithms, including AI systems.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3680",
+    "companions": [
+      {
+        "id": "H.R.7110",
+        "relationship": "Identical bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/3680",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s3680is/xml/BILLS-119s3680is.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3680.xml"
+    ]
+  },
+  {
+    "id": "S.4067",
+    "title": "Land Grant Research Prioritization Act of 2026",
+    "chamber": "Senate",
+    "primary": "Sector-Specific AI",
+    "secondary": "Standards, Testing & Research",
+    "sponsor": "Ossoff (D-GA)",
+    "cosponsors": "Moody (R-FL); Warnock (D-GA); Scott (R-FL)",
+    "cosponsorCount": "3",
+    "introduced": "2026-03-11",
+    "action": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry. (2026-03-11)",
+    "summary": "Adds agricultural AI development and evaluation, including specialty-crop applications, to federal research-and-extension grant priorities.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4067",
+    "companions": [
+      {
+        "id": "H.R.7734",
+        "relationship": "Identical bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/4067",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s4067is/xml/BILLS-119s4067is.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4067.xml"
+    ]
+  },
+  {
+    "id": "S.4429",
+    "title": "Connected Vehicle Security Act of 2026",
+    "chamber": "Senate",
+    "primary": "Sector-Specific AI",
+    "secondary": "Trade & Export Controls",
+    "sponsor": "Moreno (R-OH)",
+    "cosponsors": "Slotkin (D-MI); Cotton (R-AR); Schmitt (R-MO); Tuberville (R-AL); Ricketts (R-NE); Hawley (R-MO); Capito (R-WV); Fischer (R-NE); Baldwin (D-WI); Lummis (R-WY); Cramer (R-ND); Budd (R-NC); Curtis (R-UT); Sheehy (R-MT); Sullivan (R-AK); Blackburn (R-TN); Banks (R-IN); Moran (R-KS); Justice (R-WV); Collins (R-ME); Schumer (D-NY); McCormick (R-PA); Ernst (R-IA); Cornyn (R-TX); Moody (R-FL); Husted (R-OH); Scott (R-FL); Gallego (D-AZ); Marshall (R-KS); Shaheen (D-NH); Hickenlooper (D-CO); Peters (D-MI); Kelly (D-AZ); Hyde-Smith (R-MS); Padilla (D-CA); Rosen (D-NV); Barrasso (R-WY); Hassan (D-NH); Heinrich (D-NM); Armstrong (R-OK); Merkley (D-OR); Coons (D-DE); Blumenthal (D-CT); Schiff (D-CA); Warren (D-MA); Klobuchar (D-MN); Boozman (R-AR); Lankford (R-OK); Cortez Masto (D-NV); Smith (D-MN); Daines (R-MT); Rounds (R-SD); Hoeven (R-ND); Young (R-IN); Murphy (D-CT); Wicker (R-MS); Lee (R-UT); Hagerty (R-TN); Risch (R-ID); Grassley (R-IA); Britt (R-AL); Hern (R-OK); Scott (R-SC); Graham (R-SC)",
+    "cosponsorCount": "64",
+    "introduced": "2026-04-29",
+    "action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 671. (2026-09-22)",
+    "summary": "Restricts connected vehicles and related software and hardware associated with foreign adversaries, including AI components enabling automated driving.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4429",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/4429",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s4429rs/xml/BILLS-119s4429rs.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4429.xml"
+    ]
+  },
+  {
+    "id": "S.4750",
+    "title": "Semiconductor Superiority Act",
+    "chamber": "Senate",
+    "primary": "Semiconductors & Advanced Tech",
+    "secondary": "",
+    "sponsor": "Budd (R-NC)",
+    "cosponsors": "Bennet (D-CO)",
+    "cosponsorCount": "1",
+    "introduced": "2026-06-11",
+    "action": "Read twice and referred to the Committee on Finance. (2026-06-11)",
+    "summary": "Extends the advanced manufacturing investment-credit framework to semiconductor manufacturing facilities in outer space.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4750",
+    "companions": [
+      {
+        "id": "H.R.8959",
+        "relationship": "Identical bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/4750",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s4750is/xml/BILLS-119s4750is.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4750.xml",
+      "https://www.nist.gov/chips"
+    ]
+  },
+  {
+    "id": "S.4784",
+    "title": "National Defense Authorization Act for Fiscal Year 2027",
+    "chamber": "Senate",
+    "primary": "National Security & Defense",
+    "secondary": "Government & Public-Sector AI",
+    "sponsor": "Wicker (R-MS)",
+    "cosponsors": "",
+    "cosponsorCount": "0",
+    "introduced": "2026-06-15",
+    "action": "Motion to proceed to consideration of measure made in Senate. (CR S4276) (2026-07-27)",
+    "summary": "Requires AI-agent security standards, AI procurement competition, and AI-assisted cybersecurity work within the fiscal year 2027 defense authorization package.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4784",
+    "companions": [
+      {
+        "id": "H.R.8800",
+        "relationship": "Related bill; Related bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/4784",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s4784rs/xml/BILLS-119s4784rs.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4784.xml"
+    ]
+  },
+  {
+    "id": "S.4810",
+    "title": "CHIPS Training in America Act of 2026",
+    "chamber": "Senate",
+    "primary": "Semiconductors & Advanced Tech",
+    "secondary": "Education, Workforce & Literacy",
+    "sponsor": "Kelly (D-AZ)",
+    "cosponsors": "Budd (R-NC)",
+    "cosponsorCount": "1",
+    "introduced": "2026-06-17",
+    "action": "Read twice and referred to the Committee on Commerce, Science, and Transportation. (2026-06-17)",
+    "summary": "Authorizes semiconductor education and workforce grants, national-center activities, and a microelectronics workforce strategy.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4810",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/4810",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s4810is/xml/BILLS-119s4810is.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4810.xml",
+      "https://www.nist.gov/chips"
+    ]
+  },
+  {
+    "id": "S.4835",
+    "title": "Bureau of Industry and Security License Administration Enhancement Act",
+    "chamber": "Senate",
+    "primary": "Trade & Export Controls",
+    "secondary": "Semiconductors & Advanced Tech",
+    "sponsor": "Cramer (R-ND)",
+    "cosponsors": "Kim (D-NJ)",
+    "cosponsorCount": "1",
+    "introduced": "2026-06-18",
+    "action": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs. (2026-06-18)",
+    "summary": "Changes export-license administration, establishes technical advisory committees covering AI and other technologies, and requires review of controlled integrated circuits.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4835",
+    "companions": [
+      {
+        "id": "H.R.8284",
+        "relationship": "Related bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/4835",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s4835is/xml/BILLS-119s4835is.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4835.xml"
+    ]
+  },
+  {
+    "id": "S.4883",
+    "title": "A bill to amend the Export Control Reform Act of 2018 to increase the civil penalties that may be imposed under that Act.",
+    "chamber": "Senate",
+    "primary": "Trade & Export Controls",
+    "secondary": "Transparency & Accountability",
+    "sponsor": "Kennedy (R-LA)",
+    "cosponsors": "Kim (D-NJ)",
+    "cosponsorCount": "1",
+    "introduced": "2026-06-24",
+    "action": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs. (2026-06-24)",
+    "summary": "Increases civil penalties for violations of the Export Control Reform Act.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4883",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/4883",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s4883is/xml/BILLS-119s4883is.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4883.xml",
+      "https://www.bis.gov/media/documents/si-policy-statement-training-si-models-may-13-2025"
+    ]
+  },
+  {
+    "id": "S.4946",
+    "title": "Health and Location Data Protection Act of 2026",
+    "chamber": "Senate",
+    "primary": "Privacy & Data Governance",
+    "secondary": "",
+    "sponsor": "Warren (D-MA)",
+    "cosponsors": "Sanders (I-VT); Whitehouse (D-RI); Wyden (D-OR); Merkley (D-OR)",
+    "cosponsorCount": "4",
+    "introduced": "2026-07-13",
+    "action": "Read twice and referred to the Committee on Commerce, Science, and Transportation. (2026-07-13)",
+    "summary": "Prohibits data brokers from selling or transferring covered health and location data, including health inquiries entered into AI systems.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4946",
+    "companions": [
+      {
+        "id": "H.R.9482",
+        "relationship": "Identical bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/4946",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s4946is/xml/BILLS-119s4946is.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4946.xml"
+    ]
+  },
+  {
+    "id": "S.5254",
+    "title": "Civil Nuclear Export Act of 2026",
+    "chamber": "Senate",
+    "primary": "AI Economy, Competition & Innovation",
+    "secondary": "Trade & Export Controls",
+    "sponsor": "Risch (R-ID)",
+    "cosponsors": "Warner (D-VA)",
+    "cosponsorCount": "1",
+    "introduced": "2026-08-05",
+    "action": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs. (2026-08-05)",
+    "summary": "Changes Export-Import Bank civil-nuclear financing rules and default-rate treatment for the China and Transformational Exports program.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5254",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/5254",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s5254is/xml/BILLS-119s5254is.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5254.xml",
+      "https://uscode.house.gov/us/usc/119-142/t12/s635/"
+    ]
+  },
+  {
+    "id": "S.5380",
+    "title": "A bill to provide for a ten-year statute of limitations for export control violations under the Export Control Reform Act of 2018.",
+    "chamber": "Senate",
+    "primary": "Trade & Export Controls",
+    "secondary": "Transparency & Accountability",
+    "sponsor": "Husted (R-OH)",
+    "cosponsors": "Warner (D-VA)",
+    "cosponsorCount": "1",
+    "introduced": "2026-08-07",
+    "action": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs. (2026-08-07)",
+    "summary": "Establishes a ten-year statute of limitations for export-control violations under the Export Control Reform Act.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5380",
+    "companions": [
+      {
+        "id": "H.R.8202",
+        "relationship": "Identical bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/5380",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s5380is/xml/BILLS-119s5380is.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5380.xml",
+      "https://www.bis.gov/media/documents/si-policy-statement-training-si-models-may-13-2025"
+    ]
+  },
+  {
+    "id": "S.5418",
+    "title": "No Tax Breaks for Data Centers Act",
+    "chamber": "Senate",
+    "primary": "Data Centers, Energy & Infrastructure",
+    "secondary": "",
+    "sponsor": "Hawley (R-MO)",
+    "cosponsors": "",
+    "cosponsorCount": "0",
+    "introduced": "2026-09-16",
+    "action": "Read twice and referred to the Committee on Finance. (2026-09-16)",
+    "summary": "Excludes data centers from opportunity-zone tax benefits.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5418",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/5418",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s5418is/xml/BILLS-119s5418is.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5418.xml",
+      "https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub"
+    ]
+  },
+  {
+    "id": "S.5459",
+    "title": "Agricultural Data Privacy Act of 2026",
+    "chamber": "Senate",
+    "primary": "Privacy & Data Governance",
+    "secondary": "",
+    "sponsor": "Ricketts (R-NE)",
+    "cosponsors": "",
+    "cosponsorCount": "0",
+    "introduced": "2026-09-23",
+    "action": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry. (2026-09-23)",
+    "summary": "Establishes agricultural producers’ ownership and control of farm data and requires written consent and contract disclosures for its sale.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5459",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/5459",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s5459is/xml/BILLS-119s5459is.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5459.xml"
+    ]
+  },
+  {
+    "id": "S.5544",
+    "title": "Facial Recognition and Biometric Technology Moratorium Act of 2026",
+    "chamber": "Senate",
+    "primary": "Privacy & Data Governance",
+    "secondary": "Government & Public-Sector AI",
+    "sponsor": "Markey (D-MA)",
+    "cosponsors": "Merkley (D-OR); Wyden (D-OR); Warren (D-MA)",
+    "cosponsorCount": "3",
+    "introduced": "2026-09-24",
+    "action": "Read twice and referred to the Committee on the Judiciary. (2026-09-24)",
+    "summary": "Prohibits federal biometric surveillance without explicit statutory authorization and withholds specified public-safety grants from state and local governments using covered systems.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5544",
+    "companions": [
+      {
+        "id": "H.R.10563",
+        "relationship": "Related bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/5544",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s5544is/xml/BILLS-119s5544is.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5544.xml"
+    ]
+  },
+  {
+    "id": "S.5594",
+    "title": "Data Protection Act of 2026",
+    "chamber": "Senate",
+    "primary": "Privacy & Data Governance",
+    "secondary": "Transparency & Accountability",
+    "sponsor": "Gillibrand (D-NY)",
+    "cosponsors": "",
+    "cosponsorCount": "0",
+    "introduced": "2026-09-29",
+    "action": "Read twice and referred to the Committee on Commerce, Science, and Transportation. (2026-09-29)",
+    "summary": "Creates a Data Protection Agency with oversight of personal-data processing and automated decision systems, including authority to seek remedies involving unlawfully obtained algorithms and datasets.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5594",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/5594",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s5594is/xml/BILLS-119s5594is.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5594.xml"
+    ]
+  },
+  {
+    "id": "S.5645",
+    "title": "Data Center Community Empowerment Act of 2026",
+    "chamber": "Senate",
+    "primary": "Data Centers, Energy & Infrastructure",
+    "secondary": "",
+    "sponsor": "Curtis (R-UT)",
+    "cosponsors": "Blunt Rochester (D-DE)",
+    "cosponsorCount": "1",
+    "introduced": "2026-09-30",
+    "action": "Read twice and referred to the Committee on Energy and Natural Resources. (2026-09-30)",
+    "summary": "Creates an Energy Department program providing communities with technical assistance on data-center development and its impacts.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5645",
+    "companions": [
+      {
+        "id": "H.R.11064",
+        "relationship": "Related bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/5645",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s5645is/xml/BILLS-119s5645is.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5645.xml",
+      "https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub"
+    ]
+  },
+  {
+    "id": "S.5653",
+    "title": "Bipartisan American Affordability and Jobs Act of 2026",
+    "chamber": "Senate",
+    "primary": "Government & Public-Sector AI",
+    "secondary": "",
+    "sponsor": "Capito (R-WV)",
+    "cosponsors": "Lee (R-UT); Whitehouse (D-RI); Heinrich (D-NM)",
+    "cosponsorCount": "3",
+    "introduced": "2026-09-30",
+    "action": "Read twice and referred to the Committee on Energy and Natural Resources. (2026-09-30)",
+    "summary": "Establishes AI-supported environmental-review procedures and congressional access to agency-specific AI configurations within a broader permitting-reform package.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5653",
+    "companions": [
+      {
+        "id": "H.R.2347",
+        "relationship": "Related bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/5653",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s5653is/xml/BILLS-119s5653is.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5653.xml"
+    ]
+  },
+  {
+    "id": "S.5658",
+    "title": "A bill to prohibit the construction of data centers on Federal land, and for other purposes.",
+    "chamber": "Senate",
+    "primary": "Data Centers, Energy & Infrastructure",
+    "secondary": "",
+    "sponsor": "Wyden (D-OR)",
+    "cosponsors": "",
+    "cosponsorCount": "0",
+    "introduced": "2026-09-30",
+    "action": "Read twice and referred to the Committee on Energy and Natural Resources. (2026-09-30)",
+    "summary": "Prohibits construction of covered data centers on specified federal land.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5658",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/5658",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s5658is/xml/BILLS-119s5658is.xml",
+      "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5658.xml",
+      "https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub"
+    ]
   }
 ]

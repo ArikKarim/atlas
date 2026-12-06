@@ -8744,5 +8744,12 @@
       "sections": [],
       "backgroundSources": []
     }
+  },
+  "publication": {
+    "approvedAt": "2026-12-05",
+    "addedAt": "2026-12-06T00:44:26.891Z",
+    "added": 111,
+    "resultingBillCount": 471,
+    "plan": "data/material-impact-additions.json"
   }
 }

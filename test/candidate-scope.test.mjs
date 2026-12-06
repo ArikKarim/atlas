@@ -2,7 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import { Script, runInNewContext } from "node:vm";
-import { assessCandidate, screenReport, categoryRules, focusDefinitions, reviewGroups } from "../scripts/candidate-scope.mjs";
+import { assessCandidate, screenReport, categoryRules, focusDefinitions, reviewGroups, materialReview } from "../scripts/candidate-scope.mjs";
 import { findCandidates, scopeRules } from "../scripts/discover-congress.mjs";
 import { reviewHtml } from "../scripts/review-page.mjs";
 import { validateDecisions } from "../scripts/review-candidates.mjs";
@@ -43,7 +43,7 @@ test("screening retains decisions and source dates and identifies real-record ca
   assert.equal(report.candidates.find(b => b.id === savedId).note, "Keep this review note.");
   assert.equal(report.candidates.find(b => b.id === savedId).decision, "defer");
   for (const [id, group] of [["H.R.8048", 3], ["H.R.1", 1], ["H.R.1709", 1], ["H.R.3218", 1], ["H.R.6356", 0], ["H.R.9899", 2]])
-    assert.equal(assessCandidate(report.candidates.find(b => b.id === id) || approved.find(b => b.id === id)).reviewGroup, reviewGroups[group], id);
+    assert.equal(assessCandidate(report.candidates.find(b => b.id === id) || approved.find(b => b.id === id) || materialReview.records[id]).reviewGroup, reviewGroups[group], id);
   for (const b of report.candidates) {
     for (const area of b.areas) assert.ok(focusDefinitions[area]);
     for (const evidence of b.evidence) assert.ok(focusDefinitions[evidence.area], evidence.area);

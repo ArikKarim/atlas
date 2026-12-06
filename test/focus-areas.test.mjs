@@ -15,8 +15,8 @@ test('every bill has a reviewed, defined focus area and no placeholder or duplic
 });
 
 test('reviewed companion pairs and import plans retain consistent focus assignments',async()=>{
- const bills=normalize(await read('public/bills.json')),byId=new Map(bills.map(b=>[b.id,b])),plan=await read('data/companion-additions.json');
- for(const b of bills)for(const companion of b.companions||[]){const other=byId.get(companion.id);if(!other)continue;assert.equal(b.primary,other.primary,b.id+' / '+other.id);assert.equal(b.secondary,other.secondary,b.id+' / '+other.id);}
+ const bills=normalize(await read('public/bills.json')),byId=new Map(bills.map(b=>[b.id,b])),plan=await read('data/companion-additions.json'),review=await read('data/focus-area-review.json');
+ for(const b of bills)for(const companion of b.companions||[]){const other=byId.get(companion.id);if(!other)continue;const exception=review.companionFocusExceptions?.find(e=>e.records[b.id]&&e.records[other.id]);if(exception){assert.ok(exception.reason&&exception.sources.length);for(const row of [b,other])assert.deepEqual({primary:row.primary,secondary:row.secondary},exception.records[row.id]);}else{assert.equal(b.primary,other.primary,b.id+' / '+other.id);assert.equal(b.secondary,other.secondary,b.id+' / '+other.id);}}
  for(const entry of plan.additions){const b=byId.get(entry.id);assert.equal(b.primary,entry.primary);assert.equal(b.secondary,entry.secondary||'');}
 });
 

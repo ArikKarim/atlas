@@ -40,8 +40,8 @@ export function verifiedRows(additions, snapshot) {
   });
 }
 
-export async function addCandidates(apiKey, { verifiedSnapshot, actionHistories } = {}) {
-  const plan = await read("data/candidate-additions.json"), raw = await read("public/bills.json");
+export async function addCandidates(apiKey, { verifiedSnapshot, actionHistories, planFile = "data/candidate-additions.json", auditFile = "data/candidate-additions-audit.json" } = {}) {
+  const plan = await read(planFile), raw = await read("public/bills.json");
   const additions = selectAdditions(plan, raw);
   if (!additions.length) { console.log("Approved candidates already tracked; no duplicate identities added."); return; }
   const now = new Date().toISOString(), previous = await read("public/congress-data.json");
@@ -69,7 +69,7 @@ export async function addCandidates(apiKey, { verifiedSnapshot, actionHistories 
   focus.billCount = unique.length;
   focus.reviewedAt = now;
   focus.officialTextsChecked += additions.filter(b => !b.summarySourceNote).length;
-  focus.method = "Preserves the original 202-bill classification review and adds source-grounded summaries and focus areas for the user-approved AI-impact shortlist. Four additions use only the official long title because introduced text and CRS summaries were unavailable; those limitations appear in bill details.";
+  focus.method = "Preserves the original classification review and adds source-grounded summaries and focus areas for user-approved AI-impact candidates. Four earlier additions use only the official long title because introduced text and CRS summaries were unavailable; those limitations appear in bill details.";
   await save("data/focus-area-review.json", focus);
   research.focusReviewedAt = now;
   research.summaryReviewedAt ||= {};
@@ -77,7 +77,7 @@ export async function addCandidates(apiKey, { verifiedSnapshot, actionHistories 
   research.events.unshift({ date: now, kind: "Coverage expansion", title: `${additions.length} approved AI-impact bills added`, description: `Expanded Atlas to ${unique.length} distinct bills with concise policy summaries, official facts, action histories, and existing focus-area labels. Separately introduced bills remain distinct; no SIIA engagement is inferred.`, changes: additions.map(b => ({ id: b.id, reason: b.aiImpactRationale, sources: b.sources })) });
   await save("public/research.json", research);
   const decisions = await read("data/candidate-decisions.json");
-  for (const b of additions) decisions.records[b.id] = { title: b.title, decision: "include", note: `User-approved shortlist. AI impact: ${b.aiImpactRationale} Sources: ${b.sources.join("; ")}`, reviewedAt: now };
+  for (const b of additions) decisions.records[b.id] = { title: b.title, decision: "include", note: `User-approved addition. AI impact: ${b.aiImpactRationale} Sections: ${b.sections.join('; ')}. Sources: ${b.sources.join("; ")}`, reviewedAt: now };
   await save("data/candidate-decisions.json", decisions);
   const report = await read("data/congress-candidates.json");
   const ids = new Set(unique.map(b => b.id));
@@ -90,7 +90,7 @@ export async function addCandidates(apiKey, { verifiedSnapshot, actionHistories 
   await writeFile(new URL("data/CANDIDATE-REVIEW.md", root), markdownReport(report));
   const titles = new Map();
   for (const b of unique) { const title = normalizedTitle(b.title); if (!titles.has(title)) titles.set(title, []); titles.get(title).push(b.id); }
-  await save("data/candidate-additions-audit.json", { checkedAt: now, added: additions.map(b => b.id), totalDistinctBills: unique.length, baselineBillCount: plan.baselineBillCount, expectedAdditions: plan.expectedAdditions, identityRule: "Congress + chamber + bill number; titles and publication years do not define identity", repeatedTitlesRetainedAsSeparateIntroductions: [...titles.values()].filter(ids => ids.length > 1), titleOnlySummaries: additions.filter(b => b.summarySourceNote).map(b => b.id), inferredEngagement: false });
+  await save(auditFile, { checkedAt: now, planFile, added: additions.map(b => b.id), totalDistinctBills: unique.length, baselineBillCount: plan.baselineBillCount, expectedAdditions: plan.expectedAdditions, identityRule: "Congress + chamber + bill number; titles and publication years do not define identity", repeatedTitlesRetainedAsSeparateIntroductions: [...titles.values()].filter(ids => ids.length > 1), titleOnlySummaries: additions.filter(b => b.summarySourceNote).map(b => b.id), inferredEngagement: false });
   console.log(JSON.stringify({ added: additions.length, distinctBills: unique.length, histories: Object.keys(histories).length }));
 }
 

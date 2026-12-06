@@ -2,9 +2,9 @@
 
 Reviewed 2026-12-06T00:36:07.072Z. **111 Include · 101 Exclude · 27 Defer · 0 Pending.**
 
-Source-grounded review of each remaining candidate against its latest available official GovInfo text and BILLSTATUS record, with CRS summaries where available. Enrolled texts take precedence over earlier versions. Include is a recommendation, not publication. Separate bill identities remain separate. Category matches, findings, incidental mentions and related-bill links alone are insufficient. Indirect impacts identify the affected AI input, system or statutory program. Defer identifies a specific unresolved connection or missing source; it is not an inclusion.
+Source-grounded review of each remaining candidate against its latest available official GovInfo text and BILLSTATUS record, with CRS summaries where available. Enrolled texts take precedence over earlier versions. This review originally recorded recommendations; publication status is recorded separately below. Separate bill identities remain separate. Category matches, findings, incidental mentions and related-bill links alone are insufficient. Indirect impacts identify the affected AI input, system or statutory program. Defer identifies a specific unresolved connection or missing source; it is not an inclusion.
 
-238 official texts were available; S.5835 has neither text nor a CRS summary in the source checked. The existing 360-bill Tracker is unchanged. These findings cover this queue, not every bill introduced after the original discovery scan.
+238 official texts were available; S.5835 has neither text nor a CRS summary in the source checked. The user subsequently approved all 111 Include findings; they were added to the Tracker, bringing it to 471 distinct bills. The 101 Exclude and 27 Defer findings remain outside the Tracker. These findings cover this queue, not every bill introduced after the original discovery scan.
 
 ## Indirect-impact evidence
 

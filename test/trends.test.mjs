@@ -6,8 +6,8 @@ import {normalize} from '../public/model.js';
 import {applyCongressData} from '../public/congress.js';
 
 test('all Trends scopes and chart exports include the reviewed companion additions',async()=>{
- const raw=normalize(JSON.parse(await readFile(new URL('../public/bills.json',import.meta.url),'utf8'))),plan=JSON.parse(await readFile(new URL('../data/candidate-additions.json',import.meta.url),'utf8')),approved=new Set(plan.additions.map(b=>b.id)),imported=raw.filter(b=>approved.has(b.id));
- assert.ok(imported.length===0||imported.length===158,'approved additions must be published together');
+ const raw=normalize(JSON.parse(await readFile(new URL('../public/bills.json',import.meta.url),'utf8'))),plan=JSON.parse(await readFile(new URL('../data/candidate-additions.json',import.meta.url),'utf8')),material=JSON.parse(await readFile(new URL('../data/material-impact-additions.json',import.meta.url),'utf8')),approved=new Set([...plan.additions,...material.additions].map(b=>b.id)),imported=raw.filter(b=>approved.has(b.id));
+ assert.equal(imported.length,269,'both approved batches must be published completely');
  const report=await auditTrends();assert.equal(report.billCount,202+imported.length);assert.equal(report.originalBillCount,170);assert.equal(report.addedCompanions,32);assert.equal(report.addedCandidates,imported.length);assert.deepEqual(report.missingAdditions,[]);assert.deepEqual(report.missingCandidateAdditions,[]);
  for(const [scope,data] of Object.entries(report.scopes)){
   assert.equal(data.billCount,raw.filter(b=>scope==='All chambers'||b.chamber===scope).length);

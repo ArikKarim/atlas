@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "focusReviewedAt": "2026-12-05T22:57:49.576Z",
+  "focusReviewedAt": "2026-12-06T00:44:26.891Z",
   "definitions": {
     "AI Economy, Competition & Innovation": "Competition, market access, commercial innovation, investment, and economic incentives related to AI or the broader digital economy.",
     "AI Regulation & Governance": "Cross-sector AI regulatory frameworks, liability, preemption, regulatory sandboxes, and public oversight or ethical governance.",
@@ -203,9 +203,1188 @@
     "S.5576": "2026-12-05T22:57:49.576Z",
     "S.5785": "2026-12-05T22:57:49.576Z",
     "S.5824": "2026-12-05T22:57:49.576Z",
-    "S.5856": "2026-12-05T22:57:49.576Z"
+    "S.5856": "2026-12-05T22:57:49.576Z",
+    "H.R.1": "2026-12-06T00:44:26.891Z",
+    "H.R.193": "2026-12-06T00:44:26.891Z",
+    "H.R.564": "2026-12-06T00:44:26.891Z",
+    "H.R.908": "2026-12-06T00:44:26.891Z",
+    "H.R.915": "2026-12-06T00:44:26.891Z",
+    "H.R.993": "2026-12-06T00:44:26.891Z",
+    "H.R.1122": "2026-12-06T00:44:26.891Z",
+    "H.R.1142": "2026-12-06T00:44:26.891Z",
+    "H.R.1215": "2026-12-06T00:44:26.891Z",
+    "H.R.1229": "2026-12-06T00:44:26.891Z",
+    "H.R.1316": "2026-12-06T00:44:26.891Z",
+    "H.R.1326": "2026-12-06T00:44:26.891Z",
+    "H.R.1328": "2026-12-06T00:44:26.891Z",
+    "H.R.1350": "2026-12-06T00:44:26.891Z",
+    "H.R.1569": "2026-12-06T00:44:26.891Z",
+    "H.R.1615": "2026-12-06T00:44:26.891Z",
+    "H.R.1768": "2026-12-06T00:44:26.891Z",
+    "H.R.2347": "2026-12-06T00:44:26.891Z",
+    "H.R.2480": "2026-12-06T00:44:26.891Z",
+    "H.R.3060": "2026-12-06T00:44:26.891Z",
+    "H.R.3693": "2026-12-06T00:44:26.891Z",
+    "H.R.3707": "2026-12-06T00:44:26.891Z",
+    "H.R.3838": "2026-12-06T00:44:26.891Z",
+    "H.R.3921": "2026-12-06T00:44:26.891Z",
+    "H.R.4123": "2026-12-06T00:44:26.891Z",
+    "H.R.5022": "2026-12-06T00:44:26.891Z",
+    "H.R.5289": "2026-12-06T00:44:26.891Z",
+    "H.R.5853": "2026-12-06T00:44:26.891Z",
+    "H.R.6179": "2026-12-06T00:44:26.891Z",
+    "H.R.6207": "2026-12-06T00:44:26.891Z",
+    "H.R.6253": "2026-12-06T00:44:26.891Z",
+    "H.R.6266": "2026-12-06T00:44:26.891Z",
+    "H.R.6290": "2026-12-06T00:44:26.891Z",
+    "H.R.6291": "2026-12-06T00:44:26.891Z",
+    "H.R.7007": "2026-12-06T00:44:26.891Z",
+    "H.R.7110": "2026-12-06T00:44:26.891Z",
+    "H.R.7124": "2026-12-06T00:44:26.891Z",
+    "H.R.7203": "2026-12-06T00:44:26.891Z",
+    "H.R.7734": "2026-12-06T00:44:26.891Z",
+    "H.R.7858": "2026-12-06T00:44:26.891Z",
+    "H.R.8036": "2026-12-06T00:44:26.891Z",
+    "H.R.8202": "2026-12-06T00:44:26.891Z",
+    "H.R.8284": "2026-12-06T00:44:26.891Z",
+    "H.R.8288": "2026-12-06T00:44:26.891Z",
+    "H.R.8689": "2026-12-06T00:44:26.891Z",
+    "H.R.8800": "2026-12-06T00:44:26.891Z",
+    "H.R.8959": "2026-12-06T00:44:26.891Z",
+    "H.R.8994": "2026-12-06T00:44:26.891Z",
+    "H.R.9482": "2026-12-06T00:44:26.891Z",
+    "H.R.9629": "2026-12-06T00:44:26.891Z",
+    "H.R.9632": "2026-12-06T00:44:26.891Z",
+    "H.R.10005": "2026-12-06T00:44:26.891Z",
+    "H.R.10041": "2026-12-06T00:44:26.891Z",
+    "H.R.10102": "2026-12-06T00:44:26.891Z",
+    "H.R.10118": "2026-12-06T00:44:26.891Z",
+    "H.R.10119": "2026-12-06T00:44:26.891Z",
+    "H.R.10130": "2026-12-06T00:44:26.891Z",
+    "H.R.10169": "2026-12-06T00:44:26.891Z",
+    "H.R.10170": "2026-12-06T00:44:26.891Z",
+    "H.R.10321": "2026-12-06T00:44:26.891Z",
+    "H.R.10322": "2026-12-06T00:44:26.891Z",
+    "H.R.10337": "2026-12-06T00:44:26.891Z",
+    "H.R.10448": "2026-12-06T00:44:26.891Z",
+    "H.R.10467": "2026-12-06T00:44:26.891Z",
+    "H.R.10563": "2026-12-06T00:44:26.891Z",
+    "H.R.10570": "2026-12-06T00:44:26.891Z",
+    "H.R.10809": "2026-12-06T00:44:26.891Z",
+    "H.R.10905": "2026-12-06T00:44:26.891Z",
+    "H.R.10950": "2026-12-06T00:44:26.891Z",
+    "H.R.10976": "2026-12-06T00:44:26.891Z",
+    "H.R.11002": "2026-12-06T00:44:26.891Z",
+    "H.R.11064": "2026-12-06T00:44:26.891Z",
+    "H.R.11122": "2026-12-06T00:44:26.891Z",
+    "H.R.11175": "2026-12-06T00:44:26.891Z",
+    "H.R.11193": "2026-12-06T00:44:26.891Z",
+    "S.2": "2026-12-06T00:44:26.891Z",
+    "S.66": "2026-12-06T00:44:26.891Z",
+    "S.97": "2026-12-06T00:44:26.891Z",
+    "S.153": "2026-12-06T00:44:26.891Z",
+    "S.554": "2026-12-06T00:44:26.891Z",
+    "S.652": "2026-12-06T00:44:26.891Z",
+    "S.744": "2026-12-06T00:44:26.891Z",
+    "S.753": "2026-12-06T00:44:26.891Z",
+    "S.836": "2026-12-06T00:44:26.891Z",
+    "S.1071": "2026-12-06T00:44:26.891Z",
+    "S.1475": "2026-12-06T00:44:26.891Z",
+    "S.1691": "2026-12-06T00:44:26.891Z",
+    "S.1745": "2026-12-06T00:44:26.891Z",
+    "S.1829": "2026-12-06T00:44:26.891Z",
+    "S.2262": "2026-12-06T00:44:26.891Z",
+    "S.3193": "2026-12-06T00:44:26.891Z",
+    "S.3301": "2026-12-06T00:44:26.891Z",
+    "S.3374": "2026-12-06T00:44:26.891Z",
+    "S.3680": "2026-12-06T00:44:26.891Z",
+    "S.4067": "2026-12-06T00:44:26.891Z",
+    "S.4429": "2026-12-06T00:44:26.891Z",
+    "S.4750": "2026-12-06T00:44:26.891Z",
+    "S.4784": "2026-12-06T00:44:26.891Z",
+    "S.4810": "2026-12-06T00:44:26.891Z",
+    "S.4835": "2026-12-06T00:44:26.891Z",
+    "S.4883": "2026-12-06T00:44:26.891Z",
+    "S.4946": "2026-12-06T00:44:26.891Z",
+    "S.5254": "2026-12-06T00:44:26.891Z",
+    "S.5380": "2026-12-06T00:44:26.891Z",
+    "S.5418": "2026-12-06T00:44:26.891Z",
+    "S.5459": "2026-12-06T00:44:26.891Z",
+    "S.5544": "2026-12-06T00:44:26.891Z",
+    "S.5594": "2026-12-06T00:44:26.891Z",
+    "S.5645": "2026-12-06T00:44:26.891Z",
+    "S.5653": "2026-12-06T00:44:26.891Z",
+    "S.5658": "2026-12-06T00:44:26.891Z"
   },
   "events": [
+    {
+      "date": "2026-12-06T00:44:26.891Z",
+      "kind": "Coverage expansion",
+      "title": "111 approved AI-impact bills added",
+      "description": "Expanded Atlas to 471 distinct bills with concise policy summaries, official facts, action histories, and existing focus-area labels. Separately introduced bills remain distinct; no SIIA engagement is inferred.",
+      "changes": [
+        {
+          "id": "H.R.1",
+          "reason": "The enrolled bill funds transformational AI models and includes additional defense AI appropriations. These are operative AI investments; inclusion rests on those sections, not the AI-regulation moratorium in earlier versions.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/1",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr1enr/xml/BILLS-119hr1enr.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1.xml"
+          ]
+        },
+        {
+          "id": "H.R.193",
+          "reason": "Requires Medicare payment guidance for remote-monitoring devices that use AI components. The payment requirement directly changes conditions for clinical AI deployment.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/193",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr193ih/xml/BILLS-119hr193ih.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr193.xml"
+          ]
+        },
+        {
+          "id": "H.R.564",
+          "reason": "Repeals the foreign-adversary applications statute, including its restrictions on continuing content-recommendation-algorithm and data-sharing relationships after divestiture. This is an indirect but concrete change to governance of an AI-driven recommendation platform.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/564",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr564ih/xml/BILLS-119hr564ih.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr564.xml",
+            "https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap123.htm",
+            "https://www.congress.gov/crs-product/IF12462"
+          ]
+        },
+        {
+          "id": "H.R.908",
+          "reason": "Narrows Section 230 content-screening immunity and protects user-controlled filtering. The rule changes liability conditions for covered AI-assisted moderation and filtering, even though it is technology-neutral.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/908",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr908ih/xml/BILLS-119hr908ih.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr908.xml",
+            "https://www.congress.gov/crs-product/IF12462"
+          ]
+        },
+        {
+          "id": "H.R.915",
+          "reason": "Expressly makes software and business tools using AI eligible for Small Business Administration loans. This changes access to financing for business AI adoption.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/915",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr915rfs/xml/BILLS-119hr915rfs.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr915.xml"
+          ]
+        },
+        {
+          "id": "H.R.993",
+          "reason": "Requires a border-technology deployment plan expressly covering AI and machine learning. AI is an authorized operational technology within the mandated plan, not merely part of introductory findings.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/993",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr993rfs/xml/BILLS-119hr993rfs.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr993.xml"
+          ]
+        },
+        {
+          "id": "H.R.1122",
+          "reason": "Places export controls and sanctions on covered national-interest technology expressly including AI and computing. The operative coverage directly reaches AI technology transfers.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/1122",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr1122ih/xml/BILLS-119hr1122ih.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1122.xml"
+          ]
+        },
+        {
+          "id": "H.R.1142",
+          "reason": "Requires federal drug-adherence guidelines to incorporate AI and machine learning. This is an affirmative clinical AI requirement rather than a passing mention.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/1142",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr1142ih/xml/BILLS-119hr1142ih.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1142.xml"
+          ]
+        },
+        {
+          "id": "H.R.1215",
+          "reason": "Directs support for semiconductor supply chains, including advanced testing and packaging. The documented indirect AI impact is on manufacturing inputs and packaging capacity used by AI computing hardware; the bill is not exclusively about AI.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/1215",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr1215ih/xml/BILLS-119hr1215ih.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1215.xml",
+            "https://www.nist.gov/chips"
+          ]
+        },
+        {
+          "id": "H.R.1229",
+          "reason": "Authorizes a bilateral emerging-defense-technology capabilities program expressly covering AI development. The AI connection is in operational cooperation authority, not only a statement of policy.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/1229",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr1229ih/xml/BILLS-119hr1229ih.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1229.xml"
+          ]
+        },
+        {
+          "id": "H.R.1316",
+          "reason": "Changes disclosure obligations for export licensing under the Export Control Reform Act. Those obligations apply to licensing of controlled advanced-computing chips used for AI; the impact is indirect export-governance accountability.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/1316",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr1316enr/xml/BILLS-119hr1316enr.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1316.xml",
+            "https://www.bis.gov/media/documents/si-policy-statement-training-si-models-may-13-2025"
+          ]
+        },
+        {
+          "id": "H.R.1326",
+          "reason": "Authorizes joint DOE-USDA research with machine learning and AI explicitly included among operational research areas. It changes federal support for agricultural and energy AI research.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/1326",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr1326rfs/xml/BILLS-119hr1326rfs.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1326.xml"
+          ]
+        },
+        {
+          "id": "H.R.1328",
+          "reason": "Creates an investment credit covering semiconductor and semiconductor-equipment facilities. This directly changes capital incentives for an AI-enabling hardware supply chain, although other industries are also covered.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/1328",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr1328ih/xml/BILLS-119hr1328ih.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1328.xml",
+            "https://www.nist.gov/chips"
+          ]
+        },
+        {
+          "id": "H.R.1350",
+          "reason": "Authorizes coordinated DOE-NSF work explicitly including machine learning, AI, and advanced computational capabilities. These are funded research activities rather than background examples alone.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/1350",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr1350rfs/xml/BILLS-119hr1350rfs.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1350.xml"
+          ]
+        },
+        {
+          "id": "H.R.1569",
+          "reason": "Creates cargo-inspection pilots that expressly permit AI and machine-learning detection technologies. It changes federal procurement and operational testing opportunities for those systems.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/1569",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr1569rh/xml/BILLS-119hr1569rh.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1569.xml"
+          ]
+        },
+        {
+          "id": "H.R.1615",
+          "reason": "Changes the Export-Import Bank default-rate treatment of financing under its China and Transformational Exports program. That program expressly covers AI, so the amendment changes financing capacity for an identified AI-export program.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/1615",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr1615ih/xml/BILLS-119hr1615ih.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1615.xml",
+            "https://uscode.house.gov/us/usc/119-142/t12/s635/"
+          ]
+        },
+        {
+          "id": "H.R.1768",
+          "reason": "Contains operative nonconsensual-intimate-depiction and digital-forgery provisions, including machine-generated depictions and platform obligations. Inclusion is limited to those AI-relevant sections of the broader package.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/1768",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr1768ih/xml/BILLS-119hr1768ih.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1768.xml"
+          ]
+        },
+        {
+          "id": "H.R.2347",
+          "reason": "The enrolled package sets procedures for environmental-review information and AI tools, including disclosure of model fine-tuning and prompt configurations. This is an operative federal AI-use provision within a broader package.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/2347",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/xml/BILLS-119hr2347enr.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2347.xml"
+          ]
+        },
+        {
+          "id": "H.R.2480",
+          "reason": "Directs SelectUSA coordination and reporting to increase semiconductor manufacturing investment. It affects the domestic supply of AI-enabling computing hardware, although not exclusively AI chips.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/2480",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr2480eh/xml/BILLS-119hr2480eh.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2480.xml",
+            "https://www.nist.gov/chips"
+          ]
+        },
+        {
+          "id": "H.R.3060",
+          "reason": "Prohibits facial and physical-biometric recognition in federally assisted rental housing. This directly restricts deployment of automated biometric identification.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/3060",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr3060ih/xml/BILLS-119hr3060ih.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3060.xml"
+          ]
+        },
+        {
+          "id": "H.R.3693",
+          "reason": "Prohibits federal biometric databases and acquisition of biometric data with specified exceptions. Covered automated recognition directly encompasses AI-based identification infrastructure.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/3693",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr3693ih/xml/BILLS-119hr3693ih.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3693.xml"
+          ]
+        },
+        {
+          "id": "H.R.3707",
+          "reason": "Authorizes NSF-USDA research cooperation expressly including AI and machine learning. This changes federal support for applied AI research.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/3707",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr3707ih/xml/BILLS-119hr3707ih.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3707.xml"
+          ]
+        },
+        {
+          "id": "H.R.3838",
+          "reason": "Authorizes a National Security and Defense AI Institute and contains AI/cloud acquisition provisions. These are substantive defense AI research and procurement changes within the NDAA.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/3838",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr3838eh/xml/BILLS-119hr3838eh.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3838.xml"
+          ]
+        },
+        {
+          "id": "H.R.3921",
+          "reason": "Changes CyberTipline reporting to address computer-generated child sexual-abuse imagery, expressly including machine learning and AI creation. This directly affects synthetic-content enforcement and platform reporting.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/3921",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr3921ih/xml/BILLS-119hr3921ih.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3921.xml"
+          ]
+        },
+        {
+          "id": "H.R.4123",
+          "reason": "Adds AI applications to federal acquisition-workforce training and changes administration of existing AI acquisition training. This directly affects federal AI procurement capability.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/4123",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr4123rfs/xml/BILLS-119hr4123rfs.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr4123.xml"
+          ]
+        },
+        {
+          "id": "H.R.5022",
+          "reason": "Requires congressional approval for exports of advanced AI chips to China. This directly changes access to AI computing hardware.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/5022",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr5022ih/xml/BILLS-119hr5022ih.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr5022.xml"
+          ]
+        },
+        {
+          "id": "H.R.5289",
+          "reason": "Requires a semiconductor manufacturing and research strategy. It directly addresses the AI-enabling hardware supply chain, while also covering other semiconductor uses.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/5289",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr5289ih/xml/BILLS-119hr5289ih.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr5289.xml",
+            "https://www.nist.gov/chips"
+          ]
+        },
+        {
+          "id": "H.R.5853",
+          "reason": "Increases Export Control Reform Act civil penalties. Those penalties apply to violations involving controlled advanced AI-computing chips; the AI impact is indirect export-control enforcement.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/5853",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr5853ih/xml/BILLS-119hr5853ih.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr5853.xml",
+            "https://www.bis.gov/media/documents/si-policy-statement-training-si-models-may-13-2025"
+          ]
+        },
+        {
+          "id": "H.R.6179",
+          "reason": "Creates electricity-use reporting and emissions requirements for covered data centers, not just cryptocurrency facilities. AI workloads are expressly identified in findings; the operative data-center rules affect AI compute infrastructure.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/6179",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr6179ih/xml/BILLS-119hr6179ih.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6179.xml",
+            "https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub"
+          ]
+        },
+        {
+          "id": "H.R.6207",
+          "reason": "Prohibits specified foreign-entity semiconductor manufacturing-equipment purchases. The operative restrictions change sourcing for the AI-enabling semiconductor manufacturing supply chain.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/6207",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr6207ih/xml/BILLS-119hr6207ih.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6207.xml",
+            "https://www.nist.gov/chips"
+          ]
+        },
+        {
+          "id": "H.R.6253",
+          "reason": "Requires disclosure and user options for personalized recommendation systems serving minors. This directly governs recommendation algorithms without requiring the words artificial intelligence.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/6253",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr6253ih/xml/BILLS-119hr6253ih.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6253.xml",
+            "https://www.congress.gov/crs-product/IF12462"
+          ]
+        },
+        {
+          "id": "H.R.6266",
+          "reason": "Creates a duty of care for design, training, testing, deployment, and maintenance of recommendation-based algorithms and limits platform immunity. This directly changes legal obligations for AI recommendation systems.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/6266",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr6266ih/xml/BILLS-119hr6266ih.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6266.xml",
+            "https://www.congress.gov/crs-product/IF12462"
+          ]
+        },
+        {
+          "id": "H.R.6290",
+          "reason": "Requires FTC study of how platforms use teenagers' information in their algorithms and targeted advertising. The mandated inquiry directly examines recommendation and profiling systems.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/6290",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr6290ih/xml/BILLS-119hr6290ih.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6290.xml",
+            "https://www.congress.gov/crs-product/IF12462"
+          ]
+        },
+        {
+          "id": "H.R.6291",
+          "reason": "Limits collection and use of children's and teens' information and individual-specific advertising, expressly including profiling. This changes permissible data inputs and profiling practices for covered AI recommendation and advertising systems.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/6291",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr6291ih/xml/BILLS-119hr6291ih.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6291.xml",
+            "https://www.congress.gov/crs-product/IF12462"
+          ]
+        },
+        {
+          "id": "H.R.7007",
+          "reason": "Authorizes NSF awards to develop and evaluate local AI-literacy programs. This is an operative AI education program within a broader package.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/7007",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr7007ih/xml/BILLS-119hr7007ih.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7007.xml"
+          ]
+        },
+        {
+          "id": "H.R.7110",
+          "reason": "Requires civil-rights offices addressing bias and harms from covered algorithms, explicitly defined to include machine learning and AI. It directly changes oversight of consequential AI systems.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/7110",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr7110ih/xml/BILLS-119hr7110ih.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7110.xml"
+          ]
+        },
+        {
+          "id": "H.R.7124",
+          "reason": "Prohibits specified DHS facial-recognition mobile applications outside ports of entry. This directly restricts government deployment of biometric AI identification.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/7124",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr7124ih/xml/BILLS-119hr7124ih.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7124.xml"
+          ]
+        },
+        {
+          "id": "H.R.7203",
+          "reason": "Funds child-care support tied specifically to semiconductor workforce and construction programs. The indirect AI impact is expanded labor capacity for AI-enabling chip manufacturing, not a general child-care policy.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/7203",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr7203ih/xml/BILLS-119hr7203ih.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7203.xml",
+            "https://www.nist.gov/chips"
+          ]
+        },
+        {
+          "id": "H.R.7734",
+          "reason": "Makes development and evaluation of agricultural AI an express research-and-extension grant priority, including specialty crops. This changes funding eligibility for applied AI research.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/7734",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr7734ih/xml/BILLS-119hr7734ih.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7734.xml"
+          ]
+        },
+        {
+          "id": "H.R.7858",
+          "reason": "Mandates DOE study of data centers' effects on low-income communities and communities of color. The bill expressly identifies AI-driven compute demand; its operative assessment covers AI-compute infrastructure impacts.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/7858",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr7858ih/xml/BILLS-119hr7858ih.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7858.xml",
+            "https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub"
+          ]
+        },
+        {
+          "id": "H.R.8036",
+          "reason": "Changes export-control rulemaking and requires evaluation of China's military links to strategic technology sectors explicitly including AI. The mandated AI-technology evaluation provides a substantive nexus.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/8036",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr8036ih/xml/BILLS-119hr8036ih.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8036.xml"
+          ]
+        },
+        {
+          "id": "H.R.8202",
+          "reason": "Extends the limitations period for Export Control Reform Act violations. This changes enforceability of controls covering advanced AI-computing chips; the connection is indirect and not exclusive to AI.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/8202",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr8202ih/xml/BILLS-119hr8202ih.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8202.xml",
+            "https://www.bis.gov/media/documents/si-policy-statement-training-si-models-may-13-2025"
+          ]
+        },
+        {
+          "id": "H.R.8284",
+          "reason": "Creates export-control technical advisory coverage expressly including AI and requires review of controlled integrated circuits. This changes AI-technology export governance.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/8284",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr8284ih/xml/BILLS-119hr8284ih.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8284.xml"
+          ]
+        },
+        {
+          "id": "H.R.8288",
+          "reason": "Requires assistance and reporting for compliance with Export Control Reform Act controls. The obligations apply to controlled advanced AI-computing chips, giving a concrete indirect AI-export enforcement connection.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/8288",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr8288ih/xml/BILLS-119hr8288ih.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8288.xml",
+            "https://www.bis.gov/media/documents/si-policy-statement-training-si-models-may-13-2025"
+          ]
+        },
+        {
+          "id": "H.R.8689",
+          "reason": "Requires an export-control and border-security strategy addressing use of AI tools for risk identification and customs enforcement. This is an operative government AI-deployment planning requirement.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/8689",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr8689ih/xml/BILLS-119hr8689ih.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8689.xml"
+          ]
+        },
+        {
+          "id": "H.R.8800",
+          "reason": "Contains AI-system security pilots, joint AI research changes, and a secure AI data-center demonstration program. These are operative defense AI provisions within the FY2027 NDAA.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/8800",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr8800eh/xml/BILLS-119hr8800eh.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8800.xml"
+          ]
+        },
+        {
+          "id": "H.R.8959",
+          "reason": "Extends the semiconductor manufacturing investment-credit framework to facilities in outer space. This changes incentives for the AI-enabling chip supply chain, although AI is not the exclusive beneficiary.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/8959",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr8959ih/xml/BILLS-119hr8959ih.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8959.xml",
+            "https://www.nist.gov/chips"
+          ]
+        },
+        {
+          "id": "H.R.8994",
+          "reason": "Creates a collective-negotiation safe harbor for independent music owners that expressly includes licensing to generative-AI developers and deployers. This directly changes AI-training content licensing conditions.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/8994",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr8994ih/xml/BILLS-119hr8994ih.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8994.xml"
+          ]
+        },
+        {
+          "id": "H.R.9482",
+          "reason": "Restricts sensitive health/location data sales and expressly includes health inquiries entered into AI systems. This directly changes brokerage of sensitive AI interaction data.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/9482",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr9482ih/xml/BILLS-119hr9482ih.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9482.xml"
+          ]
+        },
+        {
+          "id": "H.R.9629",
+          "reason": "Requires National Academies assessment of data-center environmental and public-health effects. The covered computing infrastructure includes AI-compute facilities; the connection is infrastructure assessment, not an AI-model regulation.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/9629",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr9629ih/xml/BILLS-119hr9629ih.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9629.xml",
+            "https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub"
+          ]
+        },
+        {
+          "id": "H.R.9632",
+          "reason": "Creates federal coordination to accelerate AI solutions for pediatric cancer, including the Childhood Cancer Data Initiative. This directly changes clinical AI research coordination and use.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/9632",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr9632ih/xml/BILLS-119hr9632ih.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9632.xml"
+          ]
+        },
+        {
+          "id": "H.R.10005",
+          "reason": "Requires recurring federal surveys of data-center resource consumption. Coverage of AI-compute infrastructure establishes an indirect AI-energy and resource-disclosure impact.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/10005",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr10005ih/xml/BILLS-119hr10005ih.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10005.xml",
+            "https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub"
+          ]
+        },
+        {
+          "id": "H.R.10041",
+          "reason": "Requires study of data-center siting near critical transport, military, and industrial locations. The operative subject is computing infrastructure used for AI as well as other workloads, giving an indirect AI-infrastructure connection.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/10041",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr10041ih/xml/BILLS-119hr10041ih.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10041.xml",
+            "https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub"
+          ]
+        },
+        {
+          "id": "H.R.10102",
+          "reason": "Creates an electricity excise tax for covered data centers. The tax changes operating costs of AI-compute infrastructure as well as other covered workloads.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/10102",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr10102ih/xml/BILLS-119hr10102ih.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10102.xml",
+            "https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub"
+          ]
+        },
+        {
+          "id": "H.R.10118",
+          "reason": "Bars congressional nondisclosure agreements for data-center planning information. It changes public-official access to information about AI-compute infrastructure development, an indirect transparency effect.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/10118",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr10118ih/xml/BILLS-119hr10118ih.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10118.xml",
+            "https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub"
+          ]
+        },
+        {
+          "id": "H.R.10119",
+          "reason": "Preserves state and local permitting authority over data centers on nonfederal land. This changes siting authority applicable to AI-compute facilities.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/10119",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr10119ih/xml/BILLS-119hr10119ih.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10119.xml",
+            "https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub"
+          ]
+        },
+        {
+          "id": "H.R.10130",
+          "reason": "Requires Army assessment and evaluation of quantum-enabled AI applications within a readiness initiative. This is an operative AI-capability research and acquisition-planning mandate.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/10130",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr10130ih/xml/BILLS-119hr10130ih.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10130.xml"
+          ]
+        },
+        {
+          "id": "H.R.10169",
+          "reason": "Bars federal financial benefits for data-center projects on specified farmland. This directly changes funding eligibility for AI-compute infrastructure sited on covered land.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/10169",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr10169ih/xml/BILLS-119hr10169ih.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10169.xml",
+            "https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub"
+          ]
+        },
+        {
+          "id": "H.R.10170",
+          "reason": "Requires an advanced-memory market study explicitly including memory enabling AI systems. The mandated assessment addresses a specific AI hardware input.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/10170",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr10170ih/xml/BILLS-119hr10170ih.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10170.xml",
+            "https://www.nist.gov/chips"
+          ]
+        },
+        {
+          "id": "H.R.10321",
+          "reason": "Requires federal best practices for data-center siting. These guide development of the computing facilities used for AI and other workloads, giving an indirect infrastructure effect.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/10321",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr10321ih/xml/BILLS-119hr10321ih.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10321.xml",
+            "https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub"
+          ]
+        },
+        {
+          "id": "H.R.10322",
+          "reason": "Requires recovery of incremental infrastructure costs from large-load customers and ties state adoption to highway funds. Covered data-center loads include AI-compute facilities; the effect is infrastructure cost allocation.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/10322",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr10322ih/xml/BILLS-119hr10322ih.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10322.xml",
+            "https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub"
+          ]
+        },
+        {
+          "id": "H.R.10337",
+          "reason": "Restricts minors' accounts on covered platforms defined through fully automated recommendation systems, and requires related data deletion. The operative coverage directly targets access to algorithmic recommendation services.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/10337",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr10337ih/xml/BILLS-119hr10337ih.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10337.xml",
+            "https://www.congress.gov/crs-product/IF12462"
+          ]
+        },
+        {
+          "id": "H.R.10448",
+          "reason": "Removes specified tax advantages from data-center property expressly including facilities developing, training, or operating AI. This directly changes AI infrastructure investment incentives.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/10448",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr10448ih/xml/BILLS-119hr10448ih.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10448.xml",
+            "https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub"
+          ]
+        },
+        {
+          "id": "H.R.10467",
+          "reason": "Imposes a charge on electricity consumed by covered data-center facilities. This changes energy costs for AI-compute infrastructure alongside other covered computing uses.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/10467",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr10467ih/xml/BILLS-119hr10467ih.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10467.xml",
+            "https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub"
+          ]
+        },
+        {
+          "id": "H.R.10563",
+          "reason": "Restricts federal biometric surveillance and conditions state/local grants on a biometric-surveillance moratorium. Covered software expressly performs facial or other biometric recognition.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/10563",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr10563ih/xml/BILLS-119hr10563ih.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10563.xml"
+          ]
+        },
+        {
+          "id": "H.R.10570",
+          "reason": "Limits enforceability of data-center nondisclosure clauses and related public incentives. It changes transparency and contracting conditions for AI-compute infrastructure construction.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/10570",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr10570ih/xml/BILLS-119hr10570ih.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10570.xml",
+            "https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub"
+          ]
+        },
+        {
+          "id": "H.R.10809",
+          "reason": "Protects ratepayers from costs of high-density computing loads expressly including AI training and inference. This directly changes energy cost allocation for AI infrastructure.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/10809",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr10809ih/xml/BILLS-119hr10809ih.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10809.xml",
+            "https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub"
+          ]
+        },
+        {
+          "id": "H.R.10905",
+          "reason": "Prohibits specified grocery pricing using personal information, facial recognition, and automated decision systems expressly including AI and machine learning. This directly regulates AI-based retail pricing.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/10905",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr10905ih/xml/BILLS-119hr10905ih.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10905.xml"
+          ]
+        },
+        {
+          "id": "H.R.10950",
+          "reason": "Requires public disclosures and a federal database for large data centers, expressly including AI training and inference facilities. This changes transparency obligations for AI infrastructure sponsors.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/10950",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr10950ih/xml/BILLS-119hr10950ih.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10950.xml",
+            "https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub"
+          ]
+        },
+        {
+          "id": "H.R.10976",
+          "reason": "Conditions federal funding for data-center construction and operation on state and local approvals. This changes funding and siting conditions applicable to AI-compute infrastructure.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/10976",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr10976ih/xml/BILLS-119hr10976ih.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10976.xml",
+            "https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub"
+          ]
+        },
+        {
+          "id": "H.R.11002",
+          "reason": "Prohibits construction of covered data centers on federal land. This directly constrains sites available for AI-compute infrastructure alongside other data-center uses.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/11002",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr11002ih/xml/BILLS-119hr11002ih.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11002.xml",
+            "https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub"
+          ]
+        },
+        {
+          "id": "H.R.11064",
+          "reason": "Creates a federal program assisting communities on data-center development. The operative technical-assistance subject is AI-enabling computing infrastructure, not energy policy generally.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/11064",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr11064ih/xml/BILLS-119hr11064ih.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11064.xml",
+            "https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub"
+          ]
+        },
+        {
+          "id": "H.R.11122",
+          "reason": "Requires DOE publication of data-center LEED certifications and methodology. This changes environmental transparency for AI-enabling computing facilities; it does not regulate AI models themselves.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/11122",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr11122ih/xml/BILLS-119hr11122ih.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11122.xml",
+            "https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub"
+          ]
+        },
+        {
+          "id": "H.R.11175",
+          "reason": "Creates federal data-center oversight, permitting provisions, and impact studies. These directly govern the computing infrastructure that hosts AI workloads as well as other computing services.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/11175",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr11175ih/xml/BILLS-119hr11175ih.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11175.xml",
+            "https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub"
+          ]
+        },
+        {
+          "id": "H.R.11193",
+          "reason": "Requires human review and disclosures when AI initially denies prior authorization. This directly regulates clinical coverage decisions made with AI systems.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/11193",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr11193ih/xml/BILLS-119hr11193ih.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11193.xml"
+          ]
+        },
+        {
+          "id": "S.2",
+          "reason": "Appropriates funds for border inspection technologies expressly including AI and machine learning and defines autonomous capabilities. These are operative AI procurement and deployment investments.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/2",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s2enr/xml/BILLS-119s2enr.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2.xml"
+          ]
+        },
+        {
+          "id": "S.66",
+          "reason": "Requires inspector-general reporting on government contacts concerning platform data inputs, algorithms, modeling, and analysis tools. It changes oversight of government influence on covered AI-assisted platform systems.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/66",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s66is/xml/BILLS-119s66is.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s66.xml",
+            "https://www.congress.gov/crs-product/IF12462"
+          ]
+        },
+        {
+          "id": "S.97",
+          "reason": "Directs SelectUSA coordination to increase semiconductor manufacturing investment. The operative program changes support for the AI-enabling chip supply chain; this is a separate Senate introduction.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/97",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s97es/xml/BILLS-119s97es.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s97.xml",
+            "https://www.nist.gov/chips"
+          ]
+        },
+        {
+          "id": "S.153",
+          "reason": "Repeals foreign-adversary application restrictions, including statutory controls on recommendation-algorithm and data-sharing relationships. This indirectly changes governance of an AI-driven recommendation platform.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/153",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s153is/xml/BILLS-119s153is.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s153.xml",
+            "https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap123.htm",
+            "https://www.congress.gov/crs-product/IF12462"
+          ]
+        },
+        {
+          "id": "S.554",
+          "reason": "Authorizes bilateral emerging-defense-technology cooperation expressly covering AI capabilities. This directly supports defense AI development and transition.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/554",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s554is/xml/BILLS-119s554is.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s554.xml"
+          ]
+        },
+        {
+          "id": "S.652",
+          "reason": "Requires work on analysis of public drug communications expressly permitting AI applications and analytical submission-review tools. It creates a concrete federal clinical-advertising AI-use workstream.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/652",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s652is/xml/BILLS-119s652is.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s652.xml"
+          ]
+        },
+        {
+          "id": "S.744",
+          "reason": "Changes export-license transparency under the Export Control Reform Act, which covers controlled advanced AI-computing chips. The AI impact is indirect export-governance accountability.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/744",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s744is/xml/BILLS-119s744is.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s744.xml",
+            "https://www.bis.gov/media/documents/si-policy-statement-training-si-models-may-13-2025"
+          ]
+        },
+        {
+          "id": "S.753",
+          "reason": "Changes default-rate treatment of financing under the China and Transformational Exports program. That statutory program expressly covers AI, so this changes financing capacity applicable to AI exports.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/753",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s753is/xml/BILLS-119s753is.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s753.xml",
+            "https://uscode.house.gov/us/usc/119-142/t12/s635/"
+          ]
+        },
+        {
+          "id": "S.836",
+          "reason": "Changes collection, use, deletion, and advertising rules for children and teens, expressly including profiling. This changes permissible data use by covered AI recommendation and advertising systems.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/836",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s836es/xml/BILLS-119s836es.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s836.xml",
+            "https://www.congress.gov/crs-product/IF12462"
+          ]
+        },
+        {
+          "id": "S.1071",
+          "reason": "The enrolled NDAA establishes an AI institute, biological data for AI, AI logistics integration, and generative-AI training pilots. Inclusion rests on operative sections, not table-of-contents mentions.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/1071",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s1071enr/xml/BILLS-119s1071enr.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1071.xml"
+          ]
+        },
+        {
+          "id": "S.1475",
+          "reason": "Imposes electricity reporting and emissions requirements on covered data centers as well as cryptomining. AI demand is expressly identified, and operative infrastructure rules reach AI-compute facilities.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/1475",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s1475is/xml/BILLS-119s1475is.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1475.xml",
+            "https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub"
+          ]
+        },
+        {
+          "id": "S.1691",
+          "reason": "Limits airport facial-recognition technology and distinguishes one-to-one matching from one-to-many identification. This directly changes deployment conditions for biometric AI systems.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/1691",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s1691is/xml/BILLS-119s1691is.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1691.xml"
+          ]
+        },
+        {
+          "id": "S.1745",
+          "reason": "Changes microelectronics education eligibility and repeals a technology-research program within the CHIPS framework. The verified indirect AI connection is semiconductor workforce/research support, not a claim that all STEM policy is AI policy.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/1745",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s1745is/xml/BILLS-119s1745is.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1745.xml",
+            "https://www.nist.gov/chips"
+          ]
+        },
+        {
+          "id": "S.1829",
+          "reason": "Requires CyberTipline information identifying AI- or machine-learning-generated abuse imagery. This directly changes synthetic-content enforcement and reporting duties.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/1829",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s1829rs/xml/BILLS-119s1829rs.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1829.xml"
+          ]
+        },
+        {
+          "id": "S.2262",
+          "reason": "Requires public-involvement procedures that deter AI submissions using human-verification tools. This directly changes admissibility and handling of AI-mediated public participation.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/2262",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s2262rs/xml/BILLS-119s2262rs.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2262.xml"
+          ]
+        },
+        {
+          "id": "S.3193",
+          "reason": "Creates a duty of care for recommendation-algorithm design, training, testing, and deployment and limits immunity. This directly regulates AI recommendation-system liability.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/3193",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s3193is/xml/BILLS-119s3193is.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3193.xml",
+            "https://www.congress.gov/crs-product/IF12462"
+          ]
+        },
+        {
+          "id": "S.3301",
+          "reason": "Restricts purchases of semiconductor manufacturing equipment from specified foreign entities. This changes sourcing for AI-enabling chip manufacturing as well as other semiconductor production.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/3301",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s3301rs/xml/BILLS-119s3301rs.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3301.xml",
+            "https://www.nist.gov/chips"
+          ]
+        },
+        {
+          "id": "S.3374",
+          "reason": "Restricts export licensing of advanced integrated circuits and requires assessment of effects on Chinese AI firms. This directly changes AI-hardware access and export oversight.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/3374",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s3374is/xml/BILLS-119s3374is.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3374.xml"
+          ]
+        },
+        {
+          "id": "S.3680",
+          "reason": "Requires agency civil-rights expertise and reporting for harms from consequential algorithms expressly including AI and machine learning. This directly changes AI oversight obligations.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/3680",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s3680is/xml/BILLS-119s3680is.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3680.xml"
+          ]
+        },
+        {
+          "id": "S.4067",
+          "reason": "Authorizes agricultural AI development and evaluation as an express research-and-extension grant priority. This directly changes funding eligibility for applied AI research.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/4067",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s4067is/xml/BILLS-119s4067is.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4067.xml"
+          ]
+        },
+        {
+          "id": "S.4429",
+          "reason": "Restricts foreign-adversary connected-vehicle software and hardware, expressly including machine-learning and AI components enabling automated driving. This directly regulates AI vehicle supply chains.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/4429",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s4429rs/xml/BILLS-119s4429rs.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4429.xml"
+          ]
+        },
+        {
+          "id": "S.4750",
+          "reason": "Extends the semiconductor manufacturing credit framework to facilities in outer space. This changes incentives for the AI-enabling chip supply chain; it is a separate Senate introduction.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/4750",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s4750is/xml/BILLS-119s4750is.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4750.xml",
+            "https://www.nist.gov/chips"
+          ]
+        },
+        {
+          "id": "S.4784",
+          "reason": "Requires AI-accelerated vulnerability work, AI procurement competition, and an AI-agent ecosystem with security standards. These are operative defense AI requirements within the FY2027 NDAA.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/4784",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s4784rs/xml/BILLS-119s4784rs.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4784.xml"
+          ]
+        },
+        {
+          "id": "S.4810",
+          "reason": "Authorizes semiconductor education and workforce grants and national-center activities. These targeted programs change labor and research capacity for the AI-enabling hardware supply chain.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/4810",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s4810is/xml/BILLS-119s4810is.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4810.xml",
+            "https://www.nist.gov/chips"
+          ]
+        },
+        {
+          "id": "S.4835",
+          "reason": "Creates export-control advisory coverage explicitly including AI and requires review of controlled integrated circuits. This changes AI-technology export governance.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/4835",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s4835is/xml/BILLS-119s4835is.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4835.xml"
+          ]
+        },
+        {
+          "id": "S.4883",
+          "reason": "Increases civil penalties under the Export Control Reform Act. Those penalties apply to controlled advanced AI-computing chips, creating an indirect AI-export enforcement effect.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/4883",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s4883is/xml/BILLS-119s4883is.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4883.xml",
+            "https://www.bis.gov/media/documents/si-policy-statement-training-si-models-may-13-2025"
+          ]
+        },
+        {
+          "id": "S.4946",
+          "reason": "Restricts sensitive health/location data sales and expressly includes health inquiries entered into AI systems. This directly changes brokerage of sensitive AI interaction data.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/4946",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s4946is/xml/BILLS-119s4946is.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4946.xml"
+          ]
+        },
+        {
+          "id": "S.5254",
+          "reason": "Changes default-rate monitoring for the China and Transformational Exports program, which statutorily includes AI. Although titled for civil nuclear exports, this broader financing amendment also affects an identified AI-export program.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/5254",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s5254is/xml/BILLS-119s5254is.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5254.xml",
+            "https://uscode.house.gov/us/usc/119-142/t12/s635/"
+          ]
+        },
+        {
+          "id": "S.5380",
+          "reason": "Extends the limitations period for export-control violations. It applies to controls on advanced AI-computing chips, giving an indirect AI-export enforcement effect.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/5380",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s5380is/xml/BILLS-119s5380is.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5380.xml",
+            "https://www.bis.gov/media/documents/si-policy-statement-training-si-models-may-13-2025"
+          ]
+        },
+        {
+          "id": "S.5418",
+          "reason": "Excludes data centers from opportunity-zone tax advantages. This changes investment incentives for infrastructure hosting AI workloads as well as other computing services.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/5418",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s5418is/xml/BILLS-119s5418is.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5418.xml",
+            "https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub"
+          ]
+        },
+        {
+          "id": "S.5459",
+          "reason": "Protects ownership and sale of agricultural data and expressly addresses internal algorithm training in its service-use definitions. This changes contracting and data-access conditions for agricultural AI training.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/5459",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s5459is/xml/BILLS-119s5459is.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5459.xml"
+          ]
+        },
+        {
+          "id": "S.5544",
+          "reason": "Restricts federal biometric surveillance and conditions state/local grants on a moratorium. Covered software expressly performs facial and other biometric recognition.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/5544",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s5544is/xml/BILLS-119s5544is.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5544.xml"
+          ]
+        },
+        {
+          "id": "S.5594",
+          "reason": "Creates a data-protection agency with express automated-decision-system oversight and remedies, including disgorgement of unlawfully obtained algorithms and systems. This directly governs AI processing and accountability.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/5594",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s5594is/xml/BILLS-119s5594is.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5594.xml"
+          ]
+        },
+        {
+          "id": "S.5645",
+          "reason": "Creates federal technical assistance for communities addressing data-center development. The operative subject is AI-enabling computing infrastructure, giving an indirect siting and impact-management connection.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/5645",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s5645is/xml/BILLS-119s5645is.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5645.xml",
+            "https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub"
+          ]
+        },
+        {
+          "id": "S.5653",
+          "reason": "Requires AI-supported environmental-review systems and congressional access to agency-specific fine-tuning and prompt configurations. These are operative federal AI-use and oversight provisions.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/5653",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s5653is/xml/BILLS-119s5653is.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5653.xml"
+          ]
+        },
+        {
+          "id": "S.5658",
+          "reason": "Bars covered data-center construction on federal land. This directly constrains sites for AI-compute infrastructure alongside other computing facilities.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/5658",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s5658is/xml/BILLS-119s5658is.xml",
+            "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5658.xml",
+            "https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-05T22:57:49.576Z",
       "kind": "Coverage expansion",

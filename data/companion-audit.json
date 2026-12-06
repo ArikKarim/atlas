@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-05T22:57:49.550Z",
+  "checkedAt": "2026-12-06T00:44:26.838Z",
   "source": "GovInfo BILLSTATUS related bills and existing reviewed companion plan",
   "added": [
     "H.R.2794",
@@ -432,6 +432,125 @@
       "ids": [
         "H.R.10594",
         "S.3336"
+      ],
+      "relationship": "Related bill"
+    },
+    {
+      "ids": [
+        "H.R.564",
+        "S.153"
+      ],
+      "relationship": "Identical bill"
+    },
+    {
+      "ids": [
+        "H.R.1229",
+        "S.554"
+      ],
+      "relationship": "Identical bill"
+    },
+    {
+      "ids": [
+        "H.R.1316",
+        "S.744"
+      ],
+      "relationship": "Identical bill"
+    },
+    {
+      "ids": [
+        "H.R.1615",
+        "S.753"
+      ],
+      "relationship": "Identical bill"
+    },
+    {
+      "ids": [
+        "H.R.2347",
+        "S.5653"
+      ],
+      "relationship": "Related bill"
+    },
+    {
+      "ids": [
+        "H.R.3921",
+        "S.1829"
+      ],
+      "relationship": "Identical bill"
+    },
+    {
+      "ids": [
+        "H.R.6179",
+        "S.1475"
+      ],
+      "relationship": "Identical bill"
+    },
+    {
+      "ids": [
+        "H.R.6266",
+        "S.3193"
+      ],
+      "relationship": "Identical bill"
+    },
+    {
+      "ids": [
+        "H.R.7110",
+        "S.3680"
+      ],
+      "relationship": "Identical bill"
+    },
+    {
+      "ids": [
+        "H.R.7734",
+        "S.4067"
+      ],
+      "relationship": "Identical bill"
+    },
+    {
+      "ids": [
+        "H.R.8202",
+        "S.5380"
+      ],
+      "relationship": "Identical bill"
+    },
+    {
+      "ids": [
+        "H.R.8284",
+        "S.4835"
+      ],
+      "relationship": "Related bill"
+    },
+    {
+      "ids": [
+        "H.R.8800",
+        "S.4784"
+      ],
+      "relationship": "Related bill; Related bill"
+    },
+    {
+      "ids": [
+        "H.R.8959",
+        "S.4750"
+      ],
+      "relationship": "Identical bill"
+    },
+    {
+      "ids": [
+        "H.R.9482",
+        "S.4946"
+      ],
+      "relationship": "Identical bill"
+    },
+    {
+      "ids": [
+        "H.R.10563",
+        "S.5544"
+      ],
+      "relationship": "Related bill"
+    },
+    {
+      "ids": [
+        "H.R.11064",
+        "S.5645"
       ],
       "relationship": "Related bill"
     },

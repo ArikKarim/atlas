@@ -2,13 +2,18 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {runInNewContext} from 'node:vm';
-import {materialReview, currentMaterialReview, screenReport, focusDefinitions} from '../scripts/candidate-scope.mjs';
+import {materialReview, currentMaterialReview, screenReport, focusDefinitions, assessCandidate} from '../scripts/candidate-scope.mjs';
 import {reviewHtml} from '../scripts/review-page.mjs';
 import {normalize} from '../public/model.js';
 
-const report = JSON.parse(await readFile(new URL('../data/congress-candidates.json',import.meta.url),'utf8'));
+const queue = JSON.parse(await readFile(new URL('../data/congress-candidates.json',import.meta.url),'utf8'));
+// Preserve the original reviewed population after approved bills leave the queue.
+const report = screenReport({...queue,candidates:Object.entries(materialReview.records).map(([id,r])=>({
+ id,title:r.title,decision:r.decision,note:r.source.textUrl||r.source.statusUrl,reviewedAt:r.reviewedAt,
+ latestAction:r.latestActionAtReview,summaryDate:r.summaryDateAtReview,evidence:[],subjects:[],relatedTo:[],
+}))});
 const published=JSON.parse(await readFile(new URL('../public/bills.json',import.meta.url),'utf8'));
-test('all 239 remaining candidates have individual sourced findings, with no automatic additions', () => {
+test('all 239 source reviews remain auditable after explicit approval of 111 additions', () => {
  assert.equal(report.candidates.length,239);
  assert.deepEqual(Object.keys(materialReview.records).sort(),report.candidates.map(b=>b.id).sort());
  assert.deepEqual(materialReview.counts,{include:111,exclude:101,defer:27});
@@ -28,8 +33,12 @@ test('all 239 remaining candidates have individual sourced findings, with no aut
  }
  assert.equal(texts,238);
  assert.equal(materialReview.records['S.5835'].decision,'defer');
- assert.equal(normalize(published).length,360);
- assert.ok(!normalize(published).some(b=>materialReview.records[b.id]));
+ const approved=Object.entries(materialReview.records).filter(([,r])=>r.decision==='include').map(([id])=>id);
+ const ids=new Set(normalize(published).map(b=>b.id));
+ assert.equal(ids.size,471);
+ assert.equal(approved.filter(id=>ids.has(id)).length,111);
+ assert.equal(queue.candidates.length,128);
+ assert.ok(queue.candidates.every(b=>!ids.has(b.id)&&b.decision!=='include'));
 });
 
 test('source reviews override heuristic misses and preserve distinct introductions',()=>{
@@ -52,7 +61,7 @@ test('changed titles, actions or summary dates invalidate the version-bound sour
   assert.equal(currentMaterialReview(updated),null);
   screenReport({candidates:[updated]});
   assert.equal(updated.materialImpactReview,null);
-  assert.equal(updated.scopeReview.reviewGroup,'AI impact needs verification');
+  assert.deepEqual(updated.scopeReview,assessCandidate(updated));
  }
 });
 

@@ -4,7 +4,7 @@ I built Atlas to make the AI legislation I tracked during my Fall 2026 fellowshi
 
 ## What's in it
 
-The **Tracker** has 360 distinct bills, sorted by bill number by default. You can search by bill number, title, sponsor, or text; filter by chamber, focus area, and SIIA engagement; and open summaries and Congress.gov records. Green labels mark bills SIIA endorsed, and yellow labels mark bills SIIA engaged on without endorsing. Where public materials are available, the labels link to them.
+The **Tracker** has 471 distinct bills, sorted by bill number by default. You can search by bill number, title, sponsor, or text; filter by chamber, focus area, and SIIA engagement; and open summaries and Congress.gov records. Green labels mark bills SIIA endorsed, and yellow labels mark bills SIIA engaged on without endorsing. Where public materials are available, the labels link to them.
 
 The **Trends** tab looks at introductions over time, policy focus areas, lead sponsors, cosponsors, sponsor party, and SIIA engagement. You can switch between chambers and expand exact counts. Two companion charts show coverage across the House and Senate and the time between the first introduction in each chamber. Bill details link to tracked companions. The SIIA engagement card also has an expandable list of endorsed and engaged bills, with links to bill details and public SIIA materials. Each chart has a Share button for PNG, SVG, CSV, or a link to that chart.
 
@@ -34,7 +34,7 @@ Chart links use the address where you're running Atlas, so a localhost link only
 
 ## About the data
 
-I started with the spreadsheet I maintained during my fellowship. The imported data contains 173 records, representing 170 distinct bills: 94 in the House and 76 in the Senate. The app combines duplicate bill records for the tracker and charts. I subsequently added 32 reviewed House–Senate companion bills, bringing that baseline to 202 bills. A further 158 bills from the user-approved AI-impact shortlist expanded the tracker to 360 distinct bills, with official facts and complete action histories verified against official GovInfo BILLSTATUS records. Bill identity is Congress, chamber, and bill number: separate introductions remain separate, even when titles match. Other discovery candidates stay in the review queue.
+I started with the spreadsheet I maintained during my fellowship. The imported data contains 173 records, representing 170 distinct bills: 94 in the House and 76 in the Senate. The app combines duplicate bill records for the tracker and charts. I subsequently added 32 reviewed House–Senate companion bills, bringing that baseline to 202 bills. A further 158 bills from the user-approved AI-impact shortlist expanded the tracker to 360 distinct bills, with official facts and complete action histories verified against official GovInfo BILLSTATUS records. Bill identity is Congress, chamber, and bill number: separate introductions remain separate, even when titles match. The user then approved 111 additional bills from a full 239-candidate material-impact review, bringing Atlas to 471 distinct bills (289 House and 182 Senate). Their summaries, official facts, action histories, and companion links follow the same source-grounded process. The remaining 101 Exclude and 27 Defer candidates stay outside the Tracker.
 
 I keep the original tracker as my research dataset. Atlas supplements it with official Congress.gov titles, dates, sponsors, cosponsors, and legislative actions. Bill details show my research summary. Public SIIA materials are linked for 42 of the 44 bills with recorded engagement. Companion bills receive their own engagement labels only when there is bill-specific evidence.
 
@@ -54,7 +54,7 @@ npm test
 
 They cover the bill data, filters, counts, engagement links, exports, chart links, and server.
 
-`npm run start:secure` starts the protected server after `ATLAS_PASSWORD` is set in its environment. `npm start` remains the local static preview. `npm run audit:trends` checks all chart scopes against the expanded 360-bill dataset, including reviewed companions and approved candidate additions; the last audit is saved in `data/trends-audit.json`.
+`npm run start:secure` starts the protected server after `ATLAS_PASSWORD` is set in its environment. `npm start` remains the local static preview. `npm run audit:trends` checks all chart scopes against the expanded 471-bill dataset, including reviewed companions and approved candidate additions; the last audit is saved in `data/trends-audit.json`.
 
 © 2026 Arik Karim
 
@@ -82,7 +82,7 @@ I review candidates in `data/candidate-review.html`, a standalone page I can dow
 
 To regenerate the queue locally, set `CONGRESS_GOV_API_KEY` and run `npm run discover:congress`. To save exported decisions in the repository, run `npm run review:candidates -- --import path/to/atlas-candidate-decisions.json`. Decisions are tied to bill IDs and official titles; a changed title needs a new review. Included candidates still need a reviewed update with focus areas, a summary, and separately verified SIIA engagement before they enter the Tracker or Trends. Discovery never writes to the published bill dataset.
 
-The [remaining 239-candidate review](data/MATERIAL-AI-IMPACT-REVIEW.md) records 111 Include recommendations, 101 Exclude findings, and 27 Defer findings. `data/material-impact-review.json` preserves individual rationales, exact official GovInfo text versions, section excerpts, source hashes, and supporting sources for indirect AI effects. Text was available for 238; S.5835 remains deferred without text or a CRS summary. Recommendations do not add bills to the published 360-bill Tracker. The sheet distinguishes these findings from discovery heuristics. Changed titles, latest actions, or summary dates invalidate the displayed source finding until reviewed again; its citation remains an audit of the version actually checked. Older browser decisions cannot override newly saved reviews, while later user edits remain available.
+The [remaining 239-candidate review](data/MATERIAL-AI-IMPACT-REVIEW.md) records 111 Include recommendations, 101 Exclude findings, and 27 Defer findings. `data/material-impact-review.json` preserves individual rationales, exact official GovInfo text versions, section excerpts, source hashes, and supporting sources for indirect AI effects. Text was available for 238; S.5835 remains deferred without text or a CRS summary. The user approved all 111 Include findings for publication; `data/material-impact-additions.json` preserves that batch and its summaries, and the Tracker now contains 471 bills. The 128 excluded or deferred candidates remain in the queue. The sheet distinguishes these findings from discovery heuristics. Changed titles, latest actions, or summary dates invalidate the displayed source finding until reviewed again; its citation remains an audit of the version actually checked. Older browser decisions cannot override newly saved reviews, while later user edits remain available.
 
 ## Companion bills
 

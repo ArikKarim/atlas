@@ -953,8 +953,8 @@
     "H.R.1": {
       "title": "An act to provide for reconciliation pursuant to title II of H. Con. Res. 14.",
       "decision": "include",
-      "note": "The enrolled bill funds transformational AI models and includes additional defense AI appropriations. These are operative AI investments; inclusion rests on those sections, not the AI-regulation moratorium in earlier versions. Section(s) 50404. https://www.govinfo.gov/content/pkg/BILLS-119hr1enr/xml/BILLS-119hr1enr.xml",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: The enrolled bill funds transformational AI models and includes additional defense AI appropriations. These are operative AI investments; inclusion rests on those sections, not the AI-regulation moratorium in earlier versions. Sections: 50404. Transformational artificial intelligence models. Sources: https://www.congress.gov/bill/119th-congress/house-bill/1; https://www.govinfo.gov/content/pkg/BILLS-119hr1enr/xml/BILLS-119hr1enr.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1.xml",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.169": {
       "title": "Prevent Family Fire Act of 2025",
@@ -971,8 +971,8 @@
     "H.R.193": {
       "title": "Maintaining Innovation and Safe Technologies Act",
       "decision": "include",
-      "note": "Requires Medicare payment guidance for remote-monitoring devices that use AI components. The payment requirement directly changes conditions for clinical AI deployment. Section(s) 2. https://www.govinfo.gov/content/pkg/BILLS-119hr193ih/xml/BILLS-119hr193ih.xml",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Requires Medicare payment guidance for remote-monitoring devices that use AI components. The payment requirement directly changes conditions for clinical AI deployment. Sections: 2. Guidance on Medicare payment for certain items involving artificial intelligence. Sources: https://www.congress.gov/bill/119th-congress/house-bill/193; https://www.govinfo.gov/content/pkg/BILLS-119hr193ih/xml/BILLS-119hr193ih.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr193.xml",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.310": {
       "title": "Restoring Energy Market Freedom Act",
@@ -995,8 +995,8 @@
     "H.R.564": {
       "title": "Repeal the TikTok Ban Act",
       "decision": "include",
-      "note": "Repeals the foreign-adversary applications statute, including its restrictions on continuing content-recommendation-algorithm and data-sharing relationships after divestiture. This is an indirect but concrete change to governance of an AI-driven recommendation platform. Section(s) 2. https://www.govinfo.gov/content/pkg/BILLS-119hr564ih/xml/BILLS-119hr564ih.xml Applicability: https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap123.htm ; https://www.congress.gov/crs-product/IF12462",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Repeals the foreign-adversary applications statute, including its restrictions on continuing content-recommendation-algorithm and data-sharing relationships after divestiture. This is an indirect but concrete change to governance of an AI-driven recommendation platform. Sections: 2. Repeal of Protecting Americans from Foreign Adversary Controlled Applications Act. Sources: https://www.congress.gov/bill/119th-congress/house-bill/564; https://www.govinfo.gov/content/pkg/BILLS-119hr564ih/xml/BILLS-119hr564ih.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr564.xml; https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap123.htm; https://www.congress.gov/crs-product/IF12462",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.626": {
       "title": "Northwest Energy Security Act",
@@ -1007,20 +1007,20 @@
     "H.R.908": {
       "title": "Stop the Censorship Act",
       "decision": "include",
-      "note": "Narrows Section 230 content-screening immunity and protects user-controlled filtering. The rule changes liability conditions for covered AI-assisted moderation and filtering, even though it is technology-neutral. Section(s) 2. https://www.govinfo.gov/content/pkg/BILLS-119hr908ih/xml/BILLS-119hr908ih.xml Applicability: https://www.congress.gov/crs-product/IF12462",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Narrows Section 230 content-screening immunity and protects user-controlled filtering. The rule changes liability conditions for covered AI-assisted moderation and filtering, even though it is technology-neutral. Sections: 2. Revocation of immunities. Sources: https://www.congress.gov/bill/119th-congress/house-bill/908; https://www.govinfo.gov/content/pkg/BILLS-119hr908ih/xml/BILLS-119hr908ih.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr908.xml; https://www.congress.gov/crs-product/IF12462",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.915": {
       "title": "Small Business Technological Advancement Act",
       "decision": "include",
-      "note": "Expressly makes software and business tools using AI eligible for Small Business Administration loans. This changes access to financing for business AI adoption. Section(s) 2. https://www.govinfo.gov/content/pkg/BILLS-119hr915rfs/xml/BILLS-119hr915rfs.xml",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Expressly makes software and business tools using AI eligible for Small Business Administration loans. This changes access to financing for business AI adoption. Sections: 2. Additional uses for small business administration business loans. Sources: https://www.congress.gov/bill/119th-congress/house-bill/915; https://www.govinfo.gov/content/pkg/BILLS-119hr915rfs/xml/BILLS-119hr915rfs.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr915.xml",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.993": {
       "title": "Emerging Innovative Border Technologies Act",
       "decision": "include",
-      "note": "Requires a border-technology deployment plan expressly covering AI and machine learning. AI is an authorized operational technology within the mandated plan, not merely part of introductory findings. Section(s) 2. https://www.govinfo.gov/content/pkg/BILLS-119hr993rfs/xml/BILLS-119hr993rfs.xml",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Requires a border-technology deployment plan expressly covering AI and machine learning. AI is an authorized operational technology within the mandated plan, not merely part of introductory findings. Sections: 2. Innovative and emerging border technology plan. Sources: https://www.congress.gov/bill/119th-congress/house-bill/993; https://www.govinfo.gov/content/pkg/BILLS-119hr993rfs/xml/BILLS-119hr993rfs.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr993.xml",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.1047": {
       "title": "GRID Power Act",
@@ -1043,32 +1043,32 @@
     "H.R.1122": {
       "title": "China Technology Transfer Control Act of 2025",
       "decision": "include",
-      "note": "Places export controls and sanctions on covered national-interest technology expressly including AI and computing. The operative coverage directly reaches AI technology transfers. Section(s) 4, 5, 6. https://www.govinfo.gov/content/pkg/BILLS-119hr1122ih/xml/BILLS-119hr1122ih.xml",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Places export controls and sanctions on covered national-interest technology expressly including AI and computing. The operative coverage directly reaches AI technology transfers. Sections: 4. Control of export of covered national interest technology and Intellectual property to People's Republic of China; 5. Imposition of sanctions with respect to provision to or purchase from People's Republic of China of covered national interest technology and intellectual property; 6. Establishment of list of certain products receiving support from Government of People's Republic of China or used by that government for human rights violations. Sources: https://www.congress.gov/bill/119th-congress/house-bill/1122; https://www.govinfo.gov/content/pkg/BILLS-119hr1122ih/xml/BILLS-119hr1122ih.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1122.xml",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.1142": {
       "title": "To amend the Public Health Service Act to direct the Secretary of Health and Human Services to establish drug adherence guidelines, and for other purposes.",
       "decision": "include",
-      "note": "Requires federal drug-adherence guidelines to incorporate AI and machine learning. This is an affirmative clinical AI requirement rather than a passing mention. Section(s) 1. https://www.govinfo.gov/content/pkg/BILLS-119hr1142ih/xml/BILLS-119hr1142ih.xml",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Requires federal drug-adherence guidelines to incorporate AI and machine learning. This is an affirmative clinical AI requirement rather than a passing mention. Sections: 1. Establishment of drug adherence guidelines. Sources: https://www.congress.gov/bill/119th-congress/house-bill/1142; https://www.govinfo.gov/content/pkg/BILLS-119hr1142ih/xml/BILLS-119hr1142ih.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1142.xml",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.1215": {
       "title": "Semiconductor Supply Chain Security and Diversification Act of 2025",
       "decision": "include",
-      "note": "Directs support for semiconductor supply chains, including advanced testing and packaging. The documented indirect AI impact is on manufacturing inputs and packaging capacity used by AI computing hardware; the bill is not exclusively about AI. Section(s) 4. https://www.govinfo.gov/content/pkg/BILLS-119hr1215ih/xml/BILLS-119hr1215ih.xml Applicability: https://www.nist.gov/chips",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Directs support for semiconductor supply chains, including advanced testing and packaging. The documented indirect AI impact is on manufacturing inputs and packaging capacity used by AI computing hardware; the bill is not exclusively about AI. Sections: 4. Supporting efforts of the governments of Western Hemisphere countries to increase the diversity of their upstream supply chains and downstream supply chains. Sources: https://www.congress.gov/bill/119th-congress/house-bill/1215; https://www.govinfo.gov/content/pkg/BILLS-119hr1215ih/xml/BILLS-119hr1215ih.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1215.xml; https://www.nist.gov/chips",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.1229": {
       "title": "United States-Israel Defense Partnership Act of 2025",
       "decision": "include",
-      "note": "Authorizes a bilateral emerging-defense-technology capabilities program expressly covering AI development. The AI connection is in operational cooperation authority, not only a statement of policy. Section(s) 6. https://www.govinfo.gov/content/pkg/BILLS-119hr1229ih/xml/BILLS-119hr1229ih.xml",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Authorizes a bilateral emerging-defense-technology capabilities program expressly covering AI development. The AI connection is in operational cooperation authority, not only a statement of policy. Sections: 6. United States-Israel emerging technology capabilities cooperation. Sources: https://www.congress.gov/bill/119th-congress/house-bill/1229; https://www.govinfo.gov/content/pkg/BILLS-119hr1229ih/xml/BILLS-119hr1229ih.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1229.xml",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.1316": {
       "title": "Maintaining American Superiority by Improving Export Control Transparency Act",
       "decision": "include",
-      "note": "Changes disclosure obligations for export licensing under the Export Control Reform Act. Those obligations apply to licensing of controlled advanced-computing chips used for AI; the impact is indirect export-governance accountability. Section(s) 2. https://www.govinfo.gov/content/pkg/BILLS-119hr1316enr/xml/BILLS-119hr1316enr.xml Applicability: https://www.bis.gov/media/documents/si-policy-statement-training-si-models-may-13-2025",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Changes disclosure obligations for export licensing under the Export Control Reform Act. Those obligations apply to licensing of controlled advanced-computing chips used for AI; the impact is indirect export-governance accountability. Sections: 2. Licensing transparency. Sources: https://www.congress.gov/bill/119th-congress/house-bill/1316; https://www.govinfo.gov/content/pkg/BILLS-119hr1316enr/xml/BILLS-119hr1316enr.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1316.xml; https://www.bis.gov/media/documents/si-policy-statement-training-si-models-may-13-2025",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.1318": {
       "title": "United States Research Protection Act",
@@ -1079,20 +1079,20 @@
     "H.R.1326": {
       "title": "DOE and USDA Interagency Research Act",
       "decision": "include",
-      "note": "Authorizes joint DOE-USDA research with machine learning and AI explicitly included among operational research areas. It changes federal support for agricultural and energy AI research. Section(s) 2. https://www.govinfo.gov/content/pkg/BILLS-119hr1326rfs/xml/BILLS-119hr1326rfs.xml",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Authorizes joint DOE-USDA research with machine learning and AI explicitly included among operational research areas. It changes federal support for agricultural and energy AI research. Sections: 2. Department of Energy and Department of Agriculture joint research and development activities. Sources: https://www.congress.gov/bill/119th-congress/house-bill/1326; https://www.govinfo.gov/content/pkg/BILLS-119hr1326rfs/xml/BILLS-119hr1326rfs.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1326.xml",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.1328": {
       "title": "Supply Chain Security and Growth Act of 2025",
       "decision": "include",
-      "note": "Creates an investment credit covering semiconductor and semiconductor-equipment facilities. This directly changes capital incentives for an AI-enabling hardware supply chain, although other industries are also covered. Section(s) 2. https://www.govinfo.gov/content/pkg/BILLS-119hr1328ih/xml/BILLS-119hr1328ih.xml Applicability: https://www.nist.gov/chips",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Creates an investment credit covering semiconductor and semiconductor-equipment facilities. This directly changes capital incentives for an AI-enabling hardware supply chain, although other industries are also covered. Sections: 2. Critical supply chains reshoring investment credit. Sources: https://www.congress.gov/bill/119th-congress/house-bill/1328; https://www.govinfo.gov/content/pkg/BILLS-119hr1328ih/xml/BILLS-119hr1328ih.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1328.xml; https://www.nist.gov/chips",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.1350": {
       "title": "DOE and NSF Interagency Research Act",
       "decision": "include",
-      "note": "Authorizes coordinated DOE-NSF work explicitly including machine learning, AI, and advanced computational capabilities. These are funded research activities rather than background examples alone. Section(s) 2. https://www.govinfo.gov/content/pkg/BILLS-119hr1350rfs/xml/BILLS-119hr1350rfs.xml",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Authorizes coordinated DOE-NSF work explicitly including machine learning, AI, and advanced computational capabilities. These are funded research activities rather than background examples alone. Sections: 2. Department of Energy and National Science Foundation research and development coordination. Sources: https://www.congress.gov/bill/119th-congress/house-bill/1350; https://www.govinfo.gov/content/pkg/BILLS-119hr1350rfs/xml/BILLS-119hr1350rfs.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1350.xml",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.1486": {
       "title": "Economic Espionage Prevention Act",
@@ -1109,8 +1109,8 @@
     "H.R.1569": {
       "title": "CATCH Fentanyl Act",
       "decision": "include",
-      "note": "Creates cargo-inspection pilots that expressly permit AI and machine-learning detection technologies. It changes federal procurement and operational testing opportunities for those systems. Section(s) 3. https://www.govinfo.gov/content/pkg/BILLS-119hr1569rh/xml/BILLS-119hr1569rh.xml",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Creates cargo-inspection pilots that expressly permit AI and machine-learning detection technologies. It changes federal procurement and operational testing opportunities for those systems. Sections: 3. Pilot projects allowing additional technology providers to participate in inspecting cars, trucks, and cargo containers at certain ports of entry. Sources: https://www.congress.gov/bill/119th-congress/house-bill/1569; https://www.govinfo.gov/content/pkg/BILLS-119hr1569rh/xml/BILLS-119hr1569rh.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1569.xml",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.1576": {
       "title": "Protecting American Agriculture from Foreign Adversaries Act of 2025",
@@ -1121,8 +1121,8 @@
     "H.R.1615": {
       "title": "Strengthening Exports Against China Act",
       "decision": "include",
-      "note": "Changes the Export-Import Bank default-rate treatment of financing under its China and Transformational Exports program. That program expressly covers AI, so the amendment changes financing capacity for an identified AI-export program. Section(s) 2. https://www.govinfo.gov/content/pkg/BILLS-119hr1615ih/xml/BILLS-119hr1615ih.xml Applicability: https://uscode.house.gov/us/usc/119-142/t12/s635/",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Changes the Export-Import Bank default-rate treatment of financing under its China and Transformational Exports program. That program expressly covers AI, so the amendment changes financing capacity for an identified AI-export program. Sections: 2. Exclusion of certain financing. Sources: https://www.congress.gov/bill/119th-congress/house-bill/1615; https://www.govinfo.gov/content/pkg/BILLS-119hr1615ih/xml/BILLS-119hr1615ih.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1615.xml; https://uscode.house.gov/us/usc/119-142/t12/s635/",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.1709": {
       "title": "Understanding Cybersecurity of Mobile Networks Act",
@@ -1145,8 +1145,8 @@
     "H.R.1768": {
       "title": "Lower Costs for Everyday Americans Act",
       "decision": "include",
-      "note": "Contains operative nonconsensual-intimate-depiction and digital-forgery provisions, including machine-generated depictions and platform obligations. Inclusion is limited to those AI-relevant sections of the broader package. Section(s) 802, 803. https://www.govinfo.gov/content/pkg/BILLS-119hr1768ih/xml/BILLS-119hr1768ih.xml",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Contains operative nonconsensual-intimate-depiction and digital-forgery provisions, including machine-generated depictions and platform obligations. Inclusion is limited to those AI-relevant sections of the broader package. Sections: 802. Criminal prohibition on intentional disclosure of nonconsensual intimate visual depictions; 803. Notice and removal of nonconsensual intimate visual depictions. Sources: https://www.congress.gov/bill/119th-congress/house-bill/1768; https://www.govinfo.gov/content/pkg/BILLS-119hr1768ih/xml/BILLS-119hr1768ih.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1768.xml",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.2166": {
       "title": "Safe Routes Act of 2025",
@@ -1163,8 +1163,8 @@
     "H.R.2347": {
       "title": "Bipartisan American Affordability and Jobs Act of 2026",
       "decision": "include",
-      "note": "The enrolled package sets procedures for environmental-review information and AI tools, including disclosure of model fine-tuning and prompt configurations. This is an operative federal AI-use provision within a broader package. Section(s) 1121, 2117. https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/xml/BILLS-119hr2347enr.xml",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: The enrolled package sets procedures for environmental-review information and AI tools, including disclosure of model fine-tuning and prompt configurations. This is an operative federal AI-use provision within a broader package. Sections: 1121. Council on Environmental Quality; 2117. Data Center Community Assistance Program. Sources: https://www.congress.gov/bill/119th-congress/house-bill/2347; https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/xml/BILLS-119hr2347enr.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2347.xml",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.2348": {
       "title": "Brake for Kids Act of 2025",
@@ -1175,8 +1175,8 @@
     "H.R.2480": {
       "title": "Securing Semiconductor Supply Chains Act of 2025",
       "decision": "include",
-      "note": "Directs SelectUSA coordination and reporting to increase semiconductor manufacturing investment. It affects the domestic supply of AI-enabling computing hardware, although not exclusively AI chips. Section(s) 4, 5. https://www.govinfo.gov/content/pkg/BILLS-119hr2480eh/xml/BILLS-119hr2480eh.xml Applicability: https://www.nist.gov/chips",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Directs SelectUSA coordination and reporting to increase semiconductor manufacturing investment. It affects the domestic supply of AI-enabling computing hardware, although not exclusively AI chips. Sections: 4. Coordination with State-level economic development organizations; 5. Report on increasing foreign direct investment in semiconductor-related manufacturing and production. Sources: https://www.congress.gov/bill/119th-congress/house-bill/2480; https://www.govinfo.gov/content/pkg/BILLS-119hr2480eh/xml/BILLS-119hr2480eh.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2480.xml; https://www.nist.gov/chips",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.2657": {
       "title": "Sammy’s Law",
@@ -1199,8 +1199,8 @@
     "H.R.3060": {
       "title": "No Biometric Barriers to Housing Act of 2025",
       "decision": "include",
-      "note": "Prohibits facial and physical-biometric recognition in federally assisted rental housing. This directly restricts deployment of automated biometric identification. Section(s) 2. https://www.govinfo.gov/content/pkg/BILLS-119hr3060ih/xml/BILLS-119hr3060ih.xml",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Prohibits facial and physical-biometric recognition in federally assisted rental housing. This directly restricts deployment of automated biometric identification. Sections: 2. Prohibition on biometric identification technology. Sources: https://www.congress.gov/bill/119th-congress/house-bill/3060; https://www.govinfo.gov/content/pkg/BILLS-119hr3060ih/xml/BILLS-119hr3060ih.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3060.xml",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.3062": {
       "title": "Promoting Cross-border Energy Infrastructure Act",
@@ -1253,14 +1253,14 @@
     "H.R.3693": {
       "title": "To prohibit the Federal Government from establishing or maintaining a database that contains data collected through, or facilitates, the biometric identity verification of a citizen of the United States, and for other purposes.",
       "decision": "include",
-      "note": "Prohibits federal biometric databases and acquisition of biometric data with specified exceptions. Covered automated recognition directly encompasses AI-based identification infrastructure. Section(s) 1. https://www.govinfo.gov/content/pkg/BILLS-119hr3693ih/xml/BILLS-119hr3693ih.xml",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Prohibits federal biometric databases and acquisition of biometric data with specified exceptions. Covered automated recognition directly encompasses AI-based identification infrastructure. Sections: 1. Prohibition on certain Federal Government databases. Sources: https://www.congress.gov/bill/119th-congress/house-bill/3693; https://www.govinfo.gov/content/pkg/BILLS-119hr3693ih/xml/BILLS-119hr3693ih.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3693.xml",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.3707": {
       "title": "NSF and USDA Interagency Research Act",
       "decision": "include",
-      "note": "Authorizes NSF-USDA research cooperation expressly including AI and machine learning. This changes federal support for applied AI research. Section(s) 2. https://www.govinfo.gov/content/pkg/BILLS-119hr3707ih/xml/BILLS-119hr3707ih.xml",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Authorizes NSF-USDA research cooperation expressly including AI and machine learning. This changes federal support for applied AI research. Sections: 2. Department of Agriculture and National Science Foundation research and development coordination. Sources: https://www.congress.gov/bill/119th-congress/house-bill/3707; https://www.govinfo.gov/content/pkg/BILLS-119hr3707ih/xml/BILLS-119hr3707ih.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3707.xml",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.3788": {
       "title": "Support for Quantum Supply Chains Act",
@@ -1271,8 +1271,8 @@
     "H.R.3838": {
       "title": "Streamlining Procurement for Effective Execution and Delivery and National Defense Authorization Act for Fiscal Year 2026",
       "decision": "include",
-      "note": "Authorizes a National Security and Defense AI Institute and contains AI/cloud acquisition provisions. These are substantive defense AI research and procurement changes within the NDAA. Section(s) 219, 876. https://www.govinfo.gov/content/pkg/BILLS-119hr3838eh/xml/BILLS-119hr3838eh.xml",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Authorizes a National Security and Defense AI Institute and contains AI/cloud acquisition provisions. These are substantive defense AI research and procurement changes within the NDAA. Sections: 219. National Security and Defense Artificial Intelligence Institute; 876. Protecting AI and cloud competition in defense contracts. Sources: https://www.congress.gov/bill/119th-congress/house-bill/3838; https://www.govinfo.gov/content/pkg/BILLS-119hr3838eh/xml/BILLS-119hr3838eh.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3838.xml",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.3854": {
       "title": "Modernizing All Veterans and Survivors",
@@ -1283,8 +1283,8 @@
     "H.R.3921": {
       "title": "STOP CSAM Act of 2025",
       "decision": "include",
-      "note": "Changes CyberTipline reporting to address computer-generated child sexual-abuse imagery, expressly including machine learning and AI creation. This directly affects synthetic-content enforcement and platform reporting. Section(s) 4. https://www.govinfo.gov/content/pkg/BILLS-119hr3921ih/xml/BILLS-119hr3921ih.xml",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Changes CyberTipline reporting to address computer-generated child sexual-abuse imagery, expressly including machine learning and AI creation. This directly affects synthetic-content enforcement and platform reporting. Sections: 4. Cybertipline improvements, and accountability and transparency by the tech industry. Sources: https://www.congress.gov/bill/119th-congress/house-bill/3921; https://www.govinfo.gov/content/pkg/BILLS-119hr3921ih/xml/BILLS-119hr3921ih.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3921.xml",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.3928": {
       "title": "Improving Water Quality Certifications and American Energy Infrastructure Act",
@@ -1295,8 +1295,8 @@
     "H.R.4123": {
       "title": "FIT Procurement Act",
       "decision": "include",
-      "note": "Adds AI applications to federal acquisition-workforce training and changes administration of existing AI acquisition training. This directly affects federal AI procurement capability. Section(s) 3. https://www.govinfo.gov/content/pkg/BILLS-119hr4123rfs/xml/BILLS-119hr4123rfs.xml",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Adds AI applications to federal acquisition-workforce training and changes administration of existing AI acquisition training. This directly affects federal AI procurement capability. Sections: 3. Acquisition workforce. Sources: https://www.congress.gov/bill/119th-congress/house-bill/4123; https://www.govinfo.gov/content/pkg/BILLS-119hr4123rfs/xml/BILLS-119hr4123rfs.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr4123.xml",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.4233": {
       "title": "ARMOR Act",
@@ -1325,8 +1325,8 @@
     "H.R.5022": {
       "title": "No Advanced Chips for the CCP Act of 2025.",
       "decision": "include",
-      "note": "Requires congressional approval for exports of advanced AI chips to China. This directly changes access to AI computing hardware. Section(s) 2. https://www.govinfo.gov/content/pkg/BILLS-119hr5022ih/xml/BILLS-119hr5022ih.xml",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Requires congressional approval for exports of advanced AI chips to China. This directly changes access to AI computing hardware. Sections: 2. Congressional approval requirement for advanced AI chip exports to China. Sources: https://www.congress.gov/bill/119th-congress/house-bill/5022; https://www.govinfo.gov/content/pkg/BILLS-119hr5022ih/xml/BILLS-119hr5022ih.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr5022.xml",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.5037": {
       "title": "Middle Mile for Rural America Act",
@@ -1355,8 +1355,8 @@
     "H.R.5289": {
       "title": "Semiconductor Sovereignty Act",
       "decision": "include",
-      "note": "Requires a semiconductor manufacturing and research strategy. It directly addresses the AI-enabling hardware supply chain, while also covering other semiconductor uses. Section(s) 2. https://www.govinfo.gov/content/pkg/BILLS-119hr5289ih/xml/BILLS-119hr5289ih.xml Applicability: https://www.nist.gov/chips",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Requires a semiconductor manufacturing and research strategy. It directly addresses the AI-enabling hardware supply chain, while also covering other semiconductor uses. Sections: 2. Reports on strategies regarding the manufacturing of, and research relating to, semiconductors and other similar technologies. Sources: https://www.congress.gov/bill/119th-congress/house-bill/5289; https://www.govinfo.gov/content/pkg/BILLS-119hr5289ih/xml/BILLS-119hr5289ih.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr5289.xml; https://www.nist.gov/chips",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.5371": {
       "title": "Continuing Appropriations, Agriculture, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2026",
@@ -1367,8 +1367,8 @@
     "H.R.5853": {
       "title": "To amend the Export Control Reform Act of 2018 to increase the civil penalties that may be imposed under such Act.",
       "decision": "include",
-      "note": "Increases Export Control Reform Act civil penalties. Those penalties apply to violations involving controlled advanced AI-computing chips; the AI impact is indirect export-control enforcement. Section(s) 1. https://www.govinfo.gov/content/pkg/BILLS-119hr5853ih/xml/BILLS-119hr5853ih.xml Applicability: https://www.bis.gov/media/documents/si-policy-statement-training-si-models-may-13-2025",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Increases Export Control Reform Act civil penalties. Those penalties apply to violations involving controlled advanced AI-computing chips; the AI impact is indirect export-control enforcement. Sections: 1. Increase of civil penalties under Export Control Reform Act of 2018. Sources: https://www.congress.gov/bill/119th-congress/house-bill/5853; https://www.govinfo.gov/content/pkg/BILLS-119hr5853ih/xml/BILLS-119hr5853ih.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr5853.xml; https://www.bis.gov/media/documents/si-policy-statement-training-si-models-may-13-2025",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.5925": {
       "title": "HHS Reproductive and Sexual Health Ombuds Act of 2025",
@@ -1391,8 +1391,8 @@
     "H.R.6179": {
       "title": "Clean Cloud Act of 2025",
       "decision": "include",
-      "note": "Creates electricity-use reporting and emissions requirements for covered data centers, not just cryptocurrency facilities. AI workloads are expressly identified in findings; the operative data-center rules affect AI compute infrastructure. Section(s) 3. https://www.govinfo.gov/content/pkg/BILLS-119hr6179ih/xml/BILLS-119hr6179ih.xml Applicability: https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Creates electricity-use reporting and emissions requirements for covered data centers, not just cryptocurrency facilities. AI workloads are expressly identified in findings; the operative data-center rules affect AI compute infrastructure. Sections: 3. Emissions from power consumption of data centers and cryptomining facilities. Sources: https://www.congress.gov/bill/119th-congress/house-bill/6179; https://www.govinfo.gov/content/pkg/BILLS-119hr6179ih/xml/BILLS-119hr6179ih.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6179.xml; https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.6194": {
       "title": "Protecting Americans from Russian Litigation Act of 2025",
@@ -1403,14 +1403,14 @@
     "H.R.6207": {
       "title": "Chip EQUIP Act",
       "decision": "include",
-      "note": "Prohibits specified foreign-entity semiconductor manufacturing-equipment purchases. The operative restrictions change sourcing for the AI-enabling semiconductor manufacturing supply chain. Section(s) 2. https://www.govinfo.gov/content/pkg/BILLS-119hr6207ih/xml/BILLS-119hr6207ih.xml Applicability: https://www.nist.gov/chips",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Prohibits specified foreign-entity semiconductor manufacturing-equipment purchases. The operative restrictions change sourcing for the AI-enabling semiconductor manufacturing supply chain. Sections: 2. Purchases of semiconductor manufacturing equipment. Sources: https://www.congress.gov/bill/119th-congress/house-bill/6207; https://www.govinfo.gov/content/pkg/BILLS-119hr6207ih/xml/BILLS-119hr6207ih.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6207.xml; https://www.nist.gov/chips",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.6253": {
       "title": "Algorithmic Transparency and Choice Act",
       "decision": "include",
-      "note": "Requires disclosure and user options for personalized recommendation systems serving minors. This directly governs recommendation algorithms without requiring the words artificial intelligence. Section(s) 2. https://www.govinfo.gov/content/pkg/BILLS-119hr6253ih/xml/BILLS-119hr6253ih.xml Applicability: https://www.congress.gov/crs-product/IF12462",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Requires disclosure and user options for personalized recommendation systems serving minors. This directly governs recommendation algorithms without requiring the words artificial intelligence. Sections: 2. Notice and algorithm preference requirements for covered online platforms to provide to minors. Sources: https://www.congress.gov/bill/119th-congress/house-bill/6253; https://www.govinfo.gov/content/pkg/BILLS-119hr6253ih/xml/BILLS-119hr6253ih.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6253.xml; https://www.congress.gov/crs-product/IF12462",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.6259": {
       "title": "No Fentanyl on Social Media Act",
@@ -1421,8 +1421,8 @@
     "H.R.6266": {
       "title": "Algorithm Accountability Act",
       "decision": "include",
-      "note": "Creates a duty of care for design, training, testing, deployment, and maintenance of recommendation-based algorithms and limits platform immunity. This directly changes legal obligations for AI recommendation systems. Section(s) 2. https://www.govinfo.gov/content/pkg/BILLS-119hr6266ih/xml/BILLS-119hr6266ih.xml Applicability: https://www.congress.gov/crs-product/IF12462",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Creates a duty of care for design, training, testing, deployment, and maintenance of recommendation-based algorithms and limits platform immunity. This directly changes legal obligations for AI recommendation systems. Sections: 2. Limitation of liability protection for certain social media platforms. Sources: https://www.congress.gov/bill/119th-congress/house-bill/6266; https://www.govinfo.gov/content/pkg/BILLS-119hr6266ih/xml/BILLS-119hr6266ih.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6266.xml; https://www.congress.gov/crs-product/IF12462",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.6289": {
       "title": "Promoting a Safe Internet for Minors Act",
@@ -1433,14 +1433,14 @@
     "H.R.6290": {
       "title": "Safe Social Media Act",
       "decision": "include",
-      "note": "Requires FTC study of how platforms use teenagers' information in their algorithms and targeted advertising. The mandated inquiry directly examines recommendation and profiling systems. Section(s) 2. https://www.govinfo.gov/content/pkg/BILLS-119hr6290ih/xml/BILLS-119hr6290ih.xml Applicability: https://www.congress.gov/crs-product/IF12462",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Requires FTC study of how platforms use teenagers' information in their algorithms and targeted advertising. The mandated inquiry directly examines recommendation and profiling systems. Sections: 2. Report by FTC on social media use by teenagers. Sources: https://www.congress.gov/bill/119th-congress/house-bill/6290; https://www.govinfo.gov/content/pkg/BILLS-119hr6290ih/xml/BILLS-119hr6290ih.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6290.xml; https://www.congress.gov/crs-product/IF12462",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.6291": {
       "title": "Children and Teens’ Online Privacy Protection Act",
       "decision": "include",
-      "note": "Limits collection and use of children's and teens' information and individual-specific advertising, expressly including profiling. This changes permissible data inputs and profiling practices for covered AI recommendation and advertising systems. Section(s) 2. https://www.govinfo.gov/content/pkg/BILLS-119hr6291ih/xml/BILLS-119hr6291ih.xml Applicability: https://www.congress.gov/crs-product/IF12462",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Limits collection and use of children's and teens' information and individual-specific advertising, expressly including profiling. This changes permissible data inputs and profiling practices for covered AI recommendation and advertising systems. Sections: 2. Amendments to Children’s Online Privacy Protection Act of 1998. Sources: https://www.congress.gov/bill/119th-congress/house-bill/6291; https://www.govinfo.gov/content/pkg/BILLS-119hr6291ih/xml/BILLS-119hr6291ih.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6291.xml; https://www.congress.gov/crs-product/IF12462",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.6351": {
       "title": "Advancing Regional Quantum Hubs Act",
@@ -1469,26 +1469,26 @@
     "H.R.7007": {
       "title": "Governing for the People Act",
       "decision": "include",
-      "note": "Authorizes NSF awards to develop and evaluate local AI-literacy programs. This is an operative AI education program within a broader package. Section(s) 401. https://www.govinfo.gov/content/pkg/BILLS-119hr7007ih/xml/BILLS-119hr7007ih.xml",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Authorizes NSF awards to develop and evaluate local AI-literacy programs. This is an operative AI education program within a broader package. Sections: 401. Awards for artificial intelligence literacy programs. Sources: https://www.congress.gov/bill/119th-congress/house-bill/7007; https://www.govinfo.gov/content/pkg/BILLS-119hr7007ih/xml/BILLS-119hr7007ih.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7007.xml",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.7110": {
       "title": "Eliminating Bias in Algorithmic Systems Act of 2026",
       "decision": "include",
-      "note": "Requires civil-rights offices addressing bias and harms from covered algorithms, explicitly defined to include machine learning and AI. It directly changes oversight of consequential AI systems. Section(s) 3. https://www.govinfo.gov/content/pkg/BILLS-119hr7110ih/xml/BILLS-119hr7110ih.xml",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Requires civil-rights offices addressing bias and harms from covered algorithms, explicitly defined to include machine learning and AI. It directly changes oversight of consequential AI systems. Sections: 3. Civil rights offices and reporting on ai bias, discrimination, and other harms. Sources: https://www.congress.gov/bill/119th-congress/house-bill/7110; https://www.govinfo.gov/content/pkg/BILLS-119hr7110ih/xml/BILLS-119hr7110ih.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7110.xml",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.7124": {
       "title": "Realigning Mobile Phone Biometrics for American Privacy Protection Act",
       "decision": "include",
-      "note": "Prohibits specified DHS facial-recognition mobile applications outside ports of entry. This directly restricts government deployment of biometric AI identification. Section(s) 2. https://www.govinfo.gov/content/pkg/BILLS-119hr7124ih/xml/BILLS-119hr7124ih.xml",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Prohibits specified DHS facial-recognition mobile applications outside ports of entry. This directly restricts government deployment of biometric AI identification. Sections: 2. Prohibition on the use of facial recognition mobile phone applications outside ports of entry. Sources: https://www.congress.gov/bill/119th-congress/house-bill/7124; https://www.govinfo.gov/content/pkg/BILLS-119hr7124ih/xml/BILLS-119hr7124ih.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7124.xml",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.7203": {
       "title": "CHIPS Child Care Act",
       "decision": "include",
-      "note": "Funds child-care support tied specifically to semiconductor workforce and construction programs. The indirect AI impact is expanded labor capacity for AI-enabling chip manufacturing, not a general child-care policy. Section(s) 2. https://www.govinfo.gov/content/pkg/BILLS-119hr7203ih/xml/BILLS-119hr7203ih.xml Applicability: https://www.nist.gov/chips",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Funds child-care support tied specifically to semiconductor workforce and construction programs. The indirect AI impact is expanded labor capacity for AI-enabling chip manufacturing, not a general child-care policy. Sections: 2. Grant program. Sources: https://www.congress.gov/bill/119th-congress/house-bill/7203; https://www.govinfo.gov/content/pkg/BILLS-119hr7203ih/xml/BILLS-119hr7203ih.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7203.xml; https://www.nist.gov/chips",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.7257": {
       "title": "SECURE Grid Act",
@@ -1523,8 +1523,8 @@
     "H.R.7734": {
       "title": "Land Grant Research Prioritization Act of 2026",
       "decision": "include",
-      "note": "Makes development and evaluation of agricultural AI an express research-and-extension grant priority, including specialty crops. This changes funding eligibility for applied AI research. Section(s) 2. https://www.govinfo.gov/content/pkg/BILLS-119hr7734ih/xml/BILLS-119hr7734ih.xml",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Makes development and evaluation of agricultural AI an express research-and-extension grant priority, including specialty crops. This changes funding eligibility for applied AI research. Sections: 2. Additional research and extension priorities. Sources: https://www.congress.gov/bill/119th-congress/house-bill/7734; https://www.govinfo.gov/content/pkg/BILLS-119hr7734ih/xml/BILLS-119hr7734ih.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7734.xml",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.7749": {
       "title": "Quantum in Practice Act",
@@ -1535,14 +1535,14 @@
     "H.R.7858": {
       "title": "Data Center Community Impact Act",
       "decision": "include",
-      "note": "Mandates DOE study of data centers' effects on low-income communities and communities of color. The bill expressly identifies AI-driven compute demand; its operative assessment covers AI-compute infrastructure impacts. Section(s) 3. https://www.govinfo.gov/content/pkg/BILLS-119hr7858ih/xml/BILLS-119hr7858ih.xml Applicability: https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Mandates DOE study of data centers' effects on low-income communities and communities of color. The bill expressly identifies AI-driven compute demand; its operative assessment covers AI-compute infrastructure impacts. Sections: 3. Study and report on the effect of data centers on communities of color and low-income communities. Sources: https://www.congress.gov/bill/119th-congress/house-bill/7858; https://www.govinfo.gov/content/pkg/BILLS-119hr7858ih/xml/BILLS-119hr7858ih.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7858.xml; https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.8036": {
       "title": "Interagency Coordination in Export Controls Act of 2026",
       "decision": "include",
-      "note": "Changes export-control rulemaking and requires evaluation of China's military links to strategic technology sectors explicitly including AI. The mandated AI-technology evaluation provides a substantive nexus. Section(s) 2, 3. https://www.govinfo.gov/content/pkg/BILLS-119hr8036ih/xml/BILLS-119hr8036ih.xml",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Changes export-control rulemaking and requires evaluation of China's military links to strategic technology sectors explicitly including AI. The mandated AI-technology evaluation provides a substantive nexus. Sections: 2. Interagency rulemaking proposals; 3. State Department evaluation of China’s military-civil fusion strategy. Sources: https://www.congress.gov/bill/119th-congress/house-bill/8036; https://www.govinfo.gov/content/pkg/BILLS-119hr8036ih/xml/BILLS-119hr8036ih.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8036.xml",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.8048": {
       "title": "AI/AN CAPTA",
@@ -1559,8 +1559,8 @@
     "H.R.8202": {
       "title": "To amend the Export Control Reform Act of 2018 to provide for a ten-year statute of limitations for export control violations.",
       "decision": "include",
-      "note": "Extends the limitations period for Export Control Reform Act violations. This changes enforceability of controls covering advanced AI-computing chips; the connection is indirect and not exclusive to AI. Section(s) 1. https://www.govinfo.gov/content/pkg/BILLS-119hr8202ih/xml/BILLS-119hr8202ih.xml Applicability: https://www.bis.gov/media/documents/si-policy-statement-training-si-models-may-13-2025",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Extends the limitations period for Export Control Reform Act violations. This changes enforceability of controls covering advanced AI-computing chips; the connection is indirect and not exclusive to AI. Sections: 1. Ten-year statute of limitations for export control violations. Sources: https://www.congress.gov/bill/119th-congress/house-bill/8202; https://www.govinfo.gov/content/pkg/BILLS-119hr8202ih/xml/BILLS-119hr8202ih.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8202.xml; https://www.bis.gov/media/documents/si-policy-statement-training-si-models-may-13-2025",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.8237": {
       "title": "Quantum Instrumentation for Science and Engineering Act",
@@ -1571,14 +1571,14 @@
     "H.R.8284": {
       "title": "Bureau of Industry and Security License Administration Enhancement Act",
       "decision": "include",
-      "note": "Creates export-control technical advisory coverage expressly including AI and requires review of controlled integrated circuits. This changes AI-technology export governance. Section(s) 3, 4. https://www.govinfo.gov/content/pkg/BILLS-119hr8284ih/xml/BILLS-119hr8284ih.xml",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Creates export-control technical advisory coverage expressly including AI and requires review of controlled integrated circuits. This changes AI-technology export governance. Sections: 3. Export control technical advisory committees; 4. Review and report regarding controlled integrated circuits. Sources: https://www.congress.gov/bill/119th-congress/house-bill/8284; https://www.govinfo.gov/content/pkg/BILLS-119hr8284ih/xml/BILLS-119hr8284ih.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8284.xml",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.8288": {
       "title": "Strengthening Export Controls Compliance Act",
       "decision": "include",
-      "note": "Requires assistance and reporting for compliance with Export Control Reform Act controls. The obligations apply to controlled advanced AI-computing chips, giving a concrete indirect AI-export enforcement connection. Section(s) 4, 5. https://www.govinfo.gov/content/pkg/BILLS-119hr8288ih/xml/BILLS-119hr8288ih.xml Applicability: https://www.bis.gov/media/documents/si-policy-statement-training-si-models-may-13-2025",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Requires assistance and reporting for compliance with Export Control Reform Act controls. The obligations apply to controlled advanced AI-computing chips, giving a concrete indirect AI-export enforcement connection. Sections: 4. Compliance assistance; 5. Amendments to the annual report. Sources: https://www.congress.gov/bill/119th-congress/house-bill/8288; https://www.govinfo.gov/content/pkg/BILLS-119hr8288ih/xml/BILLS-119hr8288ih.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8288.xml; https://www.bis.gov/media/documents/si-policy-statement-training-si-models-may-13-2025",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.8423": {
       "title": "Energy Consumer Protection Act of 2026",
@@ -1601,8 +1601,8 @@
     "H.R.8689": {
       "title": "Strategic Export Controls and Border Security Enhancement Act",
       "decision": "include",
-      "note": "Requires an export-control and border-security strategy addressing use of AI tools for risk identification and customs enforcement. This is an operative government AI-deployment planning requirement. Section(s) 4. https://www.govinfo.gov/content/pkg/BILLS-119hr8689ih/xml/BILLS-119hr8689ih.xml",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Requires an export-control and border-security strategy addressing use of AI tools for risk identification and customs enforcement. This is an operative government AI-deployment planning requirement. Sections: 4. Export controls and border security strategy. Sources: https://www.congress.gov/bill/119th-congress/house-bill/8689; https://www.govinfo.gov/content/pkg/BILLS-119hr8689ih/xml/BILLS-119hr8689ih.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8689.xml",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.8787": {
       "title": "Servicemember Payment Data Privacy and Security Act",
@@ -1613,8 +1613,8 @@
     "H.R.8800": {
       "title": "National Defense Authorization Act for Fiscal Year 2027",
       "decision": "include",
-      "note": "Contains AI-system security pilots, joint AI research changes, and a secure AI data-center demonstration program. These are operative defense AI provisions within the FY2027 NDAA. Section(s) 230, 240, 242. https://www.govinfo.gov/content/pkg/BILLS-119hr8800eh/xml/BILLS-119hr8800eh.xml",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Contains AI-system security pilots, joint AI research changes, and a secure AI data-center demonstration program. These are operative defense AI provisions within the FY2027 NDAA. Sections: 230. Pilot program on the use of automated data security posture management technologies for artificial intelligence systems; 240. Modifications to joint artificial intelligence research, development, and transition activities; 242. Secure artificial intelligence data center demonstration program. Sources: https://www.congress.gov/bill/119th-congress/house-bill/8800; https://www.govinfo.gov/content/pkg/BILLS-119hr8800eh/xml/BILLS-119hr8800eh.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8800.xml",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.8814": {
       "title": "HUD Data Privacy Act of 2026",
@@ -1625,14 +1625,14 @@
     "H.R.8959": {
       "title": "Semiconductor Superiority Act",
       "decision": "include",
-      "note": "Extends the semiconductor manufacturing investment-credit framework to facilities in outer space. This changes incentives for the AI-enabling chip supply chain, although AI is not the exclusive beneficiary. Section(s) 2. https://www.govinfo.gov/content/pkg/BILLS-119hr8959ih/xml/BILLS-119hr8959ih.xml Applicability: https://www.nist.gov/chips",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Extends the semiconductor manufacturing investment-credit framework to facilities in outer space. This changes incentives for the AI-enabling chip supply chain, although AI is not the exclusive beneficiary. Sections: 2. Clarifying application of advanced manufacturing investment credit for semiconductor manufacturing facilities located in outer space. Sources: https://www.congress.gov/bill/119th-congress/house-bill/8959; https://www.govinfo.gov/content/pkg/BILLS-119hr8959ih/xml/BILLS-119hr8959ih.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8959.xml; https://www.nist.gov/chips",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.8994": {
       "title": "Protect Working Musicians Act of 2026",
       "decision": "include",
-      "note": "Creates a collective-negotiation safe harbor for independent music owners that expressly includes licensing to generative-AI developers and deployers. This directly changes AI-training content licensing conditions. Section(s) 3. https://www.govinfo.gov/content/pkg/BILLS-119hr8994ih/xml/BILLS-119hr8994ih.xml",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Creates a collective-negotiation safe harbor for independent music owners that expressly includes licensing to generative-AI developers and deployers. This directly changes AI-training content licensing conditions. Sections: 3. Safe harbor for certain collective negotiations. Sources: https://www.congress.gov/bill/119th-congress/house-bill/8994; https://www.govinfo.gov/content/pkg/BILLS-119hr8994ih/xml/BILLS-119hr8994ih.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8994.xml",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.9076": {
       "title": "Postal Data Privacy Act of 2026",
@@ -1649,8 +1649,8 @@
     "H.R.9482": {
       "title": "Health and Location Data Protection Act of 2026",
       "decision": "include",
-      "note": "Restricts sensitive health/location data sales and expressly includes health inquiries entered into AI systems. This directly changes brokerage of sensitive AI interaction data. Section(s) 2, 4. https://www.govinfo.gov/content/pkg/BILLS-119hr9482ih/xml/BILLS-119hr9482ih.xml",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Restricts sensitive health/location data sales and expressly includes health inquiries entered into AI systems. This directly changes brokerage of sensitive AI interaction data. Sections: 2. Unfair and deceptive acts and practices relating to health and location data; 4. Definitions. Sources: https://www.congress.gov/bill/119th-congress/house-bill/9482; https://www.govinfo.gov/content/pkg/BILLS-119hr9482ih/xml/BILLS-119hr9482ih.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9482.xml",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.9585": {
       "title": "Advancing American Quantum Leadership Act of 2026",
@@ -1661,14 +1661,14 @@
     "H.R.9629": {
       "title": "Protecting Communities from Data Center Impacts Act of 2026",
       "decision": "include",
-      "note": "Requires National Academies assessment of data-center environmental and public-health effects. The covered computing infrastructure includes AI-compute facilities; the connection is infrastructure assessment, not an AI-model regulation. Section(s) 2. https://www.govinfo.gov/content/pkg/BILLS-119hr9629ih/xml/BILLS-119hr9629ih.xml Applicability: https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Requires National Academies assessment of data-center environmental and public-health effects. The covered computing infrastructure includes AI-compute facilities; the connection is infrastructure assessment, not an AI-model regulation. Sections: 2. Assessment of environmental and public health effects of data centers. Sources: https://www.congress.gov/bill/119th-congress/house-bill/9629; https://www.govinfo.gov/content/pkg/BILLS-119hr9629ih/xml/BILLS-119hr9629ih.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9629.xml; https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.9632": {
       "title": "Accelerating Innovation (AI) for Kids with Cancer Act",
       "decision": "include",
-      "note": "Creates federal coordination to accelerate AI solutions for pediatric cancer, including the Childhood Cancer Data Initiative. This directly changes clinical AI research coordination and use. Section(s) 2. https://www.govinfo.gov/content/pkg/BILLS-119hr9632ih/xml/BILLS-119hr9632ih.xml",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Creates federal coordination to accelerate AI solutions for pediatric cancer, including the Childhood Cancer Data Initiative. This directly changes clinical AI research coordination and use. Sections: 2. Harnessing United States AI innovation to treat and cure pediatric cancer. Sources: https://www.congress.gov/bill/119th-congress/house-bill/9632; https://www.govinfo.gov/content/pkg/BILLS-119hr9632ih/xml/BILLS-119hr9632ih.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9632.xml",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.9843": {
       "title": "Enhancing Electric Grid Resilience Act",
@@ -1691,38 +1691,38 @@
     "H.R.10005": {
       "title": "Data Center Resource Disclosure Act",
       "decision": "include",
-      "note": "Requires recurring federal surveys of data-center resource consumption. Coverage of AI-compute infrastructure establishes an indirect AI-energy and resource-disclosure impact. Section(s) 2. https://www.govinfo.gov/content/pkg/BILLS-119hr10005ih/xml/BILLS-119hr10005ih.xml Applicability: https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Requires recurring federal surveys of data-center resource consumption. Coverage of AI-compute infrastructure establishes an indirect AI-energy and resource-disclosure impact. Sections: 2. Data center resource consumption survey. Sources: https://www.congress.gov/bill/119th-congress/house-bill/10005; https://www.govinfo.gov/content/pkg/BILLS-119hr10005ih/xml/BILLS-119hr10005ih.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10005.xml; https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.10041": {
       "title": "Smart Data Center Policy Act",
       "decision": "include",
-      "note": "Requires study of data-center siting near critical transport, military, and industrial locations. The operative subject is computing infrastructure used for AI as well as other workloads, giving an indirect AI-infrastructure connection. Section(s) 2. https://www.govinfo.gov/content/pkg/BILLS-119hr10041ih/xml/BILLS-119hr10041ih.xml Applicability: https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Requires study of data-center siting near critical transport, military, and industrial locations. The operative subject is computing infrastructure used for AI as well as other workloads, giving an indirect AI-infrastructure connection. Sections: 2. Study on impact of locating data center sites within or near covered locations. Sources: https://www.congress.gov/bill/119th-congress/house-bill/10041; https://www.govinfo.gov/content/pkg/BILLS-119hr10041ih/xml/BILLS-119hr10041ih.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10041.xml; https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.10102": {
       "title": "Data Center Community Reinvestment Act of 2026",
       "decision": "include",
-      "note": "Creates an electricity excise tax for covered data centers. The tax changes operating costs of AI-compute infrastructure as well as other covered workloads. Section(s) 2. https://www.govinfo.gov/content/pkg/BILLS-119hr10102ih/xml/BILLS-119hr10102ih.xml Applicability: https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Creates an electricity excise tax for covered data centers. The tax changes operating costs of AI-compute infrastructure as well as other covered workloads. Sections: 2. Data center electricity excise tax. Sources: https://www.congress.gov/bill/119th-congress/house-bill/10102; https://www.govinfo.gov/content/pkg/BILLS-119hr10102ih/xml/BILLS-119hr10102ih.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10102.xml; https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.10118": {
       "title": "No Data Center NDAs Act",
       "decision": "include",
-      "note": "Bars congressional nondisclosure agreements for data-center planning information. It changes public-official access to information about AI-compute infrastructure development, an indirect transparency effect. Section(s) 2. https://www.govinfo.gov/content/pkg/BILLS-119hr10118ih/xml/BILLS-119hr10118ih.xml Applicability: https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Bars congressional nondisclosure agreements for data-center planning information. It changes public-official access to information about AI-compute infrastructure development, an indirect transparency effect. Sections: 2. Prohibition with respect to certain nondisclosure agreements related to data centers. Sources: https://www.congress.gov/bill/119th-congress/house-bill/10118; https://www.govinfo.gov/content/pkg/BILLS-119hr10118ih/xml/BILLS-119hr10118ih.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10118.xml; https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.10119": {
       "title": "Protecting Local Control of Data Centers Act",
       "decision": "include",
-      "note": "Preserves state and local permitting authority over data centers on nonfederal land. This changes siting authority applicable to AI-compute facilities. Section(s) 2. https://www.govinfo.gov/content/pkg/BILLS-119hr10119ih/xml/BILLS-119hr10119ih.xml Applicability: https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Preserves state and local permitting authority over data centers on nonfederal land. This changes siting authority applicable to AI-compute facilities. Sections: 2. No preemption of State or local land-use, zoning, siting, or permitting authority for data centers. Sources: https://www.congress.gov/bill/119th-congress/house-bill/10119; https://www.govinfo.gov/content/pkg/BILLS-119hr10119ih/xml/BILLS-119hr10119ih.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10119.xml; https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.10130": {
       "title": "Army Quantum Readiness Act",
       "decision": "include",
-      "note": "Requires Army assessment and evaluation of quantum-enabled AI applications within a readiness initiative. This is an operative AI-capability research and acquisition-planning mandate. Section(s) 2. https://www.govinfo.gov/content/pkg/BILLS-119hr10130ih/xml/BILLS-119hr10130ih.xml",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Requires Army assessment and evaluation of quantum-enabled AI applications within a readiness initiative. This is an operative AI-capability research and acquisition-planning mandate. Sections: 2. Army Quantum Readiness and Advanced Computing Initiative. Sources: https://www.congress.gov/bill/119th-congress/house-bill/10130; https://www.govinfo.gov/content/pkg/BILLS-119hr10130ih/xml/BILLS-119hr10130ih.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10130.xml",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.10163": {
       "title": "American Quantum Competitiveness Act",
@@ -1733,14 +1733,14 @@
     "H.R.10169": {
       "title": "To prohibit the provision of Federal financial benefit for the construction, expansion, or substantial rehabilitation of data centers on prime farmland and other certain farmland.",
       "decision": "include",
-      "note": "Bars federal financial benefits for data-center projects on specified farmland. This directly changes funding eligibility for AI-compute infrastructure sited on covered land. Section(s) 1. https://www.govinfo.gov/content/pkg/BILLS-119hr10169ih/xml/BILLS-119hr10169ih.xml Applicability: https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Bars federal financial benefits for data-center projects on specified farmland. This directly changes funding eligibility for AI-compute infrastructure sited on covered land. Sections: 1. Prohibition on Federal financial benefit for the construction, expansion, or\n        substantial rehabilitation of data centers on prime farmland and other certain\n farmland. Sources: https://www.congress.gov/bill/119th-congress/house-bill/10169; https://www.govinfo.gov/content/pkg/BILLS-119hr10169ih/xml/BILLS-119hr10169ih.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10169.xml; https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.10170": {
       "title": "Memory Chip Competitiveness Assessment Act of 2026",
       "decision": "include",
-      "note": "Requires an advanced-memory market study explicitly including memory enabling AI systems. The mandated assessment addresses a specific AI hardware input. Section(s) 2. https://www.govinfo.gov/content/pkg/BILLS-119hr10170ih/xml/BILLS-119hr10170ih.xml Applicability: https://www.nist.gov/chips",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Requires an advanced-memory market study explicitly including memory enabling AI systems. The mandated assessment addresses a specific AI hardware input. Sections: 2. Advanced memory technology study. Sources: https://www.congress.gov/bill/119th-congress/house-bill/10170; https://www.govinfo.gov/content/pkg/BILLS-119hr10170ih/xml/BILLS-119hr10170ih.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10170.xml; https://www.nist.gov/chips",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.10284": {
       "title": "Smart Meter Data Privacy Protection Act",
@@ -1751,14 +1751,14 @@
     "H.R.10321": {
       "title": "Responsible Data Center Siting Act of 2026",
       "decision": "include",
-      "note": "Requires federal best practices for data-center siting. These guide development of the computing facilities used for AI and other workloads, giving an indirect infrastructure effect. Section(s) 2. https://www.govinfo.gov/content/pkg/BILLS-119hr10321ih/xml/BILLS-119hr10321ih.xml Applicability: https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Requires federal best practices for data-center siting. These guide development of the computing facilities used for AI and other workloads, giving an indirect infrastructure effect. Sections: 2. Best practices for siting data centers. Sources: https://www.congress.gov/bill/119th-congress/house-bill/10321; https://www.govinfo.gov/content/pkg/BILLS-119hr10321ih/xml/BILLS-119hr10321ih.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10321.xml; https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.10322": {
       "title": "Data Center Fair Share Act",
       "decision": "include",
-      "note": "Requires recovery of incremental infrastructure costs from large-load customers and ties state adoption to highway funds. Covered data-center loads include AI-compute facilities; the effect is infrastructure cost allocation. Section(s) 2, 3. https://www.govinfo.gov/content/pkg/BILLS-119hr10322ih/xml/BILLS-119hr10322ih.xml Applicability: https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Requires recovery of incremental infrastructure costs from large-load customers and ties state adoption to highway funds. Covered data-center loads include AI-compute facilities; the effect is infrastructure cost allocation. Sections: 2. Federal standards relating to large-load customers; 3. Withholding of highway funds for failure to adopt Federal standard relating to large-load customer. Sources: https://www.congress.gov/bill/119th-congress/house-bill/10322; https://www.govinfo.gov/content/pkg/BILLS-119hr10322ih/xml/BILLS-119hr10322ih.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10322.xml; https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.10329": {
       "title": "Combating Foreign Threats to Main Street Act of 2026",
@@ -1769,14 +1769,14 @@
     "H.R.10337": {
       "title": "16 & Up Social Media Act",
       "decision": "include",
-      "note": "Restricts minors' accounts on covered platforms defined through fully automated recommendation systems, and requires related data deletion. The operative coverage directly targets access to algorithmic recommendation services. Section(s) 2. https://www.govinfo.gov/content/pkg/BILLS-119hr10337ih/xml/BILLS-119hr10337ih.xml Applicability: https://www.congress.gov/crs-product/IF12462",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Restricts minors' accounts on covered platforms defined through fully automated recommendation systems, and requires related data deletion. The operative coverage directly targets access to algorithmic recommendation services. Sections: 2. Prohibition on accounts and profiles for covered users. Sources: https://www.congress.gov/bill/119th-congress/house-bill/10337; https://www.govinfo.gov/content/pkg/BILLS-119hr10337ih/xml/BILLS-119hr10337ih.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10337.xml; https://www.congress.gov/crs-product/IF12462",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.10448": {
       "title": "Reverse Big Ugly Tax Breaks for Data Centers Act",
       "decision": "include",
-      "note": "Removes specified tax advantages from data-center property expressly including facilities developing, training, or operating AI. This directly changes AI infrastructure investment incentives. Section(s) 2, 3. https://www.govinfo.gov/content/pkg/BILLS-119hr10448ih/xml/BILLS-119hr10448ih.xml Applicability: https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Removes specified tax advantages from data-center property expressly including facilities developing, training, or operating AI. This directly changes AI infrastructure investment incentives. Sections: 2. Exempting qualified data center property from bonus depreciation; 3. Data centers not treated as qualified opportunity zone business property. Sources: https://www.congress.gov/bill/119th-congress/house-bill/10448; https://www.govinfo.gov/content/pkg/BILLS-119hr10448ih/xml/BILLS-119hr10448ih.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10448.xml; https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.10449": {
       "title": "Student Voter Data Protection Act",
@@ -1787,8 +1787,8 @@
     "H.R.10467": {
       "title": "Data Center Fairness Fee Act of 2026",
       "decision": "include",
-      "note": "Imposes a charge on electricity consumed by covered data-center facilities. This changes energy costs for AI-compute infrastructure alongside other covered computing uses. Section(s) 2. https://www.govinfo.gov/content/pkg/BILLS-119hr10467ih/xml/BILLS-119hr10467ih.xml Applicability: https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Imposes a charge on electricity consumed by covered data-center facilities. This changes energy costs for AI-compute infrastructure alongside other covered computing uses. Sections: 2. Charge on data center electricity use. Sources: https://www.congress.gov/bill/119th-congress/house-bill/10467; https://www.govinfo.gov/content/pkg/BILLS-119hr10467ih/xml/BILLS-119hr10467ih.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10467.xml; https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.10479": {
       "title": "Quantum Benchmark Act",
@@ -1799,14 +1799,14 @@
     "H.R.10563": {
       "title": "Facial Recognition and Biometric Technology Moratorium Act of 2026",
       "decision": "include",
-      "note": "Restricts federal biometric surveillance and conditions state/local grants on a biometric-surveillance moratorium. Covered software expressly performs facial or other biometric recognition. Section(s) 3, 4. https://www.govinfo.gov/content/pkg/BILLS-119hr10563ih/xml/BILLS-119hr10563ih.xml",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Restricts federal biometric surveillance and conditions state/local grants on a biometric-surveillance moratorium. Covered software expressly performs facial or other biometric recognition. Sections: 3. Prohibition on Federal government use of biometric surveillance; 4. Moratorium on state and local government use of biometric surveillance systems. Sources: https://www.congress.gov/bill/119th-congress/house-bill/10563; https://www.govinfo.gov/content/pkg/BILLS-119hr10563ih/xml/BILLS-119hr10563ih.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10563.xml",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.10570": {
       "title": "No Secrets for Data Centers Act of 2026",
       "decision": "include",
-      "note": "Limits enforceability of data-center nondisclosure clauses and related public incentives. It changes transparency and contracting conditions for AI-compute infrastructure construction. Section(s) 2. https://www.govinfo.gov/content/pkg/BILLS-119hr10570ih/xml/BILLS-119hr10570ih.xml Applicability: https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Limits enforceability of data-center nondisclosure clauses and related public incentives. It changes transparency and contracting conditions for AI-compute infrastructure construction. Sections: 2. Limitation on judicial enforceability of predispute nondisclosure contract clauses relating to the building of data centers. Sources: https://www.congress.gov/bill/119th-congress/house-bill/10570; https://www.govinfo.gov/content/pkg/BILLS-119hr10570ih/xml/BILLS-119hr10570ih.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10570.xml; https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.10582": {
       "title": "Motion Picture, Television, and Entertainment Revitalization Act",
@@ -1823,8 +1823,8 @@
     "H.R.10809": {
       "title": "Make Data Centers Pay Act",
       "decision": "include",
-      "note": "Protects ratepayers from costs of high-density computing loads expressly including AI training and inference. This directly changes energy cost allocation for AI infrastructure. Section(s) 2. https://www.govinfo.gov/content/pkg/BILLS-119hr10809ih/xml/BILLS-119hr10809ih.xml Applicability: https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Protects ratepayers from costs of high-density computing loads expressly including AI training and inference. This directly changes energy cost allocation for AI infrastructure. Sections: 2. Ratepayer protection for data center and high-density computing load. Sources: https://www.congress.gov/bill/119th-congress/house-bill/10809; https://www.govinfo.gov/content/pkg/BILLS-119hr10809ih/xml/BILLS-119hr10809ih.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10809.xml; https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.10893": {
       "title": "Emergency Assistance Privacy Protection Act of 2026",
@@ -1841,20 +1841,20 @@
     "H.R.10905": {
       "title": "No Personal Data in Grocery Pricing Act",
       "decision": "include",
-      "note": "Prohibits specified grocery pricing using personal information, facial recognition, and automated decision systems expressly including AI and machine learning. This directly regulates AI-based retail pricing. Section(s) 2. https://www.govinfo.gov/content/pkg/BILLS-119hr10905ih/xml/BILLS-119hr10905ih.xml",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Prohibits specified grocery pricing using personal information, facial recognition, and automated decision systems expressly including AI and machine learning. This directly regulates AI-based retail pricing. Sections: 2. Prohibited pricing practices. Sources: https://www.congress.gov/bill/119th-congress/house-bill/10905; https://www.govinfo.gov/content/pkg/BILLS-119hr10905ih/xml/BILLS-119hr10905ih.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10905.xml",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.10950": {
       "title": "Data Center Oversight Act",
       "decision": "include",
-      "note": "Requires public disclosures and a federal database for large data centers, expressly including AI training and inference facilities. This changes transparency obligations for AI infrastructure sponsors. Section(s) 2, 3. https://www.govinfo.gov/content/pkg/BILLS-119hr10950ih/xml/BILLS-119hr10950ih.xml Applicability: https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Requires public disclosures and a federal database for large data centers, expressly including AI training and inference facilities. This changes transparency obligations for AI infrastructure sponsors. Sections: 2. Disclosure statement required; 3. Public database. Sources: https://www.congress.gov/bill/119th-congress/house-bill/10950; https://www.govinfo.gov/content/pkg/BILLS-119hr10950ih/xml/BILLS-119hr10950ih.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10950.xml; https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.10976": {
       "title": "Community Control of Data Centers Act",
       "decision": "include",
-      "note": "Conditions federal funding for data-center construction and operation on state and local approvals. This changes funding and siting conditions applicable to AI-compute infrastructure. Section(s) 2. https://www.govinfo.gov/content/pkg/BILLS-119hr10976ih/xml/BILLS-119hr10976ih.xml Applicability: https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Conditions federal funding for data-center construction and operation on state and local approvals. This changes funding and siting conditions applicable to AI-compute infrastructure. Sections: 2. Limitation on use of Federal funds. Sources: https://www.congress.gov/bill/119th-congress/house-bill/10976; https://www.govinfo.gov/content/pkg/BILLS-119hr10976ih/xml/BILLS-119hr10976ih.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10976.xml; https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.10989": {
       "title": "Smart Transmission Line Placement Act",
@@ -1865,44 +1865,44 @@
     "H.R.11002": {
       "title": "Protecting Our Public Lands from Data Centers Act of 2026",
       "decision": "include",
-      "note": "Prohibits construction of covered data centers on federal land. This directly constrains sites available for AI-compute infrastructure alongside other data-center uses. Section(s) 2. https://www.govinfo.gov/content/pkg/BILLS-119hr11002ih/xml/BILLS-119hr11002ih.xml Applicability: https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Prohibits construction of covered data centers on federal land. This directly constrains sites available for AI-compute infrastructure alongside other data-center uses. Sections: 2. Prohibition of construction of data centers on Federal land. Sources: https://www.congress.gov/bill/119th-congress/house-bill/11002; https://www.govinfo.gov/content/pkg/BILLS-119hr11002ih/xml/BILLS-119hr11002ih.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11002.xml; https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.11064": {
       "title": "Data Center Community Empowerment Act of 2026",
       "decision": "include",
-      "note": "Creates a federal program assisting communities on data-center development. The operative technical-assistance subject is AI-enabling computing infrastructure, not energy policy generally. Section(s) 2. https://www.govinfo.gov/content/pkg/BILLS-119hr11064ih/xml/BILLS-119hr11064ih.xml Applicability: https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Creates a federal program assisting communities on data-center development. The operative technical-assistance subject is AI-enabling computing infrastructure, not energy policy generally. Sections: 2. Data Center Community Assistance Program. Sources: https://www.congress.gov/bill/119th-congress/house-bill/11064; https://www.govinfo.gov/content/pkg/BILLS-119hr11064ih/xml/BILLS-119hr11064ih.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11064.xml; https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.11122": {
       "title": "To direct the Secretary of Energy to develop and maintain a website containing information regarding data centers and LEED certifications, and for other purposes.",
       "decision": "include",
-      "note": "Requires DOE publication of data-center LEED certifications and methodology. This changes environmental transparency for AI-enabling computing facilities; it does not regulate AI models themselves. Section(s) 1. https://www.govinfo.gov/content/pkg/BILLS-119hr11122ih/xml/BILLS-119hr11122ih.xml Applicability: https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Requires DOE publication of data-center LEED certifications and methodology. This changes environmental transparency for AI-enabling computing facilities; it does not regulate AI models themselves. Sections: 1. Department of Energy website on data centers and LEED certifications. Sources: https://www.congress.gov/bill/119th-congress/house-bill/11122; https://www.govinfo.gov/content/pkg/BILLS-119hr11122ih/xml/BILLS-119hr11122ih.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11122.xml; https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.11175": {
       "title": "Federal Data Center Bill of Rights Act",
       "decision": "include",
-      "note": "Creates federal data-center oversight, permitting provisions, and impact studies. These directly govern the computing infrastructure that hosts AI workloads as well as other computing services. Section(s) 2, 3, 5. https://www.govinfo.gov/content/pkg/BILLS-119hr11175ih/xml/BILLS-119hr11175ih.xml Applicability: https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Creates federal data-center oversight, permitting provisions, and impact studies. These directly govern the computing infrastructure that hosts AI workloads as well as other computing services. Sections: 2. Office of data center responsibility; 3. Data center permitting; 5. Study on impacts of covered data centers. Sources: https://www.congress.gov/bill/119th-congress/house-bill/11175; https://www.govinfo.gov/content/pkg/BILLS-119hr11175ih/xml/BILLS-119hr11175ih.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11175.xml; https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "H.R.11193": {
       "title": "Patients Before Algorithms Act of 2026",
       "decision": "include",
-      "note": "Requires human review and disclosures when AI initially denies prior authorization. This directly regulates clinical coverage decisions made with AI systems. Section(s) 2. https://www.govinfo.gov/content/pkg/BILLS-119hr11193ih/xml/BILLS-119hr11193ih.xml",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Requires human review and disclosures when AI initially denies prior authorization. This directly regulates clinical coverage decisions made with AI systems. Sections: 2. Requiring human review of prior authorization denials. Sources: https://www.congress.gov/bill/119th-congress/house-bill/11193; https://www.govinfo.gov/content/pkg/BILLS-119hr11193ih/xml/BILLS-119hr11193ih.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11193.xml",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "S.2": {
       "title": "Secure America Act",
       "decision": "include",
-      "note": "Appropriates funds for border inspection technologies expressly including AI and machine learning and defines autonomous capabilities. These are operative AI procurement and deployment investments. Section(s) 103. https://www.govinfo.gov/content/pkg/BILLS-119s2enr/xml/BILLS-119s2enr.xml",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Appropriates funds for border inspection technologies expressly including AI and machine learning and defines autonomous capabilities. These are operative AI procurement and deployment investments. Sections: 103. Border security, technology, and screening. Sources: https://www.congress.gov/bill/119th-congress/senate-bill/2; https://www.govinfo.gov/content/pkg/BILLS-119s2enr/xml/BILLS-119s2enr.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2.xml",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "S.66": {
       "title": "Transparency in Bureaucratic Communications Act",
       "decision": "include",
-      "note": "Requires inspector-general reporting on government contacts concerning platform data inputs, algorithms, modeling, and analysis tools. It changes oversight of government influence on covered AI-assisted platform systems. Section(s) 2. https://www.govinfo.gov/content/pkg/BILLS-119s66is/xml/BILLS-119s66is.xml Applicability: https://www.congress.gov/crs-product/IF12462",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Requires inspector-general reporting on government contacts concerning platform data inputs, algorithms, modeling, and analysis tools. It changes oversight of government influence on covered AI-assisted platform systems. Sections: 2. Inspector General Act of 1978. Sources: https://www.congress.gov/bill/119th-congress/senate-bill/66; https://www.govinfo.gov/content/pkg/BILLS-119s66is/xml/BILLS-119s66is.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s66.xml; https://www.congress.gov/crs-product/IF12462",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "S.69": {
       "title": "COLLUDE Act",
@@ -1913,8 +1913,8 @@
     "S.97": {
       "title": "Securing Semiconductor Supply Chains Act",
       "decision": "include",
-      "note": "Directs SelectUSA coordination to increase semiconductor manufacturing investment. The operative program changes support for the AI-enabling chip supply chain; this is a separate Senate introduction. Section(s) 4, 5. https://www.govinfo.gov/content/pkg/BILLS-119s97es/xml/BILLS-119s97es.xml Applicability: https://www.nist.gov/chips",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Directs SelectUSA coordination to increase semiconductor manufacturing investment. The operative program changes support for the AI-enabling chip supply chain; this is a separate Senate introduction. Sections: 4. Coordination with State-level economic development organizations; 5. Report on increasing foreign direct investment in semiconductor-related manufacturing and production. Sources: https://www.congress.gov/bill/119th-congress/senate-bill/97; https://www.govinfo.gov/content/pkg/BILLS-119s97es/xml/BILLS-119s97es.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s97.xml; https://www.nist.gov/chips",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "S.136": {
       "title": "United States-Cuba Trade Act of 2025",
@@ -1931,8 +1931,8 @@
     "S.153": {
       "title": "Repeal the TikTok Ban Act",
       "decision": "include",
-      "note": "Repeals foreign-adversary application restrictions, including statutory controls on recommendation-algorithm and data-sharing relationships. This indirectly changes governance of an AI-driven recommendation platform. Section(s) 2. https://www.govinfo.gov/content/pkg/BILLS-119s153is/xml/BILLS-119s153is.xml Applicability: https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap123.htm ; https://www.congress.gov/crs-product/IF12462",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Repeals foreign-adversary application restrictions, including statutory controls on recommendation-algorithm and data-sharing relationships. This indirectly changes governance of an AI-driven recommendation platform. Sections: 2. Repeal of Protecting Americans from Foreign Adversary Controlled Applications Act. Sources: https://www.congress.gov/bill/119th-congress/senate-bill/153; https://www.govinfo.gov/content/pkg/BILLS-119s153is/xml/BILLS-119s153is.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s153.xml; https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap123.htm; https://www.congress.gov/crs-product/IF12462",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "S.182": {
       "title": "Northwest Energy Security Act",
@@ -1955,8 +1955,8 @@
     "S.554": {
       "title": "United States-Israel Defense Partnership Act of 2025",
       "decision": "include",
-      "note": "Authorizes bilateral emerging-defense-technology cooperation expressly covering AI capabilities. This directly supports defense AI development and transition. Section(s) 6. https://www.govinfo.gov/content/pkg/BILLS-119s554is/xml/BILLS-119s554is.xml",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Authorizes bilateral emerging-defense-technology cooperation expressly covering AI capabilities. This directly supports defense AI development and transition. Sections: 6. United States-Israel emerging technology capabilities cooperation. Sources: https://www.congress.gov/bill/119th-congress/senate-bill/554; https://www.govinfo.gov/content/pkg/BILLS-119s554is/xml/BILLS-119s554is.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s554.xml",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "S.626": {
       "title": "SOCIAL MEDIA Act",
@@ -1967,8 +1967,8 @@
     "S.652": {
       "title": "Protecting Patients from Deceptive Drug Ads Act",
       "decision": "include",
-      "note": "Requires work on analysis of public drug communications expressly permitting AI applications and analytical submission-review tools. It creates a concrete federal clinical-advertising AI-use workstream. Section(s) 2. https://www.govinfo.gov/content/pkg/BILLS-119s652is/xml/BILLS-119s652is.xml",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Requires work on analysis of public drug communications expressly permitting AI applications and analytical submission-review tools. It creates a concrete federal clinical-advertising AI-use workstream. Sections: 2. Regulation of certain communications regarding prescription drugs. Sources: https://www.congress.gov/bill/119th-congress/senate-bill/652; https://www.govinfo.gov/content/pkg/BILLS-119s652is/xml/BILLS-119s652is.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s652.xml",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "S.732": {
       "title": "Protecting American Agriculture from Foreign Adversaries Act of 2025",
@@ -1979,14 +1979,14 @@
     "S.744": {
       "title": "Maintaining American Superiority by Improving Export Control Transparency Act",
       "decision": "include",
-      "note": "Changes export-license transparency under the Export Control Reform Act, which covers controlled advanced AI-computing chips. The AI impact is indirect export-governance accountability. Section(s) 2. https://www.govinfo.gov/content/pkg/BILLS-119s744is/xml/BILLS-119s744is.xml Applicability: https://www.bis.gov/media/documents/si-policy-statement-training-si-models-may-13-2025",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Changes export-license transparency under the Export Control Reform Act, which covers controlled advanced AI-computing chips. The AI impact is indirect export-governance accountability. Sections: 2. Licensing transparency. Sources: https://www.congress.gov/bill/119th-congress/senate-bill/744; https://www.govinfo.gov/content/pkg/BILLS-119s744is/xml/BILLS-119s744is.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s744.xml; https://www.bis.gov/media/documents/si-policy-statement-training-si-models-may-13-2025",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "S.753": {
       "title": "Strengthening Exports Against China Act",
       "decision": "include",
-      "note": "Changes default-rate treatment of financing under the China and Transformational Exports program. That statutory program expressly covers AI, so this changes financing capacity applicable to AI exports. Section(s) 2. https://www.govinfo.gov/content/pkg/BILLS-119s753is/xml/BILLS-119s753is.xml Applicability: https://uscode.house.gov/us/usc/119-142/t12/s635/",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Changes default-rate treatment of financing under the China and Transformational Exports program. That statutory program expressly covers AI, so this changes financing capacity applicable to AI exports. Sections: 2. Exclusion of certain financing. Sources: https://www.congress.gov/bill/119th-congress/senate-bill/753; https://www.govinfo.gov/content/pkg/BILLS-119s753is/xml/BILLS-119s753is.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s753.xml; https://uscode.house.gov/us/usc/119-142/t12/s635/",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "S.769": {
       "title": "United States Research Protection Act of 2025",
@@ -1997,8 +1997,8 @@
     "S.836": {
       "title": "Children and Teens’ Online Privacy Protection Act",
       "decision": "include",
-      "note": "Changes collection, use, deletion, and advertising rules for children and teens, expressly including profiling. This changes permissible data use by covered AI recommendation and advertising systems. Section(s) 2. https://www.govinfo.gov/content/pkg/BILLS-119s836es/xml/BILLS-119s836es.xml Applicability: https://www.congress.gov/crs-product/IF12462",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Changes collection, use, deletion, and advertising rules for children and teens, expressly including profiling. This changes permissible data use by covered AI recommendation and advertising systems. Sections: 2. Online collection, use, disclosure, and deletion of personal information of children and teens. Sources: https://www.congress.gov/bill/119th-congress/senate-bill/836; https://www.govinfo.gov/content/pkg/BILLS-119s836es/xml/BILLS-119s836es.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s836.xml; https://www.congress.gov/crs-product/IF12462",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "S.840": {
       "title": "Digital Integrity in Democracy Act",
@@ -2021,8 +2021,8 @@
     "S.1071": {
       "title": "National Defense Authorization Act for Fiscal Year 2026",
       "decision": "include",
-      "note": "The enrolled NDAA establishes an AI institute, biological data for AI, AI logistics integration, and generative-AI training pilots. Inclusion rests on operative sections, not table-of-contents mentions. Section(s) 224, 245, 347, 547. https://www.govinfo.gov/content/pkg/BILLS-119s1071enr/xml/BILLS-119s1071enr.xml",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: The enrolled NDAA establishes an AI institute, biological data for AI, AI logistics integration, and generative-AI training pilots. Inclusion rests on operative sections, not table-of-contents mentions. Sections: 224. National Security and Defense Artificial Intelligence Institute; 245. Biological data for artificial intelligence; 347. Integration of commercially available artificial intelligence capabilities into logistics operations; 547. Pilot program for generative artificial intelligence and spatial computing for performance training and proficiency assessment. Sources: https://www.congress.gov/bill/119th-congress/senate-bill/1071; https://www.govinfo.gov/content/pkg/BILLS-119s1071enr/xml/BILLS-119s1071enr.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1071.xml",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "S.1100": {
       "title": "Nutritious SNAP Act of 2025",
@@ -2045,8 +2045,8 @@
     "S.1475": {
       "title": "Clean Cloud Act of 2025",
       "decision": "include",
-      "note": "Imposes electricity reporting and emissions requirements on covered data centers as well as cryptomining. AI demand is expressly identified, and operative infrastructure rules reach AI-compute facilities. Section(s) 3. https://www.govinfo.gov/content/pkg/BILLS-119s1475is/xml/BILLS-119s1475is.xml Applicability: https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Imposes electricity reporting and emissions requirements on covered data centers as well as cryptomining. AI demand is expressly identified, and operative infrastructure rules reach AI-compute facilities. Sections: 3. Emissions from power consumption of data centers and cryptomining facilities. Sources: https://www.congress.gov/bill/119th-congress/senate-bill/1475; https://www.govinfo.gov/content/pkg/BILLS-119s1475is/xml/BILLS-119s1475is.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1475.xml; https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "S.1544": {
       "title": "Insurance Data Protection Act",
@@ -2063,20 +2063,20 @@
     "S.1691": {
       "title": "Traveler Privacy Protection Act of 2025",
       "decision": "include",
-      "note": "Limits airport facial-recognition technology and distinguishes one-to-one matching from one-to-many identification. This directly changes deployment conditions for biometric AI systems. Section(s) 2. https://www.govinfo.gov/content/pkg/BILLS-119s1691is/xml/BILLS-119s1691is.xml",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Limits airport facial-recognition technology and distinguishes one-to-one matching from one-to-many identification. This directly changes deployment conditions for biometric AI systems. Sections: 2. Limitation on use of facial recognition technology. Sources: https://www.congress.gov/bill/119th-congress/senate-bill/1691; https://www.govinfo.gov/content/pkg/BILLS-119s1691is/xml/BILLS-119s1691is.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1691.xml",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "S.1745": {
       "title": "Dismantling Ideological Policies for Semiconductors and Science Act",
       "decision": "include",
-      "note": "Changes microelectronics education eligibility and repeals a technology-research program within the CHIPS framework. The verified indirect AI connection is semiconductor workforce/research support, not a claim that all STEM policy is AI policy. Section(s) 105, 107. https://www.govinfo.gov/content/pkg/BILLS-119s1745is/xml/BILLS-119s1745is.xml Applicability: https://www.nist.gov/chips",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Changes microelectronics education eligibility and repeals a technology-research program within the CHIPS framework. The verified indirect AI connection is semiconductor workforce/research support, not a claim that all STEM policy is AI policy. Sections: 105. Repeal of diversity requirements for participation in national network for microelectronics education; 107. Repeal of diversity in technology research program. Sources: https://www.congress.gov/bill/119th-congress/senate-bill/1745; https://www.govinfo.gov/content/pkg/BILLS-119s1745is/xml/BILLS-119s1745is.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1745.xml; https://www.nist.gov/chips",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "S.1829": {
       "title": "STOP CSAM Act of 2025",
       "decision": "include",
-      "note": "Requires CyberTipline information identifying AI- or machine-learning-generated abuse imagery. This directly changes synthetic-content enforcement and reporting duties. Section(s) 4. https://www.govinfo.gov/content/pkg/BILLS-119s1829rs/xml/BILLS-119s1829rs.xml",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Requires CyberTipline information identifying AI- or machine-learning-generated abuse imagery. This directly changes synthetic-content enforcement and reporting duties. Sections: 4. Cybertipline improvements, and accountability and transparency by the tech industry. Sources: https://www.congress.gov/bill/119th-congress/senate-bill/1829; https://www.govinfo.gov/content/pkg/BILLS-119s1829rs/xml/BILLS-119s1829rs.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1829.xml",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "S.2124": {
       "title": "Election Worker Protection Act of 2025",
@@ -2087,8 +2087,8 @@
     "S.2262": {
       "title": "American Voices in Federal Lands Act",
       "decision": "include",
-      "note": "Requires public-involvement procedures that deter AI submissions using human-verification tools. This directly changes admissibility and handling of AI-mediated public participation. Section(s) 2. https://www.govinfo.gov/content/pkg/BILLS-119s2262rs/xml/BILLS-119s2262rs.xml",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Requires public-involvement procedures that deter AI submissions using human-verification tools. This directly changes admissibility and handling of AI-mediated public participation. Sections: 2. Public involvement in certain public land rulemaking. Sources: https://www.congress.gov/bill/119th-congress/senate-bill/2262; https://www.govinfo.gov/content/pkg/BILLS-119s2262rs/xml/BILLS-119s2262rs.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2262.xml",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "S.2268": {
       "title": "Agricultural Risk Review Act of 2025",
@@ -2111,14 +2111,14 @@
     "S.3193": {
       "title": "Algorithm Accountability Act",
       "decision": "include",
-      "note": "Creates a duty of care for recommendation-algorithm design, training, testing, and deployment and limits immunity. This directly regulates AI recommendation-system liability. Section(s) 2. https://www.govinfo.gov/content/pkg/BILLS-119s3193is/xml/BILLS-119s3193is.xml Applicability: https://www.congress.gov/crs-product/IF12462",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Creates a duty of care for recommendation-algorithm design, training, testing, and deployment and limits immunity. This directly regulates AI recommendation-system liability. Sections: 2. Limitation of liability protection for certain social media platforms. Sources: https://www.congress.gov/bill/119th-congress/senate-bill/3193; https://www.govinfo.gov/content/pkg/BILLS-119s3193is/xml/BILLS-119s3193is.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3193.xml; https://www.congress.gov/crs-product/IF12462",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "S.3301": {
       "title": "Chip Equipment Quality, Usefulness, and Integrity Protection Act of 2026",
       "decision": "include",
-      "note": "Restricts purchases of semiconductor manufacturing equipment from specified foreign entities. This changes sourcing for AI-enabling chip manufacturing as well as other semiconductor production. Section(s) 2. https://www.govinfo.gov/content/pkg/BILLS-119s3301rs/xml/BILLS-119s3301rs.xml Applicability: https://www.nist.gov/chips",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Restricts purchases of semiconductor manufacturing equipment from specified foreign entities. This changes sourcing for AI-enabling chip manufacturing as well as other semiconductor production. Sections: 2. Purchases of semiconductor manufacturing equipment. Sources: https://www.congress.gov/bill/119th-congress/senate-bill/3301; https://www.govinfo.gov/content/pkg/BILLS-119s3301rs/xml/BILLS-119s3301rs.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3301.xml; https://www.nist.gov/chips",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "S.3312": {
       "title": "Quantum Readiness and Innovation Act of 2025",
@@ -2129,8 +2129,8 @@
     "S.3374": {
       "title": "SAFE Chips Act of 2025",
       "decision": "include",
-      "note": "Restricts export licensing of advanced integrated circuits and requires assessment of effects on Chinese AI firms. This directly changes AI-hardware access and export oversight. Section(s) 2. https://www.govinfo.gov/content/pkg/BILLS-119s3374is/xml/BILLS-119s3374is.xml",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Restricts export licensing of advanced integrated circuits and requires assessment of effects on Chinese AI firms. This directly changes AI-hardware access and export oversight. Sections: 2. Control of exports of advanced integrated circuits. Sources: https://www.congress.gov/bill/119th-congress/senate-bill/3374; https://www.govinfo.gov/content/pkg/BILLS-119s3374is/xml/BILLS-119s3374is.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3374.xml",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "S.3397": {
       "title": "ECCHO Act",
@@ -2159,8 +2159,8 @@
     "S.3680": {
       "title": "Eliminating Bias in Algorithmic Systems Act of 2026",
       "decision": "include",
-      "note": "Requires agency civil-rights expertise and reporting for harms from consequential algorithms expressly including AI and machine learning. This directly changes AI oversight obligations. Section(s) 3. https://www.govinfo.gov/content/pkg/BILLS-119s3680is/xml/BILLS-119s3680is.xml",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Requires agency civil-rights expertise and reporting for harms from consequential algorithms expressly including AI and machine learning. This directly changes AI oversight obligations. Sections: 3. Civil rights offices and reporting on ai bias, discrimination, and other harms. Sources: https://www.congress.gov/bill/119th-congress/senate-bill/3680; https://www.govinfo.gov/content/pkg/BILLS-119s3680is/xml/BILLS-119s3680is.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3680.xml",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "S.3847": {
       "title": "Stop Corporate Inversions Act of 2026",
@@ -2171,8 +2171,8 @@
     "S.4067": {
       "title": "Land Grant Research Prioritization Act of 2026",
       "decision": "include",
-      "note": "Authorizes agricultural AI development and evaluation as an express research-and-extension grant priority. This directly changes funding eligibility for applied AI research. Section(s) 2. https://www.govinfo.gov/content/pkg/BILLS-119s4067is/xml/BILLS-119s4067is.xml",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Authorizes agricultural AI development and evaluation as an express research-and-extension grant priority. This directly changes funding eligibility for applied AI research. Sections: 2. Research and extension priorities. Sources: https://www.congress.gov/bill/119th-congress/senate-bill/4067; https://www.govinfo.gov/content/pkg/BILLS-119s4067is/xml/BILLS-119s4067is.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4067.xml",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "S.4163": {
       "title": "Advancing Regional Quantum Hubs Act of 2026",
@@ -2219,26 +2219,26 @@
     "S.4429": {
       "title": "Connected Vehicle Security Act of 2026",
       "decision": "include",
-      "note": "Restricts foreign-adversary connected-vehicle software and hardware, expressly including machine-learning and AI components enabling automated driving. This directly regulates AI vehicle supply chains. Section(s) 4. https://www.govinfo.gov/content/pkg/BILLS-119s4429rs/xml/BILLS-119s4429rs.xml",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Restricts foreign-adversary connected-vehicle software and hardware, expressly including machine-learning and AI components enabling automated driving. This directly regulates AI vehicle supply chains. Sections: 4. Prohibition on connected vehicles and other transactions that threaten economic or national security. Sources: https://www.congress.gov/bill/119th-congress/senate-bill/4429; https://www.govinfo.gov/content/pkg/BILLS-119s4429rs/xml/BILLS-119s4429rs.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4429.xml",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "S.4750": {
       "title": "Semiconductor Superiority Act",
       "decision": "include",
-      "note": "Extends the semiconductor manufacturing credit framework to facilities in outer space. This changes incentives for the AI-enabling chip supply chain; it is a separate Senate introduction. Section(s) 2. https://www.govinfo.gov/content/pkg/BILLS-119s4750is/xml/BILLS-119s4750is.xml Applicability: https://www.nist.gov/chips",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Extends the semiconductor manufacturing credit framework to facilities in outer space. This changes incentives for the AI-enabling chip supply chain; it is a separate Senate introduction. Sections: 2. Clarifying application of advanced manufacturing investment credit for semiconductor manufacturing facilities located in outer space. Sources: https://www.congress.gov/bill/119th-congress/senate-bill/4750; https://www.govinfo.gov/content/pkg/BILLS-119s4750is/xml/BILLS-119s4750is.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4750.xml; https://www.nist.gov/chips",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "S.4784": {
       "title": "National Defense Authorization Act for Fiscal Year 2027",
       "decision": "include",
-      "note": "Requires AI-accelerated vulnerability work, AI procurement competition, and an AI-agent ecosystem with security standards. These are operative defense AI requirements within the FY2027 NDAA. Section(s) 1636, 1637, 1641, 1642. https://www.govinfo.gov/content/pkg/BILLS-119s4784rs/xml/BILLS-119s4784rs.xml",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Requires AI-accelerated vulnerability work, AI procurement competition, and an AI-agent ecosystem with security standards. These are operative defense AI requirements within the FY2027 NDAA. Sections: 1636. Strategy for artificial intelligence-accelerated vulnerability discovery and remediation; 1637. Ensuring competition in artificial intelligence procurement; 1641. Establishing an ecosystem for use of artificial intelligence agents at scale and speed; 1642. Security standards and framework for Department of Defense agents. Sources: https://www.congress.gov/bill/119th-congress/senate-bill/4784; https://www.govinfo.gov/content/pkg/BILLS-119s4784rs/xml/BILLS-119s4784rs.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4784.xml",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "S.4810": {
       "title": "CHIPS Training in America Act of 2026",
       "decision": "include",
-      "note": "Authorizes semiconductor education and workforce grants and national-center activities. These targeted programs change labor and research capacity for the AI-enabling hardware supply chain. Section(s) 2, 3, 5. https://www.govinfo.gov/content/pkg/BILLS-119s4810is/xml/BILLS-119s4810is.xml Applicability: https://www.nist.gov/chips",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Authorizes semiconductor education and workforce grants and national-center activities. These targeted programs change labor and research capacity for the AI-enabling hardware supply chain. Sections: 2. Authorization for the creating helpful incentives to produce semiconductors (CHIPS) for America workforce and education fund; 3. Authorization of national semiconductor technology center activities; 5. Grant program for education related to semiconductor manufacturing and related industries. Sources: https://www.congress.gov/bill/119th-congress/senate-bill/4810; https://www.govinfo.gov/content/pkg/BILLS-119s4810is/xml/BILLS-119s4810is.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4810.xml; https://www.nist.gov/chips",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "S.4823": {
       "title": "Advancing American Quantum Leadership Act of 2026",
@@ -2249,20 +2249,20 @@
     "S.4835": {
       "title": "Bureau of Industry and Security License Administration Enhancement Act",
       "decision": "include",
-      "note": "Creates export-control advisory coverage explicitly including AI and requires review of controlled integrated circuits. This changes AI-technology export governance. Section(s) 3, 4. https://www.govinfo.gov/content/pkg/BILLS-119s4835is/xml/BILLS-119s4835is.xml",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Creates export-control advisory coverage explicitly including AI and requires review of controlled integrated circuits. This changes AI-technology export governance. Sections: 3. Export control technical advisory committees; 4. Review and report regarding controlled integrated circuits. Sources: https://www.congress.gov/bill/119th-congress/senate-bill/4835; https://www.govinfo.gov/content/pkg/BILLS-119s4835is/xml/BILLS-119s4835is.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4835.xml",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "S.4883": {
       "title": "A bill to amend the Export Control Reform Act of 2018 to increase the civil penalties that may be imposed under that Act.",
       "decision": "include",
-      "note": "Increases civil penalties under the Export Control Reform Act. Those penalties apply to controlled advanced AI-computing chips, creating an indirect AI-export enforcement effect. Section(s) 1. https://www.govinfo.gov/content/pkg/BILLS-119s4883is/xml/BILLS-119s4883is.xml Applicability: https://www.bis.gov/media/documents/si-policy-statement-training-si-models-may-13-2025",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Increases civil penalties under the Export Control Reform Act. Those penalties apply to controlled advanced AI-computing chips, creating an indirect AI-export enforcement effect. Sections: 1. Increase of civil penalties under Export Control Reform Act of 2018. Sources: https://www.congress.gov/bill/119th-congress/senate-bill/4883; https://www.govinfo.gov/content/pkg/BILLS-119s4883is/xml/BILLS-119s4883is.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4883.xml; https://www.bis.gov/media/documents/si-policy-statement-training-si-models-may-13-2025",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "S.4946": {
       "title": "Health and Location Data Protection Act of 2026",
       "decision": "include",
-      "note": "Restricts sensitive health/location data sales and expressly includes health inquiries entered into AI systems. This directly changes brokerage of sensitive AI interaction data. Section(s) 2, 4. https://www.govinfo.gov/content/pkg/BILLS-119s4946is/xml/BILLS-119s4946is.xml",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Restricts sensitive health/location data sales and expressly includes health inquiries entered into AI systems. This directly changes brokerage of sensitive AI interaction data. Sections: 2. Unfair and deceptive acts and practices relating to health and location data; 4. Definitions. Sources: https://www.congress.gov/bill/119th-congress/senate-bill/4946; https://www.govinfo.gov/content/pkg/BILLS-119s4946is/xml/BILLS-119s4946is.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4946.xml",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "S.5074": {
       "title": "Enhancing Electric Grid Resilience Act",
@@ -2285,8 +2285,8 @@
     "S.5254": {
       "title": "Civil Nuclear Export Act of 2026",
       "decision": "include",
-      "note": "Changes default-rate monitoring for the China and Transformational Exports program, which statutorily includes AI. Although titled for civil nuclear exports, this broader financing amendment also affects an identified AI-export program. Section(s) 5. https://www.govinfo.gov/content/pkg/BILLS-119s5254is/xml/BILLS-119s5254is.xml Applicability: https://uscode.house.gov/us/usc/119-142/t12/s635/",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Changes default-rate monitoring for the China and Transformational Exports program, which statutorily includes AI. Although titled for civil nuclear exports, this broader financing amendment also affects an identified AI-export program. Sections: 5. Modification of monitoring of default rates. Sources: https://www.congress.gov/bill/119th-congress/senate-bill/5254; https://www.govinfo.gov/content/pkg/BILLS-119s5254is/xml/BILLS-119s5254is.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5254.xml; https://uscode.house.gov/us/usc/119-142/t12/s635/",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "S.5313": {
       "title": "Quantum-GUARD Act of 2026",
@@ -2297,8 +2297,8 @@
     "S.5380": {
       "title": "A bill to provide for a ten-year statute of limitations for export control violations under the Export Control Reform Act of 2018.",
       "decision": "include",
-      "note": "Extends the limitations period for export-control violations. It applies to controls on advanced AI-computing chips, giving an indirect AI-export enforcement effect. Section(s) 1. https://www.govinfo.gov/content/pkg/BILLS-119s5380is/xml/BILLS-119s5380is.xml Applicability: https://www.bis.gov/media/documents/si-policy-statement-training-si-models-may-13-2025",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Extends the limitations period for export-control violations. It applies to controls on advanced AI-computing chips, giving an indirect AI-export enforcement effect. Sections: 1. Ten-year statute of limitations for export control violations. Sources: https://www.congress.gov/bill/119th-congress/senate-bill/5380; https://www.govinfo.gov/content/pkg/BILLS-119s5380is/xml/BILLS-119s5380is.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5380.xml; https://www.bis.gov/media/documents/si-policy-statement-training-si-models-may-13-2025",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "S.5408": {
       "title": "Student Voter Data Protection Act",
@@ -2309,20 +2309,20 @@
     "S.5418": {
       "title": "No Tax Breaks for Data Centers Act",
       "decision": "include",
-      "note": "Excludes data centers from opportunity-zone tax advantages. This changes investment incentives for infrastructure hosting AI workloads as well as other computing services. Section(s) 2. https://www.govinfo.gov/content/pkg/BILLS-119s5418is/xml/BILLS-119s5418is.xml Applicability: https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Excludes data centers from opportunity-zone tax advantages. This changes investment incentives for infrastructure hosting AI workloads as well as other computing services. Sections: 2. Data centers excluded from definition of opportunity zone business. Sources: https://www.congress.gov/bill/119th-congress/senate-bill/5418; https://www.govinfo.gov/content/pkg/BILLS-119s5418is/xml/BILLS-119s5418is.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5418.xml; https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "S.5459": {
       "title": "Agricultural Data Privacy Act of 2026",
       "decision": "include",
-      "note": "Protects ownership and sale of agricultural data and expressly addresses internal algorithm training in its service-use definitions. This changes contracting and data-access conditions for agricultural AI training. Section(s) 3, 4, 5, 6. https://www.govinfo.gov/content/pkg/BILLS-119s5459is/xml/BILLS-119s5459is.xml",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Protects ownership and sale of agricultural data and expressly addresses internal algorithm training in its service-use definitions. This changes contracting and data-access conditions for agricultural AI training. Sections: 3. Definitions; 4. Ownership and control of agricultural data; 5. Sales of agricultural data; 6. Disclosures in contracts and agreements. Sources: https://www.congress.gov/bill/119th-congress/senate-bill/5459; https://www.govinfo.gov/content/pkg/BILLS-119s5459is/xml/BILLS-119s5459is.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5459.xml",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "S.5544": {
       "title": "Facial Recognition and Biometric Technology Moratorium Act of 2026",
       "decision": "include",
-      "note": "Restricts federal biometric surveillance and conditions state/local grants on a moratorium. Covered software expressly performs facial and other biometric recognition. Section(s) 3, 4. https://www.govinfo.gov/content/pkg/BILLS-119s5544is/xml/BILLS-119s5544is.xml",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Restricts federal biometric surveillance and conditions state/local grants on a moratorium. Covered software expressly performs facial and other biometric recognition. Sections: 3. Prohibition on Federal Government use of biometric surveillance; 4. Moratorium on State and local government use of biometric surveillance systems. Sources: https://www.congress.gov/bill/119th-congress/senate-bill/5544; https://www.govinfo.gov/content/pkg/BILLS-119s5544is/xml/BILLS-119s5544is.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5544.xml",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "S.5552": {
       "title": "Motion Picture, Television, and Entertainment Revitalization Act",
@@ -2339,26 +2339,26 @@
     "S.5594": {
       "title": "Data Protection Act of 2026",
       "decision": "include",
-      "note": "Creates a data-protection agency with express automated-decision-system oversight and remedies, including disgorgement of unlawfully obtained algorithms and systems. This directly governs AI processing and accountability. Section(s) 102, 103, 202. https://www.govinfo.gov/content/pkg/BILLS-119s5594is/xml/BILLS-119s5594is.xml",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Creates a data-protection agency with express automated-decision-system oversight and remedies, including disgorgement of unlawfully obtained algorithms and systems. This directly governs AI processing and accountability. Sections: 102. Administration; 103. Implementation and enforcement; 202. Supervision of data aggregators. Sources: https://www.congress.gov/bill/119th-congress/senate-bill/5594; https://www.govinfo.gov/content/pkg/BILLS-119s5594is/xml/BILLS-119s5594is.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5594.xml",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "S.5645": {
       "title": "Data Center Community Empowerment Act of 2026",
       "decision": "include",
-      "note": "Creates federal technical assistance for communities addressing data-center development. The operative subject is AI-enabling computing infrastructure, giving an indirect siting and impact-management connection. Section(s) 2. https://www.govinfo.gov/content/pkg/BILLS-119s5645is/xml/BILLS-119s5645is.xml Applicability: https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Creates federal technical assistance for communities addressing data-center development. The operative subject is AI-enabling computing infrastructure, giving an indirect siting and impact-management connection. Sections: 2. Data Center Community Assistance Program. Sources: https://www.congress.gov/bill/119th-congress/senate-bill/5645; https://www.govinfo.gov/content/pkg/BILLS-119s5645is/xml/BILLS-119s5645is.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5645.xml; https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "S.5653": {
       "title": "Bipartisan American Affordability and Jobs Act of 2026",
       "decision": "include",
-      "note": "Requires AI-supported environmental-review systems and congressional access to agency-specific fine-tuning and prompt configurations. These are operative federal AI-use and oversight provisions. Section(s) 1121. https://www.govinfo.gov/content/pkg/BILLS-119s5653is/xml/BILLS-119s5653is.xml",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Requires AI-supported environmental-review systems and congressional access to agency-specific fine-tuning and prompt configurations. These are operative federal AI-use and oversight provisions. Sections: 1121. Council on Environmental Quality. Sources: https://www.congress.gov/bill/119th-congress/senate-bill/5653; https://www.govinfo.gov/content/pkg/BILLS-119s5653is/xml/BILLS-119s5653is.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5653.xml",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "S.5658": {
       "title": "A bill to prohibit the construction of data centers on Federal land, and for other purposes.",
       "decision": "include",
-      "note": "Bars covered data-center construction on federal land. This directly constrains sites for AI-compute infrastructure alongside other computing facilities. Section(s) 1. https://www.govinfo.gov/content/pkg/BILLS-119s5658is/xml/BILLS-119s5658is.xml Applicability: https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "note": "User-approved addition. AI impact: Bars covered data-center construction on federal land. This directly constrains sites for AI-compute infrastructure alongside other computing facilities. Sections: 1. Prohibition of construction of data centers on Federal land. Sources: https://www.congress.gov/bill/119th-congress/senate-bill/5658; https://www.govinfo.gov/content/pkg/BILLS-119s5658is/xml/BILLS-119s5658is.xml; https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5658.xml; https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub",
+      "reviewedAt": "2026-12-06T00:44:26.891Z"
     },
     "S.5733": {
       "title": "High-Capacity Grid Act",

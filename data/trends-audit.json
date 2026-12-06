@@ -1,64 +1,64 @@
 {
-  "checkedAt": "2026-12-05T22:59:34.226Z",
-  "officialSnapshotCheckedAt": "2026-12-05T22:57:49.550Z",
-  "billCount": 360,
+  "checkedAt": "2026-12-06T00:45:07.801Z",
+  "officialSnapshotCheckedAt": "2026-12-06T00:44:26.838Z",
+  "billCount": 471,
   "originalBillCount": 170,
   "addedCompanions": 32,
-  "addedCandidates": 158,
+  "addedCandidates": 269,
   "missingCandidateAdditions": [],
   "missingAdditions": [],
   "coverage": [
     {
       "label": "With a companion",
-      "House": 60,
-      "Senate": 59,
-      "total": 119
+      "House": 77,
+      "Senate": 76,
+      "total": 153
     },
     {
       "label": "No recorded companion",
-      "House": 154,
-      "Senate": 87,
-      "total": 241
+      "House": 212,
+      "Senate": 106,
+      "total": 318
     }
   ],
-  "companionFamilies": 58,
+  "companionFamilies": 75,
   "introductionGaps": [
     {
       "label": "Same day",
-      "count": 15
+      "count": 20
     },
     {
       "label": "1–7 days",
-      "count": 5
+      "count": 6
     },
     {
       "label": "8–30 days",
-      "count": 5
-    },
-    {
-      "label": "31–90 days",
-      "count": 7
-    },
-    {
-      "label": "91–180 days",
       "count": 10
     },
     {
+      "label": "31–90 days",
+      "count": 10
+    },
+    {
+      "label": "91–180 days",
+      "count": 11
+    },
+    {
       "label": "181+ days",
-      "count": 16
+      "count": 18
     }
   ],
   "scopes": {
     "All chambers": {
-      "billCount": 360,
-      "monthlyTotal": 360,
-      "focusAreaTotal": 360,
+      "billCount": 471,
+      "monthlyTotal": 471,
+      "focusAreaTotal": 471,
       "engagement": {
         "endorsed": 25,
         "engaged": 19,
-        "unrecorded": 316
+        "unrecorded": 427
       },
-      "cosponsorBandTotal": 360,
+      "cosponsorBandTotal": 471,
       "charts": [
         {
           "id": "companion-coverage",
@@ -68,15 +68,15 @@
             {
               "label": "With a companion",
               "values": [
-                60,
-                59
+                77,
+                76
               ]
             },
             {
               "label": "No recorded companion",
               "values": [
-                154,
-                87
+                212,
+                106
               ]
             }
           ]
@@ -89,37 +89,37 @@
             {
               "label": "Same day",
               "values": [
-                15
+                20
               ]
             },
             {
               "label": "1–7 days",
               "values": [
-                5
+                6
               ]
             },
             {
               "label": "8–30 days",
               "values": [
-                5
+                10
               ]
             },
             {
               "label": "31–90 days",
               "values": [
-                7
+                10
               ]
             },
             {
               "label": "91–180 days",
               "values": [
-                10
+                11
               ]
             },
             {
               "label": "181+ days",
               "values": [
-                16
+                18
               ]
             }
           ]
@@ -132,42 +132,42 @@
             {
               "label": "2025-01",
               "values": [
-                3,
-                5
+                5,
+                8
               ]
             },
             {
               "label": "2025-02",
               "values": [
-                10,
-                5
+                23,
+                9
               ]
             },
             {
               "label": "2025-03",
               "values": [
-                6,
-                3
+                9,
+                5
               ]
             },
             {
               "label": "2025-04",
               "values": [
-                5,
-                12
+                6,
+                13
               ]
             },
             {
               "label": "2025-05",
               "values": [
-                11,
-                12
+                12,
+                15
               ]
             },
             {
               "label": "2025-06",
               "values": [
-                4,
+                9,
                 6
               ]
             },
@@ -175,125 +175,125 @@
               "label": "2025-07",
               "values": [
                 5,
-                8
+                9
               ]
             },
             {
               "label": "2025-08",
               "values": [
-                5,
+                6,
                 0
               ]
             },
             {
               "label": "2025-09",
               "values": [
-                10,
+                11,
                 5
               ]
             },
             {
               "label": "2025-10",
               "values": [
-                5,
+                6,
                 3
               ]
             },
             {
               "label": "2025-11",
               "values": [
-                8,
-                4
+                14,
+                5
               ]
             },
             {
               "label": "2025-12",
               "values": [
                 17,
-                10
+                12
               ]
             },
             {
               "label": "2026-01",
               "values": [
-                11,
-                3
+                15,
+                4
               ]
             },
             {
               "label": "2026-02",
               "values": [
-                7,
+                8,
                 4
               ]
             },
             {
               "label": "2026-03",
               "values": [
-                15,
-                9
+                17,
+                10
               ]
             },
             {
               "label": "2026-04",
               "values": [
-                13,
-                6
+                16,
+                7
               ]
             },
             {
               "label": "2026-05",
               "values": [
-                7,
-                2
+                11,
+                3
               ]
             },
             {
               "label": "2026-06",
               "values": [
-                26,
-                16
+                27,
+                21
               ]
             },
             {
               "label": "2026-07",
               "values": [
-                16,
-                16
+                19,
+                17
               ]
             },
             {
               "label": "2026-08",
               "values": [
-                7,
-                6
+                14,
+                8
               ]
             },
             {
               "label": "2026-09",
               "values": [
-                12,
-                8
+                19,
+                15
               ]
             },
             {
               "label": "2026-10",
               "values": [
-                5,
+                8,
                 0
               ]
             },
             {
               "label": "2026-11",
               "values": [
-                5,
+                9,
                 2
               ]
             },
             {
               "label": "2026-12",
               "values": [
-                1,
+                3,
                 1
               ]
             }
@@ -305,73 +305,73 @@
           "updatedByCompanions": true,
           "rows": [
             {
-              "label": "Education, Workforce & Literacy",
+              "label": "Data Centers, Energy & Infrastructure",
               "values": [
-                20,
+                40,
+                13
+              ]
+            },
+            {
+              "label": "Trade & Export Controls",
+              "values": [
+                26,
                 15
               ]
             },
             {
               "label": "Government & Public-Sector AI",
               "values": [
-                20,
-                9
+                26,
+                12
               ]
             },
             {
-              "label": "Data Centers, Energy & Infrastructure",
+              "label": "Education, Workforce & Literacy",
               "values": [
-                19,
-                9
+                21,
+                15
               ]
             },
             {
               "label": "Standards, Testing & Research",
+              "values": [
+                19,
+                12
+              ]
+            },
+            {
+              "label": "Sector-Specific AI",
+              "values": [
+                18,
+                11
+              ]
+            },
+            {
+              "label": "Synthetic Media & Content",
+              "values": [
+                18,
+                11
+              ]
+            },
+            {
+              "label": "Children & Youth",
               "values": [
                 16,
                 12
               ]
             },
             {
-              "label": "Synthetic Media & Content",
+              "label": "National Security & Defense",
               "values": [
-                17,
-                11
-              ]
-            },
-            {
-              "label": "Trade & Export Controls",
-              "values": [
-                18,
-                10
-              ]
-            },
-            {
-              "label": "Children & Youth",
-              "values": [
-                12,
-                11
-              ]
-            },
-            {
-              "label": "Cybersecurity",
-              "values": [
-                15,
-                7
+                14,
+                12
               ]
             },
             {
               "label": "AI Economy, Competition & Innovation",
               "values": [
-                10,
-                10
-              ]
-            },
-            {
-              "label": "Sector-Specific AI",
-              "values": [
                 12,
-                8
+                12
               ]
             }
           ]
@@ -394,6 +394,18 @@
               ]
             },
             {
+              "label": "Vindman (D-VA)",
+              "values": [
+                8
+              ]
+            },
+            {
+              "label": "Landsman (D-OH)",
+              "values": [
+                7
+              ]
+            },
+            {
               "label": "Foushee (D-NC)",
               "values": [
                 6
@@ -406,39 +418,27 @@
               ]
             },
             {
+              "label": "Schweikert (R-AZ)",
+              "values": [
+                6
+              ]
+            },
+            {
+              "label": "Barrett (R-MI)",
+              "values": [
+                5
+              ]
+            },
+            {
               "label": "Baumgartner (R-WA)",
               "values": [
                 4
               ]
             },
             {
-              "label": "Landsman (D-OH)",
-              "values": [
-                4
-              ]
-            },
-            {
-              "label": "Schweikert (R-AZ)",
-              "values": [
-                4
-              ]
-            },
-            {
-              "label": "Barrett (R-MI)",
-              "values": [
-                3
-              ]
-            },
-            {
               "label": "Buchanan (R-FL)",
               "values": [
-                3
-              ]
-            },
-            {
-              "label": "Fong (R-CA)",
-              "values": [
-                3
+                4
               ]
             }
           ]
@@ -448,6 +448,12 @@
           "title": "Top 10 leading Senate sponsors",
           "updatedByCompanions": true,
           "rows": [
+            {
+              "label": "Markey (D-MA)",
+              "values": [
+                10
+              ]
+            },
             {
               "label": "Blackburn (R-TN)",
               "values": [
@@ -461,7 +467,7 @@
               ]
             },
             {
-              "label": "Markey (D-MA)",
+              "label": "Hawley (R-MO)",
               "values": [
                 7
               ]
@@ -470,6 +476,24 @@
               "label": "Young (R-IN)",
               "values": [
                 7
+              ]
+            },
+            {
+              "label": "Husted (R-OH)",
+              "values": [
+                6
+              ]
+            },
+            {
+              "label": "Kelly (D-AZ)",
+              "values": [
+                6
+              ]
+            },
+            {
+              "label": "Peters (D-MI)",
+              "values": [
+                6
               ]
             },
             {
@@ -483,30 +507,6 @@
               "values": [
                 5
               ]
-            },
-            {
-              "label": "Cruz (R-TX)",
-              "values": [
-                5
-              ]
-            },
-            {
-              "label": "Hawley (R-MO)",
-              "values": [
-                5
-              ]
-            },
-            {
-              "label": "Husted (R-OH)",
-              "values": [
-                5
-              ]
-            },
-            {
-              "label": "Peters (D-MI)",
-              "values": [
-                5
-              ]
             }
           ]
         },
@@ -516,6 +516,20 @@
           "updatedByCompanions": true,
           "rows": [
             {
+              "label": "Semiconductors & Advanced Tech + Trade & Export Controls",
+              "values": [
+                12,
+                9
+              ]
+            },
+            {
+              "label": "Government & Public-Sector AI + National Security & Defense",
+              "values": [
+                10,
+                8
+              ]
+            },
+            {
               "label": "AI Economy, Competition & Innovation + Education, Workforce & Literacy",
               "values": [
                 8,
@@ -523,10 +537,17 @@
               ]
             },
             {
-              "label": "Semiconductors & Advanced Tech + Trade & Export Controls",
+              "label": "Sector-Specific AI + Standards, Testing & Research",
+              "values": [
+                10,
+                5
+              ]
+            },
+            {
+              "label": "Data Centers, Energy & Infrastructure + Transparency & Accountability",
               "values": [
                 8,
-                5
+                4
               ]
             },
             {
@@ -537,37 +558,16 @@
               ]
             },
             {
-              "label": "Government & Public-Sector AI + National Security & Defense",
-              "values": [
-                6,
-                4
-              ]
-            },
-            {
-              "label": "Sector-Specific AI + Standards, Testing & Research",
-              "values": [
-                6,
-                4
-              ]
-            },
-            {
-              "label": "AI Economy, Competition & Innovation + Standards, Testing & Research",
-              "values": [
-                5,
-                3
-              ]
-            },
-            {
               "label": "Children & Youth + Privacy & Data Governance",
               "values": [
-                2,
-                6
+                3,
+                7
               ]
             },
             {
-              "label": "Data Centers, Energy & Infrastructure + Transparency & Accountability",
+              "label": "Trade & Export Controls + Transparency & Accountability",
               "values": [
-                4,
+                5,
                 4
               ]
             }
@@ -584,8 +584,8 @@
                 4,
                 5
               ],
-              "denominator": 28,
-              "display": "9 / 28 (32%)"
+              "denominator": 29,
+              "display": "9 / 29 (31%)"
             },
             {
               "label": "Children & Youth",
@@ -593,8 +593,8 @@
                 1,
                 6
               ],
-              "denominator": 23,
-              "display": "7 / 23 (30%)"
+              "denominator": 28,
+              "display": "7 / 28 (25%)"
             },
             {
               "label": "Education, Workforce & Literacy",
@@ -602,8 +602,8 @@
                 6,
                 0
               ],
-              "denominator": 35,
-              "display": "6 / 35 (17%)"
+              "denominator": 36,
+              "display": "6 / 36 (17%)"
             },
             {
               "label": "Trade & Export Controls",
@@ -611,8 +611,8 @@
                 0,
                 6
               ],
-              "denominator": 28,
-              "display": "6 / 28 (21%)"
+              "denominator": 41,
+              "display": "6 / 41 (15%)"
             },
             {
               "label": "Standards, Testing & Research",
@@ -620,8 +620,8 @@
                 4,
                 0
               ],
-              "denominator": 28,
-              "display": "4 / 28 (14%)"
+              "denominator": 31,
+              "display": "4 / 31 (13%)"
             },
             {
               "label": "Cybersecurity",
@@ -638,8 +638,8 @@
                 1,
                 1
               ],
-              "denominator": 28,
-              "display": "2 / 28 (7%)"
+              "denominator": 53,
+              "display": "2 / 53 (4%)"
             },
             {
               "label": "Privacy & Data Governance",
@@ -647,8 +647,8 @@
                 2,
                 0
               ],
-              "denominator": 5,
-              "display": "2 / 5 (40%)"
+              "denominator": 17,
+              "display": "2 / 17 (12%)"
             },
             {
               "label": "Sector-Specific AI",
@@ -656,8 +656,8 @@
                 2,
                 0
               ],
-              "denominator": 20,
-              "display": "2 / 20 (10%)"
+              "denominator": 29,
+              "display": "2 / 29 (7%)"
             },
             {
               "label": "AI Regulation & Governance",
@@ -692,8 +692,8 @@
                 1,
                 0
               ],
-              "denominator": 14,
-              "display": "1 / 14 (7%)"
+              "denominator": 18,
+              "display": "1 / 18 (6%)"
             }
           ]
         },
@@ -705,43 +705,43 @@
             {
               "label": "0 cosponsors",
               "values": [
-                31,
-                24
+                52,
+                32
               ]
             },
             {
               "label": "1–4 cosponsors",
               "values": [
-                101,
-                89
+                137,
+                108
               ]
             },
             {
               "label": "5–9 cosponsors",
               "values": [
-                31,
-                18
+                36,
+                23
               ]
             },
             {
               "label": "10–24 cosponsors",
               "values": [
-                29,
-                13
+                39,
+                14
               ]
             },
             {
               "label": "25–49 cosponsors",
               "values": [
-                19,
-                0
+                21,
+                2
               ]
             },
             {
               "label": "50+ cosponsors",
               "values": [
-                3,
-                2
+                4,
+                3
               ]
             }
           ]
@@ -755,6 +755,12 @@
               "label": "H.R.3514 · Improving Seniors’ Timely Access to Care Act of 2026",
               "values": [
                 314
+              ]
+            },
+            {
+              "label": "H.R.1229 · United States-Israel Defense Partnership Act of 2025",
+              "values": [
+                178
               ]
             },
             {
@@ -782,6 +788,12 @@
               ]
             },
             {
+              "label": "S.4429 · Connected Vehicle Security Act of 2026",
+              "values": [
+                64
+              ]
+            },
+            {
               "label": "H.R.6875 · AI OVERWATCH Act",
               "values": [
                 46
@@ -798,18 +810,6 @@
               "values": [
                 44
               ]
-            },
-            {
-              "label": "H.R.9340 · Ratepayer Protection Act",
-              "values": [
-                42
-              ]
-            },
-            {
-              "label": "H.R.633 · TAKE IT DOWN Act",
-              "values": [
-                41
-              ]
             }
           ]
         },
@@ -821,15 +821,15 @@
             {
               "label": "Democratic",
               "values": [
-                103,
-                75
+                140,
+                89
               ]
             },
             {
               "label": "Republican",
               "values": [
-                111,
-                69
+                149,
+                91
               ]
             },
             {
@@ -863,7 +863,7 @@
             {
               "label": "No engagement recorded",
               "values": [
-                316
+                427
               ],
               "color": "#a3abb4"
             }
@@ -872,15 +872,15 @@
       ]
     },
     "House": {
-      "billCount": 214,
-      "monthlyTotal": 214,
-      "focusAreaTotal": 214,
+      "billCount": 289,
+      "monthlyTotal": 289,
+      "focusAreaTotal": 289,
       "engagement": {
         "endorsed": 13,
         "engaged": 10,
-        "unrecorded": 191
+        "unrecorded": 266
       },
-      "cosponsorBandTotal": 214,
+      "cosponsorBandTotal": 289,
       "charts": [
         {
           "id": "companion-coverage",
@@ -890,14 +890,14 @@
             {
               "label": "With a companion",
               "values": [
-                60,
+                77,
                 0
               ]
             },
             {
               "label": "No recorded companion",
               "values": [
-                154,
+                212,
                 0
               ]
             }
@@ -911,37 +911,37 @@
             {
               "label": "Same day",
               "values": [
-                15
+                20
               ]
             },
             {
               "label": "1–7 days",
               "values": [
-                5
+                6
               ]
             },
             {
               "label": "8–30 days",
               "values": [
-                5
+                10
               ]
             },
             {
               "label": "31–90 days",
               "values": [
-                7
+                10
               ]
             },
             {
               "label": "91–180 days",
               "values": [
-                10
+                11
               ]
             },
             {
               "label": "181+ days",
               "values": [
-                16
+                18
               ]
             }
           ]
@@ -954,42 +954,42 @@
             {
               "label": "2025-01",
               "values": [
-                3,
+                5,
                 0
               ]
             },
             {
               "label": "2025-02",
               "values": [
-                10,
+                23,
                 0
               ]
             },
             {
               "label": "2025-03",
               "values": [
-                6,
+                9,
                 0
               ]
             },
             {
               "label": "2025-04",
               "values": [
-                5,
+                6,
                 0
               ]
             },
             {
               "label": "2025-05",
               "values": [
-                11,
+                12,
                 0
               ]
             },
             {
               "label": "2025-06",
               "values": [
-                4,
+                9,
                 0
               ]
             },
@@ -1003,28 +1003,28 @@
             {
               "label": "2025-08",
               "values": [
-                5,
+                6,
                 0
               ]
             },
             {
               "label": "2025-09",
               "values": [
-                10,
+                11,
                 0
               ]
             },
             {
               "label": "2025-10",
               "values": [
-                5,
+                6,
                 0
               ]
             },
             {
               "label": "2025-11",
               "values": [
-                8,
+                14,
                 0
               ]
             },
@@ -1038,84 +1038,84 @@
             {
               "label": "2026-01",
               "values": [
-                11,
+                15,
                 0
               ]
             },
             {
               "label": "2026-02",
               "values": [
-                7,
+                8,
                 0
               ]
             },
             {
               "label": "2026-03",
               "values": [
-                15,
+                17,
                 0
               ]
             },
             {
               "label": "2026-04",
               "values": [
-                13,
+                16,
                 0
               ]
             },
             {
               "label": "2026-05",
               "values": [
-                7,
+                11,
                 0
               ]
             },
             {
               "label": "2026-06",
               "values": [
-                26,
+                27,
                 0
               ]
             },
             {
               "label": "2026-07",
               "values": [
-                16,
+                19,
                 0
               ]
             },
             {
               "label": "2026-08",
               "values": [
-                7,
+                14,
                 0
               ]
             },
             {
               "label": "2026-09",
               "values": [
-                12,
+                19,
                 0
               ]
             },
             {
               "label": "2026-10",
               "values": [
-                5,
+                8,
                 0
               ]
             },
             {
               "label": "2026-11",
               "values": [
-                5,
+                9,
                 0
               ]
             },
             {
               "label": "2026-12",
               "values": [
-                1,
+                3,
                 0
               ]
             }
@@ -1127,28 +1127,42 @@
           "updatedByCompanions": true,
           "rows": [
             {
-              "label": "Education, Workforce & Literacy",
+              "label": "Data Centers, Energy & Infrastructure",
               "values": [
-                20,
+                40,
                 0
               ]
             },
             {
               "label": "Government & Public-Sector AI",
               "values": [
-                20,
+                26,
                 0
               ]
             },
             {
-              "label": "Data Centers, Energy & Infrastructure",
+              "label": "Trade & Export Controls",
+              "values": [
+                26,
+                0
+              ]
+            },
+            {
+              "label": "Education, Workforce & Literacy",
+              "values": [
+                21,
+                0
+              ]
+            },
+            {
+              "label": "Standards, Testing & Research",
               "values": [
                 19,
                 0
               ]
             },
             {
-              "label": "Trade & Export Controls",
+              "label": "Sector-Specific AI",
               "values": [
                 18,
                 0
@@ -1157,12 +1171,12 @@
             {
               "label": "Synthetic Media & Content",
               "values": [
-                17,
+                18,
                 0
               ]
             },
             {
-              "label": "Standards, Testing & Research",
+              "label": "Children & Youth",
               "values": [
                 16,
                 0
@@ -1176,23 +1190,9 @@
               ]
             },
             {
-              "label": "Children & Youth",
+              "label": "National Security & Defense",
               "values": [
-                12,
-                0
-              ]
-            },
-            {
-              "label": "Fraud & Scams",
-              "values": [
-                12,
-                0
-              ]
-            },
-            {
-              "label": "Sector-Specific AI",
-              "values": [
-                12,
+                14,
                 0
               ]
             }
@@ -1216,6 +1216,18 @@
               ]
             },
             {
+              "label": "Vindman (D-VA)",
+              "values": [
+                8
+              ]
+            },
+            {
+              "label": "Landsman (D-OH)",
+              "values": [
+                7
+              ]
+            },
+            {
               "label": "Foushee (D-NC)",
               "values": [
                 6
@@ -1228,39 +1240,27 @@
               ]
             },
             {
+              "label": "Schweikert (R-AZ)",
+              "values": [
+                6
+              ]
+            },
+            {
+              "label": "Barrett (R-MI)",
+              "values": [
+                5
+              ]
+            },
+            {
               "label": "Baumgartner (R-WA)",
               "values": [
                 4
               ]
             },
             {
-              "label": "Landsman (D-OH)",
-              "values": [
-                4
-              ]
-            },
-            {
-              "label": "Schweikert (R-AZ)",
-              "values": [
-                4
-              ]
-            },
-            {
-              "label": "Barrett (R-MI)",
-              "values": [
-                3
-              ]
-            },
-            {
               "label": "Buchanan (R-FL)",
               "values": [
-                3
-              ]
-            },
-            {
-              "label": "Fong (R-CA)",
-              "values": [
-                3
+                4
               ]
             }
           ]
@@ -1271,6 +1271,27 @@
           "updatedByCompanions": true,
           "rows": [
             {
+              "label": "Semiconductors & Advanced Tech + Trade & Export Controls",
+              "values": [
+                12,
+                0
+              ]
+            },
+            {
+              "label": "Government & Public-Sector AI + National Security & Defense",
+              "values": [
+                10,
+                0
+              ]
+            },
+            {
+              "label": "Sector-Specific AI + Standards, Testing & Research",
+              "values": [
+                10,
+                0
+              ]
+            },
+            {
               "label": "AI Economy, Competition & Innovation + Education, Workforce & Literacy",
               "values": [
                 8,
@@ -1278,7 +1299,7 @@
               ]
             },
             {
-              "label": "Semiconductors & Advanced Tech + Trade & Export Controls",
+              "label": "Data Centers, Energy & Infrastructure + Transparency & Accountability",
               "values": [
                 8,
                 0
@@ -1292,14 +1313,7 @@
               ]
             },
             {
-              "label": "Government & Public-Sector AI + National Security & Defense",
-              "values": [
-                6,
-                0
-              ]
-            },
-            {
-              "label": "Sector-Specific AI + Standards, Testing & Research",
+              "label": "Government & Public-Sector AI + Transparency & Accountability",
               "values": [
                 6,
                 0
@@ -1307,20 +1321,6 @@
             },
             {
               "label": "AI Economy, Competition & Innovation + Standards, Testing & Research",
-              "values": [
-                5,
-                0
-              ]
-            },
-            {
-              "label": "Education, Workforce & Literacy + Standards, Testing & Research",
-              "values": [
-                5,
-                0
-              ]
-            },
-            {
-              "label": "Government & Public-Sector AI + Transparency & Accountability",
               "values": [
                 5,
                 0
@@ -1339,8 +1339,8 @@
                 1,
                 3
               ],
-              "denominator": 12,
-              "display": "4 / 12 (33%)"
+              "denominator": 16,
+              "display": "4 / 16 (25%)"
             },
             {
               "label": "Synthetic Media & Content",
@@ -1348,8 +1348,8 @@
                 2,
                 2
               ],
-              "denominator": 17,
-              "display": "4 / 17 (24%)"
+              "denominator": 18,
+              "display": "4 / 18 (22%)"
             },
             {
               "label": "Education, Workforce & Literacy",
@@ -1357,8 +1357,8 @@
                 3,
                 0
               ],
-              "denominator": 20,
-              "display": "3 / 20 (15%)"
+              "denominator": 21,
+              "display": "3 / 21 (14%)"
             },
             {
               "label": "Trade & Export Controls",
@@ -1366,8 +1366,8 @@
                 0,
                 3
               ],
-              "denominator": 18,
-              "display": "3 / 18 (17%)"
+              "denominator": 26,
+              "display": "3 / 26 (12%)"
             },
             {
               "label": "Data Centers, Energy & Infrastructure",
@@ -1375,8 +1375,8 @@
                 1,
                 1
               ],
-              "denominator": 19,
-              "display": "2 / 19 (11%)"
+              "denominator": 40,
+              "display": "2 / 40 (5%)"
             },
             {
               "label": "Privacy & Data Governance",
@@ -1384,8 +1384,8 @@
                 2,
                 0
               ],
-              "denominator": 3,
-              "display": "2 / 3 (67%)"
+              "denominator": 9,
+              "display": "2 / 9 (22%)"
             },
             {
               "label": "Cybersecurity",
@@ -1411,8 +1411,8 @@
                 1,
                 0
               ],
-              "denominator": 12,
-              "display": "1 / 12 (8%)"
+              "denominator": 18,
+              "display": "1 / 18 (6%)"
             },
             {
               "label": "Standards, Testing & Research",
@@ -1420,8 +1420,8 @@
                 1,
                 0
               ],
-              "denominator": 16,
-              "display": "1 / 16 (6%)"
+              "denominator": 19,
+              "display": "1 / 19 (5%)"
             },
             {
               "label": "Transparency & Accountability",
@@ -1429,8 +1429,8 @@
                 1,
                 0
               ],
-              "denominator": 9,
-              "display": "1 / 9 (11%)"
+              "denominator": 11,
+              "display": "1 / 11 (9%)"
             }
           ]
         },
@@ -1442,42 +1442,42 @@
             {
               "label": "0 cosponsors",
               "values": [
-                31,
+                52,
                 0
               ]
             },
             {
               "label": "1–4 cosponsors",
               "values": [
-                101,
+                137,
                 0
               ]
             },
             {
               "label": "5–9 cosponsors",
               "values": [
-                31,
+                36,
                 0
               ]
             },
             {
               "label": "10–24 cosponsors",
               "values": [
-                29,
+                39,
                 0
               ]
             },
             {
               "label": "25–49 cosponsors",
               "values": [
-                19,
+                21,
                 0
               ]
             },
             {
               "label": "50+ cosponsors",
               "values": [
-                3,
+                4,
                 0
               ]
             }
@@ -1492,6 +1492,12 @@
               "label": "H.R.3514 · Improving Seniors’ Timely Access to Care Act of 2026",
               "values": [
                 314
+              ]
+            },
+            {
+              "label": "H.R.1229 · United States-Israel Defense Partnership Act of 2025",
+              "values": [
+                178
               ]
             },
             {
@@ -1541,12 +1547,6 @@
               "values": [
                 36
               ]
-            },
-            {
-              "label": "H.R.10841 · Securing Elections From AI Deception Act",
-              "values": [
-                34
-              ]
             }
           ]
         },
@@ -1572,7 +1572,7 @@
             {
               "label": "No engagement recorded",
               "values": [
-                191
+                266
               ],
               "color": "#a3abb4"
             }
@@ -1581,15 +1581,15 @@
       ]
     },
     "Senate": {
-      "billCount": 146,
-      "monthlyTotal": 146,
-      "focusAreaTotal": 146,
+      "billCount": 182,
+      "monthlyTotal": 182,
+      "focusAreaTotal": 182,
       "engagement": {
         "endorsed": 12,
         "engaged": 9,
-        "unrecorded": 125
+        "unrecorded": 161
       },
-      "cosponsorBandTotal": 146,
+      "cosponsorBandTotal": 182,
       "charts": [
         {
           "id": "companion-coverage",
@@ -1600,14 +1600,14 @@
               "label": "With a companion",
               "values": [
                 0,
-                59
+                76
               ]
             },
             {
               "label": "No recorded companion",
               "values": [
                 0,
-                87
+                106
               ]
             }
           ]
@@ -1620,37 +1620,37 @@
             {
               "label": "Same day",
               "values": [
-                15
+                20
               ]
             },
             {
               "label": "1–7 days",
               "values": [
-                5
+                6
               ]
             },
             {
               "label": "8–30 days",
               "values": [
-                5
+                10
               ]
             },
             {
               "label": "31–90 days",
               "values": [
-                7
+                10
               ]
             },
             {
               "label": "91–180 days",
               "values": [
-                10
+                11
               ]
             },
             {
               "label": "181+ days",
               "values": [
-                16
+                18
               ]
             }
           ]
@@ -1664,35 +1664,35 @@
               "label": "2025-01",
               "values": [
                 0,
-                5
+                8
               ]
             },
             {
               "label": "2025-02",
               "values": [
                 0,
-                5
+                9
               ]
             },
             {
               "label": "2025-03",
               "values": [
                 0,
-                3
+                5
               ]
             },
             {
               "label": "2025-04",
               "values": [
                 0,
-                12
+                13
               ]
             },
             {
               "label": "2025-05",
               "values": [
                 0,
-                12
+                15
               ]
             },
             {
@@ -1706,7 +1706,7 @@
               "label": "2025-07",
               "values": [
                 0,
-                8
+                9
               ]
             },
             {
@@ -1734,21 +1734,21 @@
               "label": "2025-11",
               "values": [
                 0,
-                4
+                5
               ]
             },
             {
               "label": "2025-12",
               "values": [
                 0,
-                10
+                12
               ]
             },
             {
               "label": "2026-01",
               "values": [
                 0,
-                3
+                4
               ]
             },
             {
@@ -1762,49 +1762,49 @@
               "label": "2026-03",
               "values": [
                 0,
-                9
+                10
               ]
             },
             {
               "label": "2026-04",
               "values": [
                 0,
-                6
+                7
               ]
             },
             {
               "label": "2026-05",
               "values": [
                 0,
-                2
+                3
               ]
             },
             {
               "label": "2026-06",
               "values": [
                 0,
-                16
+                21
               ]
             },
             {
               "label": "2026-07",
               "values": [
                 0,
-                16
+                17
               ]
             },
             {
               "label": "2026-08",
               "values": [
                 0,
-                6
+                8
               ]
             },
             {
               "label": "2026-09",
               "values": [
                 0,
-                8
+                15
               ]
             },
             {
@@ -1843,7 +1843,21 @@
               ]
             },
             {
-              "label": "Standards, Testing & Research",
+              "label": "Trade & Export Controls",
+              "values": [
+                0,
+                15
+              ]
+            },
+            {
+              "label": "Data Centers, Energy & Infrastructure",
+              "values": [
+                0,
+                13
+              ]
+            },
+            {
+              "label": "AI Economy, Competition & Innovation",
               "values": [
                 0,
                 12
@@ -1851,6 +1865,34 @@
             },
             {
               "label": "Children & Youth",
+              "values": [
+                0,
+                12
+              ]
+            },
+            {
+              "label": "Government & Public-Sector AI",
+              "values": [
+                0,
+                12
+              ]
+            },
+            {
+              "label": "National Security & Defense",
+              "values": [
+                0,
+                12
+              ]
+            },
+            {
+              "label": "Standards, Testing & Research",
+              "values": [
+                0,
+                12
+              ]
+            },
+            {
+              "label": "Sector-Specific AI",
               "values": [
                 0,
                 11
@@ -1862,48 +1904,6 @@
                 0,
                 11
               ]
-            },
-            {
-              "label": "AI Economy, Competition & Innovation",
-              "values": [
-                0,
-                10
-              ]
-            },
-            {
-              "label": "Trade & Export Controls",
-              "values": [
-                0,
-                10
-              ]
-            },
-            {
-              "label": "Data Centers, Energy & Infrastructure",
-              "values": [
-                0,
-                9
-              ]
-            },
-            {
-              "label": "Government & Public-Sector AI",
-              "values": [
-                0,
-                9
-              ]
-            },
-            {
-              "label": "National Security & Defense",
-              "values": [
-                0,
-                9
-              ]
-            },
-            {
-              "label": "Quantum Technology",
-              "values": [
-                0,
-                9
-              ]
             }
           ]
         },
@@ -1912,6 +1912,12 @@
           "title": "Top 10 leading Senate sponsors",
           "updatedByCompanions": true,
           "rows": [
+            {
+              "label": "Markey (D-MA)",
+              "values": [
+                10
+              ]
+            },
             {
               "label": "Blackburn (R-TN)",
               "values": [
@@ -1925,7 +1931,7 @@
               ]
             },
             {
-              "label": "Markey (D-MA)",
+              "label": "Hawley (R-MO)",
               "values": [
                 7
               ]
@@ -1934,6 +1940,24 @@
               "label": "Young (R-IN)",
               "values": [
                 7
+              ]
+            },
+            {
+              "label": "Husted (R-OH)",
+              "values": [
+                6
+              ]
+            },
+            {
+              "label": "Kelly (D-AZ)",
+              "values": [
+                6
+              ]
+            },
+            {
+              "label": "Peters (D-MI)",
+              "values": [
+                6
               ]
             },
             {
@@ -1947,30 +1971,6 @@
               "values": [
                 5
               ]
-            },
-            {
-              "label": "Cruz (R-TX)",
-              "values": [
-                5
-              ]
-            },
-            {
-              "label": "Hawley (R-MO)",
-              "values": [
-                5
-              ]
-            },
-            {
-              "label": "Husted (R-OH)",
-              "values": [
-                5
-              ]
-            },
-            {
-              "label": "Peters (D-MI)",
-              "values": [
-                5
-              ]
             }
           ]
         },
@@ -1979,6 +1979,20 @@
           "title": "Top 8 primary–secondary focus-area pairs",
           "updatedByCompanions": true,
           "rows": [
+            {
+              "label": "Semiconductors & Advanced Tech + Trade & Export Controls",
+              "values": [
+                0,
+                9
+              ]
+            },
+            {
+              "label": "Government & Public-Sector AI + National Security & Defense",
+              "values": [
+                0,
+                8
+              ]
+            },
             {
               "label": "AI Economy, Competition & Innovation + Education, Workforce & Literacy",
               "values": [
@@ -1990,7 +2004,7 @@
               "label": "Children & Youth + Privacy & Data Governance",
               "values": [
                 0,
-                6
+                7
               ]
             },
             {
@@ -2001,7 +2015,7 @@
               ]
             },
             {
-              "label": "Semiconductors & Advanced Tech + Trade & Export Controls",
+              "label": "Sector-Specific AI + Standards, Testing & Research",
               "values": [
                 0,
                 5
@@ -2015,21 +2029,7 @@
               ]
             },
             {
-              "label": "Government & Public-Sector AI + National Security & Defense",
-              "values": [
-                0,
-                4
-              ]
-            },
-            {
               "label": "Quantum Technology + Standards, Testing & Research",
-              "values": [
-                0,
-                4
-              ]
-            },
-            {
-              "label": "Sector-Specific AI + Standards, Testing & Research",
               "values": [
                 0,
                 4
@@ -2057,8 +2057,8 @@
                 0,
                 3
               ],
-              "denominator": 11,
-              "display": "3 / 11 (27%)"
+              "denominator": 12,
+              "display": "3 / 12 (25%)"
             },
             {
               "label": "Education, Workforce & Literacy",
@@ -2084,8 +2084,8 @@
                 0,
                 3
               ],
-              "denominator": 10,
-              "display": "3 / 10 (30%)"
+              "denominator": 15,
+              "display": "3 / 15 (20%)"
             },
             {
               "label": "AI Regulation & Governance",
@@ -2120,8 +2120,8 @@
                 1,
                 0
               ],
-              "denominator": 8,
-              "display": "1 / 8 (13%)"
+              "denominator": 11,
+              "display": "1 / 11 (9%)"
             }
           ]
         },
@@ -2134,42 +2134,42 @@
               "label": "0 cosponsors",
               "values": [
                 0,
-                24
+                32
               ]
             },
             {
               "label": "1–4 cosponsors",
               "values": [
                 0,
-                89
+                108
               ]
             },
             {
               "label": "5–9 cosponsors",
               "values": [
                 0,
-                18
+                23
               ]
             },
             {
               "label": "10–24 cosponsors",
               "values": [
                 0,
-                13
+                14
               ]
             },
             {
               "label": "25–49 cosponsors",
               "values": [
                 0,
-                0
+                2
               ]
             },
             {
               "label": "50+ cosponsors",
               "values": [
                 0,
-                2
+                3
               ]
             }
           ]
@@ -2192,6 +2192,24 @@
               ]
             },
             {
+              "label": "S.4429 · Connected Vehicle Security Act of 2026",
+              "values": [
+                64
+              ]
+            },
+            {
+              "label": "S.554 · United States-Israel Defense Partnership Act of 2025",
+              "values": [
+                32
+              ]
+            },
+            {
+              "label": "S.1829 · STOP CSAM Act of 2025",
+              "values": [
+                31
+              ]
+            },
+            {
               "label": "S.1705 · A bill to require the Secretary of Commerce to issue standards with respect to chip security mechanisms for integrated circuit products, and for other purposes.",
               "values": [
                 22
@@ -2199,6 +2217,12 @@
             },
             {
               "label": "S.146 · TAKE IT DOWN Act",
+              "values": [
+                21
+              ]
+            },
+            {
+              "label": "S.836 · Children and Teens’ Online Privacy Protection Act",
               "values": [
                 21
               ]
@@ -2213,30 +2237,6 @@
               "label": "S.3597 · National Quantum Initiative Reauthorization Act of 2026",
               "values": [
                 19
-              ]
-            },
-            {
-              "label": "S.5028 · Ratepayer Protection Act",
-              "values": [
-                16
-              ]
-            },
-            {
-              "label": "S.4591 · NO FAKES Act of 2026",
-              "values": [
-                15
-              ]
-            },
-            {
-              "label": "S.278 · Kids Off Social Media Act",
-              "values": [
-                14
-              ]
-            },
-            {
-              "label": "S.1053 · FIGHT China Act of 2025",
-              "values": [
-                13
               ]
             }
           ]
@@ -2263,7 +2263,7 @@
             {
               "label": "No engagement recorded",
               "values": [
-                125
+                161
               ],
               "color": "#a3abb4"
             }

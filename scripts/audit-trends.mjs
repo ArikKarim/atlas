@@ -11,10 +11,11 @@ export async function auditTrends() {
   const raw = await json("public/bills.json"),
     snapshot = await json("public/congress-data.json"),
     plan = await json("data/companion-additions.json"),
-    candidatePlan = await json("data/candidate-additions.json");
+    candidatePlan = await json("data/candidate-additions.json"),
+    materialPlan = await json("data/material-impact-additions.json");
   const bills = buildBills(raw, snapshot),
     added = new Set(plan.additions.map((b) => b.id)),
-    approvedCandidates = new Set(candidatePlan.additions.map(b => b.id)),
+    approvedCandidates = new Set([...candidatePlan.additions, ...materialPlan.additions].map(b => b.id)),
     importedCandidates = bills.filter(b => approvedCandidates.has(b.id)),
     original = bills.filter((b) => !added.has(b.id) && !approvedCandidates.has(b.id)),
     companions = companionStats(bills);
