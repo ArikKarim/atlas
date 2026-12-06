@@ -1,6 +1,8 @@
 {
-  "checkedAt": "2026-12-06T01:07:58.371Z",
+  "checkedAt": "2026-12-06T01:22:52.501Z",
   "officialSnapshotCheckedAt": "2026-12-06T00:44:26.838Z",
+  "sourceSha256": "a4d11052a5c3d005c754186e546aa1cca3b4016d8203b441e3a0f1e40bc6400a",
+  "verifiedCardCount": 32,
   "billCount": 471,
   "originalBillCount": 170,
   "addedCompanions": 32,
@@ -61,6 +63,12 @@
       "cosponsorBandTotal": 471,
       "charts": [
         {
+          "verifiedAgainstTracker": true,
+          "rowsVerified": 2,
+          "dataSha256": "7c2886b5659e5a4ca2dcb48d03c9721214a0b675039cf0a40b9ed3851caa6f8d",
+          "csvSha256": "c7d72cfc034c69036a9a2071d2bce8da023a8edd87c007588dc4214f9d40e2f2",
+          "lightSvgSha256": "b69e69766443f969fc402258ae617fad9cc1abd99dbf59f8b9b97e3942a5a98a",
+          "darkSvgSha256": "0f75af772f2cc060ae28c92f0880b474cb7b6282c423b913956e4f1594373143",
           "id": "companion-coverage",
           "title": "House–Senate companion coverage",
           "updatedByCompanions": true,
@@ -82,6 +90,12 @@
           ]
         },
         {
+          "verifiedAgainstTracker": true,
+          "rowsVerified": 6,
+          "dataSha256": "68bb164d66f0a613e96d390ea8aca6a549fdc4b56accaf758ba2496726200a20",
+          "csvSha256": "43c94f4c2fc240a33a80e1d2d3c6b74b489bd8efdb29c9107b9182270de3ec04",
+          "lightSvgSha256": "c4d6ee5a37b8b7e8b7c2fa00c369ce200322c176e3c45671037c0579527b187b",
+          "darkSvgSha256": "b9e9d1c32b4f336f4f57da487a94282796c1f8028c92714cbc2e25765d4d7fc1",
           "id": "companion-gaps",
           "title": "Companion introduction gaps",
           "updatedByCompanions": true,
@@ -125,6 +139,12 @@
           ]
         },
         {
+          "verifiedAgainstTracker": true,
+          "rowsVerified": 24,
+          "dataSha256": "7a9ea45ed5a2990c3e18ba1c3e12056ff60713e27d7cbce9b0440ba849159d09",
+          "csvSha256": "4f06eeef9f624c233c1f098eccd72c1174facbcec1dcb1b505db3950cd8c00fb",
+          "lightSvgSha256": "c4844a0a99427ae47a9f0f708cbc342690571d63ac8eddc0e168deb890e55fbe",
+          "darkSvgSha256": "0d8454354ab3e0c4b98ee2dbf9850ca563c5d39e9caced94b4ea19771782b7ff",
           "id": "monthly-introductions",
           "title": "Bill introductions by month",
           "updatedByCompanions": true,
@@ -300,6 +320,12 @@
           ]
         },
         {
+          "verifiedAgainstTracker": true,
+          "rowsVerified": 10,
+          "dataSha256": "91a69ea805540b7a56756f43605346a077cc666bd39d602369a661880e46c635",
+          "csvSha256": "f3ab435bb6446306250ff3ef9d8e806b78620eeabda2bac26407f38e140d17bd",
+          "lightSvgSha256": "c778ba012c2cf404fb99a1c84a582889bd31a701ad865bc7cb718526bafc3692",
+          "darkSvgSha256": "2149f1b9503fc8d30e7a74640e212f49166b3afd3d9edfdee4b16a87c81946a3",
           "id": "focus-areas",
           "title": "Top 10 focus areas by bill count",
           "updatedByCompanions": true,
@@ -377,6 +403,12 @@
           ]
         },
         {
+          "verifiedAgainstTracker": true,
+          "rowsVerified": 10,
+          "dataSha256": "82a4384e6994302f6c09896fb44869ce4c1d83abc74380ba8d1f5e64ec7182c8",
+          "csvSha256": "ad6f1ab63a2570341f4c14ed5b66771d2e1654b4265f715d4b157d12869d8991",
+          "lightSvgSha256": "1b5087610a43af6592c86b1809f1931506947d3c5bd956b5e89f6b23e7ac2e50",
+          "darkSvgSha256": "bc8057ac8229a53d37efbcb9d77437ceb9be7ae671b4ce42abeb7fdb2d7943c9",
           "id": "house-sponsors",
           "title": "Top 10 leading House sponsors",
           "updatedByCompanions": true,
@@ -444,6 +476,12 @@
           ]
         },
         {
+          "verifiedAgainstTracker": true,
+          "rowsVerified": 10,
+          "dataSha256": "79bbdd08d5314c6fee9554e346bc279c2592ec5a5fca61c36c725e8b74548293",
+          "csvSha256": "36595e7e0980a1bb6c6f32ec4b63851699815c62d2c91f2094339c55ebb20e9c",
+          "lightSvgSha256": "a6cbe465a1d0103d544f3e346d706488c2cde667745f3b576838a68473404114",
+          "darkSvgSha256": "e9d91cd94f6f78f25f3f5127fe0d9cdff7321a25f0ecbe5a3ab574e433a4b1ac",
           "id": "senate-sponsors",
           "title": "Top 10 leading Senate sponsors",
           "updatedByCompanions": true,
@@ -511,6 +549,12 @@
           ]
         },
         {
+          "verifiedAgainstTracker": true,
+          "rowsVerified": 8,
+          "dataSha256": "3423fccec5a1ad9c949297455ce0735bf9fdfb58cdb86a3ef65ec1e8f8dbb102",
+          "csvSha256": "462343b04b4829e5fd1449d92942d116a5a5315716833d958479f416d25b8a3b",
+          "lightSvgSha256": "a6e96e056ed8464fd96efbfbef455f095f823b7a4a8e09e6e47f59c19e8a1ac1",
+          "darkSvgSha256": "48b948c25e6c592690c9f6c3e110614588f1ee09a60acc6e4739248008f2f93a",
           "id": "policy-overlap",
           "title": "Top 8 primary–secondary focus-area pairs",
           "updatedByCompanions": true,
@@ -574,6 +618,12 @@
           ]
         },
         {
+          "verifiedAgainstTracker": true,
+          "rowsVerified": 15,
+          "dataSha256": "75e6d5be7d0fc7500ca4ca9d859a36c92670b3b006b083ac9a84691a4a148a15",
+          "csvSha256": "a53131a886e5dadca89e6488581a42e9971121eb667f2e737ce130fe36d09da4",
+          "lightSvgSha256": "132a73591a81c642f72d0728a87f785f9be5e9bb995acd112f653928bfe4c01c",
+          "darkSvgSha256": "baadf8d73f20d561bba924ee4cd903537ee76b40abe38f5c10a0c0390b512e08",
           "id": "engagement-by-area",
           "title": "SIIA engagement across policy areas",
           "updatedByCompanions": true,
@@ -716,6 +766,12 @@
           ]
         },
         {
+          "verifiedAgainstTracker": true,
+          "rowsVerified": 6,
+          "dataSha256": "a22f3617732296b9daf43e16611fe2f7875e493e66074ca7a372931f212e71b4",
+          "csvSha256": "deb3d33df92ea6c927e3099f52c27528c7a430c40aac77fc2a2f6c4b436b5aa5",
+          "lightSvgSha256": "00669440b740951afe4c1ea36c1cf31b9a388038431f65539eb8bf49f0f9e5db",
+          "darkSvgSha256": "eb3ab1a9d6f7fbcabe930e0b2e838a47b7af238f3e41c6d5fca28f3f7cf08e2a",
           "id": "cosponsor-distribution",
           "title": "Cosponsor distribution",
           "updatedByCompanions": true,
@@ -765,6 +821,12 @@
           ]
         },
         {
+          "verifiedAgainstTracker": true,
+          "rowsVerified": 10,
+          "dataSha256": "b92920f215ac7f150b7c3c760f5c4b4eec27bb207e01a57c121d72b554ea0309",
+          "csvSha256": "723a0ce55ac79c02eeb4ff91c661de5fcd37e670ac635a53b550f1b8eb53fe28",
+          "lightSvgSha256": "3842d7d45f1aacdbe34f7c8ff9538bac3e0a4351555185e8030d1f32c44555f4",
+          "darkSvgSha256": "78982d02df2abab58b5ebcf6a90fd5a751b08a8ba475a439844ab852dc151c94",
           "id": "most-cosponsors",
           "title": "Top 10 bills by cosponsor count",
           "updatedByCompanions": true,
@@ -832,6 +894,12 @@
           ]
         },
         {
+          "verifiedAgainstTracker": true,
+          "rowsVerified": 3,
+          "dataSha256": "1fbe1419bc074a66518b60eede00f8bbac97b3325f6fb3fb720b2cb888b1e98b",
+          "csvSha256": "3408091538ab07e59b257331608f1af8e11eb49f6e66fccab5a3c9048335941a",
+          "lightSvgSha256": "6fe2e082c5c1e5d5d3f4ff3cc4aa25147db0bca6b6d6c2e611b841d887a8ad2a",
+          "darkSvgSha256": "1767810354e86d2bd4ebf8858af402630aa577e5aea127f4085363c28d0671b5",
           "id": "sponsor-party",
           "title": "Lead sponsor party by chamber",
           "updatedByCompanions": true,
@@ -860,6 +928,12 @@
           ]
         },
         {
+          "verifiedAgainstTracker": true,
+          "rowsVerified": 3,
+          "dataSha256": "8bfdc4a4f8c5d34c470d3cdf9ee96a802455527dfd09a9fb5cce25533b8f42aa",
+          "csvSha256": "2b19b46350c34768c0f6f76f1103d1fe44d98e7d1afd5c2e3af8c6fb31b4afc7",
+          "lightSvgSha256": "e0bf07367469646d54a6ce437b2f56cdff51146f01219429ba43e9e1ce948637",
+          "darkSvgSha256": "aedccc3d8d9602830866a94691b900b354dcfead8964eb2656bc6defac90e0e1",
           "id": "siia-engagement",
           "title": "SIIA engagement",
           "updatedByCompanions": true,
@@ -901,6 +975,12 @@
       "cosponsorBandTotal": 289,
       "charts": [
         {
+          "verifiedAgainstTracker": true,
+          "rowsVerified": 2,
+          "dataSha256": "eb4d2502929d9f9cd97db97a51eb56a724c6413b7016b4f4aa5222cc40b3b1ec",
+          "csvSha256": "0a89b6c11fab907faaeef296ac090fad283b72cc45193f8ddbfec6674defffbc",
+          "lightSvgSha256": "81232712fd9bcfd23a788ed4f648ed7b0862a3736e9821f1ab8e4217c01afa66",
+          "darkSvgSha256": "aef93e62ece58f0a3ac9ea4b793f3d156d5fb1700d55a91ccbec509eece9bee3",
           "id": "companion-coverage",
           "title": "House–Senate companion coverage",
           "updatedByCompanions": true,
@@ -922,6 +1002,12 @@
           ]
         },
         {
+          "verifiedAgainstTracker": true,
+          "rowsVerified": 6,
+          "dataSha256": "68bb164d66f0a613e96d390ea8aca6a549fdc4b56accaf758ba2496726200a20",
+          "csvSha256": "43c94f4c2fc240a33a80e1d2d3c6b74b489bd8efdb29c9107b9182270de3ec04",
+          "lightSvgSha256": "c4d6ee5a37b8b7e8b7c2fa00c369ce200322c176e3c45671037c0579527b187b",
+          "darkSvgSha256": "b9e9d1c32b4f336f4f57da487a94282796c1f8028c92714cbc2e25765d4d7fc1",
           "id": "companion-gaps",
           "title": "Companion introduction gaps",
           "updatedByCompanions": true,
@@ -965,6 +1051,12 @@
           ]
         },
         {
+          "verifiedAgainstTracker": true,
+          "rowsVerified": 24,
+          "dataSha256": "601c93bca75bb35be895de8daa6c182ba1712b116ab93243bef255ebb32e6548",
+          "csvSha256": "88fdf7815c20062879369c3b8be5aade7bdd5c95032b76193c26cb86ec04a7ad",
+          "lightSvgSha256": "1b3ea0b40ac82cb031f6f3721de93ed20ecf6b3e3de8fd92802ff4bdc48d69bc",
+          "darkSvgSha256": "a33456c1969cb38f3ad65c45a616d073c67a6db9f941ebca46762c11ab929d6b",
           "id": "monthly-introductions",
           "title": "Bill introductions by month",
           "updatedByCompanions": true,
@@ -1140,6 +1232,12 @@
           ]
         },
         {
+          "verifiedAgainstTracker": true,
+          "rowsVerified": 10,
+          "dataSha256": "8b07dac7218266d87926f5a768baa00f8472386b3f55089e70aca05b9ba6d506",
+          "csvSha256": "5c567e472111118f79ebb84d65836176bfa8a85481437eee11320536a856f9b2",
+          "lightSvgSha256": "d5880c9f548b3fc87104e59cd4e86c8b3eb7c14c69703bfa5cf2b2dbaa61396f",
+          "darkSvgSha256": "9e9adb12da748988a2d4f1988b9a5bbe7a4db69874c49fa9fb73ffa0624e817a",
           "id": "focus-areas",
           "title": "Top 10 focus areas by bill count",
           "updatedByCompanions": true,
@@ -1217,6 +1315,12 @@
           ]
         },
         {
+          "verifiedAgainstTracker": true,
+          "rowsVerified": 10,
+          "dataSha256": "82a4384e6994302f6c09896fb44869ce4c1d83abc74380ba8d1f5e64ec7182c8",
+          "csvSha256": "ad6f1ab63a2570341f4c14ed5b66771d2e1654b4265f715d4b157d12869d8991",
+          "lightSvgSha256": "1b5087610a43af6592c86b1809f1931506947d3c5bd956b5e89f6b23e7ac2e50",
+          "darkSvgSha256": "bc8057ac8229a53d37efbcb9d77437ceb9be7ae671b4ce42abeb7fdb2d7943c9",
           "id": "house-sponsors",
           "title": "Top 10 leading House sponsors",
           "updatedByCompanions": true,
@@ -1284,6 +1388,12 @@
           ]
         },
         {
+          "verifiedAgainstTracker": true,
+          "rowsVerified": 8,
+          "dataSha256": "c52b4cba5628fe7822c191c42930722e6b83d334f7e79a91caf68b560b5fca4c",
+          "csvSha256": "1c4a563758a5a9a486d18405df120f085b7de33a2ed950edd9d715a5093ca58a",
+          "lightSvgSha256": "5a20b10436d80be5c6a0104a03fa4e102c06a6c3c172df401c1ce6436fef8958",
+          "darkSvgSha256": "e10739af691c1aee04b71f4a3647f3eeafb1f2fbf1af605a7f11c43a5aa7fef5",
           "id": "policy-overlap",
           "title": "Top 8 primary–secondary focus-area pairs",
           "updatedByCompanions": true,
@@ -1347,6 +1457,12 @@
           ]
         },
         {
+          "verifiedAgainstTracker": true,
+          "rowsVerified": 13,
+          "dataSha256": "1c6eeda7bf19ac4a6998708e6d0b80a467931a4d8d7eb13feae7ed56ed807f2c",
+          "csvSha256": "0cbdcf4d84c5545ee045781a6dcadb56439fccd092f0adbdbf55fbc8907e5b78",
+          "lightSvgSha256": "a26d2e05692f60889db373ce0c18e04a856128ed6a9f05526fae4930b3f5e637",
+          "darkSvgSha256": "63297265da35f09a350e62013cf711ff5b2dc815d473a3f22dfe9e36c4427319",
           "id": "engagement-by-area",
           "title": "SIIA engagement across policy areas",
           "updatedByCompanions": true,
@@ -1471,6 +1587,12 @@
           ]
         },
         {
+          "verifiedAgainstTracker": true,
+          "rowsVerified": 6,
+          "dataSha256": "a34eb7bdfe3bace2be0751384f3fc89799ab0cbcb326f7acd256b70f4d8fbadc",
+          "csvSha256": "caa26d00ea2073c771ebb883e81e4f5a7f80864a78b5944eff6eea708d8b68d1",
+          "lightSvgSha256": "897e07f51c819b8068e0a3354ee570761773001218cc610826d1f12511850a86",
+          "darkSvgSha256": "5e3277daa03c3c935a382e93bb765b7e00947ed7be5d9648205903434802b4f5",
           "id": "cosponsor-distribution",
           "title": "Cosponsor distribution",
           "updatedByCompanions": true,
@@ -1520,6 +1642,12 @@
           ]
         },
         {
+          "verifiedAgainstTracker": true,
+          "rowsVerified": 10,
+          "dataSha256": "162e8f690cbd50c3b739cf68d7bf0afdc817c1cf24283a5235a271e0780d0954",
+          "csvSha256": "2bbc38b34793aa77a46fb57ab08cc3a22852324ab8243e77d751c7764a754c40",
+          "lightSvgSha256": "16bac012b9706b7cc2499f995eb6d28325e415c28b2575ad57557fef681bb11f",
+          "darkSvgSha256": "6126cdb89a44bb113b7d7d1e5dc18a832fe889eab87806a7ba350be767b173f1",
           "id": "most-cosponsors",
           "title": "Top 10 bills by cosponsor count",
           "updatedByCompanions": true,
@@ -1587,6 +1715,12 @@
           ]
         },
         {
+          "verifiedAgainstTracker": true,
+          "rowsVerified": 3,
+          "dataSha256": "bd80364063d074b397f08d44862575d4b3a4597a003d13a96fe211a505554441",
+          "csvSha256": "0b3bbfad5df9d84343abe098c40eae70050de091f4e6e04baed5e01670796bd3",
+          "lightSvgSha256": "0a3fe1df0c7584a10b4e8666d78a68ab31b7be7e4ef16db030248433627cb2d1",
+          "darkSvgSha256": "89caf25f05e2a30bb1447154d295c4628dda2fe88420ff10274bd335a9d00237",
           "id": "siia-engagement",
           "title": "SIIA engagement",
           "updatedByCompanions": true,
@@ -1628,6 +1762,12 @@
       "cosponsorBandTotal": 182,
       "charts": [
         {
+          "verifiedAgainstTracker": true,
+          "rowsVerified": 2,
+          "dataSha256": "87571a7ed01f233ab17eeada5c3ede4e0bc9a12200b8bd2d8007a0d23bf14945",
+          "csvSha256": "779748a9535c77c1b241eebaa468d5f332bc451a70d96351a9dcc38eb2a670f4",
+          "lightSvgSha256": "689343ad4b15ef668686d5d3b62c22caff65fa8f95b7048b5dfc155f1e0b515a",
+          "darkSvgSha256": "fd376d797a91e87c3c92496c67b0b594c7bf413157d45cdc8bf62f4a3c78aaaf",
           "id": "companion-coverage",
           "title": "House–Senate companion coverage",
           "updatedByCompanions": true,
@@ -1649,6 +1789,12 @@
           ]
         },
         {
+          "verifiedAgainstTracker": true,
+          "rowsVerified": 6,
+          "dataSha256": "68bb164d66f0a613e96d390ea8aca6a549fdc4b56accaf758ba2496726200a20",
+          "csvSha256": "43c94f4c2fc240a33a80e1d2d3c6b74b489bd8efdb29c9107b9182270de3ec04",
+          "lightSvgSha256": "c4d6ee5a37b8b7e8b7c2fa00c369ce200322c176e3c45671037c0579527b187b",
+          "darkSvgSha256": "b9e9d1c32b4f336f4f57da487a94282796c1f8028c92714cbc2e25765d4d7fc1",
           "id": "companion-gaps",
           "title": "Companion introduction gaps",
           "updatedByCompanions": true,
@@ -1692,6 +1838,12 @@
           ]
         },
         {
+          "verifiedAgainstTracker": true,
+          "rowsVerified": 24,
+          "dataSha256": "cc48529fe8a18626c47657159bf2b2d158f90e1b00727d4f4d6e8997bef4c0ee",
+          "csvSha256": "b0819cffe6f1fad17047b1c7d9b7deac1bad782cf391dd9ecaba034800d98b5d",
+          "lightSvgSha256": "fc797e372fa400e9de2c4f665feb18bd47f70aaf2e1fa21222c6a0f2133aee04",
+          "darkSvgSha256": "7600652d7cd36cf47c67aacb3ccac954f7b183f384f429a252a3412e74d78d52",
           "id": "monthly-introductions",
           "title": "Bill introductions by month",
           "updatedByCompanions": true,
@@ -1867,6 +2019,12 @@
           ]
         },
         {
+          "verifiedAgainstTracker": true,
+          "rowsVerified": 10,
+          "dataSha256": "2c47e1ca8b11888081fe23e5abeb3c6443d0ddea4c44acc5e4535e7bb2184ebc",
+          "csvSha256": "f7bcaad6761a0307e42c9783f4512f7ba8c70398d7d5afc51fc8350e864a973d",
+          "lightSvgSha256": "4561e795c08559c2eb8c6998bb460349b08100ced63f8d9efdb1a1e32ed9b9da",
+          "darkSvgSha256": "c27d61943633c054f260996bd7686b0b6d4aabc4e10b16e5ca56d321efc08143",
           "id": "focus-areas",
           "title": "Top 10 focus areas by bill count",
           "updatedByCompanions": true,
@@ -1944,6 +2102,12 @@
           ]
         },
         {
+          "verifiedAgainstTracker": true,
+          "rowsVerified": 10,
+          "dataSha256": "79bbdd08d5314c6fee9554e346bc279c2592ec5a5fca61c36c725e8b74548293",
+          "csvSha256": "36595e7e0980a1bb6c6f32ec4b63851699815c62d2c91f2094339c55ebb20e9c",
+          "lightSvgSha256": "a6cbe465a1d0103d544f3e346d706488c2cde667745f3b576838a68473404114",
+          "darkSvgSha256": "e9d91cd94f6f78f25f3f5127fe0d9cdff7321a25f0ecbe5a3ab574e433a4b1ac",
           "id": "senate-sponsors",
           "title": "Top 10 leading Senate sponsors",
           "updatedByCompanions": true,
@@ -2011,6 +2175,12 @@
           ]
         },
         {
+          "verifiedAgainstTracker": true,
+          "rowsVerified": 8,
+          "dataSha256": "eee8587f8a4ea1fc8fbd66f218c4d1af72ac11cff0bee4bb7593b68b5e25181c",
+          "csvSha256": "06016adf4715323fce1e5663ce21ac6075993685cc3e16d759ee225bf486da4c",
+          "lightSvgSha256": "c7daad96dfcc58376065370709df72b8086174b280114cd06ffb726a7e61afd5",
+          "darkSvgSha256": "e88cfd62bab0b7c0fbadd9f44b7a201395a03fd286a501e95f0831a63bf4ce2f",
           "id": "policy-overlap",
           "title": "Top 8 primary–secondary focus-area pairs",
           "updatedByCompanions": true,
@@ -2074,6 +2244,12 @@
           ]
         },
         {
+          "verifiedAgainstTracker": true,
+          "rowsVerified": 11,
+          "dataSha256": "3856d002f57215edb0beea2d3ec14a17adc0640452c500e371c74f844c2d1b6c",
+          "csvSha256": "cd918d76c7dc85c30fc044f95d64fc551ae7346505dcbdb97a041eb7c9290f42",
+          "lightSvgSha256": "087342f86e9798e0480c8637a196b4b247ebee4db51a40a4da91409df6f13a09",
+          "darkSvgSha256": "2b0ca45dd43b7e723a29b87529ee24ffb64f45cbf8845ef1a85a272e421089bc",
           "id": "engagement-by-area",
           "title": "SIIA engagement across policy areas",
           "updatedByCompanions": true,
@@ -2180,6 +2356,12 @@
           ]
         },
         {
+          "verifiedAgainstTracker": true,
+          "rowsVerified": 6,
+          "dataSha256": "c6685c0714cc55d57ecd4262dc605e5f014e14819c6515992680be9da9045fdb",
+          "csvSha256": "52c0a570d33fedd5eb4d51bfefea51638e6d039428cb9c9872851015e5de1c31",
+          "lightSvgSha256": "2c0b1851e9d39534d71ae64fc7cf0232b9bba8d4ecc3b9497e7e1b157691d9b2",
+          "darkSvgSha256": "b544a0a8151ab5284c4ff22a4f7f50b12729594efb7e5ea116483ff9e7d848fc",
           "id": "cosponsor-distribution",
           "title": "Cosponsor distribution",
           "updatedByCompanions": true,
@@ -2229,6 +2411,12 @@
           ]
         },
         {
+          "verifiedAgainstTracker": true,
+          "rowsVerified": 10,
+          "dataSha256": "75eb8a0c9b1588bfb4acb87c5262331631c29040d7494a6dd07fd3fe421d0e81",
+          "csvSha256": "09719faec49ebbcab7a82750883b3370bb29ddc94f694df68e8cadb125f95959",
+          "lightSvgSha256": "231541a7702ffafd0b290ef44396164f3b1e70a29b97c5f838f859aa90784e10",
+          "darkSvgSha256": "24cb2f94043879ceaf59fcb457da65e76884c301f35b4aba497d0daed0de6b02",
           "id": "most-cosponsors",
           "title": "Top 10 bills by cosponsor count",
           "updatedByCompanions": true,
@@ -2296,6 +2484,12 @@
           ]
         },
         {
+          "verifiedAgainstTracker": true,
+          "rowsVerified": 3,
+          "dataSha256": "ba3b8c490d3ab5e7acb1c11b0e91d1043743ed5c8b3871c815b887b05117269e",
+          "csvSha256": "c055e68b86937316c7139b582906c93b445a5c0e5496d4438e94e331f1a6905f",
+          "lightSvgSha256": "be99e0348ed22a74fdac40e00115ce3e3271942ef5c14ed29a6526fb34e6c5ce",
+          "darkSvgSha256": "b9cefa216319c6bfc5698173acb6d68470ba1f59633f85920ad90121f162afab",
           "id": "siia-engagement",
           "title": "SIIA engagement",
           "updatedByCompanions": true,
