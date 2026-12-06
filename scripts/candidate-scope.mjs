@@ -1,5 +1,16 @@
 import { readFileSync } from "node:fs";
 
+// Keep source-grounded findings separate from discovery's keyword heuristics.
+export const materialReview = JSON.parse(readFileSync(new URL('../data/material-impact-review.json', import.meta.url), 'utf8'));
+export function currentMaterialReview(candidate) {
+  const review = materialReview.records[candidate.id];
+  if (!review || review.title !== candidate.title) return null;
+  if ((candidate.latestAction?.date || '') !== (review.latestActionAtReview?.date || '') ||
+      (candidate.latestAction?.text || '') !== (review.latestActionAtReview?.text || '') ||
+      (candidate.summaryDate || '') !== review.summaryDateAtReview) return null;
+  return review;
+}
+
 // Category leads use the existing taxonomy; they are not final focus assignments.
 export const focusDefinitions = JSON.parse(readFileSync(new URL("../public/research.json", import.meta.url), "utf8")).definitions;
 export const categoryRules = [
@@ -67,7 +78,17 @@ export function assessCandidate(candidate) {
 export function screenReport(report, now = new Date().toISOString()) {
   for (const candidate of report.candidates) {
     candidate.evidence = canonicalEvidence(candidate.evidence || []);
-    candidate.scopeReview = assessCandidate(candidate);
+    candidate.automaticScopeReview = assessCandidate(candidate);
+    const review = currentMaterialReview(candidate);
+    candidate.materialImpactReview = review;
+    candidate.scopeReview = review ? {
+      scopeVersion: 'material-ai-impact-reviewed-v1',
+      reviewGroup: review.decision === 'include' ? reviewGroups[0] : review.decision === 'defer' ? reviewGroups[1] : candidate.automaticScopeReview.reviewGroup === reviewGroups[3] ? reviewGroups[3] : reviewGroups[2],
+      focusAreas: review.focusAreas.length ? review.focusAreas : candidate.automaticScopeReview.focusAreas,
+      rationale: review.rationale,
+      basis: 'Official-source review · ' + review.decision + ' · ' + (review.source.version || 'text unavailable'),
+      excerpt: review.sections.map(s => s.heading + ': ' + s.excerpt).join('\n\n'),
+    } : candidate.automaticScopeReview;
     candidate.reviewGroup = candidate.scopeReview.reviewGroup;
     candidate.areas = candidate.scopeReview.focusAreas;
   }
@@ -75,5 +96,14 @@ export function screenReport(report, now = new Date().toISOString()) {
   report.scopeVersion = scopeVersion;
   report.scopeScreenedAt = now;
   report.focusDefinitions = focusDefinitions;
+  report.materialImpactReview = {
+    reviewedAt: materialReview.reviewedAt,
+    counts: report.candidates.filter(b => b.materialImpactReview).reduce((counts, b) => {
+      const decision = b.materialImpactReview.decision;
+      counts[decision] = (counts[decision] || 0) + 1;
+      return counts;
+    }, {}),
+    backgroundSources: materialReview.backgroundSources,
+  };
   return report;
 }
