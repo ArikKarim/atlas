@@ -7419,14 +7419,16 @@
     "introduced": "2025-05-20",
     "action": "Became Public Law No: 119-21. (2025-07-04)",
     "summary": "Funds transformational AI models, scientific computing, and defense AI capabilities as part of a broader tax and spending package.",
-    "engagement": "",
+    "engagement": "Engaged, not endorsed.",
     "url": "https://www.congress.gov/bill/119th-congress/house-bill/1",
     "companions": [],
     "summarySources": [
       "https://www.congress.gov/bill/119th-congress/house-bill/1",
       "https://www.govinfo.gov/content/pkg/BILLS-119hr1enr/xml/BILLS-119hr1enr.xml",
       "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1.xml"
-    ]
+    ],
+    "engagementMaterial": "https://lda.gov/filings/public/filing/722cf18d-3c61-4fca-ba1b-415ffaf02518/print/",
+    "engagementNote": "Crossroads Strategies disclosed lobbying for SIIA on H.R.1 in Q2 2025. This records activity, not endorsement; the AI moratorium debated then was removed before enactment."
   },
   {
     "id": "H.R.193",
@@ -7914,14 +7916,16 @@
     "introduced": "2025-06-09",
     "action": "Received in the Senate. (2025-09-30)",
     "summary": "Authorizes a National Security and Defense AI Institute and changes AI and cloud procurement within a broader defense authorization package.",
-    "engagement": "",
+    "engagement": "Engaged, not endorsed.",
     "url": "https://www.congress.gov/bill/119th-congress/house-bill/3838",
     "companions": [],
     "summarySources": [
       "https://www.congress.gov/bill/119th-congress/house-bill/3838",
       "https://www.govinfo.gov/content/pkg/BILLS-119hr3838eh/xml/BILLS-119hr3838eh.xml",
       "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3838.xml"
-    ]
+    ],
+    "engagementMaterial": "https://www.siia.net/wp-content/uploads/2025/09/9.15.25-Professional-Services-Council-MPT-NDAA-Letter-1.pdf",
+    "engagementNote": "SIIA signed a coalition letter supporting selected procurement provisions in H.R.3838. This is provision-specific support, not endorsement of the entire FY2026 defense package."
   },
   {
     "id": "H.R.3921",
@@ -7961,14 +7965,16 @@
     "introduced": "2025-06-25",
     "action": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs. (2026-07-21)",
     "summary": "Updates federal acquisition-workforce training, including AI applications, and revises administration of AI procurement training.",
-    "engagement": "",
+    "engagement": "Endorsed.",
     "url": "https://www.congress.gov/bill/119th-congress/house-bill/4123",
     "companions": [],
     "summarySources": [
       "https://www.congress.gov/bill/119th-congress/house-bill/4123",
       "https://www.govinfo.gov/content/pkg/BILLS-119hr4123rfs/xml/BILLS-119hr4123rfs.xml",
       "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr4123.xml"
-    ]
+    ],
+    "engagementMaterial": "https://www.siia.net/siia-backs-bipartisan-fit-procurement-act-to-modernize-federal-technology-acquisition/",
+    "engagementNote": "SIIA publicly supported the current FIT Procurement Act in June 2025. Its June 26 statement identifies the House introduction and sponsors, distinguishing this bill from the 118th Congress version."
   },
   {
     "id": "H.R.5022",
@@ -8096,7 +8102,7 @@
     "introduced": "2025-11-21",
     "action": "Forwarded by Subcommittee to Full Committee by Voice Vote. (2025-12-11)",
     "summary": "Requires covered online platforms to explain personalized recommendation systems to minors and offer options to control their use.",
-    "engagement": "",
+    "engagement": "Engaged, not endorsed.",
     "url": "https://www.congress.gov/bill/119th-congress/house-bill/6253",
     "companions": [],
     "summarySources": [
@@ -8104,7 +8110,9 @@
       "https://www.govinfo.gov/content/pkg/BILLS-119hr6253ih/xml/BILLS-119hr6253ih.xml",
       "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6253.xml",
       "https://www.congress.gov/crs-product/IF12462"
-    ]
+    ],
+    "engagementMaterial": "https://www.siia.net/wp-content/uploads/2025/12/SIIA-Letter-Online-Privacy-and-Safety-December-18-2025.pdf",
+    "engagementNote": "SIIA opposed H.R.6253 in its December 18, 2025 letter, citing concerns about chronological-feed requirements and the lack of an educational-technology exemption. Engagement here means opposition, not support."
   },
   {
     "id": "H.R.6266",
@@ -8145,7 +8153,7 @@
     "introduced": "2025-11-25",
     "action": "Forwarded by Subcommittee to Full Committee by Voice Vote. (2025-12-11)",
     "summary": "Requires the Federal Trade Commission to study teenagers’ social-media use, including platform algorithms, personal-data practices, targeted advertising, and mental-health effects.",
-    "engagement": "",
+    "engagement": "Endorsed.",
     "url": "https://www.congress.gov/bill/119th-congress/house-bill/6290",
     "companions": [],
     "summarySources": [
@@ -8153,7 +8161,9 @@
       "https://www.govinfo.gov/content/pkg/BILLS-119hr6290ih/xml/BILLS-119hr6290ih.xml",
       "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6290.xml",
       "https://www.congress.gov/crs-product/IF12462"
-    ]
+    ],
+    "engagementMaterial": "https://www.siia.net/wp-content/uploads/2025/12/SIIA-Letter-Online-Privacy-and-Safety-December-18-2025.pdf",
+    "engagementNote": "SIIA expressly supported H.R.6290 in its December 18, 2025 letter to the House Energy and Commerce Committee."
   },
   {
     "id": "H.R.6291",
@@ -8167,7 +8177,7 @@
     "introduced": "2025-11-25",
     "action": "Forwarded by Subcommittee to Full Committee by the Yeas and Nays: 14 - 10. (2025-12-11)",
     "summary": "Strengthens children’s and teens’ online privacy protections, including limits on personal-data use, profiling, and individual-specific advertising.",
-    "engagement": "",
+    "engagement": "Engaged, not endorsed.",
     "url": "https://www.congress.gov/bill/119th-congress/house-bill/6291",
     "companions": [],
     "summarySources": [
@@ -8175,7 +8185,9 @@
       "https://www.govinfo.gov/content/pkg/BILLS-119hr6291ih/xml/BILLS-119hr6291ih.xml",
       "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6291.xml",
       "https://www.congress.gov/crs-product/IF12462"
-    ]
+    ],
+    "engagementMaterial": "https://www.siia.net/wp-content/uploads/2025/12/SIIA-Letter-Online-Privacy-and-Safety-December-18-2025.pdf",
+    "engagementNote": "SIIA supported several COPPA 2.0 provisions and requested further changes in its December 18, 2025 letter. Its lobbying report also names H.R.6291; neither establishes an unqualified endorsement."
   },
   {
     "id": "H.R.7007",
@@ -8327,14 +8339,16 @@
     "introduced": "2026-03-24",
     "action": "Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 25 - 19. (2026-04-22)",
     "summary": "Changes interagency export-control rulemaking and requires assessment of China’s military-civil fusion strategy, including military connections to AI and semiconductor sectors.",
-    "engagement": "",
+    "engagement": "Endorsed.",
     "url": "https://www.congress.gov/bill/119th-congress/house-bill/8036",
     "companions": [],
     "summarySources": [
       "https://www.congress.gov/bill/119th-congress/house-bill/8036",
       "https://www.govinfo.gov/content/pkg/BILLS-119hr8036ih/xml/BILLS-119hr8036ih.xml",
       "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8036.xml"
-    ]
+    ],
+    "engagementMaterial": "https://www.siia.net/wp-content/uploads/2026/04/4_22-SIIA-Letter-on-HFAC-Export-Control-Markup.pdf",
+    "engagementNote": "SIIA expressly supported H.R.8036 in its April 22, 2026 letter on the House Foreign Affairs Committee export-control markup."
   },
   {
     "id": "H.R.8202",
@@ -8444,7 +8458,7 @@
     "introduced": "2026-05-13",
     "action": "Received in the Senate. (2026-09-14)",
     "summary": "Authorizes defense AI-security pilots, joint AI research, and a secure AI data-center demonstration program within the fiscal year 2027 defense authorization package.",
-    "engagement": "",
+    "engagement": "Engaged, not endorsed.",
     "url": "https://www.congress.gov/bill/119th-congress/house-bill/8800",
     "companions": [
       {
@@ -8456,7 +8470,9 @@
       "https://www.congress.gov/bill/119th-congress/house-bill/8800",
       "https://www.govinfo.gov/content/pkg/BILLS-119hr8800eh/xml/BILLS-119hr8800eh.xml",
       "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8800.xml"
-    ]
+    ],
+    "engagementMaterial": "https://lda.gov/filings/public/filing/ac082771-05ae-4460-85b7-e2130233bb8d/print/",
+    "engagementNote": "SIIA’s Q3 2026 lobbying report names H.R.8800 and its export-control, AI, cybersecurity, and procurement provisions. The disclosure establishes engagement, not endorsement of the full FY2027 NDAA."
   },
   {
     "id": "H.R.8959",
@@ -9315,7 +9331,7 @@
     "introduced": "2025-03-04",
     "action": "Held at the desk. (2026-03-16)",
     "summary": "Strengthens children’s and teens’ online privacy protections, including personal-data collection, use, deletion, profiling, and individual-specific advertising rules.",
-    "engagement": "",
+    "engagement": "Engaged, not endorsed.",
     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/836",
     "companions": [],
     "summarySources": [
@@ -9323,7 +9339,9 @@
       "https://www.govinfo.gov/content/pkg/BILLS-119s836es/xml/BILLS-119s836es.xml",
       "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s836.xml",
       "https://www.congress.gov/crs-product/IF12462"
-    ]
+    ],
+    "engagementMaterial": "https://www.siia.net/siia-urges-key-improvements-to-coppa-2-0-ahead-of-senate-markup/",
+    "engagementNote": "SIIA supported key COPPA 2.0 provisions while requesting changes before the June 2025 Senate markup. Its lobbying disclosure names S.836. These records establish engagement rather than unqualified endorsement."
   },
   {
     "id": "S.1071",
@@ -9645,7 +9663,7 @@
     "introduced": "2026-06-15",
     "action": "Motion to proceed to consideration of measure made in Senate. (CR S4276) (2026-07-27)",
     "summary": "Requires AI-agent security standards, AI procurement competition, and AI-assisted cybersecurity work within the fiscal year 2027 defense authorization package.",
-    "engagement": "",
+    "engagement": "Engaged, not endorsed.",
     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4784",
     "companions": [
       {
@@ -9657,7 +9675,9 @@
       "https://www.congress.gov/bill/119th-congress/senate-bill/4784",
       "https://www.govinfo.gov/content/pkg/BILLS-119s4784rs/xml/BILLS-119s4784rs.xml",
       "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4784.xml"
-    ]
+    ],
+    "engagementMaterial": "https://lda.gov/filings/public/filing/ac082771-05ae-4460-85b7-e2130233bb8d/print/",
+    "engagementNote": "SIIA’s Q3 2026 lobbying report names S.4784 and its export-control, AI, cybersecurity, and procurement provisions. The disclosure establishes engagement, not endorsement of the full FY2027 NDAA."
   },
   {
     "id": "S.4810",

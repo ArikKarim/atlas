@@ -93,8 +93,8 @@ const materialNotes = {
     "This SIIA statement supports the NSF AI Education legislation in the House committee package, including the House companion H.R.5351.",
 };
 export function engagementDescription(bill) {
-  return materialNotes[bill.id.trim()] || "Read the public SIIA material";
+  return bill.engagementNote || materialNotes[bill.id.trim()] || "Read the public SIIA material";
 }
 export function engagementContext(bill) {
-  return materialNotes[bill.id.trim()] || "";
+  return bill.engagementNote || materialNotes[bill.id.trim()] || "";
 }

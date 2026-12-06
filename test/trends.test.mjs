@@ -16,7 +16,7 @@ test('all Trends scopes and chart exports include the reviewed companion additio
   for(const chart of data.charts){if(chart.id!=='most-cosponsors')assert.ok(chart.updatedByCompanions,scope+' '+chart.id+' still reflects the original dataset');for(const row of chart.rows)for(const value of row.values)assert.ok(Number.isFinite(value)&&value>=0);}
  }
  assert.equal(report.coverage.reduce((n,b)=>n+b.total,0),raw.length);assert.ok(report.companionFamilies>=42);assert.equal(report.introductionGaps.reduce((n,b)=>n+b.count,0),report.companionFamilies);
- assert.deepEqual(report.scopes['All chambers'].engagement,{endorsed:25,engaged:19,unrecorded:158+imported.length});
+ assert.deepEqual(report.scopes['All chambers'].engagement,{endorsed:28,engaged:26,unrecorded:417});
 });
 
 test('top cosponsor charts rank the complete official dataset, even when the top ten stay unchanged',async()=>{

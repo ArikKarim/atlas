@@ -318,6 +318,118 @@
   },
   "events": [
     {
+      "date": "2026-12-06T01:06:23.883Z",
+      "kind": "Engagement review",
+      "title": "SIIA engagement checked for 111 new bills",
+      "description": "Reviewed public SIIA statements, letters, testimony and federal lobbying reports. Added 3 endorsements and 7 other engagement records, with bill-specific source links and context; no qualifying public evidence was found for the other 101 bills.",
+      "changes": [
+        {
+          "id": "H.R.1",
+          "after": {
+            "engagement": "Engaged, not endorsed."
+          },
+          "reason": "Crossroads Strategies disclosed lobbying for SIIA on H.R.1 in Q2 2025. This records activity, not endorsement; the AI moratorium debated then was removed before enactment.",
+          "sources": [
+            "https://lda.gov/filings/public/filing/722cf18d-3c61-4fca-ba1b-415ffaf02518/print/"
+          ]
+        },
+        {
+          "id": "H.R.3838",
+          "after": {
+            "engagement": "Engaged, not endorsed."
+          },
+          "reason": "SIIA signed a coalition letter supporting selected procurement provisions in H.R.3838. This is provision-specific support, not endorsement of the entire FY2026 defense package.",
+          "sources": [
+            "https://www.siia.net/wp-content/uploads/2025/09/9.15.25-Professional-Services-Council-MPT-NDAA-Letter-1.pdf",
+            "https://lda.gov/filings/public/filing/2ce5f591-08e4-4905-bb25-5b00dda1e10f/print/"
+          ]
+        },
+        {
+          "id": "H.R.4123",
+          "after": {
+            "engagement": "Endorsed."
+          },
+          "reason": "SIIA publicly supported the current FIT Procurement Act in June 2025. Its June 26 statement identifies the House introduction and sponsors, distinguishing this bill from the 118th Congress version.",
+          "sources": [
+            "https://www.siia.net/siia-backs-bipartisan-fit-procurement-act-to-modernize-federal-technology-acquisition/",
+            "https://www.siia.net/wp-content/uploads/2025/06/SIIA-FIT-Act-Support-Letter.pdf"
+          ]
+        },
+        {
+          "id": "H.R.6253",
+          "after": {
+            "engagement": "Engaged, not endorsed."
+          },
+          "reason": "SIIA opposed H.R.6253 in its December 18, 2025 letter, citing concerns about chronological-feed requirements and the lack of an educational-technology exemption. Engagement here means opposition, not support.",
+          "sources": [
+            "https://www.siia.net/wp-content/uploads/2025/12/SIIA-Letter-Online-Privacy-and-Safety-December-18-2025.pdf"
+          ]
+        },
+        {
+          "id": "H.R.6290",
+          "after": {
+            "engagement": "Endorsed."
+          },
+          "reason": "SIIA expressly supported H.R.6290 in its December 18, 2025 letter to the House Energy and Commerce Committee.",
+          "sources": [
+            "https://www.siia.net/wp-content/uploads/2025/12/SIIA-Letter-Online-Privacy-and-Safety-December-18-2025.pdf"
+          ]
+        },
+        {
+          "id": "H.R.6291",
+          "after": {
+            "engagement": "Engaged, not endorsed."
+          },
+          "reason": "SIIA supported several COPPA 2.0 provisions and requested further changes in its December 18, 2025 letter. Its lobbying report also names H.R.6291; neither establishes an unqualified endorsement.",
+          "sources": [
+            "https://www.siia.net/wp-content/uploads/2025/12/SIIA-Letter-Online-Privacy-and-Safety-December-18-2025.pdf",
+            "https://lda.gov/filings/public/filing/ac082771-05ae-4460-85b7-e2130233bb8d/print/"
+          ]
+        },
+        {
+          "id": "H.R.8036",
+          "after": {
+            "engagement": "Endorsed."
+          },
+          "reason": "SIIA expressly supported H.R.8036 in its April 22, 2026 letter on the House Foreign Affairs Committee export-control markup.",
+          "sources": [
+            "https://www.siia.net/wp-content/uploads/2026/04/4_22-SIIA-Letter-on-HFAC-Export-Control-Markup.pdf"
+          ]
+        },
+        {
+          "id": "H.R.8800",
+          "after": {
+            "engagement": "Engaged, not endorsed."
+          },
+          "reason": "SIIA’s Q3 2026 lobbying report names H.R.8800 and its export-control, AI, cybersecurity, and procurement provisions. The disclosure establishes engagement, not endorsement of the full FY2027 NDAA.",
+          "sources": [
+            "https://lda.gov/filings/public/filing/ac082771-05ae-4460-85b7-e2130233bb8d/print/"
+          ]
+        },
+        {
+          "id": "S.836",
+          "after": {
+            "engagement": "Engaged, not endorsed."
+          },
+          "reason": "SIIA supported key COPPA 2.0 provisions while requesting changes before the June 2025 Senate markup. Its lobbying disclosure names S.836. These records establish engagement rather than unqualified endorsement.",
+          "sources": [
+            "https://www.siia.net/siia-urges-key-improvements-to-coppa-2-0-ahead-of-senate-markup/",
+            "https://lda.gov/filings/public/filing/ac082771-05ae-4460-85b7-e2130233bb8d/print/"
+          ]
+        },
+        {
+          "id": "S.4784",
+          "after": {
+            "engagement": "Engaged, not endorsed."
+          },
+          "reason": "SIIA’s Q3 2026 lobbying report names S.4784 and its export-control, AI, cybersecurity, and procurement provisions. The disclosure establishes engagement, not endorsement of the full FY2027 NDAA.",
+          "sources": [
+            "https://lda.gov/filings/public/filing/ac082771-05ae-4460-85b7-e2130233bb8d/print/"
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-06T00:44:26.891Z",
       "kind": "Coverage expansion",
       "title": "111 approved AI-impact bills added",
@@ -3179,5 +3291,118 @@
         }
       ]
     }
-  ]
+  ],
+  "engagementReviewedAt": {
+    "H.R.1": "2026-12-06T01:06:23.883Z",
+    "H.R.193": "2026-12-06T01:06:23.883Z",
+    "H.R.564": "2026-12-06T01:06:23.883Z",
+    "H.R.908": "2026-12-06T01:06:23.883Z",
+    "H.R.915": "2026-12-06T01:06:23.883Z",
+    "H.R.993": "2026-12-06T01:06:23.883Z",
+    "H.R.1122": "2026-12-06T01:06:23.883Z",
+    "H.R.1142": "2026-12-06T01:06:23.883Z",
+    "H.R.1215": "2026-12-06T01:06:23.883Z",
+    "H.R.1229": "2026-12-06T01:06:23.883Z",
+    "H.R.1316": "2026-12-06T01:06:23.883Z",
+    "H.R.1326": "2026-12-06T01:06:23.883Z",
+    "H.R.1328": "2026-12-06T01:06:23.883Z",
+    "H.R.1350": "2026-12-06T01:06:23.883Z",
+    "H.R.1569": "2026-12-06T01:06:23.883Z",
+    "H.R.1615": "2026-12-06T01:06:23.883Z",
+    "H.R.1768": "2026-12-06T01:06:23.883Z",
+    "H.R.2347": "2026-12-06T01:06:23.883Z",
+    "H.R.2480": "2026-12-06T01:06:23.883Z",
+    "H.R.3060": "2026-12-06T01:06:23.883Z",
+    "H.R.3693": "2026-12-06T01:06:23.883Z",
+    "H.R.3707": "2026-12-06T01:06:23.883Z",
+    "H.R.3838": "2026-12-06T01:06:23.883Z",
+    "H.R.3921": "2026-12-06T01:06:23.883Z",
+    "H.R.4123": "2026-12-06T01:06:23.883Z",
+    "H.R.5022": "2026-12-06T01:06:23.883Z",
+    "H.R.5289": "2026-12-06T01:06:23.883Z",
+    "H.R.5853": "2026-12-06T01:06:23.883Z",
+    "H.R.6179": "2026-12-06T01:06:23.883Z",
+    "H.R.6207": "2026-12-06T01:06:23.883Z",
+    "H.R.6253": "2026-12-06T01:06:23.883Z",
+    "H.R.6266": "2026-12-06T01:06:23.883Z",
+    "H.R.6290": "2026-12-06T01:06:23.883Z",
+    "H.R.6291": "2026-12-06T01:06:23.883Z",
+    "H.R.7007": "2026-12-06T01:06:23.883Z",
+    "H.R.7110": "2026-12-06T01:06:23.883Z",
+    "H.R.7124": "2026-12-06T01:06:23.883Z",
+    "H.R.7203": "2026-12-06T01:06:23.883Z",
+    "H.R.7734": "2026-12-06T01:06:23.883Z",
+    "H.R.7858": "2026-12-06T01:06:23.883Z",
+    "H.R.8036": "2026-12-06T01:06:23.883Z",
+    "H.R.8202": "2026-12-06T01:06:23.883Z",
+    "H.R.8284": "2026-12-06T01:06:23.883Z",
+    "H.R.8288": "2026-12-06T01:06:23.883Z",
+    "H.R.8689": "2026-12-06T01:06:23.883Z",
+    "H.R.8800": "2026-12-06T01:06:23.883Z",
+    "H.R.8959": "2026-12-06T01:06:23.883Z",
+    "H.R.8994": "2026-12-06T01:06:23.883Z",
+    "H.R.9482": "2026-12-06T01:06:23.883Z",
+    "H.R.9629": "2026-12-06T01:06:23.883Z",
+    "H.R.9632": "2026-12-06T01:06:23.883Z",
+    "H.R.10005": "2026-12-06T01:06:23.883Z",
+    "H.R.10041": "2026-12-06T01:06:23.883Z",
+    "H.R.10102": "2026-12-06T01:06:23.883Z",
+    "H.R.10118": "2026-12-06T01:06:23.883Z",
+    "H.R.10119": "2026-12-06T01:06:23.883Z",
+    "H.R.10130": "2026-12-06T01:06:23.883Z",
+    "H.R.10169": "2026-12-06T01:06:23.883Z",
+    "H.R.10170": "2026-12-06T01:06:23.883Z",
+    "H.R.10321": "2026-12-06T01:06:23.883Z",
+    "H.R.10322": "2026-12-06T01:06:23.883Z",
+    "H.R.10337": "2026-12-06T01:06:23.883Z",
+    "H.R.10448": "2026-12-06T01:06:23.883Z",
+    "H.R.10467": "2026-12-06T01:06:23.883Z",
+    "H.R.10563": "2026-12-06T01:06:23.883Z",
+    "H.R.10570": "2026-12-06T01:06:23.883Z",
+    "H.R.10809": "2026-12-06T01:06:23.883Z",
+    "H.R.10905": "2026-12-06T01:06:23.883Z",
+    "H.R.10950": "2026-12-06T01:06:23.883Z",
+    "H.R.10976": "2026-12-06T01:06:23.883Z",
+    "H.R.11002": "2026-12-06T01:06:23.883Z",
+    "H.R.11064": "2026-12-06T01:06:23.883Z",
+    "H.R.11122": "2026-12-06T01:06:23.883Z",
+    "H.R.11175": "2026-12-06T01:06:23.883Z",
+    "H.R.11193": "2026-12-06T01:06:23.883Z",
+    "S.2": "2026-12-06T01:06:23.883Z",
+    "S.66": "2026-12-06T01:06:23.883Z",
+    "S.97": "2026-12-06T01:06:23.883Z",
+    "S.153": "2026-12-06T01:06:23.883Z",
+    "S.554": "2026-12-06T01:06:23.883Z",
+    "S.652": "2026-12-06T01:06:23.883Z",
+    "S.744": "2026-12-06T01:06:23.883Z",
+    "S.753": "2026-12-06T01:06:23.883Z",
+    "S.836": "2026-12-06T01:06:23.883Z",
+    "S.1071": "2026-12-06T01:06:23.883Z",
+    "S.1475": "2026-12-06T01:06:23.883Z",
+    "S.1691": "2026-12-06T01:06:23.883Z",
+    "S.1745": "2026-12-06T01:06:23.883Z",
+    "S.1829": "2026-12-06T01:06:23.883Z",
+    "S.2262": "2026-12-06T01:06:23.883Z",
+    "S.3193": "2026-12-06T01:06:23.883Z",
+    "S.3301": "2026-12-06T01:06:23.883Z",
+    "S.3374": "2026-12-06T01:06:23.883Z",
+    "S.3680": "2026-12-06T01:06:23.883Z",
+    "S.4067": "2026-12-06T01:06:23.883Z",
+    "S.4429": "2026-12-06T01:06:23.883Z",
+    "S.4750": "2026-12-06T01:06:23.883Z",
+    "S.4784": "2026-12-06T01:06:23.883Z",
+    "S.4810": "2026-12-06T01:06:23.883Z",
+    "S.4835": "2026-12-06T01:06:23.883Z",
+    "S.4883": "2026-12-06T01:06:23.883Z",
+    "S.4946": "2026-12-06T01:06:23.883Z",
+    "S.5254": "2026-12-06T01:06:23.883Z",
+    "S.5380": "2026-12-06T01:06:23.883Z",
+    "S.5418": "2026-12-06T01:06:23.883Z",
+    "S.5459": "2026-12-06T01:06:23.883Z",
+    "S.5544": "2026-12-06T01:06:23.883Z",
+    "S.5594": "2026-12-06T01:06:23.883Z",
+    "S.5645": "2026-12-06T01:06:23.883Z",
+    "S.5653": "2026-12-06T01:06:23.883Z",
+    "S.5658": "2026-12-06T01:06:23.883Z"
+  }
 }

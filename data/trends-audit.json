@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-06T00:45:07.801Z",
+  "checkedAt": "2026-12-06T01:07:58.371Z",
   "officialSnapshotCheckedAt": "2026-12-06T00:44:26.838Z",
   "billCount": 471,
   "originalBillCount": 170,
@@ -54,9 +54,9 @@
       "monthlyTotal": 471,
       "focusAreaTotal": 471,
       "engagement": {
-        "endorsed": 25,
-        "engaged": 19,
-        "unrecorded": 427
+        "endorsed": 28,
+        "engaged": 26,
+        "unrecorded": 417
       },
       "cosponsorBandTotal": 471,
       "charts": [
@@ -579,6 +579,15 @@
           "updatedByCompanions": true,
           "rows": [
             {
+              "label": "Children & Youth",
+              "values": [
+                2,
+                7
+              ],
+              "denominator": 28,
+              "display": "9 / 28 (32%)"
+            },
+            {
               "label": "Synthetic Media & Content",
               "values": [
                 4,
@@ -588,13 +597,13 @@
               "display": "9 / 29 (31%)"
             },
             {
-              "label": "Children & Youth",
+              "label": "Trade & Export Controls",
               "values": [
                 1,
                 6
               ],
-              "denominator": 28,
-              "display": "7 / 28 (25%)"
+              "denominator": 41,
+              "display": "7 / 41 (17%)"
             },
             {
               "label": "Education, Workforce & Literacy",
@@ -606,13 +615,13 @@
               "display": "6 / 36 (17%)"
             },
             {
-              "label": "Trade & Export Controls",
+              "label": "Privacy & Data Governance",
               "values": [
-                0,
-                6
+                2,
+                2
               ],
-              "denominator": 41,
-              "display": "6 / 41 (15%)"
+              "denominator": 17,
+              "display": "4 / 17 (24%)"
             },
             {
               "label": "Standards, Testing & Research",
@@ -622,6 +631,15 @@
               ],
               "denominator": 31,
               "display": "4 / 31 (13%)"
+            },
+            {
+              "label": "National Security & Defense",
+              "values": [
+                0,
+                3
+              ],
+              "denominator": 26,
+              "display": "3 / 26 (12%)"
             },
             {
               "label": "Cybersecurity",
@@ -642,13 +660,13 @@
               "display": "2 / 53 (4%)"
             },
             {
-              "label": "Privacy & Data Governance",
+              "label": "Government & Public-Sector AI",
               "values": [
-                2,
-                0
+                1,
+                1
               ],
-              "denominator": 17,
-              "display": "2 / 17 (12%)"
+              "denominator": 38,
+              "display": "2 / 38 (5%)"
             },
             {
               "label": "Sector-Specific AI",
@@ -849,21 +867,21 @@
             {
               "label": "Endorsed",
               "values": [
-                25
+                28
               ],
               "color": "#6baf81"
             },
             {
               "label": "Engaged, not endorsed",
               "values": [
-                19
+                26
               ],
               "color": "#d8b75a"
             },
             {
               "label": "No engagement recorded",
               "values": [
-                427
+                417
               ],
               "color": "#a3abb4"
             }
@@ -876,9 +894,9 @@
       "monthlyTotal": 289,
       "focusAreaTotal": 289,
       "engagement": {
-        "endorsed": 13,
-        "engaged": 10,
-        "unrecorded": 266
+        "endorsed": 16,
+        "engaged": 15,
+        "unrecorded": 258
       },
       "cosponsorBandTotal": 289,
       "charts": [
@@ -1336,11 +1354,11 @@
             {
               "label": "Children & Youth",
               "values": [
-                1,
-                3
+                2,
+                4
               ],
               "denominator": 16,
-              "display": "4 / 16 (25%)"
+              "display": "6 / 16 (38%)"
             },
             {
               "label": "Synthetic Media & Content",
@@ -1352,6 +1370,15 @@
               "display": "4 / 18 (22%)"
             },
             {
+              "label": "Trade & Export Controls",
+              "values": [
+                1,
+                3
+              ],
+              "denominator": 26,
+              "display": "4 / 26 (15%)"
+            },
+            {
               "label": "Education, Workforce & Literacy",
               "values": [
                 3,
@@ -1361,13 +1388,13 @@
               "display": "3 / 21 (14%)"
             },
             {
-              "label": "Trade & Export Controls",
+              "label": "Privacy & Data Governance",
               "values": [
-                0,
-                3
+                2,
+                1
               ],
-              "denominator": 26,
-              "display": "3 / 26 (12%)"
+              "denominator": 9,
+              "display": "3 / 9 (33%)"
             },
             {
               "label": "Data Centers, Energy & Infrastructure",
@@ -1379,13 +1406,22 @@
               "display": "2 / 40 (5%)"
             },
             {
-              "label": "Privacy & Data Governance",
+              "label": "Government & Public-Sector AI",
               "values": [
-                2,
-                0
+                1,
+                1
               ],
-              "denominator": 9,
-              "display": "2 / 9 (22%)"
+              "denominator": 26,
+              "display": "2 / 26 (8%)"
+            },
+            {
+              "label": "National Security & Defense",
+              "values": [
+                0,
+                2
+              ],
+              "denominator": 14,
+              "display": "2 / 14 (14%)"
             },
             {
               "label": "Cybersecurity",
@@ -1558,21 +1594,21 @@
             {
               "label": "Endorsed",
               "values": [
-                13
+                16
               ],
               "color": "#6baf81"
             },
             {
               "label": "Engaged, not endorsed",
               "values": [
-                10
+                15
               ],
               "color": "#d8b75a"
             },
             {
               "label": "No engagement recorded",
               "values": [
-                266
+                258
               ],
               "color": "#a3abb4"
             }
@@ -1586,8 +1622,8 @@
       "focusAreaTotal": 182,
       "engagement": {
         "endorsed": 12,
-        "engaged": 9,
-        "unrecorded": 161
+        "engaged": 11,
+        "unrecorded": 159
       },
       "cosponsorBandTotal": 182,
       "charts": [
@@ -2106,6 +2142,24 @@
               "display": "1 / 7 (14%)"
             },
             {
+              "label": "National Security & Defense",
+              "values": [
+                0,
+                1
+              ],
+              "denominator": 12,
+              "display": "1 / 12 (8%)"
+            },
+            {
+              "label": "Privacy & Data Governance",
+              "values": [
+                0,
+                1
+              ],
+              "denominator": 8,
+              "display": "1 / 8 (13%)"
+            },
+            {
               "label": "Quantum Technology",
               "values": [
                 1,
@@ -2256,14 +2310,14 @@
             {
               "label": "Engaged, not endorsed",
               "values": [
-                9
+                11
               ],
               "color": "#d8b75a"
             },
             {
               "label": "No engagement recorded",
               "values": [
-                161
+                159
               ],
               "color": "#a3abb4"
             }

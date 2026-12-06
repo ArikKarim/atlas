@@ -1,0 +1,2413 @@
+{
+  "schemaVersion": 1,
+  "congress": 119,
+  "reviewDateLocal": "2026-12-05",
+  "reviewedAt": "2026-12-06T01:06:23.883Z",
+  "batch": "data/material-impact-additions.json",
+  "billCount": 111,
+  "counts": {
+    "engaged": 7,
+    "not_found": 101,
+    "endorsed": 3
+  },
+  "criteria": {
+    "endorsed": "Explicit support for the identified current bill as a whole.",
+    "engaged": "Confirmed lobbying, opposition, requests for amendments, or support limited to identified provisions. This label does not imply support.",
+    "not_found": "No qualifying public bill-specific engagement found; no assertion that SIIA did not engage.",
+    "identity": "Congress, chamber, bill number and current title; identify current introductions by date and sponsors where a statement omits the number. Do not copy positions from companion bills, embedded provisions, older Congresses, state or foreign laws. A passing legal citation is not legislative engagement."
+  },
+  "coverage": {
+    "publicationWindow": "2025-01-01 through 2026-12-05; linked historical documents checked for version mismatches",
+    "publicationEntries": 1126,
+    "publicationEntriesIncludeMirroredPolicyPages": true,
+    "linkedPdfUrls": 535,
+    "downloadedPdfs": 531,
+    "uniquePdfContents": 445,
+    "searchablePdfFiles": 519,
+    "imageOnlyPdfFiles": [
+      "https://www.siia.net/wp-content/uploads/2026/07/SIIA-GSAR-Remarks.pdf",
+      "https://www.siia.net/wp-content/uploads/2026/05/AB-1776-ASM-Floor-Alert_Oppose-Cost-Driver.pdf",
+      "https://www.siia.net/wp-content/uploads/2026/03/Letter-to-White-House.pdf",
+      "https://www.siia.net/wp-content/uploads/2026/02/BIMS-2026-Survey-Results.pdf",
+      "https://www.siia.net/wp-content/uploads/2025/11/251121_Multiassociation_CLRC-Merger-Final.pdf",
+      "https://www.siia.net/wp-content/uploads/2025/06/SIIA-Letter-to-Senate-Commerce-on-COPPA-2.0.pdf",
+      "https://www.siia.net/wp-content/uploads/2025/03/250326_USCC-Coalition_FTC-Neg-Option-CRA-Letter_Leadership-FINAL.pdf",
+      "https://www.siia.net/wp-content/uploads/2025/03/2025-03-03-Coalition-Letter-Digital-Trade-USTR-Greer.pdf",
+      "https://www.siia.net/wp-content/uploads/2025/02/Coalition_HSR-CRA_HouseJudiciary-Final.pdf",
+      "https://siianet.freshy.dev/wp-content/uploads/2025/03/250326_USCC-Coalition_FTC-Neg-Option-CRA-Letter_Leadership-FINAL.pdf",
+      "https://siianet.freshy.dev/wp-content/uploads/2025/03/2025-03-03-Coalition-Letter-Digital-Trade-USTR-Greer.pdf",
+      "https://siianet.freshy.dev/wp-content/uploads/2025/02/Coalition_HSR-CRA_HouseJudiciary-Final.pdf"
+    ],
+    "downloadExceptions": [
+      {
+        "url": "https://www.technet.org/wp-content/uploads/2026/10/Amicus-Brief-in-26-1049.pdf",
+        "error": "HTTP 403"
+      },
+      {
+        "url": "https://assets.publishing.service.gov.uk/media/679a0c48a77d250007d313ee/International_AI_Safety_Report_2025_accessible_f.pdf",
+        "error": "Not PDF"
+      },
+      {
+        "url": "https://ustr.gov/sites/default/files/Report_On_France%27s_Digital_Services_Tax.pdf",
+        "error": "PDF exceeds review limit"
+      },
+      {
+        "url": "https://www.siia.net/wp-content/uploads/2025/01/Copy-of-Case-Study-edWeb.net_.pdf",
+        "error": "HTTP 404"
+      }
+    ],
+    "billSpecificWebQueries": 111,
+    "lobbyingReports": 28,
+    "inHouseQuarterlyReports": 7,
+    "lobbyingPeriods": "2025 Q1–Q4 and 2026 Q1–Q3; 2026 Q4 not yet reportable",
+    "publicationApi": [
+      "https://www.siia.net/wp-json/wp/v2/posts",
+      "https://www.siia.net/wp-json/wp/v2/policies"
+    ],
+    "lobbyingApiQueries": [
+      "https://lda.gov/api/v1/filings/?filing_year=2025&page_size=100&registrant_name=SIIA",
+      "https://lda.gov/api/v1/filings/?filing_year=2025&page_size=100&client_name=SIIA",
+      "https://lda.gov/api/v1/filings/?filing_year=2025&page_size=100&client_name=Software%20%26%20Information%20Industry",
+      "https://lda.gov/api/v1/filings/?filing_year=2026&page_size=100&registrant_name=SIIA",
+      "https://lda.gov/api/v1/filings/?filing_year=2026&page_size=100&client_name=SIIA",
+      "https://lda.gov/api/v1/filings/?filing_year=2026&page_size=100&client_name=Software%20%26%20Information%20Industry"
+    ],
+    "limitations": "Public sources only. Twelve linked PDFs are image-only; the relevant Senate COPPA position is independently confirmed by SIIA’s June 24 statement. Four linked background documents could not be downloaded; their URLs and errors are listed. General policy alignment and missing public records are not evidence of a bill position."
+  },
+  "sources": {
+    "fitStatement": {
+      "title": "SIIA Backs Bipartisan FIT Procurement Act",
+      "date": "2025-06-26",
+      "url": "https://www.siia.net/siia-backs-bipartisan-fit-procurement-act-to-modernize-federal-technology-acquisition/",
+      "type": "SIIA statement",
+      "sha256": "d76fe72ea1cf02196adc8dc8cd305a3e100bf5311df4225d8c34b80153ee1d97"
+    },
+    "fitLetter": {
+      "title": "SIIA FIT Act Support Letter",
+      "date": "2025-06-20",
+      "url": "https://www.siia.net/wp-content/uploads/2025/06/SIIA-FIT-Act-Support-Letter.pdf",
+      "type": "SIIA letter",
+      "sha256": "07899fabdc4bd7f5be49b2e40247545006f29ea6982fe3fd9615b4d998e1421d"
+    },
+    "youthLetter": {
+      "title": "SIIA Letter on Online Privacy and Safety",
+      "date": "2025-12-18",
+      "url": "https://www.siia.net/wp-content/uploads/2025/12/SIIA-Letter-Online-Privacy-and-Safety-December-18-2025.pdf",
+      "type": "SIIA letter",
+      "sha256": "5d999c998f861fb15ca405f15a6fa7a850b1b8042514bd8030a9f86b1fe1e9b2"
+    },
+    "senateCoppa": {
+      "title": "SIIA Urges Key Improvements to COPPA 2.0 Ahead of Senate Markup",
+      "date": "2025-06-24",
+      "url": "https://www.siia.net/siia-urges-key-improvements-to-coppa-2-0-ahead-of-senate-markup/",
+      "type": "SIIA statement",
+      "sha256": "5eec516f4072191a8b0918b74b093ee3bfeed4b83b6d164a5653cf8f44fc2f58"
+    },
+    "exportLetter": {
+      "title": "SIIA Letter on House Foreign Affairs Export-Control Markup",
+      "date": "2026-04-22",
+      "url": "https://www.siia.net/wp-content/uploads/2026/04/4_22-SIIA-Letter-on-HFAC-Export-Control-Markup.pdf",
+      "type": "SIIA letter",
+      "sha256": "9bb12f3775bb3e0e817227e727f86cc21880732e3b791fc858170804d87c58d9"
+    },
+    "ndaaLetter": {
+      "title": "Coalition Letter on FY2026 NDAA Procurement Provisions",
+      "date": "2025-09-15",
+      "url": "https://www.siia.net/wp-content/uploads/2025/09/9.15.25-Professional-Services-Council-MPT-NDAA-Letter-1.pdf",
+      "type": "Coalition letter signed by SIIA",
+      "sha256": "cfe61335db56684fed40c41345f983eba0061ee376740e991cc95df8481d8d18"
+    },
+    "crossroads2025q2": {
+      "title": "Crossroads Strategies for SIIA — Q2 2025 LD-2",
+      "date": "2025-07-20",
+      "url": "https://lda.gov/filings/public/filing/722cf18d-3c61-4fca-ba1b-415ffaf02518/print/",
+      "type": "Federal lobbying disclosure",
+      "sha256": "4019c7b6c6155f7cea234aefbd0bee35340df30952bfc51377c1e96bffcfc891"
+    },
+    "crossroads2025q4": {
+      "title": "Crossroads Strategies for SIIA — Q4 2025 LD-2",
+      "date": "2026-01-19",
+      "url": "https://lda.gov/filings/public/filing/2ce5f591-08e4-4905-bb25-5b00dda1e10f/print/",
+      "type": "Federal lobbying disclosure",
+      "sha256": "72e6af95561874211604c0ebb558d7043668183ba67f5a87d6b3a75af3785c4c"
+    },
+    "siia2026q3": {
+      "title": "SIIA — Q3 2026 LD-2",
+      "date": "2026-10-20",
+      "url": "https://lda.gov/filings/public/filing/ac082771-05ae-4460-85b7-e2130233bb8d/print/",
+      "type": "Federal lobbying disclosure",
+      "sha256": "6f0d2e537f1e1af640396234c51fa4ecb83c89d6387c9ed541153cbd0cee9b26"
+    },
+    "oldStopCsam": {
+      "title": "SIIA Opposes the STOP CSAM Act — earlier Congress",
+      "date": "2023-05-11",
+      "url": "https://www.siia.net/siia-opposes-the-stop-csam-act/",
+      "type": "Historical statement; not current-bill evidence"
+    },
+    "stopCsamCitation": {
+      "title": "Industry Amicus Brief — statutory reporting discussion",
+      "date": "2026-09-30",
+      "url": "https://www.siia.net/wp-content/uploads/2026/10/26-09-30-Amici-Brief.pdf",
+      "type": "Passing bill citation; not a legislative position",
+      "sha256": "b35a1e78c9449b757c333f00a7a02340888565e8c8dac159ed86cd7662e75503"
+    },
+    "ndaaCitation": {
+      "title": "Industry Amicus Brief — defense procurement authority",
+      "date": "2026-06-16",
+      "url": "https://www.siia.net/wp-content/uploads/2026/06/2026-06-16-196-0-Brief-OF-AMICI-CURIAE-filed-byIndustry-Trade-Associations.-2.pdf",
+      "type": "Statutory citation; not a legislative position",
+      "sha256": "2199ebd83dcb2b3cc36d392196dafd5fbc5c45308c7184c0d5c0059635a26146"
+    },
+    "oldBrokerPaper": {
+      "title": "SIIA Data Broker White Paper",
+      "date": "2024-01",
+      "url": "https://www.siia.net/wp-content/uploads/2024/01/SIIA-Data-Broker-White-Paper-.pdf",
+      "type": "Historical policy paper; not current-bill evidence",
+      "sha256": "2e7b4c8a2c67376901340841f2c6abb525e83c3829011bbd1f2459b6b1120cb6"
+    },
+    "oldBiometrics": {
+      "title": "SIIA Submission on OSTP Biometrics RFI",
+      "date": "2022-01",
+      "url": "https://www.siia.net/wp-content/uploads/2022/01/SIIA-Submission-on-OSTP-Biometrics-RFI.pdf",
+      "type": "Historical policy paper; not current-bill evidence"
+    },
+    "amic": {
+      "title": "Coalition Letter on Advanced Manufacturing Investment Credit",
+      "date": "2026-05-11",
+      "url": "https://www.siia.net/wp-content/uploads/2026/05/AMIC-Multiassociation-Letter-5.11.26.pdf",
+      "type": "General tax-policy advocacy; no qualifying bill identity",
+      "sha256": "7099aa7ab16f3b63214099dfa9f971614e4ac65764273337bd40fbb5d11262c6"
+    },
+    "takeItDown": {
+      "title": "SIIA Supports Passage of S.146, the TAKE IT DOWN Act",
+      "date": "2025-05-01",
+      "url": "https://www.siia.net/siia-supports-passage-of-s-146-the-take-it-down-act/",
+      "type": "Different tracked bill; not omnibus endorsement",
+      "sha256": "401572694dc9db98ae80a8b959ce708131714114c8a566fbbb82017c1d460499"
+    },
+    "dataCenterPolicy": {
+      "title": "SIIA Responsible Data Center Growth and Community Investment",
+      "date": "2026-05-12",
+      "url": "https://www.siia.net/siia-releases-new-pamphlet-on-responsible-data-center-growth-community-investment/",
+      "type": "General policy; not bill-specific evidence",
+      "sha256": "5eb4d0214c0ffaa65876704f3b904d63532f98923dac1ca6dc18f7d881509730"
+    },
+    "foreignPrivacy": {
+      "title": "SIIA Comments on India DPDP Rules",
+      "date": "2025-05-14",
+      "url": "https://www.siia.net/siia-submits-feedback-on-indias-draft-dpdp-rules/",
+      "type": "Different jurisdiction; not a United States bill",
+      "sha256": "1d05339bc171c60492060f4a617b1b0dc473b2a20a43948856cc80ba42bc8599"
+    }
+  },
+  "records": {
+    "H.R.1": {
+      "title": "An act to provide for reconciliation pursuant to title II of H. Con. Res. 14.",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "engaged",
+      "engagement": "Engaged, not endorsed.",
+      "stance": "Lobbying disclosed; position not disclosed",
+      "sourceIds": [
+        "crossroads2025q2"
+      ],
+      "locator": "Computer Industry (CPI), specific lobbying issues",
+      "note": "Crossroads Strategies disclosed lobbying for SIIA on H.R.1 in Q2 2025. This records activity, not endorsement; the AI moratorium debated then was removed before enactment.",
+      "search": {
+        "query": "site:siia.net (\"H.R.1\" OR \"An act to provide for reconciliation pursuant to title II of H. Con. Res. 14.\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*1(?!\\d)\\b",
+        "titleAliases": [
+          "fehb protection act",
+          "one big beautiful bill act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "H.R.193": {
+      "title": "Maintaining Innovation and Safe Technologies Act",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.193\" OR \"Maintaining Innovation and Safe Technologies Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*193(?!\\d)\\b",
+        "titleAliases": [
+          "maintaining innovation and safe technologies act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "H.R.564": {
+      "title": "Repeal the TikTok Ban Act",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.564\" OR \"Repeal the TikTok Ban Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*564(?!\\d)\\b",
+        "titleAliases": [
+          "repeal the tiktok ban act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "H.R.908": {
+      "title": "Stop the Censorship Act",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.908\" OR \"Stop the Censorship Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*908(?!\\d)\\b",
+        "titleAliases": [
+          "stop the censorship act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "H.R.915": {
+      "title": "Small Business Technological Advancement Act",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.915\" OR \"Small Business Technological Advancement Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*915(?!\\d)\\b",
+        "titleAliases": [
+          "small business technological advancement act",
+          "small business technological act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "H.R.993": {
+      "title": "Emerging Innovative Border Technologies Act",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.993\" OR \"Emerging Innovative Border Technologies Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*993(?!\\d)\\b",
+        "titleAliases": [
+          "emerging innovative border technologies act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "H.R.1122": {
+      "title": "China Technology Transfer Control Act of 2025",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.1122\" OR \"China Technology Transfer Control Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*1122(?!\\d)\\b",
+        "titleAliases": [
+          "china technology transfer control act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "H.R.1142": {
+      "title": "To amend the Public Health Service Act to direct the Secretary of Health and Human Services to establish drug adherence guidelines, and for other purposes.",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.1142\" OR \"To amend the Public Health Service Act to direct the Secretary of Health and Human Services to establish drug adherence guidelines, and for other purposes.\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*1142(?!\\d)\\b",
+        "titleAliases": []
+      },
+      "rejectedLeads": []
+    },
+    "H.R.1215": {
+      "title": "Semiconductor Supply Chain Security and Diversification Act of 2025",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.1215\" OR \"Semiconductor Supply Chain Security and Diversification Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*1215(?!\\d)\\b",
+        "titleAliases": [
+          "semiconductor supply chain security and diversification act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "H.R.1229": {
+      "title": "United States-Israel Defense Partnership Act of 2025",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.1229\" OR \"United States-Israel Defense Partnership Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*1229(?!\\d)\\b",
+        "titleAliases": [
+          "united states israel defense partnership act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "H.R.1316": {
+      "title": "Maintaining American Superiority by Improving Export Control Transparency Act",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.1316\" OR \"Maintaining American Superiority by Improving Export Control Transparency Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*1316(?!\\d)\\b",
+        "titleAliases": [
+          "maintaining american superiority by improving export control transparency act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "H.R.1326": {
+      "title": "DOE and USDA Interagency Research Act",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.1326\" OR \"DOE and USDA Interagency Research Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*1326(?!\\d)\\b",
+        "titleAliases": [
+          "doe and usda interagency research act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "H.R.1328": {
+      "title": "Supply Chain Security and Growth Act of 2025",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.1328\" OR \"Supply Chain Security and Growth Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*1328(?!\\d)\\b",
+        "titleAliases": [
+          "supply chain security and growth act"
+        ]
+      },
+      "rejectedLeads": [
+        {
+          "sourceId": "amic",
+          "reason": "The coalition advocates changes to the existing manufacturing credit without naming this bill or its separate investment-credit provision."
+        }
+      ]
+    },
+    "H.R.1350": {
+      "title": "DOE and NSF Interagency Research Act",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.1350\" OR \"DOE and NSF Interagency Research Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*1350(?!\\d)\\b",
+        "titleAliases": [
+          "doe and nsf interagency research act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "H.R.1569": {
+      "title": "CATCH Fentanyl Act",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.1569\" OR \"CATCH Fentanyl Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*1569(?!\\d)\\b",
+        "titleAliases": [
+          "catch fentanyl act",
+          "contraband awareness technology catches harmful fentanyl act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "H.R.1615": {
+      "title": "Strengthening Exports Against China Act",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.1615\" OR \"Strengthening Exports Against China Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*1615(?!\\d)\\b",
+        "titleAliases": [
+          "strengthening exports against china act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "H.R.1768": {
+      "title": "Lower Costs for Everyday Americans Act",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.1768\" OR \"Lower Costs for Everyday Americans Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*1768(?!\\d)\\b",
+        "titleAliases": [
+          "lower costs for everyday americans act",
+          "nationwide consumer and fuel retailer choice act",
+          "recycling and composting accountability act",
+          "support for patients and communities reauthorization act",
+          "american music tourism act",
+          "deploying american blockchains act"
+        ]
+      },
+      "rejectedLeads": [
+        {
+          "sourceId": "takeItDown",
+          "reason": "Supports separately tracked S.146, not the broader H.R.1768 package. No transfer of endorsement across bill identities."
+        }
+      ]
+    },
+    "H.R.2347": {
+      "title": "Bipartisan American Affordability and Jobs Act of 2026",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.2347\" OR \"Bipartisan American Affordability and Jobs Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*2347(?!\\d)\\b",
+        "titleAliases": [
+          "bipartisan american affordability and jobs act",
+          "survivor justice tax prevention act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "H.R.2480": {
+      "title": "Securing Semiconductor Supply Chains Act of 2025",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.2480\" OR \"Securing Semiconductor Supply Chains Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*2480(?!\\d)\\b",
+        "titleAliases": [
+          "securing semiconductor supply chains act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "H.R.3060": {
+      "title": "No Biometric Barriers to Housing Act of 2025",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.3060\" OR \"No Biometric Barriers to Housing Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*3060(?!\\d)\\b",
+        "titleAliases": [
+          "no biometric barriers to housing act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "H.R.3693": {
+      "title": "To prohibit the Federal Government from establishing or maintaining a database that contains data collected through, or facilitates, the biometric identity verification of a citizen of the United States, and for other purposes.",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.3693\" OR \"To prohibit the Federal Government from establishing or maintaining a database that contains data collected through, or facilitates, the biometric identity verification of a citizen of the United States, and for other purposes.\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*3693(?!\\d)\\b",
+        "titleAliases": []
+      },
+      "rejectedLeads": []
+    },
+    "H.R.3707": {
+      "title": "NSF and USDA Interagency Research Act",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.3707\" OR \"NSF and USDA Interagency Research Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*3707(?!\\d)\\b",
+        "titleAliases": [
+          "nsf and usda interagency research act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "H.R.3838": {
+      "title": "Streamlining Procurement for Effective Execution and Delivery and National Defense Authorization Act for Fiscal Year 2026",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "engaged",
+      "engagement": "Engaged, not endorsed.",
+      "stance": "Support for selected procurement provisions",
+      "sourceIds": [
+        "ndaaLetter",
+        "crossroads2025q4"
+      ],
+      "locator": "Coalition letter, pages 1 and 4; LD-2 CPI",
+      "note": "SIIA signed a coalition letter supporting selected procurement provisions in H.R.3838. This is provision-specific support, not endorsement of the entire FY2026 defense package.",
+      "search": {
+        "query": "site:siia.net (\"H.R.3838\" OR \"Streamlining Procurement for Effective Execution and Delivery and National Defense Authorization Act for Fiscal Year 2026\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*3838(?!\\d)\\b",
+        "titleAliases": [
+          "streamlining procurement for effective execution and delivery and national defense authorization act for fiscal year 2026",
+          "safe research act",
+          "securing american funding and expertise from adversarial research exploitation act",
+          "anti cbdc surveillance state act",
+          "coast guard authorization act",
+          "streamlining procurement for effective execution and delivery act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "H.R.3921": {
+      "title": "STOP CSAM Act of 2025",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.3921\" OR \"STOP CSAM Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*3921(?!\\d)\\b",
+        "titleAliases": [
+          "strengthening transparency and obligations to protect children suffering from abuse and mistreatment act"
+        ]
+      },
+      "rejectedLeads": [
+        {
+          "sourceId": "oldStopCsam",
+          "reason": "The opposition statement dates to 2023 and concerns an earlier Congress; no current House-bill position was established."
+        }
+      ]
+    },
+    "H.R.4123": {
+      "title": "FIT Procurement Act",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "endorsed",
+      "engagement": "Endorsed.",
+      "stance": "Supports the bill",
+      "sourceIds": [
+        "fitStatement",
+        "fitLetter"
+      ],
+      "locator": "June 26 statement identifies the June 25 introduction and House sponsors; support letter, pages 1–2",
+      "note": "SIIA publicly supported the current FIT Procurement Act in June 2025. Its June 26 statement identifies the House introduction and sponsors, distinguishing this bill from the 118th Congress version.",
+      "search": {
+        "query": "site:siia.net (\"H.R.4123\" OR \"FIT Procurement Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*4123(?!\\d)\\b",
+        "titleAliases": [
+          "fit procurement act",
+          "federal improvement in technology procurement act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "H.R.5022": {
+      "title": "No Advanced Chips for the CCP Act of 2025.",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.5022\" OR \"No Advanced Chips for the CCP Act.\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*5022(?!\\d)\\b",
+        "titleAliases": [
+          "no advanced chips for the ccp act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "H.R.5289": {
+      "title": "Semiconductor Sovereignty Act",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.5289\" OR \"Semiconductor Sovereignty Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*5289(?!\\d)\\b",
+        "titleAliases": [
+          "semiconductor sovereignty act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "H.R.5853": {
+      "title": "To amend the Export Control Reform Act of 2018 to increase the civil penalties that may be imposed under such Act.",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.5853\" OR \"To amend the Export Control Reform Act of 2018 to increase the civil penalties that may be imposed under such Act.\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*5853(?!\\d)\\b",
+        "titleAliases": []
+      },
+      "rejectedLeads": []
+    },
+    "H.R.6179": {
+      "title": "Clean Cloud Act of 2025",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.6179\" OR \"Clean Cloud Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*6179(?!\\d)\\b",
+        "titleAliases": [
+          "clean cloud act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "H.R.6207": {
+      "title": "Chip EQUIP Act",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.6207\" OR \"Chip EQUIP Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*6207(?!\\d)\\b",
+        "titleAliases": [
+          "chip equipment quality usefulness and integrity protection act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "H.R.6253": {
+      "title": "Algorithmic Transparency and Choice Act",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "engaged",
+      "engagement": "Engaged, not endorsed.",
+      "stance": "Opposes the bill as reviewed",
+      "sourceIds": [
+        "youthLetter"
+      ],
+      "locator": "Page 3, H.R.6253 bullet",
+      "note": "SIIA opposed H.R.6253 in its December 18, 2025 letter, citing concerns about chronological-feed requirements and the lack of an educational-technology exemption. Engagement here means opposition, not support.",
+      "search": {
+        "query": "site:siia.net (\"H.R.6253\" OR \"Algorithmic Transparency and Choice Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*6253(?!\\d)\\b",
+        "titleAliases": [
+          "algorithmic transparency and choice act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "H.R.6266": {
+      "title": "Algorithm Accountability Act",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.6266\" OR \"Algorithm Accountability Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*6266(?!\\d)\\b",
+        "titleAliases": [
+          "algorithm accountability act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "H.R.6290": {
+      "title": "Safe Social Media Act",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "endorsed",
+      "engagement": "Endorsed.",
+      "stance": "Supports the bill",
+      "sourceIds": [
+        "youthLetter"
+      ],
+      "locator": "Page 3, H.R.6290 bullet",
+      "note": "SIIA expressly supported H.R.6290 in its December 18, 2025 letter to the House Energy and Commerce Committee.",
+      "search": {
+        "query": "site:siia.net (\"H.R.6290\" OR \"Safe Social Media Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*6290(?!\\d)\\b",
+        "titleAliases": [
+          "safe social media act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "H.R.6291": {
+      "title": "Children and Teens’ Online Privacy Protection Act",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "engaged",
+      "engagement": "Engaged, not endorsed.",
+      "stance": "Supports provisions and seeks changes",
+      "sourceIds": [
+        "youthLetter",
+        "siia2026q3"
+      ],
+      "locator": "Letter page 2, H.R.6291 bullet; LD-2 CPI and EDU",
+      "note": "SIIA supported several COPPA 2.0 provisions and requested further changes in its December 18, 2025 letter. Its lobbying report also names H.R.6291; neither establishes an unqualified endorsement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.6291\" OR \"Children and Teens’ Online Privacy Protection Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*6291(?!\\d)\\b",
+        "titleAliases": [
+          "children and teens online privacy protection act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "H.R.7007": {
+      "title": "Governing for the People Act",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.7007\" OR \"Governing for the People Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*7007(?!\\d)\\b",
+        "titleAliases": [
+          "governing for the people act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "H.R.7110": {
+      "title": "Eliminating Bias in Algorithmic Systems Act of 2026",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.7110\" OR \"Eliminating Bias in Algorithmic Systems Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*7110(?!\\d)\\b",
+        "titleAliases": [
+          "eliminating bias in algorithmic systems act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "H.R.7124": {
+      "title": "Realigning Mobile Phone Biometrics for American Privacy Protection Act",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.7124\" OR \"Realigning Mobile Phone Biometrics for American Privacy Protection Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*7124(?!\\d)\\b",
+        "titleAliases": [
+          "realigning mobile phone biometrics for american privacy protection act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "H.R.7203": {
+      "title": "CHIPS Child Care Act",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.7203\" OR \"CHIPS Child Care Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*7203(?!\\d)\\b",
+        "titleAliases": [
+          "chips child care act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "H.R.7734": {
+      "title": "Land Grant Research Prioritization Act of 2026",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.7734\" OR \"Land Grant Research Prioritization Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*7734(?!\\d)\\b",
+        "titleAliases": [
+          "land grant research prioritization act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "H.R.7858": {
+      "title": "Data Center Community Impact Act",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.7858\" OR \"Data Center Community Impact Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*7858(?!\\d)\\b",
+        "titleAliases": [
+          "data center community impact act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "H.R.8036": {
+      "title": "Interagency Coordination in Export Controls Act of 2026",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "endorsed",
+      "engagement": "Endorsed.",
+      "stance": "Supports the bill",
+      "sourceIds": [
+        "exportLetter"
+      ],
+      "locator": "Page 2, Fostering Interagency Coordination (H.R.8036)",
+      "note": "SIIA expressly supported H.R.8036 in its April 22, 2026 letter on the House Foreign Affairs Committee export-control markup.",
+      "search": {
+        "query": "site:siia.net (\"H.R.8036\" OR \"Interagency Coordination in Export Controls Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*8036(?!\\d)\\b",
+        "titleAliases": [
+          "interagency coordination in export controls act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "H.R.8202": {
+      "title": "To amend the Export Control Reform Act of 2018 to provide for a ten-year statute of limitations for export control violations.",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.8202\" OR \"To amend the Export Control Reform Act of 2018 to provide for a ten-year statute of limitations for export control violations.\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*8202(?!\\d)\\b",
+        "titleAliases": []
+      },
+      "rejectedLeads": []
+    },
+    "H.R.8284": {
+      "title": "Bureau of Industry and Security License Administration Enhancement Act",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.8284\" OR \"Bureau of Industry and Security License Administration Enhancement Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*8284(?!\\d)\\b",
+        "titleAliases": [
+          "bureau of industry and security license administration enhancement act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "H.R.8288": {
+      "title": "Strengthening Export Controls Compliance Act",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.8288\" OR \"Strengthening Export Controls Compliance Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*8288(?!\\d)\\b",
+        "titleAliases": [
+          "strengthening export controls compliance act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "H.R.8689": {
+      "title": "Strategic Export Controls and Border Security Enhancement Act",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.8689\" OR \"Strategic Export Controls and Border Security Enhancement Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*8689(?!\\d)\\b",
+        "titleAliases": [
+          "strategic export controls and border security enhancement act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "H.R.8800": {
+      "title": "National Defense Authorization Act for Fiscal Year 2027",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "engaged",
+      "engagement": "Engaged, not endorsed.",
+      "stance": "Lobbying disclosed; position not disclosed",
+      "sourceIds": [
+        "siia2026q3"
+      ],
+      "locator": "Computer Industry (CPI) and Science/Technology (SCI), specific lobbying issues",
+      "note": "SIIA’s Q3 2026 lobbying report names H.R.8800 and its export-control, AI, cybersecurity, and procurement provisions. The disclosure establishes engagement, not endorsement of the full FY2027 NDAA.",
+      "search": {
+        "query": "site:siia.net (\"H.R.8800\" OR \"National Defense Authorization Act for Fiscal Year 2027\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*8800(?!\\d)\\b",
+        "titleAliases": [
+          "national defense authorization act for fiscal year 2027",
+          "military chaplains modernization act",
+          "ships for america act",
+          "shipbuilding and harbor infrastructure for prosperity and security for america act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "H.R.8959": {
+      "title": "Semiconductor Superiority Act",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.8959\" OR \"Semiconductor Superiority Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*8959(?!\\d)\\b",
+        "titleAliases": [
+          "semiconductor superiority act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "H.R.8994": {
+      "title": "Protect Working Musicians Act of 2026",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.8994\" OR \"Protect Working Musicians Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*8994(?!\\d)\\b",
+        "titleAliases": [
+          "protect working musicians act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "H.R.9482": {
+      "title": "Health and Location Data Protection Act of 2026",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.9482\" OR \"Health and Location Data Protection Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*9482(?!\\d)\\b",
+        "titleAliases": [
+          "health and location data protection act"
+        ]
+      },
+      "rejectedLeads": [
+        {
+          "sourceId": "oldBrokerPaper",
+          "reason": "The paper predates this introduction and discusses an earlier same-title proposal."
+        }
+      ]
+    },
+    "H.R.9629": {
+      "title": "Protecting Communities from Data Center Impacts Act of 2026",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.9629\" OR \"Protecting Communities from Data Center Impacts Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*9629(?!\\d)\\b",
+        "titleAliases": [
+          "protecting communities from data center impacts act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "H.R.9632": {
+      "title": "Accelerating Innovation (AI) for Kids with Cancer Act",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.9632\" OR \"Accelerating Innovation (AI) for Kids with Cancer Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*9632(?!\\d)\\b",
+        "titleAliases": [
+          "accelerating innovation ai for kids with cancer act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "H.R.10005": {
+      "title": "Data Center Resource Disclosure Act",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.10005\" OR \"Data Center Resource Disclosure Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*10005(?!\\d)\\b",
+        "titleAliases": [
+          "data center resource disclosure act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "H.R.10041": {
+      "title": "Smart Data Center Policy Act",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.10041\" OR \"Smart Data Center Policy Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*10041(?!\\d)\\b",
+        "titleAliases": [
+          "smart data center policy act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "H.R.10102": {
+      "title": "Data Center Community Reinvestment Act of 2026",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.10102\" OR \"Data Center Community Reinvestment Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*10102(?!\\d)\\b",
+        "titleAliases": [
+          "data center community reinvestment act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "H.R.10118": {
+      "title": "No Data Center NDAs Act",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.10118\" OR \"No Data Center NDAs Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*10118(?!\\d)\\b",
+        "titleAliases": [
+          "no data center ndas act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "H.R.10119": {
+      "title": "Protecting Local Control of Data Centers Act",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.10119\" OR \"Protecting Local Control of Data Centers Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*10119(?!\\d)\\b",
+        "titleAliases": [
+          "protecting local control of data centers act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "H.R.10130": {
+      "title": "Army Quantum Readiness Act",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.10130\" OR \"Army Quantum Readiness Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*10130(?!\\d)\\b",
+        "titleAliases": [
+          "army quantum readiness act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "H.R.10169": {
+      "title": "To prohibit the provision of Federal financial benefit for the construction, expansion, or substantial rehabilitation of data centers on prime farmland and other certain farmland.",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.10169\" OR \"To prohibit the provision of Federal financial benefit for the construction, expansion, or substantial rehabilitation of data centers on prime farmland and other certain farmland.\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*10169(?!\\d)\\b",
+        "titleAliases": []
+      },
+      "rejectedLeads": []
+    },
+    "H.R.10170": {
+      "title": "Memory Chip Competitiveness Assessment Act of 2026",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.10170\" OR \"Memory Chip Competitiveness Assessment Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*10170(?!\\d)\\b",
+        "titleAliases": [
+          "memory chip competitiveness assessment act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "H.R.10321": {
+      "title": "Responsible Data Center Siting Act of 2026",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.10321\" OR \"Responsible Data Center Siting Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*10321(?!\\d)\\b",
+        "titleAliases": [
+          "responsible data center siting act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "H.R.10322": {
+      "title": "Data Center Fair Share Act",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.10322\" OR \"Data Center Fair Share Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*10322(?!\\d)\\b",
+        "titleAliases": [
+          "data center fair share act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "H.R.10337": {
+      "title": "16 & Up Social Media Act",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.10337\" OR \"16 & Up Social Media Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*10337(?!\\d)\\b",
+        "titleAliases": [
+          "16 up social media act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "H.R.10448": {
+      "title": "Reverse Big Ugly Tax Breaks for Data Centers Act",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.10448\" OR \"Reverse Big Ugly Tax Breaks for Data Centers Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*10448(?!\\d)\\b",
+        "titleAliases": [
+          "reverse big ugly tax breaks for data centers act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "H.R.10467": {
+      "title": "Data Center Fairness Fee Act of 2026",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.10467\" OR \"Data Center Fairness Fee Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*10467(?!\\d)\\b",
+        "titleAliases": [
+          "data center fairness fee act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "H.R.10563": {
+      "title": "Facial Recognition and Biometric Technology Moratorium Act of 2026",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.10563\" OR \"Facial Recognition and Biometric Technology Moratorium Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*10563(?!\\d)\\b",
+        "titleAliases": [
+          "facial recognition and biometric technology moratorium act"
+        ]
+      },
+      "rejectedLeads": [
+        {
+          "sourceId": "oldBiometrics",
+          "reason": "The paper cites a 117th Congress biometric-moratorium bill, not this introduction."
+        }
+      ]
+    },
+    "H.R.10570": {
+      "title": "No Secrets for Data Centers Act of 2026",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.10570\" OR \"No Secrets for Data Centers Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*10570(?!\\d)\\b",
+        "titleAliases": [
+          "no secrets for data centers act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "H.R.10809": {
+      "title": "Make Data Centers Pay Act",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.10809\" OR \"Make Data Centers Pay Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*10809(?!\\d)\\b",
+        "titleAliases": [
+          "make data centers pay act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "H.R.10905": {
+      "title": "No Personal Data in Grocery Pricing Act",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.10905\" OR \"No Personal Data in Grocery Pricing Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*10905(?!\\d)\\b",
+        "titleAliases": [
+          "no personal data in grocery pricing act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "H.R.10950": {
+      "title": "Data Center Oversight Act",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.10950\" OR \"Data Center Oversight Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*10950(?!\\d)\\b",
+        "titleAliases": [
+          "data center oversight act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "H.R.10976": {
+      "title": "Community Control of Data Centers Act",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.10976\" OR \"Community Control of Data Centers Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*10976(?!\\d)\\b",
+        "titleAliases": [
+          "community control of data centers act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "H.R.11002": {
+      "title": "Protecting Our Public Lands from Data Centers Act of 2026",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.11002\" OR \"Protecting Our Public Lands from Data Centers Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*11002(?!\\d)\\b",
+        "titleAliases": [
+          "protecting our public lands from data centers act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "H.R.11064": {
+      "title": "Data Center Community Empowerment Act of 2026",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.11064\" OR \"Data Center Community Empowerment Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*11064(?!\\d)\\b",
+        "titleAliases": [
+          "data center community empowerment act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "H.R.11122": {
+      "title": "To direct the Secretary of Energy to develop and maintain a website containing information regarding data centers and LEED certifications, and for other purposes.",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.11122\" OR \"To direct the Secretary of Energy to develop and maintain a website containing information regarding data centers and LEED certifications, and for other purposes.\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*11122(?!\\d)\\b",
+        "titleAliases": []
+      },
+      "rejectedLeads": []
+    },
+    "H.R.11175": {
+      "title": "Federal Data Center Bill of Rights Act",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.11175\" OR \"Federal Data Center Bill of Rights Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*11175(?!\\d)\\b",
+        "titleAliases": [
+          "federal data center bill of rights act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "H.R.11193": {
+      "title": "Patients Before Algorithms Act of 2026",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"H.R.11193\" OR \"Patients Before Algorithms Act\")",
+        "billNumberPattern": "\\bH\\s*\\.?\\s*R\\s*\\.?\\s*[-–]?\\s*11193(?!\\d)\\b",
+        "titleAliases": [
+          "patients before algorithms act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "S.2": {
+      "title": "Secure America Act",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"S.2\" OR \"Secure America Act\")",
+        "billNumberPattern": "\\bS\\s*\\.?\\s*[-–]?\\s*2(?!\\d)\\b",
+        "titleAliases": [
+          "secure america act",
+          "an original bill to provide for reconciliation pursuant to title ii of s con res 33"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "S.66": {
+      "title": "Transparency in Bureaucratic Communications Act",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"S.66\" OR \"Transparency in Bureaucratic Communications Act\")",
+        "billNumberPattern": "\\bS\\s*\\.?\\s*[-–]?\\s*66(?!\\d)\\b",
+        "titleAliases": [
+          "transparency in bureaucratic communications act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "S.97": {
+      "title": "Securing Semiconductor Supply Chains Act",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"S.97\" OR \"Securing Semiconductor Supply Chains Act\")",
+        "billNumberPattern": "\\bS\\s*\\.?\\s*[-–]?\\s*97(?!\\d)\\b",
+        "titleAliases": [
+          "securing semiconductor supply chains act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "S.153": {
+      "title": "Repeal the TikTok Ban Act",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"S.153\" OR \"Repeal the TikTok Ban Act\")",
+        "billNumberPattern": "\\bS\\s*\\.?\\s*[-–]?\\s*153(?!\\d)\\b",
+        "titleAliases": [
+          "repeal the tiktok ban act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "S.554": {
+      "title": "United States-Israel Defense Partnership Act of 2025",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"S.554\" OR \"United States-Israel Defense Partnership Act\")",
+        "billNumberPattern": "\\bS\\s*\\.?\\s*[-–]?\\s*554(?!\\d)\\b",
+        "titleAliases": [
+          "united states israel defense partnership act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "S.652": {
+      "title": "Protecting Patients from Deceptive Drug Ads Act",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"S.652\" OR \"Protecting Patients from Deceptive Drug Ads Act\")",
+        "billNumberPattern": "\\bS\\s*\\.?\\s*[-–]?\\s*652(?!\\d)\\b",
+        "titleAliases": [
+          "protecting patients from deceptive drug ads act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "S.744": {
+      "title": "Maintaining American Superiority by Improving Export Control Transparency Act",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"S.744\" OR \"Maintaining American Superiority by Improving Export Control Transparency Act\")",
+        "billNumberPattern": "\\bS\\s*\\.?\\s*[-–]?\\s*744(?!\\d)\\b",
+        "titleAliases": [
+          "maintaining american superiority by improving export control transparency act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "S.753": {
+      "title": "Strengthening Exports Against China Act",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"S.753\" OR \"Strengthening Exports Against China Act\")",
+        "billNumberPattern": "\\bS\\s*\\.?\\s*[-–]?\\s*753(?!\\d)\\b",
+        "titleAliases": [
+          "strengthening exports against china act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "S.836": {
+      "title": "Children and Teens’ Online Privacy Protection Act",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "engaged",
+      "engagement": "Engaged, not endorsed.",
+      "stance": "Supports provisions and seeks changes",
+      "sourceIds": [
+        "senateCoppa",
+        "siia2026q3"
+      ],
+      "locator": "June 24 statement on the Markey–Cassidy Senate bill; LD-2 CPI and EDU",
+      "note": "SIIA supported key COPPA 2.0 provisions while requesting changes before the June 2025 Senate markup. Its lobbying disclosure names S.836. These records establish engagement rather than unqualified endorsement.",
+      "search": {
+        "query": "site:siia.net (\"S.836\" OR \"Children and Teens’ Online Privacy Protection Act\")",
+        "billNumberPattern": "\\bS\\s*\\.?\\s*[-–]?\\s*836(?!\\d)\\b",
+        "titleAliases": [
+          "children and teens online privacy protection act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "S.1071": {
+      "title": "National Defense Authorization Act for Fiscal Year 2026",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"S.1071\" OR \"National Defense Authorization Act for Fiscal Year 2026\")",
+        "billNumberPattern": "\\bS\\s*\\.?\\s*[-–]?\\s*1071(?!\\d)\\b",
+        "titleAliases": [
+          "national defense authorization act for fiscal year 2026",
+          "atomic energy testing liability act",
+          "western balkans democracy and prosperity act",
+          "bust fentanyl act",
+          "break up suspicious transactions of fentanyl act",
+          "taiwan non discrimination act",
+          "dfc modernization and reauthorization act",
+          "safer skies act",
+          "countering wrongful detention act",
+          "coast guard authorization act",
+          "intelligence authorization act for fiscal year 2026",
+          "lumbee fairness act",
+          "abducted ukrainian children recovery and accountability act",
+          "holding foreign insiders accountable act"
+        ]
+      },
+      "rejectedLeads": [
+        {
+          "sourceId": "ndaaLetter",
+          "reason": "The September 2025 letter supports provisions in H.R.3838 and S.2296, not this later legislative vehicle."
+        },
+        {
+          "sourceId": "ndaaCitation",
+          "reason": "An enacted-law citation in procurement litigation does not establish a bill-specific legislative position."
+        }
+      ]
+    },
+    "S.1475": {
+      "title": "Clean Cloud Act of 2025",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"S.1475\" OR \"Clean Cloud Act\")",
+        "billNumberPattern": "\\bS\\s*\\.?\\s*[-–]?\\s*1475(?!\\d)\\b",
+        "titleAliases": [
+          "clean cloud act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "S.1691": {
+      "title": "Traveler Privacy Protection Act of 2025",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"S.1691\" OR \"Traveler Privacy Protection Act\")",
+        "billNumberPattern": "\\bS\\s*\\.?\\s*[-–]?\\s*1691(?!\\d)\\b",
+        "titleAliases": [
+          "traveler privacy protection act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "S.1745": {
+      "title": "Dismantling Ideological Policies for Semiconductors and Science Act",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"S.1745\" OR \"Dismantling Ideological Policies for Semiconductors and Science Act\")",
+        "billNumberPattern": "\\bS\\s*\\.?\\s*[-–]?\\s*1745(?!\\d)\\b",
+        "titleAliases": [
+          "dismantling ideological policies for semiconductors and science act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "S.1829": {
+      "title": "STOP CSAM Act of 2025",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"S.1829\" OR \"STOP CSAM Act\")",
+        "billNumberPattern": "\\bS\\s*\\.?\\s*[-–]?\\s*1829(?!\\d)\\b",
+        "titleAliases": [
+          "strengthening transparency and obligations to protect children suffering from abuse and mistreatment act"
+        ]
+      },
+      "rejectedLeads": [
+        {
+          "sourceId": "oldStopCsam",
+          "reason": "A 2023 position cannot establish engagement with this 119th Congress introduction."
+        },
+        {
+          "sourceId": "stopCsamCitation",
+          "reason": "The brief cites the current bill as a reporting-law example; it does not advocate for or against that bill."
+        }
+      ]
+    },
+    "S.2262": {
+      "title": "American Voices in Federal Lands Act",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"S.2262\" OR \"American Voices in Federal Lands Act\")",
+        "billNumberPattern": "\\bS\\s*\\.?\\s*[-–]?\\s*2262(?!\\d)\\b",
+        "titleAliases": [
+          "american voices in federal lands act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "S.3193": {
+      "title": "Algorithm Accountability Act",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"S.3193\" OR \"Algorithm Accountability Act\")",
+        "billNumberPattern": "\\bS\\s*\\.?\\s*[-–]?\\s*3193(?!\\d)\\b",
+        "titleAliases": [
+          "algorithm accountability act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "S.3301": {
+      "title": "Chip Equipment Quality, Usefulness, and Integrity Protection Act of 2026",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"S.3301\" OR \"Chip Equipment Quality, Usefulness, and Integrity Protection Act\")",
+        "billNumberPattern": "\\bS\\s*\\.?\\s*[-–]?\\s*3301(?!\\d)\\b",
+        "titleAliases": [
+          "chip equipment quality usefulness and integrity protection act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "S.3374": {
+      "title": "SAFE Chips Act of 2025",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"S.3374\" OR \"SAFE Chips Act\")",
+        "billNumberPattern": "\\bS\\s*\\.?\\s*[-–]?\\s*3374(?!\\d)\\b",
+        "titleAliases": [
+          "secure and feasible exports of chips act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "S.3680": {
+      "title": "Eliminating Bias in Algorithmic Systems Act of 2026",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"S.3680\" OR \"Eliminating Bias in Algorithmic Systems Act\")",
+        "billNumberPattern": "\\bS\\s*\\.?\\s*[-–]?\\s*3680(?!\\d)\\b",
+        "titleAliases": [
+          "eliminating bias in algorithmic systems act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "S.4067": {
+      "title": "Land Grant Research Prioritization Act of 2026",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"S.4067\" OR \"Land Grant Research Prioritization Act\")",
+        "billNumberPattern": "\\bS\\s*\\.?\\s*[-–]?\\s*4067(?!\\d)\\b",
+        "titleAliases": [
+          "land grant research prioritization act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "S.4429": {
+      "title": "Connected Vehicle Security Act of 2026",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"S.4429\" OR \"Connected Vehicle Security Act\")",
+        "billNumberPattern": "\\bS\\s*\\.?\\s*[-–]?\\s*4429(?!\\d)\\b",
+        "titleAliases": [
+          "connected vehicle security act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "S.4750": {
+      "title": "Semiconductor Superiority Act",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"S.4750\" OR \"Semiconductor Superiority Act\")",
+        "billNumberPattern": "\\bS\\s*\\.?\\s*[-–]?\\s*4750(?!\\d)\\b",
+        "titleAliases": [
+          "semiconductor superiority act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "S.4784": {
+      "title": "National Defense Authorization Act for Fiscal Year 2027",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "engaged",
+      "engagement": "Engaged, not endorsed.",
+      "stance": "Lobbying disclosed; position not disclosed",
+      "sourceIds": [
+        "siia2026q3"
+      ],
+      "locator": "Computer Industry (CPI) and Science/Technology (SCI), specific lobbying issues",
+      "note": "SIIA’s Q3 2026 lobbying report names S.4784 and its export-control, AI, cybersecurity, and procurement provisions. The disclosure establishes engagement, not endorsement of the full FY2027 NDAA.",
+      "search": {
+        "query": "site:siia.net (\"S.4784\" OR \"National Defense Authorization Act for Fiscal Year 2027\")",
+        "billNumberPattern": "\\bS\\s*\\.?\\s*[-–]?\\s*4784(?!\\d)\\b",
+        "titleAliases": [
+          "national defense authorization act for fiscal year 2027",
+          "border drone threat assessment act",
+          "military construction authorization act for fiscal year 2027",
+          "an original bill to authorize appropriations for fiscal year 2027 for military activities of the department of defense for military construction and for defense activities of the department of energy to prescribe military personnel strengths for such fiscal year and for other purposes"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "S.4810": {
+      "title": "CHIPS Training in America Act of 2026",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"S.4810\" OR \"CHIPS Training in America Act\")",
+        "billNumberPattern": "\\bS\\s*\\.?\\s*[-–]?\\s*4810(?!\\d)\\b",
+        "titleAliases": [
+          "chips training in america act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "S.4835": {
+      "title": "Bureau of Industry and Security License Administration Enhancement Act",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"S.4835\" OR \"Bureau of Industry and Security License Administration Enhancement Act\")",
+        "billNumberPattern": "\\bS\\s*\\.?\\s*[-–]?\\s*4835(?!\\d)\\b",
+        "titleAliases": [
+          "bureau of industry and security license administration enhancement act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "S.4883": {
+      "title": "A bill to amend the Export Control Reform Act of 2018 to increase the civil penalties that may be imposed under that Act.",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"S.4883\" OR \"A bill to amend the Export Control Reform Act of 2018 to increase the civil penalties that may be imposed under that Act.\")",
+        "billNumberPattern": "\\bS\\s*\\.?\\s*[-–]?\\s*4883(?!\\d)\\b",
+        "titleAliases": []
+      },
+      "rejectedLeads": []
+    },
+    "S.4946": {
+      "title": "Health and Location Data Protection Act of 2026",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"S.4946\" OR \"Health and Location Data Protection Act\")",
+        "billNumberPattern": "\\bS\\s*\\.?\\s*[-–]?\\s*4946(?!\\d)\\b",
+        "titleAliases": [
+          "health and location data protection act"
+        ]
+      },
+      "rejectedLeads": [
+        {
+          "sourceId": "oldBrokerPaper",
+          "reason": "The paper predates this introduction and discusses an earlier same-title proposal."
+        }
+      ]
+    },
+    "S.5254": {
+      "title": "Civil Nuclear Export Act of 2026",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"S.5254\" OR \"Civil Nuclear Export Act\")",
+        "billNumberPattern": "\\bS\\s*\\.?\\s*[-–]?\\s*5254(?!\\d)\\b",
+        "titleAliases": [
+          "civil nuclear export act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "S.5380": {
+      "title": "A bill to provide for a ten-year statute of limitations for export control violations under the Export Control Reform Act of 2018.",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"S.5380\" OR \"A bill to provide for a ten-year statute of limitations for export control violations under the Export Control Reform Act of 2018.\")",
+        "billNumberPattern": "\\bS\\s*\\.?\\s*[-–]?\\s*5380(?!\\d)\\b",
+        "titleAliases": []
+      },
+      "rejectedLeads": []
+    },
+    "S.5418": {
+      "title": "No Tax Breaks for Data Centers Act",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"S.5418\" OR \"No Tax Breaks for Data Centers Act\")",
+        "billNumberPattern": "\\bS\\s*\\.?\\s*[-–]?\\s*5418(?!\\d)\\b",
+        "titleAliases": [
+          "no tax breaks for data centers act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "S.5459": {
+      "title": "Agricultural Data Privacy Act of 2026",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"S.5459\" OR \"Agricultural Data Privacy Act\")",
+        "billNumberPattern": "\\bS\\s*\\.?\\s*[-–]?\\s*5459(?!\\d)\\b",
+        "titleAliases": [
+          "agricultural data privacy act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "S.5544": {
+      "title": "Facial Recognition and Biometric Technology Moratorium Act of 2026",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"S.5544\" OR \"Facial Recognition and Biometric Technology Moratorium Act\")",
+        "billNumberPattern": "\\bS\\s*\\.?\\s*[-–]?\\s*5544(?!\\d)\\b",
+        "titleAliases": [
+          "facial recognition and biometric technology moratorium act"
+        ]
+      },
+      "rejectedLeads": [
+        {
+          "sourceId": "oldBiometrics",
+          "reason": "The paper cites a 117th Congress biometric-moratorium bill, not this introduction."
+        }
+      ]
+    },
+    "S.5594": {
+      "title": "Data Protection Act of 2026",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"S.5594\" OR \"Data Protection Act\")",
+        "billNumberPattern": "\\bS\\s*\\.?\\s*[-–]?\\s*5594(?!\\d)\\b",
+        "titleAliases": [
+          "data protection act"
+        ]
+      },
+      "rejectedLeads": [
+        {
+          "sourceId": "foreignPrivacy",
+          "reason": "A shared Data Protection Act phrase refers to India’s law, not this federal bill."
+        }
+      ]
+    },
+    "S.5645": {
+      "title": "Data Center Community Empowerment Act of 2026",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"S.5645\" OR \"Data Center Community Empowerment Act\")",
+        "billNumberPattern": "\\bS\\s*\\.?\\s*[-–]?\\s*5645(?!\\d)\\b",
+        "titleAliases": [
+          "data center community empowerment act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "S.5653": {
+      "title": "Bipartisan American Affordability and Jobs Act of 2026",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"S.5653\" OR \"Bipartisan American Affordability and Jobs Act\")",
+        "billNumberPattern": "\\bS\\s*\\.?\\s*[-–]?\\s*5653(?!\\d)\\b",
+        "titleAliases": [
+          "bipartisan american affordability and jobs act"
+        ]
+      },
+      "rejectedLeads": []
+    },
+    "S.5658": {
+      "title": "A bill to prohibit the construction of data centers on Federal land, and for other purposes.",
+      "congress": 119,
+      "reviewedAt": "2026-12-06T01:06:23.883Z",
+      "finding": "not_found",
+      "engagement": "",
+      "stance": "No qualifying current-bill public evidence found",
+      "sourceIds": [],
+      "locator": "",
+      "note": "No qualifying bill-specific public SIIA engagement found in the sources reviewed. This is not proof of no engagement.",
+      "search": {
+        "query": "site:siia.net (\"S.5658\" OR \"A bill to prohibit the construction of data centers on Federal land, and for other purposes.\")",
+        "billNumberPattern": "\\bS\\s*\\.?\\s*[-–]?\\s*5658(?!\\d)\\b",
+        "titleAliases": []
+      },
+      "rejectedLeads": []
+    }
+  }
+}

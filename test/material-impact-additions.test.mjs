@@ -6,6 +6,7 @@ import {normalize,filterBills} from '../public/model.js';
 import {buildBills} from '../public/data.js';
 const read=async p=>JSON.parse(await readFile(new URL('../'+p,import.meta.url),'utf8'));
 const plan=await read('data/material-impact-additions.json'),review=await read('data/material-impact-review.json'),raw=await read('public/bills.json'),snapshot=await read('public/congress-data.json'),lifecycle=await read('public/lifecycle.json'),bills=buildBills(raw,snapshot,lifecycle);
+const engagementReview=await read('data/siia-engagement-review.json');
 
 test('exactly the 111 approved findings are published once with source-grounded summaries',()=>{
  const approved=Object.entries(review.records).filter(([,r])=>r.decision==='include').map(([id])=>id).sort();
@@ -22,7 +23,7 @@ test('exactly the 111 approved findings are published once with source-grounded 
   assert.equal(raw.filter(x=>x.id.trim()===b.id).length,1,b.id);
   assert.equal(row.summary,b.summary);
   assert.equal(row.primary,b.primary);assert.equal(row.secondary,b.secondary);
-  assert.equal(row.engagement,'');
+  assert.equal(row.engagement,engagementReview.records[b.id].engagement);
   assert.ok(b.summary.split(/\s+/).length<=70&&b.summary.length>25,b.id);
   assert.ok(!/This bill|for other purposes|Referred to|Introduced on|…|<[^>]+>/.test(b.summary),b.id);
   assert.ok(b.sources.includes(review.records[b.id].source.textUrl));
