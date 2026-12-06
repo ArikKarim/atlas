@@ -30,6 +30,20 @@ export const reviewedDate = (value) =>
       })
     : "Not recorded";
 
+const cosponsorOrder = new Intl.Collator("en", {
+  sensitivity: "base",
+  ignorePunctuation: true,
+});
+export function sortCosponsors(value) {
+  const surname = name => name.replace(/\s*\([^)]*\)\s*$/, "").trim();
+  return String(value ?? "")
+    .split(";")
+    .map(name => name.trim())
+    .filter(Boolean)
+    .sort((a, b) => cosponsorOrder.compare(surname(a), surname(b)) || cosponsorOrder.compare(a, b))
+    .join("; ");
+}
+
 export function csvRows(rows) {
   return rows
     .map((row) =>

@@ -1,3 +1,5 @@
+import { sortCosponsors } from "./format.js";
+
 // Only official, identity-verified fields may supplement the curated tracker.
 export function applyCongressData(rows, snapshot) {
   if (snapshot?.schemaVersion !== 1 || !snapshot.records) return rows;
@@ -29,7 +31,7 @@ export function applyCongressData(rows, snapshot) {
       merged.cosponsorCount = String(official.cosponsorCount);
       merged.cosponsors =
         typeof official.cosponsors === "string"
-          ? official.cosponsors
+          ? sortCosponsors(official.cosponsors)
           : row.cosponsors;
     }
     return merged;

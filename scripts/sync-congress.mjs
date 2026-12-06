@@ -1,4 +1,5 @@
 import {normalize} from '../public/model.js';
+import {sortCosponsors} from '../public/format.js';
 import {readFile,writeFile,mkdir,rename} from 'node:fs/promises';
 import {fileURLToPath} from 'node:url';
 import {recordOfficialChanges} from './official-history.mjs';
@@ -21,7 +22,7 @@ export function officialRecord(source,bill,cosponsors,summaries,now){
  return {id:source.id,status:'verified',sourceTitle:source.title,officialTitle:bill.title,introduced:bill.introducedDate,
   sponsor:(bill.sponsors||[]).map(person).filter(Boolean).join('; '),
   sponsorNames:[...new Set((bill.sponsors||[]).flatMap(p=>[p.fullName,[p.firstName,p.lastName].filter(Boolean).join(' '),[p.firstName,p.middleName,p.lastName].filter(Boolean).join(' ')]).filter(Boolean))],
-  cosponsors:active.map(person).filter(Boolean).join('; '),cosponsorCount:count,
+  cosponsors:sortCosponsors(active.map(person).filter(Boolean).join('; ')),cosponsorCount:count,
   action:bill.latestAction?.text?`${bill.latestAction.text}${bill.latestAction.actionDate?' ('+bill.latestAction.actionDate+')':''}`:'',
   latestActionDate:bill.latestAction?.actionDate||null,officialSummary:plainText(summary?.text),summaryDate:summary?.updateDate||summary?.actionDate||null,
   congressUpdatedAt:bill.updateDateIncludingText||bill.updateDate||null,verifiedAt:now};

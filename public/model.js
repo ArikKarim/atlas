@@ -1,4 +1,4 @@
-import { csvRows } from "./format.js";
+import { csvRows, sortCosponsors } from "./format.js";
 
 function sponsorSearchText(value) {
   let text = String(value || "")
@@ -35,6 +35,7 @@ export function normalize(rows) {
         typeof v === "string" ? v.trim() : v,
       ]),
     );
+    if (typeof b.cosponsors === "string") b.cosponsors = sortCosponsors(b.cosponsors);
     if (!map.has(b.id)) map.set(b.id, { ...b, variants: [] });
     map.get(b.id).variants.push(source);
   }
