@@ -8,6 +8,8 @@
   --line: #d7d2c6;
   --accent: #245b9b;
   --hover: #eeeae1;
+  --house: #0f766e;
+  --senate: #7855a3;
 }
 
 :root[data-theme="dark"] {
@@ -20,6 +22,8 @@
   --line: #3c4148;
   --accent: #9abfea;
   --hover: #282d33;
+  --house: #52c7b8;
+  --senate: #b89bdd;
 }
 
 * {
@@ -717,26 +721,14 @@ th:nth-child(6) {
 
 .house-fill,
 .house-swatch {
-  background: #315a86;
-  fill: #315a86;
+  background: var(--house);
+  fill: var(--house);
 }
 
 .senate-fill,
 .senate-swatch {
-  background: #a85f3e;
-  fill: #a85f3e;
-}
-
-:root[data-theme="dark"] .house-fill,
-:root[data-theme="dark"] .house-swatch {
-  background: #88b1da;
-  fill: #88b1da;
-}
-
-:root[data-theme="dark"] .senate-fill,
-:root[data-theme="dark"] .senate-swatch {
-  background: #dca17f;
-  fill: #dca17f;
+  background: var(--senate);
+  fill: var(--senate);
 }
 
 .topic-bars {
@@ -2706,19 +2698,11 @@ a.tag:hover {
 }
 
 .chamber-label.house {
-  color: #315a86;
+  color: var(--house);
 }
 
 .chamber-label.senate {
-  color: #a85f3e;
-}
-
-:root[data-theme="dark"] .chamber-label.house {
-  color: #88b1da;
-}
-
-:root[data-theme="dark"] .chamber-label.senate {
-  color: #dca17f;
+  color: var(--senate);
 }
 
 @media (max-width: 1000px) {

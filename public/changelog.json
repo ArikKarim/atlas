@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-06",
+    "title": "Chamber colors updated",
+    "description": "House uses teal and Senate uses violet, with lighter shades in dark mode. Applied the palette to Trends charts, legends, chamber labels, and PNG/SVG exports to distinguish chambers from political parties."
+  },
+  {
     "date": "2026-11-24",
     "title": "Documentation reorganized",
     "description": "Added an Atlas overview, explained API updates and Codex-assisted maintenance, and introduced section navigation that follows reading progress. Numbered article sections pair with cards, tables, and collapsible reference details."

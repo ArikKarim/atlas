@@ -1,8 +1,9 @@
 import { companionStats } from "./companions.js";
 import { summarize, leadSponsorRankings } from "./charts.js";
+import { chamberColors } from "./chamber-colors.js";
 const chamberSeries = [
-  { label: "House", color: "#315a86" },
-  { label: "Senate", color: "#a85f3e" },
+  { label: "House", color: chamberColors.House.light },
+  { label: "Senate", color: chamberColors.Senate.light },
 ];
 const statusSeries = [
   { label: "Endorsed", color: "#6baf81" },
@@ -135,7 +136,7 @@ export function chartSpecs(
       "most-cosponsors",
       "Top 10 bills by cosponsor count",
       "",
-      [{ label: "Cosponsors", color: "#315a86" }],
+      [{ label: "Cosponsors", color: "#64748b" }],
       data.topCosponsors.map((b) => ({
         label: b.id + " · " + b.title,
         values: [Number(b.cosponsorCount)],
