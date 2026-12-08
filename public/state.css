@@ -1,0 +1,107 @@
+#federal-panel {
+  max-width: 1900px;
+  margin: 0 auto;
+  padding: 16px 24px 0;
+}
+.federal-tabs {
+  display: inline-flex;
+  padding: 3px;
+  gap: 2px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: var(--soft);
+}
+.federal-tabs button {
+  padding: 5px 17px;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  font-size: 13px;
+}
+.federal-tabs button[aria-selected="true"] {
+  background: var(--surface);
+  border-color: var(--line);
+  color: var(--ink);
+}
+.state-page {
+  --band0: var(--soft);
+  --band1: #c6dfef;
+  --band2: #91bcd9;
+  --band3: #6098c1;
+  --band4: #3c719f;
+  --band5: #204d7c;
+  padding-bottom: 28px;
+}
+[data-theme="dark"] .state-page {
+  --band1: #334d65;
+  --band2: #466e90;
+  --band3: #6193ba;
+  --band4: #8fbad8;
+  --band5: #c5e1f3;
+}
+.state-page [data-band="0"] { --band: var(--band0); }
+.state-page [data-band="1"] { --band: var(--band1); }
+.state-page [data-band="2"] { --band: var(--band2); }
+.state-page [data-band="3"] { --band: var(--band3); }
+.state-page [data-band="4"] { --band: var(--band4); }
+.state-page [data-band="5"] { --band: var(--band5); }
+.state-explorer {
+  display: grid;
+  grid-template-columns: minmax(0, 1.8fr) minmax(310px, 1fr);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--surface);
+}
+.state-map-panel, .state-profile { padding: clamp(16px, 2vw, 28px); min-width: 0; }
+.state-profile { border-left: 1px solid var(--line); }
+.state-page h2 { margin: 0 0 15px; font-size: 18px; font-weight: 600; }
+.state-page h3 { margin: 23px 0 12px; font-size: 17px; }
+.state-page h4 { margin-bottom: 6px; }
+.state-page ul { margin: 0; padding-left: 18px; }
+.state-controls {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 210px));
+  gap: 16px;
+}
+.state-page label { display: grid; gap: 6px; font-size: 12px; color: var(--muted); }
+.state-page select {
+  margin: 0;
+  width: 100%;
+  min-width: 0;
+  min-height: 38px;
+  padding: 6px 10px;
+  color: var(--ink);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+}
+.state-map { display: block; width: 100%; max-height: 490px; margin: 20px auto 10px; }
+.state-map path { fill: var(--band); stroke: var(--surface); stroke-width: 1; cursor: pointer; }
+.state-map path:hover, .state-map path:focus-visible, .state-map path[aria-pressed="true"] {
+  stroke: var(--ink); stroke-width: 2.5; paint-order: fill stroke;
+}
+.state-legend { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 14px; font-size: 12px; }
+.state-legend span { display: inline-flex; align-items: center; gap: 5px; }
+.state-legend i { width: 14px; height: 10px; background: var(--band); border: 1px solid var(--line); }
+.state-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.state-stats div, .state-rates, .rank-context { font-size: 13px; color: var(--muted); }
+.state-stats strong { display: block; font-size: 26px; font-weight: 600; color: var(--ink); }
+.state-rates { line-height: 1.8; }
+.state-rates b { color: var(--ink); margin-left: 4px; }
+.state-section { margin: 28px 0; }
+.state-section h2 { margin-bottom: 6px; }
+.rank-context { margin: 0 0 12px; }
+.state-ranking { max-width: 660px; margin-bottom: 18px; }
+.state-scroll { max-width: 100%; overflow-x: auto; }
+.state-page .chart-table { width: 100%; }
+.state-page .chart-table th[scope="row"] { font-weight: 400; text-align: left; }
+.state-page .chart-table td, .state-page .chart-table th { white-space: normal; }
+.state-reference .chart-table th, .state-reference .chart-table td { min-width: 5rem; }
+.state-reference .chart-table th:first-child { min-width: 14rem; }
+.state-reference { border-bottom: 1px solid var(--line); padding: 12px 0; }
+.state-reference summary { cursor: pointer; color: var(--accent); width: fit-content; }
+@media (max-width: 760px) {
+  #federal-panel { padding: 12px 16px 0; }
+  .state-explorer { grid-template-columns: minmax(0, 1fr); }
+  .state-profile { border-left: 0; border-top: 1px solid var(--line); }
+  .state-controls { gap: 10px; }
+}
