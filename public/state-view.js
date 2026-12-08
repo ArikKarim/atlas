@@ -39,7 +39,7 @@ function bars(rows, rate = false, limit = rows.length) {
 }
 
 function panel(title, note, plot, details) {
-  return `<section class="trends-card state-plot-card"><h2>${title}</h2><p class="chart-note">${note}</p>${plot}<div class="state-chart-footer">${details}</div></section>`;
+  return `<section class="trends-card state-plot-card"><div class="state-chart-body"><h2>${title}</h2><p class="chart-note">${note}</p>${plot}</div><div class="state-chart-footer">${details}</div></section>`;
 }
 
 function trendPanels() {
@@ -95,8 +95,8 @@ const selection = { topic: "0", measure: "0", place: "0" };
 export function renderState(main, trends = false) {
   const controls = `<div class="state-controls">${select("state-topic","Policy topic",topics)}${select("state-measure","Measure",metrics)}</div>`;
   const content = trends
-    ? `<div class="state-trends-layout"><section class="trends-card"><h2>Top 10 states</h2>${controls}<p class="rank-context" aria-live="polite"></p><div class="state-ranking"></div>
-    <details class="state-reference"><summary>Compare all 50 states</summary><div class="state-rank-table"></div></details></section>
+    ? `<div class="state-trends-layout"><section class="trends-card"><div class="state-chart-body"><h2>Top 10 states</h2>${controls}<p class="rank-context" aria-live="polite"></p><div class="state-ranking"></div></div>
+    <div class="state-chart-footer"><details class="state-reference"><summary>Compare all 50 states</summary><div class="state-rank-table"></div></details></div></section>
     ${trendPanels()}</div>`
     : `<div class="state-explorer"><section class="state-map-panel"><h2>Legislative activity by state</h2>
     ${controls}

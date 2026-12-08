@@ -122,7 +122,6 @@
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 20px;
-  align-items: start;
 }
 .trends-card {
   padding: clamp(16px, 2vw, 28px);
@@ -139,7 +138,7 @@
   border-bottom: 1px solid var(--line);
 }
 .trends-card .rank-context { margin-bottom: 16px; }
-.trends-card .state-ranking { max-width: none; }
+.trends-card .state-ranking { max-width: none; margin-bottom: 0; }
 .trends-card .state-bar { grid-template-columns: minmax(6rem, 1fr) 2fr 4ch; margin: 12px 0; }
 .trends-card .state-reference:last-child { border-bottom: 0; padding-bottom: 0; }
 .trends-card summary { line-height: 1.6; }
@@ -154,3 +153,15 @@
 .state-plot-card .state-bar { grid-template-columns: minmax(7rem, 1fr) minmax(2rem, 1.3fr) 6ch; }
 .state-plot-card .state-bar strong { font-variant-numeric: tabular-nums; }
 .state-chart-footer { border-top: 1px solid var(--line); margin-top: 18px; }
+
+@media (min-width: 901px) {
+  .state-trends-layout > .trends-card {
+    grid-row: span 2;
+  }
+  .trends-card:has(.state-chart-body) {
+    display: grid;
+    grid-template-rows: subgrid;
+    row-gap: 18px;
+  }
+  .trends-card .state-chart-footer { margin-top: 0; }
+}
