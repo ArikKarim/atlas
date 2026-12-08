@@ -3287,3 +3287,22 @@ footer #changelog-link[aria-current="page"] {
 .docs-disclosure > p:last-child {
   margin-bottom: 18px;
 }
+
+.state-grid label {
+  display: block;
+  max-width: 18rem;
+  margin: .7rem 0 1rem;
+}
+.state-grid select { width: 100%; }
+.state-bar {
+  display: grid;
+  grid-template-columns: minmax(6rem, 1fr) 1.5fr 3ch;
+  align-items: center;
+  gap: .65rem;
+  margin: .65rem 0;
+  font-size: .8125rem;
+}
+.state-bar > div { background: var(--soft); }
+.state-bar i { display: block; height: .55rem; background: var(--accent); }
+.state-bar strong { text-align: right; font-variant-numeric: tabular-nums; }
+.state-grid .chart-table th[scope="row"] { font-weight: normal; }

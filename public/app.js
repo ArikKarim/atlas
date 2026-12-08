@@ -1,4 +1,5 @@
 import { engagementKind } from "./model.js";
+import { renderState } from "./state-view.js";
 import { renderTracker } from "./tracker-view.js";
 import { routeState, trackerHash } from "./explore.js";
 import { changelogPage } from "./changelog.js";
@@ -111,11 +112,13 @@ function showView(view, state, push = false) {
     }
   }
 
+  const federal = view === "tracker" || view === "charts";
+  $("#federal-panel").hidden = !federal;
   document.querySelectorAll("[data-view]").forEach((button) => {
-    const selected = button.dataset.view === view;
+    const selected = button.dataset.view === view || (federal && button.dataset.view === "federal");
     button.setAttribute("aria-selected", String(selected));
     button.tabIndex =
-      selected || (view === "changelog" && button.dataset.view === "tracker")
+      selected || (view === "changelog" && button.dataset.view === "federal")
         ? 0
         : -1;
   });
@@ -125,13 +128,7 @@ function showView(view, state, push = false) {
   main.setAttribute("role", view === "changelog" ? "region" : "tabpanel");
   main.setAttribute(
     "aria-labelledby",
-    view === "charts"
-      ? "charts-tab"
-      : view === "changelog"
-        ? "changelog-title"
-        : view === "docs"
-          ? "docs-tab"
-          : "tracker-tab",
+    view === "changelog" ? "changelog-title" : view + "-tab",
   );
   const hash =
     view === "charts"
@@ -149,6 +146,8 @@ function showView(view, state, push = false) {
         requestAnimationFrame(() => target.scrollIntoView({ block: "start" }));
       requestedChart = "";
     }
+  } else if (view === "state") {
+    renderState(main);
   } else if (view === "docs") {
     main.innerHTML = docsPage({ research });
     if (!state?.section) window.scrollTo({ top: 0 });
@@ -169,11 +168,11 @@ function showView(view, state, push = false) {
     window.scrollTo({ top: 0 });
 }
 for (const button of document.querySelectorAll("[data-view]")) {
-  button.onclick = () => showView(button.dataset.view, null, true);
+  button.onclick = () => showView(button.dataset.view === "federal" ? "tracker" : button.dataset.view, null, true);
   button.onkeydown = (e) => {
     if (["ArrowLeft", "ArrowRight", "Home", "End"].includes(e.key)) {
       e.preventDefault();
-      const tabs = [...document.querySelectorAll("[data-view]")],
+      const tabs = [...button.parentElement.querySelectorAll("[data-view]")],
         i = tabs.indexOf(button),
         next =
           e.key === "Home"
@@ -184,7 +183,7 @@ for (const button of document.querySelectorAll("[data-view]")) {
                   (i + (e.key === "ArrowRight" ? 1 : -1) + tabs.length) %
                     tabs.length
                 ];
-      showView(next.dataset.view, null, true);
+      next.click();
       next.focus();
     }
   };
