@@ -122,15 +122,15 @@ function mountSharing(main, route) {
       const topicName = topic?.selectedOptions[0].textContent;
       const metric = measure?.selectedOptions[0].textContent ||
         ({ "state-topics": metrics[0], "state-topic-reach": "States introducing bills",
-          "state-trifectas": metrics[1] }[id] || "Enactment rate");
-      const isRate = metric === "Enactment rate";
+          "state-trifectas": metrics[1], "state-ai-share": "AI share" }[id] || "Enactment rate");
+      const isRate = metric === "Enactment rate" || metric === "AI share";
       const rows = [...card.querySelectorAll(".state-bar")].map(bar => {
         const raw = Number(bar.dataset.value);
         return {label: bar.querySelector("span").textContent,
           values: [isRate ? Number((raw * 100).toFixed(8)) : raw],
           denominator: isRate ? 100 : undefined, display: bar.querySelector("strong").textContent};
       });
-      const unit = isRate ? "Enactment rate (%)" : metric;
+      const unit = isRate ? metric + " (%)" : metric;
       return {id, title, scope: topicName || (id === "state-trifectas" ? "Trifecta states" : "All states"), note: metric,
         edition: "STATE LEGISLATION · 2026", unit, percentage: isRate, rows,
         series: [{label: unit, color: "#64748b"}], csvHeaders: ["Category", unit],
