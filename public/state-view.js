@@ -138,7 +138,7 @@ function mountSharing(main, route) {
         shareHash: stateChartHash({chart: id, topic: topicName, measure: measure ? metric : null})};
     }
     const header = document.createElement("div");
-    header.className = "state-share-heading";
+    header.className = "chart-heading state-share-heading";
     heading.before(header);
     header.append(heading);
     addChartActions(card, {id, title}, null, currentSpec);
@@ -234,5 +234,19 @@ export function renderState(main, trends = false, route = null) {
     profile();
   }
   update();
-  if (trends) mountSharing(main, route);
+  if (trends) {
+    const grid = main.querySelector(".state-trends-layout");
+    grid.classList.add("overview-grid");
+    for (const card of grid.querySelectorAll(".trends-card")) {
+      card.classList.add("chart-panel");
+      card.querySelector(".state-chart-body").classList.add("overview-plot");
+      card.querySelector(".state-chart-footer").classList.add("chart-footer");
+      card.querySelectorAll(".state-reference").forEach(details => details.classList.add("chart-values"));
+    }
+    mountSharing(main, route);
+    // Keep headings and Share outside the scrolling plot, as in Federal Trends.
+    for (const card of grid.querySelectorAll(".trends-card")) {
+      card.prepend(card.querySelector(".chart-heading"));
+    }
+  }
 }
