@@ -177,3 +177,18 @@
 .state-share-heading .chart-actions { position: static; margin: 0; padding: 0; border: 0; }
 .state-share-heading button { display: inline-flex; align-items: center; gap: 5px; }
 .state-share-heading svg { width: 15px; height: 15px; }
+
+/* Let the chart column shrink independently of its table's intrinsic width. */
+.trends-card:has(.state-chart-body) { grid-template-columns: minmax(0, 1fr); }
+.trends-card .state-reference .state-scroll {
+  margin-top: 12px;
+  max-height: min(30rem, 55vh);
+  overflow: auto;
+}
+.trends-card .state-scroll .chart-table { margin-top: 0; }
+.trends-card .state-scroll .chart-table thead th {
+  position: sticky !important;
+  top: 0;
+  z-index: 1;
+  background: var(--surface);
+}
