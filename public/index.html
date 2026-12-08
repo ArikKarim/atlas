@@ -73,7 +73,7 @@
         >
         <nav class="view-tabs" role="tablist" aria-label="Atlas views">
           <button id="federal-tab" role="tab" aria-controls="federal-panel" aria-selected="true" data-view="federal">Federal</button>
-          <button id="state-tab" role="tab" aria-controls="main" aria-selected="false" tabindex="-1" data-view="state">State</button>
+          <button id="state-tab" role="tab" aria-controls="state-panel" aria-selected="false" tabindex="-1" data-view="states">State</button>
           <button
             id="docs-tab"
             role="tab"
@@ -122,6 +122,12 @@
             data-view="charts"
           >
             Trends</button>
+        </nav>
+      </div>
+      <div id="state-panel" role="tabpanel" aria-labelledby="state-tab" hidden>
+        <nav class="view-tabs federal-tabs" role="tablist" aria-label="State views">
+          <button id="state-tracker-tab" role="tab" aria-controls="main" aria-selected="false" tabindex="-1" data-view="state">Tracker</button>
+          <button id="state-trends-tab" role="tab" aria-controls="main" aria-selected="false" tabindex="-1" data-view="state-trends">Trends</button>
         </nav>
       </div>
       <main id="main" role="tabpanel" aria-labelledby="tracker-tab">

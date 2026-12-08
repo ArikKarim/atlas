@@ -1,4 +1,4 @@
-#federal-panel {
+:is(#federal-panel, #state-panel) {
   max-width: 1900px;
   margin: 0 auto;
   padding: 16px 24px 0;
@@ -75,10 +75,20 @@
   border-radius: 4px;
 }
 .state-map { display: block; width: 100%; max-height: 490px; margin: 20px auto 10px; }
-.state-map path { fill: var(--band); stroke: var(--surface); stroke-width: 1; cursor: pointer; }
-.state-map path:hover, .state-map path:focus-visible, .state-map path[aria-pressed="true"] {
-  stroke: var(--ink); stroke-width: 2.5; paint-order: fill stroke;
+.state-map {
+  fill: var(--soft);
+  stroke: var(--surface);
+  stroke-width: .8px;
 }
+.state-map path { vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+.state-map > path { fill: var(--band); cursor: pointer; }
+.map-outlines { pointer-events: none; fill: none; }
+.map-outlines path { fill: none; stroke-linejoin: round; }
+.map-halo { stroke: var(--surface); stroke-width: 3.5px; }
+.map-line { stroke: var(--ink); stroke-width: 1.75px; }
+.map-focus { display: none; }
+.state-map:has(> path:focus-visible) .map-focus { display: inline; }
+.map-focus .map-line { stroke-dasharray: 4 2; }
 .state-legend { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 14px; font-size: 12px; }
 .state-legend span { display: inline-flex; align-items: center; gap: 5px; }
 .state-legend i { width: 14px; height: 10px; background: var(--band); border: 1px solid var(--line); }
@@ -100,8 +110,10 @@
 .state-reference { border-bottom: 1px solid var(--line); padding: 12px 0; }
 .state-reference summary { cursor: pointer; color: var(--accent); width: fit-content; }
 @media (max-width: 760px) {
-  #federal-panel { padding: 12px 16px 0; }
+  :is(#federal-panel, #state-panel) { padding: 12px 16px 0; }
   .state-explorer { grid-template-columns: minmax(0, 1fr); }
   .state-profile { border-left: 0; border-top: 1px solid var(--line); }
   .state-controls { gap: 10px; }
 }
+
+.state-map path:focus { outline: none; }

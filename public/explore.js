@@ -127,7 +127,7 @@ export function trackerHash(filters = {}, page = 1) {
 export function routeState(hash) {
   const [view, query = ""] = String(hash).replace(/^#/, "").split("?"),
     p = new URLSearchParams(query);
-  if (view === "state") return { view: "state" };
+  if (view === "state" || view === "state-trends") return { view };
   if (["changelog", "history"].includes(view))
     return { view: "changelog", filters: {}, page: 1 };
   if (["docs", "documentation", "methodology"].includes(view)) {
