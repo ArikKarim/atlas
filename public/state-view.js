@@ -45,20 +45,25 @@ function reference() {
     `<details class="state-reference"><summary>${title}</summary><p>${note}</p>${table(headers, rows)}</details>`).join("");
 }
 
-export function renderState(main) {
-  main.innerHTML = `<div class="state-page"><section class="page-heading"><h1>State technology legislation</h1><p>2026 · 50 states · ${number(totals[0][0])} introduced bills · ${number(totals[0][1])} enacted laws</p></section>
-    <div class="state-explorer"><section class="state-map-panel"><h2>Legislative activity by state</h2>
-    <div class="state-controls">${select("state-topic","Policy topic",topics)}${select("state-measure","Measure",metrics)}</div>
+const selection = { topic: "0", measure: "0", place: "0" };
+
+export function renderState(main, trends = false) {
+  const controls = `<div class="state-controls">${select("state-topic","Policy topic",topics)}${select("state-measure","Measure",metrics)}</div>`;
+  const content = trends
+    ? `<section class="state-section"><h2>State rankings</h2>${controls}<p class="rank-context"></p><div class="state-ranking"></div>
+    <details class="state-reference"><summary>Compare all 50 states</summary><div class="state-rank-table"></div></details></section>
+    <section class="state-section"><h2>Workbook detail</h2>${reference()}</section>`
+    : `<div class="state-explorer"><section class="state-map-panel"><h2>Legislative activity by state</h2>
+    ${controls}
     <svg class="state-map" viewBox="-65 0 1040 625" role="group" aria-label="Map of state legislative activity">${states.map(([name], index) => `<path role="button" tabindex="0" data-index="${index}" d="${boundaries[name]}"><title></title></path>`).join("")}</svg>
     <div class="state-legend"></div></section>
-    <aside class="state-profile"><h2>State profile</h2>${select("state-place","Jurisdiction",["All states", ...states.map(([name]) => name)])}<div id="state-profile-data" aria-live="polite"></div></aside></div>
-    <section class="state-section"><h2>State rankings</h2><p class="rank-context"></p><div class="state-ranking"></div>
-    <details class="state-reference"><summary>Compare all 50 states</summary><div class="state-rank-table"></div></details></section>
-    <section class="state-section"><h2>Workbook detail</h2>${reference()}</section></div>`;
+    <aside class="state-profile"><h2>State profile</h2>${select("state-place","Jurisdiction",["All states", ...states.map(([name]) => name)])}<div id="state-profile-data" aria-live="polite"></div></aside></div>`;
+  main.innerHTML = `<div class="state-page"><section class="page-heading"><h1>${trends ? "State legislative trends" : "State technology legislation"}</h1><p>2026 · 50 states · ${number(totals[0][0])} introduced bills · ${number(totals[0][1])} enacted laws</p></section>${content}</div>`;
   const find = selector => main.querySelector(selector);
   const measure = find("#state-measure"), topic = find("#state-topic"), place = find("#state-place");
   const paths = [...main.querySelectorAll(".state-map path")];
   function profile() {
+    selection.place = place.value;
     const selected = states[Number(place.value) - 1];
     const counts = selected ? selected.slice(1) : totals;
     const [introduced, enacted] = counts[0];
@@ -70,8 +75,7 @@ export function renderState(main) {
       ${selected ? `<h4>Legislators and committees</h4>${people ? `<ul>${people.map(person => `<li>${esc(person)}</li>`).join("")}</ul>` : "<p>No entry in the workbook.</p>"}` : ""}`;
     for (const path of paths) path.setAttribute("aria-pressed", String(path.dataset.index === String(Number(place.value) - 1)));
   }
-  function update() {
-    const metric = Number(measure.value), column = Number(topic.value) + 1;
+  function updateMap(metric, column) {
     const bins = metric ? [0, 1, 3, 6, 10] : [0, 1, 10, 25, 50, 100];
     for (const [index, path] of paths.entries()) {
       const [name] = states[index], value = states[index][column][metric];
@@ -85,6 +89,8 @@ export function renderState(main) {
       const label = next === undefined ? min + "+" : next === min + 1 ? min : min + "–" + (next - 1);
       return `<span><i data-band="${i}"></i>${label}</span>`;
     }).join("");
+  }
+  function updateRankings(metric, column) {
     const ranked = states.map(row => [row[0], ...row[column]]).sort((a,b) =>
       b[metric+1]-a[metric+1] || a[0].localeCompare(b[0]));
     find(".rank-context").textContent = topics[column-1] + " · " + metrics[metric];
@@ -98,8 +104,19 @@ export function renderState(main) {
       if (event.key === "Enter" || event.key === " ") { event.preventDefault(); path.onclick(); }
     };
   }
+  measure.value = selection.measure;
+  topic.value = selection.topic;
+  function update() {
+    selection.measure = measure.value;
+    selection.topic = topic.value;
+    const render = trends ? updateRankings : updateMap;
+    render(Number(measure.value), Number(topic.value) + 1);
+  }
   measure.onchange = topic.onchange = update;
-  place.onchange = profile;
+  if (place) {
+    place.value = selection.place;
+    place.onchange = profile;
+    profile();
+  }
   update();
-  profile();
 }

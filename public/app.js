@@ -113,9 +113,11 @@ function showView(view, state, push = false) {
   }
 
   const federal = view === "tracker" || view === "charts";
+  const stateView = view === "state" || view === "state-trends";
+  $("#state-panel").hidden = !stateView;
   $("#federal-panel").hidden = !federal;
   document.querySelectorAll("[data-view]").forEach((button) => {
-    const selected = button.dataset.view === view || (federal && button.dataset.view === "federal");
+    const selected = button.dataset.view === view || (federal && button.dataset.view === "federal") || (stateView && button.dataset.view === "states");
     button.setAttribute("aria-selected", String(selected));
     button.tabIndex =
       selected || (view === "changelog" && button.dataset.view === "federal")
@@ -128,7 +130,7 @@ function showView(view, state, push = false) {
   main.setAttribute("role", view === "changelog" ? "region" : "tabpanel");
   main.setAttribute(
     "aria-labelledby",
-    view === "changelog" ? "changelog-title" : view + "-tab",
+    view === "changelog" ? "changelog-title" : view === "state" ? "state-tracker-tab" : view + "-tab",
   );
   const hash =
     view === "charts"
@@ -146,8 +148,8 @@ function showView(view, state, push = false) {
         requestAnimationFrame(() => target.scrollIntoView({ block: "start" }));
       requestedChart = "";
     }
-  } else if (view === "state") {
-    renderState(main);
+  } else if (stateView) {
+    renderState(main, view === "state-trends");
   } else if (view === "docs") {
     main.innerHTML = docsPage({ research });
     if (!state?.section) window.scrollTo({ top: 0 });
@@ -168,7 +170,7 @@ function showView(view, state, push = false) {
     window.scrollTo({ top: 0 });
 }
 for (const button of document.querySelectorAll("[data-view]")) {
-  button.onclick = () => showView(button.dataset.view === "federal" ? "tracker" : button.dataset.view, null, true);
+  button.onclick = () => showView(button.dataset.view === "federal" ? "tracker" : button.dataset.view === "states" ? "state" : button.dataset.view, null, true);
   button.onkeydown = (e) => {
     if (["ArrowLeft", "ArrowRight", "Home", "End"].includes(e.key)) {
       e.preventDefault();
