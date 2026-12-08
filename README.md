@@ -1,6 +1,6 @@
 # Atlas
 
-I built Atlas to make the AI legislation I tracked during my Fall 2026 fellowship at the Software & Information Industry Association (SIIA) easier to explore. It brings my 119th Congress bill tracker into a searchable website, with charts showing patterns across the House and Senate.
+I built Atlas to make the AI legislation I tracked during my Fall 2026 fellowship at the Software & Information Industry Association (SIIA) easier to explore. It brings my 119th Congress bill tracker into a searchable website, with charts showing patterns across the House and Senate. Atlas also includes a separate 2026 state technology legislation explorer and trends dashboard.
 
 ## What's in it
 
@@ -14,13 +14,21 @@ The Companion families view compares every tracked version side by side, keeping
 
 The **Docs** tab explains inclusion criteria, candidate review, focus areas, SIIA engagement, and counting rules. The footer links to **Changelog**, a dated record of site and research updates.
 
+## State legislation
+
+The **State Explorer** maps introduced bills and enacted laws across all 50 states. Select a policy topic and measure, then choose a state on the map or in the jurisdiction menu to see its counts, enactment rate, AI share, and workbook-listed legislators and committees. The state dataset is separate from the federal bill tracker.
+
+**State Trends** includes top-state rankings, enactment rates, policy-topic counts, topic reach across states, policy subcategories, and blue/red legislative-trifecta comparisons. The **AI share of introduced bills by state** card replaces the former Legislators and committees directory-count ranking. It ranks the ten highest shares of tracked technology introductions classified as AI and provides an expandable table for all states. Its denominator is all tracked technology bills introduced in each state, not all legislation; states with zero introductions have no rate. Topics can overlap.
+
+State figures come from the workbook worksheets recorded in `public/state-counts.js` and `public/state-policy-data.js`. Worksheet-specific counts and reported rates remain distinct. State charts support PNG, SVG, CSV, and chart-link sharing; AI share exports use percentage units. Directory information remains available in individual state profiles.
+
 ## Access
 
 The live GitHub Pages site currently has a browser-based password screen. The repository and data files remain public. I've also prepared a server implementation that checks access before serving the app or data, using signed session cookies. It is not deployed yet. Keeping the same URL requires routing `/atlas/` through that server and closing the other public data copies. Setup and the remaining steps are in [Protected hosting](docs/PROTECTED-HOSTING.md).
 
 ## Run it locally
 
-You'll need Node.js 24 or newer. There are no packages to install or build steps to run.
+You'll need Node.js 24 or newer. There are no packages to install. Local preview serves the source directly; deployment uses `npm run build` to generate versioned assets.
 
 ```sh
 git clone https://github.com/ArikKarim/atlas.git
@@ -52,7 +60,7 @@ Run the checks with:
 npm test
 ```
 
-They cover the bill data, filters, counts, engagement links, exports, chart links, and server.
+They cover the bill data, filters, counts, engagement links, exports, chart links, build, and server.
 
 `npm run start:secure` starts the protected server after `ATLAS_PASSWORD` is set in its environment. `npm start` remains the local static preview. `npm run audit:trends` checks all chart scopes against the expanded 471-bill dataset, including reviewed companions and approved candidate additions; the last audit is saved in `data/trends-audit.json`.
 
@@ -60,7 +68,7 @@ They cover the bill data, filters, counts, engagement links, exports, chart link
 
 ## GitHub Pages
 
-The deployment workflow runs the checks and publishes the contents of public/ whenever I push to main. In the repository's Pages settings, the publishing source should be GitHub Actions. The project URL is https://arikkarim.com/atlas/ because my account's Pages site uses that domain. The hosted site runs entirely in the browser; the Node server is only needed for local use.
+The deployment workflow runs the checks, builds the versioned site into `dist/`, and publishes that output whenever I push to main. In the repository's Pages settings, the publishing source should be GitHub Actions. The project URL is https://arikkarim.com/atlas/ because my account's Pages site uses that domain. The hosted site runs entirely in the browser; the Node server is only needed for local use.
 
 ## Congress.gov updates
 
@@ -68,7 +76,7 @@ I use the Congress.gov API to refresh the tracked bills daily at 11:23 UTC and w
 
 Before updating a bill, the sync checks its Congress, bill type, number, and title against the official record and its alternate titles. It ignores differences in punctuation, leading articles, and title years. A mismatch is saved for review instead of replacing the tracked bill with an unrelated record. I also review title differences such as acronym expansions and record approved matches in `data/congress-identities.json`. Approvals are tied to the exact source title, bill identity, and official title. The Tracker displays official titles, while older names stay searchable. Focus areas, SIIA engagement, public-material links, and my summaries remain my research.
 
-All 202 bills have verified official records. I corrected the AI public-awareness proposal from S.4596 (its 118th Congress number) to S.1699 in the 119th Congress, including its sponsor, date, cosponsors, action, and summary. The correction is recorded in `data/congress-corrections.json`. Trends and chart exports use the same updated records as the Tracker.
+The original 202-bill baseline has verified official records; subsequent approved additions follow the official-source review process described above. I corrected the AI public-awareness proposal from S.4596 (its 118th Congress number) to S.1699 in the 119th Congress, including its sponsor, date, cosponsors, action, and summary. The correction is recorded in `data/congress-corrections.json`. Trends and chart exports use the same updated records as the Tracker.
 
 The source dataset is `public/bills.json`, the official snapshot is `public/congress-data.json`, and the review report is `data/congress-sync-report.json`. Bill details show when the official record was checked. If a request fails, Atlas keeps previously verified facts with their original verification date; a completely unsuccessful refresh leaves the last published snapshot intact.
 
@@ -92,7 +100,7 @@ Companion coverage counts each tracked bill once. Introduction-gap charts group 
 
 ## Legislative stages and change history
 
-The action-history workflow retrieves every official action for each of the 202 tracked bills. Stages are derived from the actions on that bill: introduction/referral, committee activity, House passage, Senate passage, passage in both chambers, or enactment. A motion to pass a bill is not passage, and an enacted companion does not make another version enacted. The stage shown is the furthest milestone reached; the full latest action remains in Details.
+The action-history workflow retrieves every official action for tracked federal bills. Stages are derived from the actions on that bill: introduction/referral, committee activity, House passage, Senate passage, passage in both chambers, or enactment. A motion to pass a bill is not passage, and an enacted companion does not make another version enacted. The stage shown is the furthest milestone reached; the full latest action remains in Details.
 
 Action histories refresh daily at 11:53 UTC and when the action-sync code changes. The API key stays in the existing repository secret. `public/lifecycle.json` contains the histories. The main Congress.gov sync records substantive changes to official facts in `public/official-changes.json`, excluding refresh timestamps. `public/research.json` records editorial review dates, category definitions, and research events. Twenty summaries were cleaned to keep companion numbers and procedural facts in their structured fields.
 
