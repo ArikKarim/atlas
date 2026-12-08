@@ -54,8 +54,7 @@ export function renderState(main) {
     <aside class="state-profile"><h2>State profile</h2>${select("state-place","Jurisdiction",["All states", ...states.map(([name]) => name)])}<div id="state-profile-data" aria-live="polite"></div></aside></div>
     <section class="state-section"><h2>State rankings</h2><p class="rank-context"></p><div class="state-ranking"></div>
     <details class="state-reference"><summary>Compare all 50 states</summary><div class="state-rank-table"></div></details></section>
-    <section class="state-section"><h2>Workbook detail</h2>${reference()}</section>
-    <p class="chart-note">Source: 2026 State legislation data. The map, profiles and rankings use the “State by State” worksheet. A bill can cover several topics.</p></div>`;
+    <section class="state-section"><h2>Workbook detail</h2>${reference()}</section></div>`;
   const find = selector => main.querySelector(selector);
   const measure = find("#state-measure"), topic = find("#state-topic"), place = find("#state-place");
   const paths = [...main.querySelectorAll(".state-map path")];
