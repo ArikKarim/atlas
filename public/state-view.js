@@ -55,13 +55,22 @@ export function renderState(main, trends = false) {
     <section class="state-section"><h2>Workbook detail</h2>${reference()}</section>`
     : `<div class="state-explorer"><section class="state-map-panel"><h2>Legislative activity by state</h2>
     ${controls}
-    <svg class="state-map" viewBox="-65 0 1040 625" role="group" aria-label="Map of state legislative activity">${states.map(([name], index) => `<path role="button" tabindex="0" data-index="${index}" d="${boundaries[name]}"><title></title></path>`).join("")}</svg>
+    <svg class="state-map" viewBox="-65 0 1040 625" role="group" aria-label="Map of state legislative activity">${states.map(([name], index) => `<path role="button" tabindex="0" data-index="${index}" d="${boundaries[name]}"><title></title></path>`).join("")}
+      <g class="map-outlines" aria-hidden="true">
+        ${["selected", "hover", "focus"].map(kind => `<g class="map-${kind}"><path class="map-halo"></path><path class="map-line"></path></g>`).join("")}
+      </g></svg>
     <div class="state-legend"></div></section>
     <aside class="state-profile"><h2>State profile</h2>${select("state-place","Jurisdiction",["All states", ...states.map(([name]) => name)])}<div id="state-profile-data" aria-live="polite"></div></aside></div>`;
   main.innerHTML = `<div class="state-page"><section class="page-heading"><h1>${trends ? "State legislative trends" : "State technology legislation"}</h1><p>2026 · 50 states · ${number(totals[0][0])} introduced bills · ${number(totals[0][1])} enacted laws</p></section>${content}</div>`;
   const find = selector => main.querySelector(selector);
   const measure = find("#state-measure"), topic = find("#state-topic"), place = find("#state-place");
-  const paths = [...main.querySelectorAll(".state-map path")];
+  const paths = [...main.querySelectorAll(".state-map > path")];
+  function outline(kind, path) {
+    for (const stroke of main.querySelectorAll(`.map-${kind} path`)) {
+      if (path) stroke.setAttribute("d", path.getAttribute("d"));
+      else stroke.removeAttribute("d");
+    }
+  }
   function profile() {
     selection.place = place.value;
     const selected = states[Number(place.value) - 1];
@@ -73,6 +82,7 @@ export function renderState(main, trends = false) {
       <p class="state-rates">Enactment rate <b>${percent(introduced ? enacted / introduced : null)}</b><br>AI share of introduced bills <b>${percent(introduced ? counts[2][0] / introduced : null)}</b></p>
       ${table(["Topic","Introduced","Enacted"], topics.slice(1).map((name, i) => [name,...counts[i+1]]))}
       ${selected ? `<h4>Legislators and committees</h4>${people ? `<ul>${people.map(person => `<li>${esc(person)}</li>`).join("")}</ul>` : "<p>No entry in the workbook.</p>"}` : ""}`;
+    outline("selected", paths[Number(place.value) - 1]);
     for (const path of paths) path.setAttribute("aria-pressed", String(path.dataset.index === String(Number(place.value) - 1)));
   }
   function updateMap(metric, column) {
@@ -99,6 +109,12 @@ export function renderState(main, trends = false) {
     find(".state-rank-table").innerHTML = table(["State","Introduced","Enacted"], ranked);
   }
   for (const path of paths) {
+    path.onpointerenter = event => {
+      if (event.pointerType !== "touch") outline("hover", path);
+    };
+    path.onpointerleave = () => outline("hover", null);
+    path.onfocus = () => outline("focus", path);
+    path.onblur = () => outline("focus", null);
     path.onclick = () => { place.value = Number(path.dataset.index) + 1; profile(); };
     path.onkeydown = event => {
       if (event.key === "Enter" || event.key === " ") { event.preventDefault(); path.onclick(); }
