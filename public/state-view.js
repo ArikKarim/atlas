@@ -1,43 +1,106 @@
 import { states, topics } from "./state-counts.js";
+import { boundaries } from "./state-boundaries.js";
+import { officials, policyCounts, policyRates, dashboardTopics, trifectas } from "./state-policy-data.js";
+import { escapeHtml as esc } from "./format.js";
 
 const number = (value) => value.toLocaleString("en-US");
+const percent = (value) => typeof value === "number"
+  ? value.toLocaleString("en-US", { style: "percent", maximumFractionDigits: 1 }) : "—";
 const metrics = ["Introduced bills", "Enacted laws"];
-const options = (labels) => labels.map((label, index) =>
-  `<option value="${index}">${label}</option>`).join("");
+const totals = topics.map((_, index) => states.reduce(
+  ([introduced, enacted], row) => [introduced + row[index + 1][0], enacted + row[index + 1][1]], [0, 0]));
 
-function chart(rows, metric, limit) {
-  const ranked = [...rows].sort((a, b) => b[metric + 1] - a[metric + 1] || a[0].localeCompare(b[0]));
-  const maximum = ranked[0][metric + 1];
-  const bars = ranked.slice(0, limit).map((row) => {
-    const value = row[metric + 1];
-    return `<div class="state-bar"><span>${row[0]}</span><div aria-hidden="true"><i style="width:${maximum ? 100 * value / maximum : 0}%"></i></div><strong>${number(value)}</strong></div>`;
-  }).join("");
-  const table = ranked.map(([name, introduced, enacted]) =>
-    `<tr><th scope="row">${name}</th><td>${number(introduced)}</td><td>${number(enacted)}</td></tr>`).join("");
-  return `<p class="chart-note">${metrics[metric]}</p>${bars}<details class="chart-values"><summary>View all ${rows.length} ${limit === 10 ? "states" : "topics"}</summary><table class="chart-table"><thead><tr><th>${limit === 10 ? "State" : "Topic"}</th><th>Introduced</th><th>Enacted</th></tr></thead><tbody>${table}</tbody></table></details>`;
+function select(id, label, choices) {
+  return `<label>${label}<select id="${id}">${choices.map((name, index) =>
+    `<option value="${index}">${esc(name)}</option>`).join("")}</select></label>`;
+}
+function table(headers, rows) {
+  return `<div class="state-scroll" tabindex="0"><table class="chart-table"><thead><tr>${headers.map(h => `<th scope="col">${esc(h)}</th>`).join("")}</tr></thead><tbody>${rows.map(row =>
+    `<tr><th scope="row">${esc(row[0])}</th>${row.slice(1).map(v => `<td>${esc(v ?? "—")}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+}
+function policyRows(data, rates = false) {
+  let group = "";
+  return data.filter(([topic, subtopic]) => topic || subtopic).map(([topic, subtopic, ...values]) => {
+    if (topic && !subtopic) group = topic;
+    const label = subtopic ? [group, topic, subtopic].filter(Boolean).join(" / ") : topic;
+    return [label, ...values.map(v => rates ? percent(v) : v)];
+  });
+}
+function reference() {
+  const stateHeaders = topics.flatMap(name => [name + " introduced", name + " enacted"]);
+  const stateRows = states.map(([name, ...counts]) => {
+    const [introduced, enacted] = counts[0];
+    return [name, ...counts.flat(), percent(introduced ? enacted / introduced : null),
+      percent(introduced ? counts[2][0] / introduced : null)];
+  });
+  const sections = [
+    ["State-by-state figures", "Introduced bills and enacted laws across all tracked topics. Rates use the total introduced in each state.", ["State", ...stateHeaders, "Enactment rate", "AI share"], stateRows],
+    ["Policy topics and provisions", "Raw Data worksheet. Bills can appear under multiple topics or provisions.", ["Topic or provision", "Introduced", "Moved", "Enacted", "Majority introduced", "Majority enacted", "Democratic bills", "Republican bills", "States introduced", "States enacted"], policyRows(policyCounts)],
+    ["Policy rates", "Analysis worksheet. Dashes indicate missing values or broken workbook references.", ["Topic or provision", "Moved", "Enacted", "Majority introduced", "States with bills", "States with laws"], policyRows(policyRates, true)],
+    ["Dashboard subcategories", "Analysis Dashboard worksheet. Some figures differ from the Raw Data worksheet. Each table preserves its source values.", ["Topic", "Subcategory", "Introduced", "Enacted", "Enactment rate"], dashboardTopics.map(([group, name, bills, laws, rate]) => [group, name, bills, laws, percent(rate)])],
+    ["Legislative trifectas", "The workbook compares states classified as blue or red trifectas. These groups cover a subset of states.", ["Measure", "Blue states", "Red states", "Difference (blue − red)"], trifectas],
+    ["Legislators and committees", "Officials and committees listed in the workbook’s Most Common Legislators worksheet.", ["State", "Legislator or committee"], Object.entries(officials).sort(([a], [b]) => a.localeCompare(b)).flatMap(([name, people]) => people.map(person => [name, person]))],
+  ];
+  return sections.map(([title, note, headers, rows]) =>
+    `<details class="state-reference"><summary>${title}</summary><p>${note}</p>${table(headers, rows)}</details>`).join("");
 }
 
 export function renderState(main) {
-  const totals = topics.map((_, topic) => states.reduce(
-    ([bills, laws], row) => [bills + row[topic + 1][0], laws + row[topic + 1][1]], [0, 0]));
-  main.innerHTML = `<section class="page-heading charts-heading"><div><h1>State technology legislation</h1><p>2026 · ${states.length} states · ${number(totals[0][0])} introduced bills · ${number(totals[0][1])} enacted laws</p></div>
-    <label>Measure<select id="state-measure">${options(metrics)}</select></label></section>
-    <div class="overview-grid state-grid"><section class="chart-panel"><div class="chart-heading"><h2>Top 10 states</h2></div>
-    <label>Policy topic<select id="state-topic">${options(topics)}</select></label><div id="state-rank"></div></section>
-    <section class="chart-panel"><div class="chart-heading"><h2>Legislation by topic</h2></div>
-    <label>State<select id="state-place">${options(["All states", ...states.map(([name]) => name)])}</select></label><div id="state-breakdown"></div>
-    </section></div><p class="chart-note">Source: 2026 State legislation data, “State by State” worksheet. A bill may cover multiple topics.</p>`;
-  const measure = main.querySelector("#state-measure");
-  const topic = main.querySelector("#state-topic");
-  const place = main.querySelector("#state-place");
-  function update() {
-    const metric = Number(measure.value);
-    const byState = states.map((row) => [row[0], ...row[Number(topic.value) + 1]]);
-    const counts = Number(place.value) ? states[Number(place.value) - 1].slice(1) : totals;
-    const byTopic = topics.slice(1).map((name, i) => [name, ...counts[i + 1]]);
-    main.querySelector("#state-rank").innerHTML = chart(byState, metric, 10);
-    main.querySelector("#state-breakdown").innerHTML = chart(byTopic, metric, byTopic.length);
+  main.innerHTML = `<div class="state-page"><section class="page-heading"><h1>State technology legislation</h1><p>2026 · 50 states · ${number(totals[0][0])} introduced bills · ${number(totals[0][1])} enacted laws</p></section>
+    <div class="state-explorer"><section class="state-map-panel"><h2>Legislative activity by state</h2>
+    <div class="state-controls">${select("state-topic","Policy topic",topics)}${select("state-measure","Measure",metrics)}</div>
+    <svg class="state-map" viewBox="-65 0 1040 625" role="group" aria-label="Map of state legislative activity">${states.map(([name], index) => `<path role="button" tabindex="0" data-index="${index}" d="${boundaries[name]}"><title></title></path>`).join("")}</svg>
+    <div class="state-legend"></div></section>
+    <aside class="state-profile"><h2>State profile</h2>${select("state-place","Jurisdiction",["All states", ...states.map(([name]) => name)])}<div id="state-profile-data" aria-live="polite"></div></aside></div>
+    <section class="state-section"><h2>State rankings</h2><p class="rank-context"></p><div class="state-ranking"></div>
+    <details class="state-reference"><summary>Compare all 50 states</summary><div class="state-rank-table"></div></details></section>
+    <section class="state-section"><h2>Workbook detail</h2>${reference()}</section>
+    <p class="chart-note">Source: 2026 State legislation data. The map, profiles and rankings use the “State by State” worksheet. A bill can cover several topics.</p></div>`;
+  const find = selector => main.querySelector(selector);
+  const measure = find("#state-measure"), topic = find("#state-topic"), place = find("#state-place");
+  const paths = [...main.querySelectorAll(".state-map path")];
+  function profile() {
+    const selected = states[Number(place.value) - 1];
+    const counts = selected ? selected.slice(1) : totals;
+    const [introduced, enacted] = counts[0];
+    const people = selected && officials[selected[0]];
+    find("#state-profile-data").innerHTML = `<h3>${esc(selected?.[0] || "All states")}</h3>
+      <div class="state-stats"><div><strong>${number(introduced)}</strong>Introduced bills</div><div><strong>${number(enacted)}</strong>Enacted laws</div></div>
+      <p class="state-rates">Enactment rate <b>${percent(introduced ? enacted / introduced : null)}</b><br>AI share of introduced bills <b>${percent(introduced ? counts[2][0] / introduced : null)}</b></p>
+      ${table(["Topic","Introduced","Enacted"], topics.slice(1).map((name, i) => [name,...counts[i+1]]))}
+      ${selected ? `<h4>Legislators and committees</h4>${people ? `<ul>${people.map(person => `<li>${esc(person)}</li>`).join("")}</ul>` : "<p>No entry in the workbook.</p>"}` : ""}`;
+    for (const path of paths) path.setAttribute("aria-pressed", String(path.dataset.index === String(Number(place.value) - 1)));
   }
-  for (const select of [measure, topic, place]) select.onchange = update;
+  function update() {
+    const metric = Number(measure.value), column = Number(topic.value) + 1;
+    const bins = metric ? [0, 1, 3, 6, 10] : [0, 1, 10, 25, 50, 100];
+    for (const [index, path] of paths.entries()) {
+      const [name] = states[index], value = states[index][column][metric];
+      path.dataset.band = bins.findLastIndex(min => value >= min);
+      const label = `${name}: ${value} ${metrics[metric].toLowerCase()}`;
+      path.setAttribute("aria-label", label);
+      path.querySelector("title").textContent = label;
+    }
+    find(".state-legend").innerHTML = bins.map((min, i) => {
+      const next = bins[i+1];
+      const label = next === undefined ? min + "+" : next === min + 1 ? min : min + "–" + (next - 1);
+      return `<span><i data-band="${i}"></i>${label}</span>`;
+    }).join("");
+    const ranked = states.map(row => [row[0], ...row[column]]).sort((a,b) =>
+      b[metric+1]-a[metric+1] || a[0].localeCompare(b[0]));
+    find(".rank-context").textContent = topics[column-1] + " · " + metrics[metric];
+    find(".state-ranking").innerHTML = ranked.slice(0,10).map(([name, ...counts]) =>
+      `<div class="state-bar"><span>${name}</span><div><i style="width:${100*counts[metric]/(ranked[0][metric+1] || 1)}%"></i></div><strong>${counts[metric]}</strong></div>`).join("");
+    find(".state-rank-table").innerHTML = table(["State","Introduced","Enacted"], ranked);
+  }
+  for (const path of paths) {
+    path.onclick = () => { place.value = Number(path.dataset.index) + 1; profile(); };
+    path.onkeydown = event => {
+      if (event.key === "Enter" || event.key === " ") { event.preventDefault(); path.onclick(); }
+    };
+  }
+  measure.onchange = topic.onchange = update;
+  place.onchange = profile;
   update();
+  profile();
 }
