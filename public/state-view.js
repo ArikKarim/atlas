@@ -28,8 +28,8 @@ function policyRows(data, rates = false) {
     return [label, ...values.map(v => rates ? percent(v) : v)];
   });
 }
-function disclosure(label, headers, rows) {
-  return `<details class="state-reference"><summary>${esc(label)}</summary>${table(headers, rows)}</details>`;
+function disclosure(label, headers, rows, note = "") {
+  return `<details class="state-reference"><summary>${esc(label)}</summary>${note ? `<p class="chart-note">${esc(note)}</p>` : ""}${table(headers, rows)}</details>`;
 }
 
 function bars(rows, rate = false, limit = rows.length) {
@@ -40,8 +40,8 @@ function bars(rows, rate = false, limit = rows.length) {
     `<div class="state-bar" data-value="${value}"><span>${esc(name)}</span><div aria-hidden="true"><i style="width:${100 * value / maximum}%"></i></div><strong>${rate ? percent(value) : number(value)}</strong></div>`).join("");
 }
 
-function panel(id, title, note, plot, details) {
-  return `<section id="${id}" class="trends-card state-plot-card"><div class="state-chart-body"><h2>${title}</h2><p class="chart-note">${note}</p>${plot}</div><div class="state-chart-footer">${details}</div></section>`;
+function panel(id, title, plot, details) {
+  return `<section id="${id}" class="trends-card state-plot-card"><div class="state-chart-body"><h2>${title}</h2>${plot}</div><div class="state-chart-footer">${details}</div></section>`;
 }
 
 function trendPanels() {
@@ -56,22 +56,32 @@ function trendPanels() {
   const rateRows = policyRates.filter(([topic, provision]) => names.has(topic) && !provision);
   const countHeaders = ["Topic or provision", "Introduced", "Moved", "Enacted", "Majority introduced", "Majority enacted", "Democratic bills", "Republican bills", "States introduced", "States enacted"];
   const rateHeaders = ["Topic or provision", "Moved", "Enacted", "Majority introduced", "States with bills", "States with laws"];
+  const enactedByTrifecta = trifectas.find(([measure]) => measure === "Overall Laws Enacted");
+  const directory = Object.entries(officials).sort(([a], [b]) => a.localeCompare(b));
   const categories = [...new Set(dashboardTopics.map(row => row[0]))];
   const subcategoryControls = `<div class="state-controls">${select("subcategory-topic", "Policy topic", categories)}${select("subcategory-measure", "Measure", [...metrics, "Enactment rate"])}</div>`;
   return [
-    panel("state-topics", "Bills by policy topic", "Introduced bills across all states. Topics can overlap.",
-      bars(groups.map(([name,, introduced]) => [name, introduced])),
-      disclosure("View topic and provision counts", countHeaders, policyRows(policyCounts))),
-    panel("state-topic-rates", "Enactment rate by policy topic", "Share of introduced bills enacted, as reported in the Analysis worksheet.",
-      bars(rateRows.map(([name,,, enacted]) => [name, enacted]), true),
-      disclosure("View all policy rates", rateHeaders, policyRows(policyRates, true))),
-    panel("state-enactment", "Enactment rate by state", "Ten highest shares of introduced bills enacted. States with zero introductions have no rate.",
+    panel("state-enactment", "Enactment rate by state",
       bars(states.map(([name, [bills, laws]]) => [name, bills ? laws / bills : null]), true, 10),
-      disclosure("View state-by-state figures", ["State", ...stateHeaders, "Enactment rate", "AI share"], stateRows)),
-    panel("state-subcategories", "Policy subcategories", "Counts and rates from the Analysis Dashboard worksheet.",
+      disclosure("View state-by-state figures", ["State", ...stateHeaders, "Enactment rate", "AI share"], stateRows, "Ten highest shares of introduced bills enacted. States with zero introductions have no rate.")),
+    panel("state-topics", "Bills by policy topic",
+      bars(groups.map(([name,, introduced]) => [name, introduced])),
+      disclosure("View topic and provision counts", countHeaders, policyRows(policyCounts), "Introduced bills across all states. Topics can overlap.")),
+    panel("state-topic-reach", "States introducing bills by topic",
+      bars(groups.map(row => [row[0], row[9]])),
+      disclosure("View state counts by topic", ["Policy topic", "States introducing bills", "States enacting laws"], groups.map(row => [row[0], row[9], row[10]]), "Each state counts once per topic, regardless of how many bills it introduced. Figures come from the Raw Data worksheet.")),
+    panel("state-topic-rates", "Enactment rate by policy topic",
+      bars(rateRows.map(([name,,, enacted]) => [name, enacted]), true),
+      disclosure("View all policy rates", rateHeaders, policyRows(policyRates, true), "Share of introduced bills enacted, as reported in the Analysis worksheet.")),
+    panel("state-subcategories", "Policy subcategories",
       subcategoryControls + '<div class="subcategory-plot"></div>',
       '<div class="subcategory-detail"></div>'),
-    `<section class="trends-card"><h2>Additional tables</h2>${disclosure("Legislative trifectas", ["Measure", "Blue states", "Red states", "Difference (blue − red)"], trifectas)}${disclosure("Legislators and committees", ["State", "Legislator or committee"], Object.entries(officials).sort(([a],[b]) => a.localeCompare(b)).flatMap(([name, people]) => people.map(person => [name, person])))}</section>`
+    panel("state-trifectas", "Legislative trifectas",
+      bars([["Blue trifectas", enactedByTrifecta[1]], ["Red trifectas", enactedByTrifecta[2]]]),
+      disclosure("View trifecta comparisons", ["Measure", "Blue states", "Red states", "Difference (blue − red)"], trifectas, "Laws enacted in states the workbook classifies as blue or red trifectas. The table includes introductions and topic breakdowns.")),
+    panel("state-officials", "Legislators and committees",
+      bars(directory.map(([name, people]) => [name, people.length]), false, 10),
+      disclosure("Open the full directory", ["State", "Legislator or committee"], directory.flatMap(([name, people]) => people.map(person => [name, person])), "States with the most entries in the workbook directory. Open the directory for names and committee listings.")),
   ].join("");
 }
 
@@ -85,7 +95,7 @@ function mountSubcategories(main) {
     const detail = main.querySelector(".subcategory-detail");
     const open = detail.querySelector("details")?.open;
     detail.innerHTML = disclosure("View subcategory counts and rates", ["Subcategory", "Introduced", "Enacted", "Enactment rate"],
-      rows.map(([,name,bills,laws,rate]) => [name, bills, laws, percent(rate)]));
+      rows.map(([,name,bills,laws,rate]) => [name, bills, laws, percent(rate)]), "Counts and rates from the Analysis Dashboard worksheet.");
     detail.querySelector("details").open = Boolean(open);
   }
   category.onchange = measure.onchange = update;
@@ -110,7 +120,8 @@ function mountSharing(main, route) {
     function currentSpec() {
       const topicName = topic?.selectedOptions[0].textContent;
       const metric = measure?.selectedOptions[0].textContent ||
-        (id === "state-topics" ? metrics[0] : "Enactment rate");
+        ({ "state-topics": metrics[0], "state-topic-reach": "States introducing bills",
+          "state-trifectas": metrics[1], "state-officials": "Directory entries" }[id] || "Enactment rate");
       const isRate = metric === "Enactment rate";
       const rows = [...card.querySelectorAll(".state-bar")].map(bar => {
         const raw = Number(bar.dataset.value);
@@ -119,7 +130,7 @@ function mountSharing(main, route) {
           denominator: isRate ? 100 : undefined, display: bar.querySelector("strong").textContent};
       });
       const unit = isRate ? "Enactment rate (%)" : metric;
-      return {id, title, scope: topicName || "All states", note: metric,
+      return {id, title, scope: topicName || (id === "state-trifectas" ? "Trifecta states" : "All states"), note: metric,
         edition: "STATE LEGISLATION · 2026", unit, percentage: isRate, rows,
         series: [{label: unit, color: "#64748b"}], csvHeaders: ["Category", unit],
         filename: [id, topicName, metric].filter(Boolean).join("-").toLowerCase().replace(/[^a-z0-9]+/g, "-"),
@@ -137,7 +148,7 @@ function mountSharing(main, route) {
 export function renderState(main, trends = false, route = null) {
   const controls = `<div class="state-controls">${select("state-topic","Policy topic",topics)}${select("state-measure","Measure",metrics)}</div>`;
   const content = trends
-    ? `<div class="state-trends-layout"><section id="state-rankings" class="trends-card"><div class="state-chart-body"><h2>Top 10 states</h2>${controls}<p class="rank-context" aria-live="polite"></p><div class="state-ranking"></div></div>
+    ? `<div class="state-trends-layout"><section id="state-rankings" class="trends-card"><div class="state-chart-body"><h2>Top 10 states</h2>${controls}<div class="state-ranking"></div></div>
     <div class="state-chart-footer"><details class="state-reference"><summary>Compare all 50 states</summary><div class="state-rank-table"></div></details></div></section>
     ${trendPanels()}</div>`
     : `<div class="state-explorer"><section class="state-map-panel"><h2>Legislative activity by state</h2>
@@ -191,7 +202,6 @@ export function renderState(main, trends = false, route = null) {
   function updateRankings(metric, column) {
     const ranked = states.map(row => [row[0], ...row[column]]).sort((a,b) =>
       b[metric+1]-a[metric+1] || a[0].localeCompare(b[0]));
-    find(".rank-context").textContent = topics[column-1] + " · " + metrics[metric];
     find(".state-ranking").innerHTML = ranked.slice(0,10).map(([name, ...counts]) =>
       `<div class="state-bar" data-value="${counts[metric]}"><span>${name}</span><div><i style="width:${100*counts[metric]/(ranked[0][metric+1] || 1)}%"></i></div><strong>${counts[metric]}</strong></div>`).join("");
     find(".state-rank-table").innerHTML = table(["State","Introduced","Enacted"], ranked);

@@ -1873,14 +1873,14 @@ a.tag:hover {
   }
 }
 
-.overview-grid .chart-heading {
+:is(.overview-grid .chart-heading, .state-share-heading) {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
   align-items: start;
   gap: 8px 12px;
 }
 
-.overview-grid .chart-heading h2 {
+:is(.overview-grid .chart-heading, .state-share-heading) h2 {
   grid-column: 1;
   grid-row: 1;
   margin: 3px 0 0;
@@ -1895,7 +1895,7 @@ a.tag:hover {
   gap: 6px 14px;
 }
 
-.overview-grid .chart-heading .chart-actions {
+:is(.overview-grid .chart-heading, .state-share-heading) .chart-actions {
   grid-column: 2;
   grid-row: 1;
   align-self: start;
@@ -1905,7 +1905,7 @@ a.tag:hover {
   display: block;
 }
 
-.overview-grid .chart-heading .chart-actions .plain {
+:is(.overview-grid .chart-heading, .state-share-heading) .chart-actions .plain {
   display: flex;
   align-items: center;
   gap: 6px;
@@ -1918,13 +1918,13 @@ a.tag:hover {
   color: var(--muted);
 }
 
-.overview-grid .chart-heading .chart-actions .plain:hover {
+:is(.overview-grid .chart-heading, .state-share-heading) .chart-actions .plain:hover {
   border-color: var(--line);
   background: var(--soft);
   color: var(--ink);
 }
 
-.overview-grid .chart-heading .chart-actions svg {
+:is(.overview-grid .chart-heading, .state-share-heading) .chart-actions svg {
   width: 15px;
   height: 15px;
   flex: none;
