@@ -57,7 +57,6 @@ function trendPanels() {
   const countHeaders = ["Topic or provision", "Introduced", "Moved", "Enacted", "Majority introduced", "Majority enacted", "Democratic bills", "Republican bills", "States introduced", "States enacted"];
   const rateHeaders = ["Topic or provision", "Moved", "Enacted", "Majority introduced", "States with bills", "States with laws"];
   const enactedByTrifecta = trifectas.find(([measure]) => measure === "Overall Laws Enacted");
-  const directory = Object.entries(officials).sort(([a], [b]) => a.localeCompare(b));
   const categories = [...new Set(dashboardTopics.map(row => row[0]))];
   const subcategoryControls = `<div class="state-controls">${select("subcategory-topic", "Policy topic", categories)}${select("subcategory-measure", "Measure", [...metrics, "Enactment rate"])}</div>`;
   return [
@@ -79,9 +78,11 @@ function trendPanels() {
     panel("state-trifectas", "Legislative trifectas",
       bars([["Blue trifectas", enactedByTrifecta[1]], ["Red trifectas", enactedByTrifecta[2]]]),
       disclosure("View trifecta comparisons", ["Measure", "Blue states", "Red states", "Difference (blue − red)"], trifectas, "Laws enacted in states the workbook classifies as blue or red trifectas. The table includes introductions and topic breakdowns.")),
-    panel("state-officials", "Legislators and committees",
-      bars(directory.map(([name, people]) => [name, people.length]), false, 10),
-      disclosure("Open the full directory", ["State", "Legislator or committee"], directory.flatMap(([name, people]) => people.map(person => [name, person])), "States with the most entries in the workbook directory. Open the directory for names and committee listings.")),
+    panel("state-ai-share", "AI share of introduced bills by state",
+      bars(states.map(([name, [introduced], , [ai]]) => [name, introduced ? ai / introduced : null]), true, 10),
+      disclosure("View AI shares for all states", ["State", "AI bills introduced", "All bills introduced", "AI share"],
+        states.map(([name, [introduced], , [ai]]) => [name, ai, introduced, percent(introduced ? ai / introduced : null)]),
+        "Ten highest shares of tracked technology bill introductions classified as artificial intelligence. Denominator: all tracked technology bills introduced in that state, not all legislation. States with zero introductions have no rate; topics can overlap.")),
   ].join("");
 }
 
@@ -121,7 +122,7 @@ function mountSharing(main, route) {
       const topicName = topic?.selectedOptions[0].textContent;
       const metric = measure?.selectedOptions[0].textContent ||
         ({ "state-topics": metrics[0], "state-topic-reach": "States introducing bills",
-          "state-trifectas": metrics[1], "state-officials": "Directory entries" }[id] || "Enactment rate");
+          "state-trifectas": metrics[1] }[id] || "Enactment rate");
       const isRate = metric === "Enactment rate";
       const rows = [...card.querySelectorAll(".state-bar")].map(bar => {
         const raw = Number(bar.dataset.value);
