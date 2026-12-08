@@ -120,7 +120,7 @@
 
 .state-trends-layout {
   display: grid;
-  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 20px;
   align-items: start;
 }
@@ -149,3 +149,8 @@
 @media (max-width: 520px) {
   .trends-card .state-controls { grid-template-columns: minmax(0, 1fr); gap: 14px; }
 }
+
+.state-plot-card .chart-note { margin: 0 0 18px; }
+.state-plot-card .state-bar { grid-template-columns: minmax(7rem, 1fr) minmax(2rem, 1.3fr) 6ch; }
+.state-plot-card .state-bar strong { font-variant-numeric: tabular-nums; }
+.state-chart-footer { border-top: 1px solid var(--line); margin-top: 18px; }
