@@ -137,7 +137,7 @@ export function stateChartHash({chart, topic, measure} = {}) {
 export function routeState(hash) {
   const [view, query = ""] = String(hash).replace(/^#/, "").split("?"),
     p = new URLSearchParams(query);
-  if (view === "state-trends" && ["state-rankings", "state-topics", "state-topic-rates", "state-enactment", "state-subcategories"].includes(p.get("chart"))) {
+  if (view === "state-trends" && ["state-rankings", "state-topics", "state-topic-rates", "state-enactment", "state-subcategories", "state-topic-reach", "state-trifectas", "state-officials"].includes(p.get("chart"))) {
     return {view, chart: p.get("chart"), topic: p.get("topic"), measure: p.get("measure")};
   }
   if (view === "state" || view === "state-trends") return { view };

@@ -56,22 +56,32 @@ function trendPanels() {
   const rateRows = policyRates.filter(([topic, provision]) => names.has(topic) && !provision);
   const countHeaders = ["Topic or provision", "Introduced", "Moved", "Enacted", "Majority introduced", "Majority enacted", "Democratic bills", "Republican bills", "States introduced", "States enacted"];
   const rateHeaders = ["Topic or provision", "Moved", "Enacted", "Majority introduced", "States with bills", "States with laws"];
+  const enactedByTrifecta = trifectas.find(([measure]) => measure === "Overall Laws Enacted");
+  const directory = Object.entries(officials).sort(([a], [b]) => a.localeCompare(b));
   const categories = [...new Set(dashboardTopics.map(row => row[0]))];
   const subcategoryControls = `<div class="state-controls">${select("subcategory-topic", "Policy topic", categories)}${select("subcategory-measure", "Measure", [...metrics, "Enactment rate"])}</div>`;
   return [
-    panel("state-topics", "Bills by policy topic", "Introduced bills across all states. Topics can overlap.",
-      bars(groups.map(([name,, introduced]) => [name, introduced])),
-      disclosure("View topic and provision counts", countHeaders, policyRows(policyCounts))),
-    panel("state-topic-rates", "Enactment rate by policy topic", "Share of introduced bills enacted, as reported in the Analysis worksheet.",
-      bars(rateRows.map(([name,,, enacted]) => [name, enacted]), true),
-      disclosure("View all policy rates", rateHeaders, policyRows(policyRates, true))),
     panel("state-enactment", "Enactment rate by state", "Ten highest shares of introduced bills enacted. States with zero introductions have no rate.",
       bars(states.map(([name, [bills, laws]]) => [name, bills ? laws / bills : null]), true, 10),
       disclosure("View state-by-state figures", ["State", ...stateHeaders, "Enactment rate", "AI share"], stateRows)),
+    panel("state-topics", "Bills by policy topic", "Introduced bills across all states. Topics can overlap.",
+      bars(groups.map(([name,, introduced]) => [name, introduced])),
+      disclosure("View topic and provision counts", countHeaders, policyRows(policyCounts))),
+    panel("state-topic-reach", "States introducing bills by topic", "Each state counts once per topic, regardless of how many bills it introduced. Figures come from the Raw Data worksheet.",
+      bars(groups.map(row => [row[0], row[9]])),
+      disclosure("View state counts by topic", ["Policy topic", "States introducing bills", "States enacting laws"], groups.map(row => [row[0], row[9], row[10]]))),
+    panel("state-topic-rates", "Enactment rate by policy topic", "Share of introduced bills enacted, as reported in the Analysis worksheet.",
+      bars(rateRows.map(([name,,, enacted]) => [name, enacted]), true),
+      disclosure("View all policy rates", rateHeaders, policyRows(policyRates, true))),
     panel("state-subcategories", "Policy subcategories", "Counts and rates from the Analysis Dashboard worksheet.",
       subcategoryControls + '<div class="subcategory-plot"></div>',
       '<div class="subcategory-detail"></div>'),
-    `<section class="trends-card"><h2>Additional tables</h2>${disclosure("Legislative trifectas", ["Measure", "Blue states", "Red states", "Difference (blue − red)"], trifectas)}${disclosure("Legislators and committees", ["State", "Legislator or committee"], Object.entries(officials).sort(([a],[b]) => a.localeCompare(b)).flatMap(([name, people]) => people.map(person => [name, person])))}</section>`
+    panel("state-trifectas", "Legislative trifectas", "Laws enacted in states the workbook classifies as blue or red trifectas. The table includes introductions and topic breakdowns.",
+      bars([["Blue trifectas", enactedByTrifecta[1]], ["Red trifectas", enactedByTrifecta[2]]]),
+      disclosure("View trifecta comparisons", ["Measure", "Blue states", "Red states", "Difference (blue − red)"], trifectas)),
+    panel("state-officials", "Legislators and committees", "States with the most entries in the workbook directory. Open the directory for names and committee listings.",
+      bars(directory.map(([name, people]) => [name, people.length]), false, 10),
+      disclosure("Open the full directory", ["State", "Legislator or committee"], directory.flatMap(([name, people]) => people.map(person => [name, person])))),
   ].join("");
 }
 
@@ -110,7 +120,8 @@ function mountSharing(main, route) {
     function currentSpec() {
       const topicName = topic?.selectedOptions[0].textContent;
       const metric = measure?.selectedOptions[0].textContent ||
-        (id === "state-topics" ? metrics[0] : "Enactment rate");
+        ({ "state-topics": metrics[0], "state-topic-reach": "States introducing bills",
+          "state-trifectas": metrics[1], "state-officials": "Directory entries" }[id] || "Enactment rate");
       const isRate = metric === "Enactment rate";
       const rows = [...card.querySelectorAll(".state-bar")].map(bar => {
         const raw = Number(bar.dataset.value);
@@ -119,7 +130,7 @@ function mountSharing(main, route) {
           denominator: isRate ? 100 : undefined, display: bar.querySelector("strong").textContent};
       });
       const unit = isRate ? "Enactment rate (%)" : metric;
-      return {id, title, scope: topicName || "All states", note: metric,
+      return {id, title, scope: topicName || (id === "state-trifectas" ? "Trifecta states" : "All states"), note: metric,
         edition: "STATE LEGISLATION · 2026", unit, percentage: isRate, rows,
         series: [{label: unit, color: "#64748b"}], csvHeaders: ["Category", unit],
         filename: [id, topicName, metric].filter(Boolean).join("-").toLowerCase().replace(/[^a-z0-9]+/g, "-"),
