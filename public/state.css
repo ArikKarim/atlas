@@ -173,7 +173,7 @@
 }
 
 /* State and Federal Trends share card layout and disclosure behavior. */
-.state-trends-layout.overview-grid { gap: 20px; align-items: start; }
+.state-trends-layout.overview-grid { gap: 20px; align-items: stretch; }
 .state-trends-layout > .chart-panel {
   display: flex;
   flex-direction: column;
@@ -202,4 +202,20 @@
 }
 @media (max-width: 850px) {
   .state-trends-layout > .chart-panel { padding: 16px; }
+}
+
+/* Equal-height cards per row, with detail controls anchored at the bottom. */
+.state-trends-layout > .chart-panel {
+  align-self: stretch;
+}
+.state-trends-layout > .chart-panel > .chart-heading {
+  min-height: 2.75rem;
+  align-items: flex-start;
+}
+.state-trends-layout > .chart-panel > .overview-plot {
+  flex: 1 0 auto;
+}
+.state-trends-layout > .chart-panel > .chart-footer {
+  flex-shrink: 0;
+  margin-top: 18px;
 }
