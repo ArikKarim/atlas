@@ -1,7 +1,7 @@
 import { engagementKind } from "./model.js";
 import { renderState } from "./state-view.js";
 import { renderTracker } from "./tracker-view.js";
-import { routeState, trackerHash } from "./explore.js";
+import { stateChartHash, routeState, trackerHash } from "./explore.js";
 import { changelogPage } from "./changelog.js";
 import { docsPage, mountDocs } from "./docs.js";
 let disposeDocs = () => {};
@@ -137,6 +137,7 @@ function showView(view, state, push = false) {
       ? patternsHash(chartsChamber, requestedChart)
       : view === "tracker"
         ? trackerHash(filters, page)
+        : view === "state-trends" ? stateChartHash(state || {})
         : "#" + view + (state?.section ? "?section=" + state.section : "");
   if (location.hash !== hash)
     history[push ? "pushState" : "replaceState"](null, "", hash);
@@ -149,7 +150,8 @@ function showView(view, state, push = false) {
       requestedChart = "";
     }
   } else if (stateView) {
-    renderState(main, view === "state-trends");
+    renderState(main, view === "state-trends", state);
+    if (state?.chart) requestAnimationFrame(() => document.getElementById(state.chart)?.scrollIntoView({ block: "start" }));
   } else if (view === "docs") {
     main.innerHTML = docsPage({ research });
     if (!state?.section) window.scrollTo({ top: 0 });
@@ -165,7 +167,7 @@ function showView(view, state, push = false) {
   if (
     view !== "docs" &&
     !state?.section &&
-    (view !== "charts" || !state?.chart)
+    !state?.chart
   )
     window.scrollTo({ top: 0 });
 }
