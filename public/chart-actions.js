@@ -83,7 +83,7 @@ function shareOptions(spec, chamber) {
       button.disabled = true;
       status.textContent = "Preparing " + format + "…";
       try {
-        const name =
+        const name = spec.filename ||
           "atlas-" +
           spec.id +
           "-" +
@@ -116,10 +116,10 @@ function shareOptions(spec, chamber) {
   copy.className = "plain";
   copy.textContent = "Copy link";
   copy.setAttribute("aria-label", "Copy link to " + spec.title);
-  copy.title = "Copy a link to this chart and chamber selection";
+  copy.title = "Copy a link to this chart and its current filters";
   copy.onclick = async () => {
     const url = new URL(location.href);
-    url.hash = patternsHash(chamber, spec.id);
+    url.hash = spec.shareHash || patternsHash(chamber, spec.id);
     try {
       await navigator.clipboard.writeText(url.href);
       status.textContent = ["localhost", "127.0.0.1"].includes(url.hostname)
@@ -142,7 +142,7 @@ function shareOptions(spec, chamber) {
   bar.append(copy, status);
   shareDialog.showModal();
 }
-export function addChartActions(panel, spec, chamber) {
+export function addChartActions(panel, spec, chamber, currentSpec = () => spec) {
   panel.id = spec.id;
   const bar = document.createElement("div");
   bar.className = "chart-actions";
@@ -154,7 +154,7 @@ export function addChartActions(panel, spec, chamber) {
   button.title = "Share chart";
   button.setAttribute("aria-label", "Share " + spec.title);
   button.setAttribute("aria-haspopup", "dialog");
-  button.onclick = () => shareOptions(spec, chamber);
+  button.onclick = () => shareOptions(currentSpec(), chamber);
   bar.append(button);
   panel.append(bar);
 }

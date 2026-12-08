@@ -124,9 +124,22 @@ export function trackerHash(filters = {}, page = 1) {
   if (page > 1) p.set("page", String(page));
   return "#federal" + (p.size ? "?" + p : "");
 }
+export function stateChartHash({chart, topic, measure} = {}) {
+  const params = new URLSearchParams();
+  if (chart) {
+    params.set("chart", chart);
+    if (topic) params.set("topic", topic);
+    if (measure) params.set("measure", measure);
+  }
+  return "#state-trends" + (params.size ? "?" + params : "");
+}
+
 export function routeState(hash) {
   const [view, query = ""] = String(hash).replace(/^#/, "").split("?"),
     p = new URLSearchParams(query);
+  if (view === "state-trends" && ["state-rankings", "state-topics", "state-topic-rates", "state-enactment", "state-subcategories"].includes(p.get("chart"))) {
+    return {view, chart: p.get("chart"), topic: p.get("topic"), measure: p.get("measure")};
+  }
   if (view === "state" || view === "state-trends") return { view };
   if (["changelog", "history"].includes(view))
     return { view: "changelog", filters: {}, page: 1 };
