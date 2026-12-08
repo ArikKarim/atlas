@@ -154,17 +154,6 @@
 .state-plot-card .state-bar strong { font-variant-numeric: tabular-nums; }
 .state-chart-footer { border-top: 1px solid var(--line); margin-top: 18px; }
 
-@media (min-width: 901px) {
-  .state-trends-layout > .trends-card {
-    grid-row: span 2;
-  }
-  .trends-card:has(.state-chart-body) {
-    display: grid;
-    grid-template-rows: subgrid;
-    row-gap: 18px;
-  }
-  .trends-card .state-chart-footer { margin-top: 0; }
-}
 
 .state-share-heading { margin-bottom: 15px; }
 
@@ -181,4 +170,36 @@
   top: 0;
   z-index: 1;
   background: var(--surface);
+}
+
+/* State and Federal Trends share card layout and disclosure behavior. */
+.state-trends-layout.overview-grid { gap: 20px; align-items: start; }
+.state-trends-layout > .chart-panel {
+  display: flex;
+  flex-direction: column;
+  grid-row: auto;
+  padding: 20px;
+  border-radius: 2px;
+  background: var(--bg);
+}
+.state-trends-layout .chart-heading h2 { margin: 0; font-size: 17px; }
+.state-trends-layout .state-chart-footer {
+  margin-top: 18px;
+}
+.state-trends-layout .state-reference {
+  border-bottom: 0;
+  padding: 0;
+}
+.state-trends-layout .state-reference .state-scroll {
+  max-height: none;
+  overflow-x: auto;
+}
+.state-trends-layout .state-scroll .chart-table thead th {
+  position: static !important;
+}
+@media (max-width: 1000px) {
+  .state-trends-layout.overview-grid { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 850px) {
+  .state-trends-layout > .chart-panel { padding: 16px; }
 }
