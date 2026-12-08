@@ -122,7 +122,7 @@ export function trackerHash(filters = {}, page = 1) {
       p.set(key, String(v));
   }
   if (page > 1) p.set("page", String(page));
-  return "#tracker" + (p.size ? "?" + p : "");
+  return "#federal" + (p.size ? "?" + p : "");
 }
 export function routeState(hash) {
   const [view, query = ""] = String(hash).replace(/^#/, "").split("?"),
@@ -136,6 +136,7 @@ export function routeState(hash) {
       view: "docs",
       ...([
         "overview",
+        "states",
         "updates",
         "scope",
         "focus",
