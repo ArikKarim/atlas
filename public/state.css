@@ -215,3 +215,27 @@
   flex-shrink: 0;
   margin-top: 16px;
 }
+
+/* Independent columns keep variable-height charts compact and aligned. */
+.state-trends-layout.overview-grid {
+  display: block;
+  columns: 2;
+  column-gap: 20px;
+}
+.state-trends-layout.overview-grid > .chart-panel {
+  display: inline-flex;
+  flex-direction: column;
+  vertical-align: top;
+  box-sizing: border-box;
+  width: 100%;
+  margin: 0 0 20px;
+  break-inside: avoid;
+}
+.state-trends-layout.overview-grid > .chart-panel > .overview-plot {
+  flex: none;
+  width: 100%;
+  box-sizing: border-box;
+}
+@media (max-width: 1000px) {
+  .state-trends-layout.overview-grid { columns: 1; }
+}
