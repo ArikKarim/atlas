@@ -5,10 +5,10 @@
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta
       name="description"
-      content="Atlas: a searchable AI bill tracker for the 119th Congress."
+      content="Track federal AI bills and explore state technology legislation."
     />
     <meta name="color-scheme" content="light dark" />
-    <title>Atlas · 119th Congress AI Bill Tracker</title>
+    <title>Atlas · Federal and State Legislation</title>
     <link id="favicon" rel="icon" type="image/x-icon" href="./favicon.ico" />
     <script>
       try {
@@ -71,24 +71,9 @@
           ><span>Atlas</span></a
         >
         <nav class="view-tabs" role="tablist" aria-label="Atlas views">
+          <button id="federal-tab" role="tab" aria-controls="federal-panel" aria-selected="true" data-view="federal">Federal</button>
+          <button id="state-tab" role="tab" aria-controls="main" aria-selected="false" tabindex="-1" data-view="state">State</button>
           <button
-            id="tracker-tab"
-            role="tab"
-            aria-controls="main"
-            aria-selected="true"
-            data-view="tracker"
-          >
-            Tracker</button
-          ><button
-            id="charts-tab"
-            role="tab"
-            aria-controls="main"
-            aria-selected="false"
-            tabindex="-1"
-            data-view="charts"
-          >
-            Trends</button
-          ><button
             id="docs-tab"
             role="tab"
             aria-controls="main"
@@ -117,6 +102,27 @@
           </svg>
         </button>
       </header>
+      <div id="federal-panel" role="tabpanel" aria-labelledby="federal-tab">
+        <nav class="view-tabs federal-tabs" role="tablist" aria-label="Federal views">
+          <button
+            id="tracker-tab"
+            role="tab"
+            aria-controls="main"
+            aria-selected="true"
+            data-view="tracker"
+          >
+            Tracker</button
+          ><button
+            id="charts-tab"
+            role="tab"
+            aria-controls="main"
+            aria-selected="false"
+            tabindex="-1"
+            data-view="charts"
+          >
+            Trends</button>
+        </nav>
+      </div>
       <main id="main" role="tabpanel" aria-labelledby="tracker-tab">
         <p class="loading" role="status">Loading Atlas…</p>
       </main>
