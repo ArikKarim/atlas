@@ -14,6 +14,7 @@ import { billDetails } from "./bill-detail.js";
 import { renderTrends } from "./trends-view.js";
 import { buildBills } from "./data.js";
 const $ = (s) => document.querySelector(s);
+let freshness = "";
 let bills = [],
   page = 1,
   filters = { q: "", chamber: "", topic: "", engagement: "" };
@@ -64,6 +65,7 @@ initializeTheme();
 
 function tracker() {
   renderTracker({
+    freshness,
     main,
     bills,
     families: familyData,
@@ -248,16 +250,34 @@ try {
     if (!r.ok) throw Error(name);
     return r.json();
   };
+  const missing = [];
+  const optional = async (file, fallback, valid) => {
+    try {
+      const data = await load(file);
+      if (valid(data)) return data;
+    } catch { /* Show incomplete data explicitly below. */ }
+    missing.push(file.replace(".json", "").replaceAll("-", " "));
+    return fallback;
+  };
   const [source, official, review, activity, lifecycle, updates] =
     await Promise.all([
       load("bills.json"),
-      load("congress-data.json").catch(() => ({})),
-      load("research.json").catch(() => ({})),
-      load("official-changes.json").catch(() => ({})),
-      load("lifecycle.json").catch(() => ({})),
-      load("changelog.json").catch(() => []),
+      optional("congress-data.json", {}, v => typeof v?.checkedAt === "string" && v.records && Object.keys(v.records).length),
+      optional("research.json", {}, v => v && Object.keys(v).length),
+      optional("official-changes.json", {}, v => Array.isArray(v?.events)),
+      optional("lifecycle.json", {}, v => typeof v?.checkedAt === "string" && v.records && Object.keys(v.records).length),
+      optional("changelog.json", [], Array.isArray),
     ]);
 
+  const checked = data => data.checkedAt?.slice(0,10) || "unavailable";
+  freshness = "Federal records checked " + checked(official) + " · Action history checked " + checked(lifecycle);
+  if (missing.length) {
+    const notice = document.createElement("p");
+    notice.className = "notice";
+    notice.setAttribute("role", "alert");
+    notice.textContent = "Partial data. Unavailable: " + missing.join(", ") + ". Some results may be incomplete. Refresh to retry.";
+    main.before(notice);
+  }
   snapshot = official;
   research = review;
   officialChanges = activity;

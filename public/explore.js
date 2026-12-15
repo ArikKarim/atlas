@@ -63,8 +63,13 @@ export function decorateBills(bills, lifecycle) {
       fresh =
         entry &&
         entry.latestActionDate >= (b.congressData?.latestActionDate || "");
+    // Keep the latest text and its date together across independent syncs.
+    const current = fresh && entry.latestActionDate > (b.congressData?.latestActionDate || b.introduced)
+      ? entry.actions?.find(a => a.date === entry.latestActionDate && a.text)
+      : null;
     return {
       ...b,
+      action: current ? current.text + " (" + current.date + ")" : b.action,
       stage: legislativeStage([...(entry?.actions || []), { text: b.action }]),
       lastActionDate:
         [
@@ -82,6 +87,7 @@ export function decorateBills(bills, lifecycle) {
 }
 const keys = [
   "q",
+  "proposal",
   "chamber",
   "topic",
   "engagement",
@@ -167,6 +173,12 @@ export function routeState(hash) {
   for (const key of keys) if (p.has(key)) filters[key] = p.get(key);
   if (!["House", "Senate"].includes(filters.chamber)) delete filters.chamber;
   if (filters.sort && !allowedSorts.includes(filters.sort)) delete filters.sort;
+  if (filters.view === "proposals") {
+    for (const key of Object.keys(filters))
+      if (!["q","chamber","topic","status","recent","sort","size","view","proposal"].includes(key)) delete filters[key];
+    if (!["activity","title"].includes(filters.sort)) delete filters.sort;
+    if (filters.proposal && !/^DD-119-\d+$/.test(filters.proposal)) delete filters.proposal;
+  } else delete filters.proposal;
   if (filters.status && !(filters.view === "proposals" ? proposalStages : stages).includes(filters.status)) delete filters.status;
   if (!["25", "50", "all"].includes(filters.size)) delete filters.size;
   if (!["bills", "families", "proposals"].includes(filters.view)) delete filters.view;
@@ -182,10 +194,11 @@ export function matchingBills(bills, filters = {}, today = new Date()) {
       "T00:00:00Z",
   );
   return filterBills(bills, filters).filter((b) => {
+    if (filters.proposal && b.id !== filters.proposal) return false;
     if (filters.primaryOnly && filters.topic && b.primary !== filters.topic)
       return false;
     if (filters.status && b.stage !== filters.status) return false;
-    if (filters.month && b.introduced.slice(0, 7) !== filters.month)
+    if (filters.month && (b.introduced || b.released).slice(0, 7) !== filters.month)
       return false;
     if (
       filters.sponsor &&
@@ -236,10 +249,10 @@ export function matchingBills(bills, filters = {}, today = new Date()) {
 export function sortedBills(rows, sort = "bill-number") {
   return [...rows].sort((a, b) =>
     sort === "newest"
-      ? b.introduced.localeCompare(a.introduced) ||
+      ? (b.introduced || b.released).localeCompare(a.introduced || a.released) ||
         a.id.localeCompare(b.id, "en", { numeric: true })
       : sort === "oldest"
-        ? a.introduced.localeCompare(b.introduced) ||
+        ? (a.introduced || a.released).localeCompare(b.introduced || b.released) ||
           a.id.localeCompare(b.id, "en", { numeric: true })
         : sort === "title"
           ? a.title.localeCompare(b.title)

@@ -47,7 +47,15 @@ export function filterBills(
 ) {
   return bills.filter(
     (b) =>
-      (!q ||
+      (q.match(/\(([DRI]-[A-Z]{2})\)/i)
+        ? String(b.sponsor || "").split(/;|\n/).some((label, i) => {
+            const tag = q.match(/\(([DRI]-[A-Z]{2})\)/i)[0].toUpperCase();
+            if (!label.toUpperCase().includes(tag)) return false;
+            const needle = sponsorSearchText(q);
+            return !needle || [label, b.congressData?.sponsorNames?.[i]].some(name =>
+              name && sponsorSearchText(name).includes(needle));
+          })
+        : !q ||
         [
           b.id,
           b.title,

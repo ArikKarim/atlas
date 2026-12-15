@@ -473,7 +473,7 @@
     ]
   },
   {
-    "id": "H.R.5511 ",
+    "id": "H.R.5511",
     "title": "Algorithmic Accountability Act",
     "chamber": "House",
     "primary": "Transparency & Accountability",
@@ -863,7 +863,7 @@
     "companions": []
   },
   {
-    "id": "H.R.6633  ",
+    "id": "H.R.6633",
     "title": "High-Capacity Grid Act",
     "chamber": "House",
     "primary": "Data Centers, Energy & Infrastructure",
@@ -1488,7 +1488,7 @@
   },
   {
     "id": "H.R.4505",
-    "title": "Export Controls Enforcement Act ",
+    "title": "Export Controls Enforcement Act",
     "chamber": "House",
     "primary": "Trade & Export Controls",
     "secondary": "",
@@ -1597,24 +1597,6 @@
     "sourceSheet": "House",
     "sourceRow": 83,
     "url": "https://www.congress.gov/bill/119th-congress/house-bill/4278",
-    "companions": []
-  },
-  {
-    "id": "H.R.4505",
-    "title": "Export Controls Enforcement Act",
-    "chamber": "House",
-    "primary": "Trade & Export Controls",
-    "secondary": "",
-    "sponsor": "Kamlager-Dove (D-CA)",
-    "cosponsors": "Amo (D-RI); Bera (D-CA); Huizenga (R-MI); Krishnamoorthi (D-IL); Lawler (R-NY); Lieu (D-CA); Meeks (D-NY); Radewagen (R-AS); Raskin (D-MD); Sherman (D-CA); Shreve (R-IN); Stanton (D-AZ)",
-    "cosponsorCount": "12",
-    "introduced": "2025-07-17",
-    "action": "Referred to Foreign Affairs Committee on 7/17/25.",
-    "summary": "Strengthens enforcement of United States export controls by increasing the number of export control officers of the Bureau of Industry and Security of the Department of Commerce who are stationed in foreign regions.",
-    "engagement": "",
-    "sourceSheet": "House",
-    "sourceRow": 84,
-    "url": "https://www.congress.gov/bill/119th-congress/house-bill/4505",
     "companions": []
   },
   {
@@ -3142,7 +3124,7 @@
     ]
   },
   {
-    "id": "S.5171 ",
+    "id": "S.5171",
     "title": "Children's Artificial Intelligence Toy Safety Act of 2026",
     "chamber": "Senate",
     "primary": "Children & Youth",
@@ -3283,24 +3265,6 @@
     ]
   },
   {
-    "id": "S.1705 ",
-    "title": "Chip Security Act",
-    "chamber": "Senate",
-    "primary": "Trade & Export Controls",
-    "secondary": "Semiconductors & Advanced Tech",
-    "sponsor": "Cotton (R-AR)",
-    "cosponsors": "Alsobrooks (D-MD); Banks (R-IN); Coons (D-DE); Cortez Masto (D-NV); Cramer (R-ND); Hassan (D-NH); Hawley (R-MO); Kelly (D-AZ); Kennedy (R-LA); Lummis (R-WY); McCormick (R-PA); Moody (R-FL); Ricketts (R-NE); Schatz (D-HI); Schmitt (R-MO); Schumer (D-NY); Scott (R-FL); Slotkin (D-MI); Tillis (R-NC); Tuberville (R-AL); Warren (D-MA)",
-    "cosponsorCount": "21",
-    "introduced": "2025-05-08",
-    "action": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs on 5/8/25.",
-    "summary": "Requires the Secretary of Commerce to issue standards with respect to chip security mechanisms for integrated circuit products, and for other purposes.",
-    "engagement": "Engaged, not endorsed.",
-    "sourceSheet": "Senate",
-    "sourceRow": 74,
-    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1705",
-    "companions": []
-  },
-  {
     "id": "S.4281",
     "title": "Multilateral Alignment of Technology Controls on Hardware (MATCH) Act",
     "chamber": "Senate",
@@ -3370,24 +3334,6 @@
     "sourceSheet": "Senate",
     "sourceRow": 78,
     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2558",
-    "companions": []
-  },
-  {
-    "id": "S.579",
-    "title": "Department of Energy Quantum Leadership Act of 2025",
-    "chamber": "Senate",
-    "primary": "Quantum Technology",
-    "secondary": "Standards, Testing & Research",
-    "sponsor": "Durbin (D-IL)",
-    "cosponsors": "Daines (R-MT); Murkowski (R-AK); Padilla (D-CA); Schumer (D-NY); Young (R-IN)",
-    "cosponsorCount": "5",
-    "introduced": "2025-02-13",
-    "action": "Read twice and referred to the Committee on Energy and Natural Resources on 2/13/25.",
-    "summary": "Amends the National Quantum Initiative Act to provide for a research, development, and demonstration program, and for other purposes.",
-    "engagement": "",
-    "sourceSheet": "Senate",
-    "sourceRow": 79,
-    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/579",
     "companions": []
   },
   {

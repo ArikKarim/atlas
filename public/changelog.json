@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-15",
+    "title": "Federal proposals and state data reconciliation",
+    "description": "Added draft and announcement links, sponsor labels, release filters and proposal review flags. Aligned action text with dates, consolidated duplicate bills, and added data freshness notices. State charts now identify worksheets and use map totals for AI and chatbots."
+  },
+  {
+    "date": "2026-12-08",
+    "title": "State tracker and trends",
+    "description": "Added the 50-state map, policy comparisons, expandable tables and shareable charts."
+  },
+  {
     "date": "2026-12-06",
     "title": "Chamber colors updated",
     "description": "House uses teal and Senate uses violet, with lighter shades in dark mode. Applied the palette to Trends charts, legends, chamber labels, and PNG/SVG exports to distinguish chambers from political parties."
