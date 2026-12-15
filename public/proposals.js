@@ -39,18 +39,6 @@ export const proposals = [
     source: "https://www.help.senate.gov/imo/media/doc/PATIENT%20AI%20Act%20Discussion%20Draft.pdf",
   },
   {
-    id: "DD-119-002",
-    title: "Cantwell framework for safe and secure frontier AI",
-    stage: "Framework",
-    released: "2026-10-07",
-    chamber: "Senate",
-    sponsor: "Maria Cantwell",
-    primary: frontier,
-    secondary: governance,
-    summary: "Six principles for congressional and executive action on frontier AI risks, including safety standards, continuous testing and reporting of serious failures.",
-    source: "https://www.commerce.senate.gov/press/dem/release/cantwell-outlines-comprehensive-governance-framework-for-safe-and-secure-frontier-ai/",
-  },
-  {
     id: "DD-119-001",
     title: "Great American Artificial Intelligence Act of 2026",
     aliases: "Great American AI Act",
