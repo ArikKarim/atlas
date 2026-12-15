@@ -1,6 +1,5 @@
 {
-  "checkedAt": "2026-12-06T00:44:26.838Z",
-  "source": "GovInfo BILLSTATUS related bills and existing reviewed companion plan",
+  "checkedAt": "2026-12-15T18:44:24.539Z",
   "added": [
     "H.R.2794",
     "H.R.5885",
@@ -101,15 +100,15 @@
     },
     {
       "ids": [
-        "H.R.3562",
-        "S.1837"
+        "H.R.4801",
+        "S.2528"
       ],
       "relationship": "Identical bill"
     },
     {
       "ids": [
-        "H.R.4801",
-        "S.2528"
+        "H.R.3562",
+        "S.1837"
       ],
       "relationship": "Identical bill"
     },
@@ -255,15 +254,15 @@
     },
     {
       "ids": [
-        "H.R.8241",
-        "S.3682"
+        "H.R.9825",
+        "S.4213"
       ],
-      "relationship": "Related bill"
+      "relationship": "Identical bill"
     },
     {
       "ids": [
-        "H.R.9825",
-        "S.4213"
+        "H.R.9442",
+        "S.4214"
       ],
       "relationship": "Identical bill"
     },
@@ -276,10 +275,10 @@
     },
     {
       "ids": [
-        "H.R.9442",
-        "S.4214"
+        "H.R.8241",
+        "S.3682"
       ],
-      "relationship": "Identical bill"
+      "relationship": "Related bill"
     },
     {
       "ids": [
@@ -444,15 +443,15 @@
     },
     {
       "ids": [
-        "H.R.1229",
-        "S.554"
+        "H.R.1316",
+        "S.744"
       ],
       "relationship": "Identical bill"
     },
     {
       "ids": [
-        "H.R.1316",
-        "S.744"
+        "H.R.1229",
+        "S.554"
       ],
       "relationship": "Identical bill"
     },
@@ -493,15 +492,15 @@
     },
     {
       "ids": [
-        "H.R.7110",
-        "S.3680"
+        "H.R.7734",
+        "S.4067"
       ],
       "relationship": "Identical bill"
     },
     {
       "ids": [
-        "H.R.7734",
-        "S.4067"
+        "H.R.7110",
+        "S.3680"
       ],
       "relationship": "Identical bill"
     },
@@ -590,5 +589,51 @@
       "relationship": "Reviewed companion"
     }
   ],
-  "warnings": []
+  "warnings": [
+    {
+      "id": "H.R.3633",
+      "expected": 4,
+      "received": 3
+    },
+    {
+      "id": "H.R.1",
+      "expected": 39,
+      "received": 35
+    },
+    {
+      "id": "H.R.1316",
+      "expected": 2,
+      "received": 1
+    },
+    {
+      "id": "H.R.3838",
+      "expected": 31,
+      "received": 30
+    },
+    {
+      "id": "H.R.8800",
+      "expected": 66,
+      "received": 63
+    },
+    {
+      "id": "S.744",
+      "expected": 2,
+      "received": 1
+    },
+    {
+      "id": "S.1071",
+      "expected": 116,
+      "received": 77
+    },
+    {
+      "id": "S.4784",
+      "expected": 29,
+      "received": 28
+    },
+    {
+      "id": "S.4429",
+      "expected": 2,
+      "received": 1
+    }
+  ]
 }

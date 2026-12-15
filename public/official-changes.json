@@ -174,6 +174,359 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-15T18:44:24.693Z",
+      "changes": [
+        {
+          "id": "H.R.8915",
+          "fields": [
+            "cosponsors",
+            "cosponsorCount"
+          ],
+          "before": {
+            "cosponsors": "Balint (D-VT); Bonamici (D-OR); Casar (D-TX); Chu (D-CA); Cleaver (D-MO); Cohen (D-TN); Courtney (D-CT); Dean (D-PA); Friedman (D-CA); Hayes (D-CT); Kamlager-Dove (D-CA); Latimer (D-NY); Lawler (R-NY); Lee (D-NV); Lee (R-FL); Magaziner (D-RI); McGarvey (D-KY); Moran (R-TX); Morelle (D-NY); Moskowitz (D-FL); Norcross (D-NJ); Sherman (D-CA); Soto (D-FL); Subramanyam (D-VA); Thompson (R-PA); Vindman (D-VA); Wasserman Schultz (D-FL); Whitesides (D-CA); Williams (D-GA); Williams (R-TX); Wittman (R-VA)",
+            "cosponsorCount": 31
+          },
+          "after": {
+            "cosponsors": "Balint (D-VT); Bonamici (D-OR); Casar (D-TX); Chu (D-CA); Cleaver (D-MO); Cohen (D-TN); Courtney (D-CT); Dean (D-PA); Friedman (D-CA); Hayes (D-CT); Kamlager-Dove (D-CA); Latimer (D-NY); Lawler (R-NY); Lee (D-NV); Lee (R-FL); Magaziner (D-RI); McGarvey (D-KY); Moran (R-TX); Morelle (D-NY); Moskowitz (D-FL); Norcross (D-NJ); Patronis (R-FL); Sherman (D-CA); Soto (D-FL); Subramanyam (D-VA); Thompson (R-PA); Vindman (D-VA); Wasserman Schultz (D-FL); Whitesides (D-CA); Williams (D-GA); Williams (R-TX); Wittman (R-VA)",
+            "cosponsorCount": 32
+          }
+        },
+        {
+          "id": "H.R.2385",
+          "fields": [
+            "officialTitle",
+            "action"
+          ],
+          "before": {
+            "officialTitle": "CREATE AI Act of 2025",
+            "action": "Ordered to be Reported in the Nature of a Substitute (Amended) by the Yeas and Nays: 29 - 0. (2026-06-25)"
+          },
+          "after": {
+            "officialTitle": "CREATE AI Act of 2026",
+            "action": "Motion to reconsider laid on the table Agreed to without objection. (2026-12-14)"
+          }
+        },
+        {
+          "id": "H.R.3562",
+          "fields": [
+            "cosponsors",
+            "cosponsorCount"
+          ],
+          "before": {
+            "cosponsors": "Ansari (D-AZ); Auchincloss (D-MA); Baird (R-IN); Balint (D-VT); Bost (R-IL); Bresnahan (R-PA); Buchanan (R-FL); Cammack (R-FL); Carey (R-OH); Carter (R-GA); Correa (D-CA); Costa (D-CA); Crockett (D-TX); Davis (D-NC); Dean (D-PA); De La Cruz (R-TX); DelBene (D-WA); Deluzio (D-PA); Dexter (D-OR); Dingell (D-MI); Edwards (R-NC); Elfreth (D-MD); Evans (D-PA); Fitzpatrick (R-PA); Foushee (D-NC); Fry (R-SC); Fuller (R-GA); Garbarino (R-NY); Gooden (R-TX); Gottheimer (D-NJ); Grijalva (D-AZ); Harder (D-CA); Harshbarger (R-TN); Houchin (R-IN); Joyce (R-OH); Kean (R-NJ); Khanna (D-CA); LaLota (R-NY); Landsman (D-OH); Langworthy (R-NY); Lawler (R-NY); Lee (R-FL); Letlow (R-LA); Liccardo (D-CA); Lieu (D-CA); Luna (R-FL); Mace (R-SC); Malliotakis (R-NY); McBride (D-DE); McGarvey (D-KY); Meng (D-NY); Miller (R-OH); Miller (R-WV); Miller-Meeks (R-IA); Moolenaar (R-MI); Moore (R-UT); Moran (R-TX); Moskowitz (D-FL); Neguse (D-CO); Norton (D-DC); Omar (D-MN); Panetta (D-CA); Pettersen (D-CO); Raskin (D-MD); Ross (D-NC); Salazar (R-FL); Soto (D-FL); Steube (R-FL); Subramanyam (D-VA); Suozzi (D-NY); Sykes (D-OH); Tenney (R-NY); Timmons (R-SC); Titus (D-NV); Tlaib (D-MI); Turner (R-OH); Van Drew (R-NJ); Velázquez (D-NY); Wagner (R-MO); Watson Coleman (D-NJ); Wilson (R-SC)",
+            "cosponsorCount": 81
+          },
+          "after": {
+            "cosponsors": "Ansari (D-AZ); Auchincloss (D-MA); Baird (R-IN); Balint (D-VT); Bost (R-IL); Bresnahan (R-PA); Buchanan (R-FL); Cammack (R-FL); Carey (R-OH); Carter (R-GA); Correa (D-CA); Costa (D-CA); Crockett (D-TX); Davis (D-NC); Dean (D-PA); De La Cruz (R-TX); DelBene (D-WA); Deluzio (D-PA); Dexter (D-OR); Dingell (D-MI); Edwards (R-NC); Elfreth (D-MD); Evans (D-PA); Fitzpatrick (R-PA); Fleischmann (R-TN); Foushee (D-NC); Fry (R-SC); Fuller (R-GA); Garbarino (R-NY); Gooden (R-TX); Gottheimer (D-NJ); Grijalva (D-AZ); Harder (D-CA); Harshbarger (R-TN); Houchin (R-IN); Joyce (R-OH); Kean (R-NJ); Khanna (D-CA); LaLota (R-NY); Landsman (D-OH); Langworthy (R-NY); Lawler (R-NY); Lee (R-FL); Letlow (R-LA); Liccardo (D-CA); Lieu (D-CA); Luna (R-FL); Mace (R-SC); Malliotakis (R-NY); McBride (D-DE); McGarvey (D-KY); Meng (D-NY); Miller (R-OH); Miller (R-WV); Miller-Meeks (R-IA); Moolenaar (R-MI); Moore (R-UT); Moran (R-TX); Moskowitz (D-FL); Neguse (D-CO); Norton (D-DC); Omar (D-MN); Panetta (D-CA); Pettersen (D-CO); Raskin (D-MD); Ross (D-NC); Salazar (R-FL); Soto (D-FL); Steube (R-FL); Subramanyam (D-VA); Suozzi (D-NY); Sykes (D-OH); Tenney (R-NY); Timmons (R-SC); Titus (D-NV); Tlaib (D-MI); Turner (R-OH); Van Drew (R-NJ); Velázquez (D-NY); Wagner (R-MO); Watson Coleman (D-NJ); Wilson (D-FL); Wilson (R-SC)",
+            "cosponsorCount": 83
+          }
+        },
+        {
+          "id": "H.R.5584",
+          "fields": [
+            "action"
+          ],
+          "before": {
+            "action": "Ordered to be Reported (Amended) by the Yeas and Nays: 34 - 1. (2026-06-25)"
+          },
+          "after": {
+            "action": "Motion to reconsider laid on the table Agreed to without objection. (2026-12-14)"
+          }
+        },
+        {
+          "id": "H.R.8893",
+          "fields": [
+            "cosponsors",
+            "cosponsorCount"
+          ],
+          "before": {
+            "cosponsors": "Beyer (D-VA); Fitzpatrick (R-PA); Huffman (D-CA); Moylan (R-GU); Vindman (D-VA)",
+            "cosponsorCount": 5
+          },
+          "after": {
+            "cosponsors": "Beyer (D-VA); Fitzpatrick (R-PA); Gottheimer (D-NJ); Huffman (D-CA); Moylan (R-GU); Vindman (D-VA)",
+            "cosponsorCount": 6
+          }
+        },
+        {
+          "id": "H.R.9372",
+          "fields": [
+            "cosponsors",
+            "cosponsorCount"
+          ],
+          "before": {
+            "cosponsors": "Craig (D-MN); Fitzpatrick (R-PA); Foushee (D-NC); Norton (D-DC); Obernolte (R-CA); Riley (D-NY); Scholten (D-MI); Stanton (D-AZ); Titus (D-NV); Vindman (D-VA)",
+            "cosponsorCount": 10
+          },
+          "after": {
+            "cosponsors": "Craig (D-MN); Fitzpatrick (R-PA); Fleischmann (R-TN); Foushee (D-NC); Norton (D-DC); Obernolte (R-CA); Riley (D-NY); Scholten (D-MI); Stanton (D-AZ); Titus (D-NV); Vindman (D-VA)",
+            "cosponsorCount": 11
+          }
+        },
+        {
+          "id": "H.R.7801",
+          "fields": [
+            "cosponsors",
+            "cosponsorCount"
+          ],
+          "before": {
+            "cosponsors": "Auchincloss (D-MA); Houlahan (D-PA); Khanna (D-CA); McCormick (R-GA)",
+            "cosponsorCount": 4
+          },
+          "after": {
+            "cosponsors": "Auchincloss (D-MA); Deluzio (D-PA); Houlahan (D-PA); Khanna (D-CA); Lieu (D-CA); McCormick (R-GA)",
+            "cosponsorCount": 6
+          }
+        },
+        {
+          "id": "H.R.9917",
+          "fields": [
+            "cosponsors",
+            "cosponsorCount"
+          ],
+          "before": {
+            "cosponsors": "Bera (D-CA); Cisneros (D-CA); Cohen (D-TN); Courtney (D-CT); Escobar (D-TX); Green (D-TX); Huffman (D-CA); Kennedy (D-NY); Luna (R-FL); Moran (R-TX); Pappas (D-NH); Quigley (D-IL); Sherman (D-CA); Subramanyam (D-VA)",
+            "cosponsorCount": 14
+          },
+          "after": {
+            "cosponsors": "Bera (D-CA); Cisneros (D-CA); Cohen (D-TN); Courtney (D-CT); Escobar (D-TX); Foushee (D-NC); Green (D-TX); Huffman (D-CA); Kennedy (D-NY); Luna (R-FL); Moran (R-TX); Norton (D-DC); Pappas (D-NH); Quigley (D-IL); Sherman (D-CA); Subramanyam (D-VA)",
+            "cosponsorCount": 16
+          }
+        },
+        {
+          "id": "H.R.9925",
+          "fields": [
+            "cosponsors",
+            "cosponsorCount"
+          ],
+          "before": {
+            "cosponsors": "Correa (D-CA); Franklin (R-FL); Gallagher (R-CA); Houchin (R-IN); Malliotakis (R-NY); Peters (D-CA); Quigley (D-IL); Subramanyam (D-VA); Trahan (D-MA); Vasquez (D-NM); Wilson (R-SC)",
+            "cosponsorCount": 11
+          },
+          "after": {
+            "cosponsors": "Correa (D-CA); Franklin (R-FL); Gallagher (R-CA); Houchin (R-IN); Malliotakis (R-NY); Meuser (R-PA); Peters (D-CA); Quigley (D-IL); Subramanyam (D-VA); Trahan (D-MA); Vasquez (D-NM); Wilson (R-SC)",
+            "cosponsorCount": 12
+          }
+        },
+        {
+          "id": "S.1705",
+          "fields": [
+            "officialTitle"
+          ],
+          "before": {
+            "officialTitle": "A bill to require the Secretary of Commerce to issue standards with respect to chip security mechanisms for integrated circuit products, and for other purposes."
+          },
+          "after": {
+            "officialTitle": "Chip Security Act"
+          }
+        },
+        {
+          "id": "S.2381",
+          "fields": [
+            "cosponsors",
+            "cosponsorCount"
+          ],
+          "before": {
+            "cosponsors": "Budd (R-NC); Kim (D-NJ)",
+            "cosponsorCount": 2
+          },
+          "after": {
+            "cosponsors": "Budd (R-NC); Kim (D-NJ); McCormick (R-PA)",
+            "cosponsorCount": 3
+          }
+        },
+        {
+          "id": "S.5171",
+          "fields": [
+            "action"
+          ],
+          "before": {
+            "action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 737. (2026-11-30)"
+          },
+          "after": {
+            "action": "Held at the desk. (2026-12-11)"
+          }
+        },
+        {
+          "id": "S.4749",
+          "fields": [
+            "action"
+          ],
+          "before": {
+            "action": "Committee on Commerce, Science, and Transportation. Ordered to be reported with an amendment in the nature of a substitute favorably. (2026-09-16)"
+          },
+          "after": {
+            "action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 771. (2026-12-09)"
+          }
+        },
+        {
+          "id": "S.4281",
+          "fields": [
+            "cosponsors",
+            "cosponsorCount"
+          ],
+          "before": {
+            "cosponsors": "Banks (R-IN); Britt (R-AL); Coons (D-DE); Cotton (R-AR); Crapo (R-ID); Kaine (D-VA); Kim (D-NJ); Risch (R-ID); Schatz (D-HI); Schumer (D-NY); Scott (R-FL); Shaheen (D-NH); Warren (D-MA)",
+            "cosponsorCount": 13
+          },
+          "after": {
+            "cosponsors": "Alsobrooks (D-MD); Banks (R-IN); Britt (R-AL); Coons (D-DE); Cotton (R-AR); Crapo (R-ID); Kaine (D-VA); Kim (D-NJ); McCormick (R-PA); Risch (R-ID); Schatz (D-HI); Schumer (D-NY); Scott (R-FL); Shaheen (D-NH); Warren (D-MA)",
+            "cosponsorCount": 15
+          }
+        },
+        {
+          "id": "S.3519",
+          "fields": [
+            "cosponsors",
+            "cosponsorCount"
+          ],
+          "before": {
+            "cosponsors": "Banks (R-IN); Blunt Rochester (D-DE); Coons (D-DE); Cotton (R-AR); Scott (R-FL); Slotkin (D-MI); Wyden (D-OR)",
+            "cosponsorCount": 7
+          },
+          "after": {
+            "cosponsors": "Banks (R-IN); Blunt Rochester (D-DE); Coons (D-DE); Cotton (R-AR); Kim (D-NJ); Scott (R-FL); Slotkin (D-MI); Wyden (D-OR)",
+            "cosponsorCount": 8
+          }
+        },
+        {
+          "id": "S.3355",
+          "fields": [
+            "cosponsors",
+            "cosponsorCount"
+          ],
+          "before": {
+            "cosponsors": "Kelly (D-AZ); Moody (R-FL); Ossoff (D-GA); Scott (R-FL)",
+            "cosponsorCount": 4
+          },
+          "after": {
+            "cosponsors": "Kelly (D-AZ); Moody (R-FL); Ossoff (D-GA); Scott (R-FL); Shaheen (D-NH)",
+            "cosponsorCount": 5
+          }
+        },
+        {
+          "id": "H.R.5332",
+          "fields": [
+            "cosponsors",
+            "cosponsorCount"
+          ],
+          "before": {
+            "cosponsors": "Costa (D-CA); Fong (R-CA); Foushee (D-NC); Gottheimer (D-NJ); Harder (D-CA); Houchin (R-IN); Lieu (D-CA); McBride (D-DE); Tran (D-CA); Van Drew (R-NJ); Vindman (D-VA)",
+            "cosponsorCount": 11
+          },
+          "after": {
+            "cosponsors": "Costa (D-CA); Fleischmann (R-TN); Fong (R-CA); Foushee (D-NC); Gottheimer (D-NJ); Harder (D-CA); Houchin (R-IN); Lieu (D-CA); McBride (D-DE); Tran (D-CA); Van Drew (R-NJ); Vindman (D-VA)",
+            "cosponsorCount": 12
+          }
+        },
+        {
+          "id": "H.R.6334",
+          "fields": [
+            "cosponsors",
+            "cosponsorCount"
+          ],
+          "before": {
+            "cosponsors": "Maloy (R-UT)",
+            "cosponsorCount": 1
+          },
+          "after": {
+            "cosponsors": "Goldman (D-NY); Maloy (R-UT)",
+            "cosponsorCount": 2
+          }
+        },
+        {
+          "id": "H.R.11216",
+          "fields": [
+            "officialTitle"
+          ],
+          "before": {
+            "officialTitle": "To require the Secretary of Defense to assess the effects of artificial intelligence integration on warfighter effectiveness, skill retention, and operational readiness, and for other purposes."
+          },
+          "after": {
+            "officialTitle": "WARP Act of 2026"
+          }
+        },
+        {
+          "id": "S.2937",
+          "fields": [
+            "officialTitle"
+          ],
+          "before": {
+            "officialTitle": "A bill to establish legal standards for advanced artificial intelligence products."
+          },
+          "after": {
+            "officialTitle": "AI LEAD Act"
+          }
+        },
+        {
+          "id": "S.5856",
+          "fields": [
+            "officialTitle"
+          ],
+          "before": {
+            "officialTitle": "A bill to incorporate independent monitors within artificial intelligence companies to evaluate and report risks relating to artificial intelligence and ensure transparency, and for other purposes."
+          },
+          "after": {
+            "officialTitle": "MONITOR Act"
+          }
+        },
+        {
+          "id": "H.R.2480",
+          "fields": [
+            "action"
+          ],
+          "before": {
+            "action": "Received in the Senate. (2025-04-29)"
+          },
+          "after": {
+            "action": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6505) (2026-12-14)"
+          }
+        },
+        {
+          "id": "H.R.6207",
+          "fields": [
+            "action"
+          ],
+          "before": {
+            "action": "Ordered to be Reported by the Yeas and Nays: 39 - 0. (2026-09-16)"
+          },
+          "after": {
+            "action": "Motion to reconsider laid on the table Agreed to without objection. (2026-12-14)"
+          }
+        },
+        {
+          "id": "H.R.11002",
+          "fields": [
+            "cosponsors",
+            "cosponsorCount"
+          ],
+          "before": {
+            "cosponsors": "Bonamici (D-OR); Dean (D-PA); Escobar (D-TX); Garcia (D-TX); Goodlander (D-NH); Grijalva (D-AZ); Huffman (D-CA); Kamlager-Dove (D-CA); Krishnamoorthi (D-IL); Min (D-CA); Ocasio-Cortez (D-NY); Pettersen (D-CO); Pingree (D-ME); Randall (D-WA); Scanlon (D-PA); Stansbury (D-NM)",
+            "cosponsorCount": 16
+          },
+          "after": {
+            "cosponsors": "Bonamici (D-OR); Dean (D-PA); Escobar (D-TX); Garcia (D-TX); Goodlander (D-NH); Grijalva (D-AZ); Hayes (D-CT); Huffman (D-CA); Kamlager-Dove (D-CA); Krishnamoorthi (D-IL); Levin (D-CA); Min (D-CA); Ocasio-Cortez (D-NY); Pettersen (D-CO); Pingree (D-ME); Randall (D-WA); Scanlon (D-PA); Stansbury (D-NM)",
+            "cosponsorCount": 18
+          }
+        },
+        {
+          "id": "S.4429",
+          "fields": [
+            "cosponsors",
+            "cosponsorCount"
+          ],
+          "before": {
+            "cosponsors": "Armstrong (R-OK); Baldwin (D-WI); Banks (R-IN); Barrasso (R-WY); Blackburn (R-TN); Blumenthal (D-CT); Boozman (R-AR); Britt (R-AL); Budd (R-NC); Capito (R-WV); Collins (R-ME); Coons (D-DE); Cornyn (R-TX); Cortez Masto (D-NV); Cotton (R-AR); Cramer (R-ND); Curtis (R-UT); Daines (R-MT); Ernst (R-IA); Fischer (R-NE); Gallego (D-AZ); Graham (R-SC); Grassley (R-IA); Hagerty (R-TN); Hassan (D-NH); Hawley (R-MO); Heinrich (D-NM); Hern (R-OK); Hickenlooper (D-CO); Hoeven (R-ND); Husted (R-OH); Hyde-Smith (R-MS); Justice (R-WV); Kelly (D-AZ); Klobuchar (D-MN); Lankford (R-OK); Lee (R-UT); Lummis (R-WY); Marshall (R-KS); McCormick (R-PA); Merkley (D-OR); Moody (R-FL); Moran (R-KS); Murphy (D-CT); Padilla (D-CA); Peters (D-MI); Ricketts (R-NE); Risch (R-ID); Rosen (D-NV); Rounds (R-SD); Schiff (D-CA); Schmitt (R-MO); Schumer (D-NY); Scott (R-FL); Scott (R-SC); Shaheen (D-NH); Sheehy (R-MT); Slotkin (D-MI); Smith (D-MN); Sullivan (R-AK); Tuberville (R-AL); Warren (D-MA); Wicker (R-MS); Young (R-IN)",
+            "cosponsorCount": 64
+          },
+          "after": {
+            "cosponsors": "Armstrong (R-OK); Baldwin (D-WI); Banks (R-IN); Barrasso (R-WY); Blackburn (R-TN); Blumenthal (D-CT); Boozman (R-AR); Britt (R-AL); Budd (R-NC); Capito (R-WV); Cassidy (R-LA); Collins (R-ME); Coons (D-DE); Cornyn (R-TX); Cortez Masto (D-NV); Cotton (R-AR); Cramer (R-ND); Curtis (R-UT); Daines (R-MT); Duckworth (D-IL); Durbin (D-IL); Ernst (R-IA); Fetterman (D-PA); Fischer (R-NE); Gallego (D-AZ); Graham (R-SC); Grassley (R-IA); Hagerty (R-TN); Hassan (D-NH); Hawley (R-MO); Heinrich (D-NM); Hern (R-OK); Hickenlooper (D-CO); Hoeven (R-ND); Husted (R-OH); Hyde-Smith (R-MS); Johnson (R-WI); Justice (R-WV); Kelly (D-AZ); Kennedy (R-LA); Kim (D-NJ); Klobuchar (D-MN); Lankford (R-OK); Lee (R-UT); Lummis (R-WY); Marshall (R-KS); McConnell (R-KY); McCormick (R-PA); Merkley (D-OR); Moody (R-FL); Moran (R-KS); Murkowski (R-AK); Murphy (D-CT); Padilla (D-CA); Peters (D-MI); Ricketts (R-NE); Risch (R-ID); Rosen (D-NV); Rounds (R-SD); Schiff (D-CA); Schmitt (R-MO); Schumer (D-NY); Scott (R-FL); Scott (R-SC); Shaheen (D-NH); Sheehy (R-MT); Slotkin (D-MI); Smith (D-MN); Sullivan (R-AK); Thune (R-SD); Tillis (R-NC); Tuberville (R-AL); Warren (D-MA); Wicker (R-MS); Young (R-IN)",
+            "cosponsorCount": 75
+          }
+        }
+      ]
     }
   ]
 }
