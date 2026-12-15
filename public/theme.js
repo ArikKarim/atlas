@@ -8,7 +8,7 @@ export function initializeTheme() {
   function setTheme(theme) {
     document.documentElement.dataset.theme = theme;
     const dark = theme === "dark";
-    $("#favicon").href = dark ? "./favicon-dark.ico" : "./favicon.ico";
+    $("#favicon").href = new URL(dark ? "./favicon-dark.ico" : "./favicon.ico", import.meta.url).href;
     $("#theme-toggle").setAttribute("aria-pressed", String(dark));
     $("#theme-toggle").setAttribute(
       "aria-label",

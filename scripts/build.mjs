@@ -1,3 +1,4 @@
+import { pagePaths, nestedPage } from "../public/routes.js";
 import { cp, mkdir, readFile, readdir, writeFile } from "node:fs/promises";
 import { createHash } from "node:crypto";
 import { fileURLToPath } from "node:url";
@@ -26,6 +27,12 @@ export async function build({
       (_, quote, asset) => `${quote}${asset}?v=${version}${quote}`,
     );
     await writeFile(path.join(output, name), versioned);
+  }
+  const html = await readFile(path.join(output, "index.html"), "utf8");
+  for (const page of pagePaths) {
+    const directory = path.join(output, page);
+    await mkdir(directory, { recursive: true });
+    await writeFile(path.join(directory, "index.html"), nestedPage(html, page));
   }
   return { directory: output, version };
 }

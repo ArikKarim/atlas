@@ -13,6 +13,11 @@ async function openAtlas() {
   const content = document.getElementById("main");
   content.setAttribute("tabindex", "-1");
   content.focus({ preventScroll: true });
+  // Resolve scroll targets after the gate reveals the document.
+  const { routeState } = await import("./explore.js");
+  const state = routeState(location.href);
+  const target = state.section ? "docs-" + state.section : state.chart;
+  if (target) document.getElementById(target)?.scrollIntoView({ block: "start" });
 }
 form.addEventListener("submit", async (event) => {
   event.preventDefault();

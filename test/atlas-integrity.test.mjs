@@ -22,7 +22,7 @@ test("action date and text use the same newer history", () => {
 test("permalinks round-trip and discard incompatible chart filters", () => {
   for(const p of proposals) {
     const link=trackerHash({view:"proposals",proposal:p.id});
-    const {filters}=routeState(link+"&sort=newest&month=2025-01");
+    const {filters}=routeState(link+"?sort=newest&month=2025-01");
     assert.deepEqual(filters,{proposal:p.id,view:"proposals"});
     assert.deepEqual(sortedBills(matchingBills(proposals,filters),filters.sort),[p]);
     assert.ok(p.textUrl || p.announcement);

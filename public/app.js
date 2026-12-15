@@ -1,3 +1,4 @@
+import { pageUrl } from "./routes.js";
 import { engagementKind } from "./model.js";
 import { renderState } from "./state-view.js";
 import { renderTracker } from "./tracker-view.js";
@@ -62,6 +63,8 @@ dialog.addEventListener("click", (e) => {
 });
 
 initializeTheme();
+$(".brand").href = new URL("./", import.meta.url).href;
+$("#changelog-link").href = pageUrl("changelog");
 
 function tracker() {
   renderTracker({
@@ -134,15 +137,15 @@ function showView(view, state, push = false) {
     "aria-labelledby",
     view === "changelog" ? "changelog-title" : view === "state" ? "state-tracker-tab" : view + "-tab",
   );
-  const hash =
+  const path =
     view === "charts"
       ? patternsHash(chartsChamber, requestedChart)
       : view === "tracker"
         ? trackerHash(filters, page)
         : view === "state-trends" ? stateChartHash(state || {})
-        : "#" + view + (state?.section ? "?section=" + state.section : "");
-  if (location.hash !== hash)
-    history[push ? "pushState" : "replaceState"](null, "", hash);
+        : pageUrl(view, state?.section ? { section: state.section } : {});
+  if (location.pathname + location.search !== path || location.hash)
+    history[push ? "pushState" : "replaceState"](null, "", path);
   if (view === "charts") {
     charts();
     if (requestedChart) {
@@ -195,10 +198,12 @@ for (const button of document.querySelectorAll("[data-view]")) {
   };
 }
 const restore = () => {
-  const state = routeState(location.hash);
+  if (dialog.open) dialog.close();
+  const state = routeState(location.href);
   showView(state.view, state);
 };
-window.addEventListener("hashchange", restore);
+window.addEventListener("popstate", restore);
+window.addEventListener("hashchange", () => { if (location.hash) restore(); });
 
 function openTrackerSelection(selection, chart) {
   filters = { ...selection, returnChart: chart, returnChamber: chartsChamber };
@@ -215,6 +220,7 @@ document.addEventListener("click", (e) => {
   }
   const nav = e.target.closest("[data-view-link]");
   if (nav) {
+    if (nav.tagName === "A" && (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey)) return;
     e.preventDefault();
     if (dialog.open) dialog.close();
     showView(nav.dataset.viewLink, null, true);

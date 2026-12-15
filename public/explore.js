@@ -1,3 +1,4 @@
+import { pageUrl, parsePage } from "./routes.js";
 import { proposalStages } from "./proposals.js";
 import { filterBills } from "./model.js";
 export const stages = [
@@ -129,7 +130,7 @@ export function trackerHash(filters = {}, page = 1) {
       p.set(key, String(v));
   }
   if (page > 1) p.set("page", String(page));
-  return "#federal" + (p.size ? "?" + p : "");
+  return pageUrl("federal", p);
 }
 export function stateChartHash({chart, topic, measure} = {}) {
   const params = new URLSearchParams();
@@ -138,13 +139,12 @@ export function stateChartHash({chart, topic, measure} = {}) {
     if (topic) params.set("topic", topic);
     if (measure) params.set("measure", measure);
   }
-  return "#state-trends" + (params.size ? "?" + params : "");
+  return pageUrl("state-trends", params);
 }
 
 export function routeState(hash) {
-  const [view, query = ""] = String(hash).replace(/^#/, "").split("?"),
-    p = new URLSearchParams(query);
-  if (view === "state-trends" && ["state-rankings", "state-topics", "state-topic-rates", "state-enactment", "state-subcategories", "state-topic-reach", "state-trifectas", "state-officials"].includes(p.get("chart"))) {
+  const [view, p] = parsePage(hash);
+  if (view === "state-trends" && ["state-rankings", "state-topics", "state-topic-rates", "state-enactment", "state-subcategories", "state-topic-reach", "state-trifectas", "state-ai-share"].includes(p.get("chart"))) {
     return {view, chart: p.get("chart"), topic: p.get("topic"), measure: p.get("measure")};
   }
   if (view === "state" || view === "state-trends") return { view };
@@ -285,11 +285,10 @@ export function patternsHash(chamber = "", chart = "") {
   const params = new URLSearchParams();
   if (["House", "Senate"].includes(chamber)) params.set("chamber", chamber);
   if (chart && /^[a-z-]+$/.test(chart)) params.set("chart", chart);
-  return "#trends" + (params.size ? "?" + params : "");
+  return pageUrl("trends", params);
 }
 export function readPatternsHash(hash) {
-  const [view, query = ""] = hash.replace(/^#/, "").split("?"),
-    params = new URLSearchParams(query);
+  const [view, params] = parsePage(hash);
   return {
     view: ["trends", "patterns", "charts"].includes(view)
       ? "charts"
