@@ -118,8 +118,7 @@ function shareOptions(spec, chamber) {
   copy.setAttribute("aria-label", "Copy link to " + spec.title);
   copy.title = "Copy a link to this chart and its current filters";
   copy.onclick = async () => {
-    const url = new URL(location.href);
-    url.hash = spec.shareHash || patternsHash(chamber, spec.id);
+    const url = new URL(spec.shareHash || patternsHash(chamber, spec.id), location.href);
     try {
       await navigator.clipboard.writeText(url.href);
       status.textContent = ["localhost", "127.0.0.1"].includes(url.hostname)

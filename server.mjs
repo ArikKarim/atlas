@@ -1,3 +1,4 @@
+import { pagePaths, nestedPage } from "./public/routes.js";
 import http from "node:http";
 import { readFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
@@ -24,6 +25,8 @@ export const server = http.createServer(async (req, res) => {
       );
     }
     let name = decodeURIComponent(url.pathname);
+    const page = name.slice(1);
+    if (pagePaths.includes(page)) name = "/index.html";
     if (name === "/") name = "/index.html";
     const target = path.resolve(root, "." + name);
     if (!target.startsWith(root + path.sep) && target !== root) {
@@ -32,7 +35,7 @@ export const server = http.createServer(async (req, res) => {
     }
     const data = await readFile(target);
     res.setHeader("Content-Type", contentType(target));
-    res.end(data);
+    res.end(pagePaths.includes(page) ? nestedPage(data.toString(), page) : data);
   } catch {
     res.writeHead(404);
     res.end("Not found");

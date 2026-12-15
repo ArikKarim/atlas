@@ -1,3 +1,4 @@
+import { pagePaths, nestedPage } from "./public/routes.js";
 import http from "node:http";
 import { readFile } from "node:fs/promises";
 import {
@@ -128,6 +129,7 @@ export function createSecureServer({
         return redirect(basePath + "/");
       if (!url.pathname.startsWith(cookiePath)) return send(404, "Not found");
       const route = decodeURIComponent(url.pathname.slice(basePath.length));
+      const isPage = pagePaths.includes(route.slice(1));
       if (!expected) return send(503, "Atlas access is not configured.");
       clean();
       const id = verified(req),
@@ -237,7 +239,7 @@ export function createSecureServer({
       if (!["GET", "HEAD"].includes(req.method))
         return send(405, "Method not allowed.");
       if (!id) {
-        if (route === "/" || route === "/index.html")
+        if (isPage || route === "/" || route === "/index.html")
           return login(200, "", url.pathname + url.search);
         return send(401, "Password required.");
       }
@@ -254,7 +256,7 @@ export function createSecureServer({
           `const button=document.createElement('button');button.className='plain';button.textContent='Lock';button.setAttribute('aria-label','Lock Atlas');button.onclick=async()=>{const r=await fetch(${JSON.stringify(basePath + "/auth/logout")},{method:'POST'});if(r.ok)location.reload()};document.querySelector('header').append(button);`,
           "text/javascript; charset=utf-8",
         );
-      const name = route === "/" ? "/index.html" : route;
+      const name = isPage || route === "/" ? "/index.html" : route;
       if (
         name.includes("\0") ||
         name.includes("\\") ||
@@ -278,7 +280,7 @@ export function createSecureServer({
           /<script(?=[ >])/g,
           `<script nonce="${escape(nonce)}"`,
         );
-        data = Buffer.from(html);
+        data = Buffer.from(isPage ? nestedPage(html, route.slice(1)) : html);
       }
       return send(200, data, contentType(target));
     } catch (error) {

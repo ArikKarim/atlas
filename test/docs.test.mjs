@@ -87,7 +87,7 @@ test("Docs is a main tab and Changelog stays in the footer", async () => {
     footer = html.match(/<footer>[\s\S]*?<\/footer>/)[0];
   assert.ok(nav.includes('data-view="docs"'));
   assert.ok(!nav.includes('data-view="changelog"'));
-  assert.ok(footer.includes('href="#changelog"'));
+  assert.ok(footer.includes('href="./changelog/"'));
 });
 
 test("reading focus changes when the next heading enters the reading area or disclosure heights change", () => {

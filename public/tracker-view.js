@@ -36,6 +36,7 @@ export function renderTracker({
   const records = drafts ? proposals : bills;
   const changeView = (view, selection = {}) => {
     const next = { size: filters.size, ...selection, view };
+    history.pushState(null, "", trackerHash(next));
     renderTracker({ main, bills, families, filters: next, badge, onState, onChart, freshness });
   };
   const topics = [
@@ -250,8 +251,7 @@ export function renderTracker({
           : rows,
       );
     main.querySelector("#copy-view").onclick = async () => {
-      const url = new URL(location.href);
-      url.hash = trackerHash(filters, page);
+      const url = new URL(trackerHash(filters, page), location.href);
       const status = main.querySelector("#view-link-status");
       try {
         await navigator.clipboard.writeText(url.href);
@@ -293,12 +293,14 @@ export function renderTracker({
     if (drafts || e.target.value === "proposals")
       return changeView(e.target.value, { q: filters.q, chamber: filters.chamber });
     filters.view = e.target.value;
+    history.pushState(null, "", trackerHash(filters));
     page = 1;
     renderResults();
   };
   for (const button of main.querySelectorAll("[data-preset]"))
     button.onclick = () => {
       const type = button.dataset.preset;
+      if (drafts || filters.view === "families") history.pushState(null, "", trackerHash());
       filters = {
         size: filters.size,
         ...(type === "engaged"
