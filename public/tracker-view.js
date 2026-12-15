@@ -162,9 +162,11 @@ export function renderTracker({
     }
     const proposalCard = p => `<article class="family-card">
       <div class="family-heading"><h2>${esc(p.title)}</h2><span>${esc(p.stage)} · ${day(p.released)}</span></div>
-      <p>${p.chamber} · ${esc(p.sponsor)} · ${esc(p.primary)}</p>
-      <p>${esc(p.summary)}</p>
-      <a class="text-button" href="${esc(p.source)}" target="_blank" rel="noopener">View official source ↗</a>
+      <div class="proposal-body">
+        <p>${p.chamber} · ${esc(p.sponsor)} · ${esc(p.primary)}</p>
+        <p>${esc(p.summary)}</p>
+        <a class="text-button" href="${esc(p.source)}" target="_blank" rel="noopener">View official source ↗</a>
+      </div>
     </article>`;
     const cell = (b) =>
       `<tr><td class="id-cell"><button class="bill-number" data-bill="${esc(b.id)}">${esc(b.id)}</button><span class="sub">${b.chamber}</span></td><td class="title-cell"><button class="bill-title" data-bill="${esc(b.id)}">${esc(b.title)}</button><span class="sub">Introduced ${day(b.introduced)} · ${esc(b.cosponsorCount)} ${Number(b.cosponsorCount) === 1 ? "cosponsor" : "cosponsors"}</span></td><td class="topic-cell">${esc(b.primary)}${b.secondary ? `<div class="sub">${esc(b.secondary)}</div>` : ""}</td><td>${esc(b.sponsor)}</td><td class="action-cell"><span class="stage-label">${esc(b.stage)}</span><div class="sub">${day(b.lastActionDate)}</div><button class="detail-link" data-bill="${esc(b.id)}" aria-label="Details for ${esc(b.id)}">Details</button></td><td class="engagement-cell">${badge(b)}</td></tr>`;

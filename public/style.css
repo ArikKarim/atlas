@@ -2595,8 +2595,12 @@ a.tag:hover {
   overflow: hidden;
 }
 
-.family-heading {
+.family-heading,
+.proposal-body {
   padding: 18px 20px;
+}
+
+.family-heading {
   border-bottom: 1px solid var(--line);
   background: var(--soft);
 }
@@ -2611,6 +2615,24 @@ a.tag:hover {
 .family-heading > span {
   color: var(--muted);
   font-size: 13px;
+}
+
+.proposal-body {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: start;
+  gap: 12px;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
+.proposal-body p {
+  margin: 0;
+}
+
+.proposal-body p:first-child {
+  color: var(--muted);
+  font-size: 14px;
 }
 
 .family-versions {
@@ -2736,7 +2758,8 @@ a.tag:hover {
     grid-template-columns: 100px 1fr;
   }
 
-  .family-heading {
+  .family-heading,
+  .proposal-body {
     padding: 16px;
   }
 
