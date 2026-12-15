@@ -257,10 +257,6 @@ export function renderState(main, trends = false, route = null) {
     grid.classList.add("overview-grid");
     for (const card of grid.querySelectorAll(".trends-card")) {
       card.classList.add("chart-panel");
-      const attribution = document.createElement("p");
-      attribution.className = "small-note";
-      attribution.textContent = worksheet(card.id) + " · " + sourceNote;
-      card.querySelector(".state-chart-footer").append(attribution);
       card.querySelector(".state-chart-body").classList.add("overview-plot");
       card.querySelector(".state-chart-footer").classList.add("chart-footer");
       card.querySelectorAll(".state-reference").forEach(details => details.classList.add("chart-values"));
