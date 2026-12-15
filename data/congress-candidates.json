@@ -70,7 +70,7 @@
     ],
     "billCount": 17367,
     "summaryVersions": 5628,
-    "trackedBills": 471,
+    "trackedBills": 479,
     "relatedBillChecks": 471,
     "fields": [
       "display title",
@@ -169,7 +169,7 @@
       "pattern": "\\b(?:AI transparency|AI accountability|AI disclosure|AI audits?|AI impact assessments?|AI whistleblowers?|automated decision(?:making|[- ]making)?)\\b"
     }
   ],
-  "candidateCount": 866,
+  "candidateCount": 863,
   "candidates": [
     {
       "id": "H.R.11305",
@@ -3093,9 +3093,9 @@
         "excerpt": "This bill establishes a rebuttable presumption for injunctive relief in patent infringement cases"
       },
       "reviewGroup": "AI impact needs verification",
-      "decision": "pending",
-      "note": "",
-      "reviewedAt": "",
+      "decision": "exclude",
+      "note": "Changes remedies or litigation procedure in patent cases generally. The provisions reviewed establish no specific effect on AI inventions or their deployment. https://www.govinfo.gov/content/pkg/BILLS-119hr1574ih/xml/BILLS-119hr1574ih.xml",
+      "reviewedAt": "2026-12-15T21:42:58.852Z",
       "introduced": "2025-02-25",
       "sponsor": "Moran (R-TX)",
       "latestAction": {
@@ -5945,129 +5945,6 @@
       "materialImpactReview": null
     },
     {
-      "id": "H.R.2657",
-      "title": "Sammy’s Law",
-      "chamber": "House",
-      "evidence": [
-        {
-          "area": "Online Speech & Platform Governance",
-          "field": "summary",
-          "term": "social media",
-          "excerpt": "Sammy’s Law This bill requires large social media platforms to permit certain providers of safety software to monitor and manage the activity of children under the age of 17 on such platforms. Specifically, large soci",
-          "versionDate": "2026-01-23T14:48:06Z"
-        },
-        {
-          "area": "Cybersecurity",
-          "field": "subject",
-          "term": "Computer security",
-          "excerpt": "Business records; Child safety and welfare; Computer security and identity theft; Computers and information technology; Consumer affairs; Digital media; Family relationships; Internet, web applications, social media; Licensi"
-        },
-        {
-          "area": "Online Speech & Platform Governance",
-          "field": "subject",
-          "term": "social media",
-          "excerpt": "ology; Consumer affairs; Digital media; Family relationships; Internet, web applications, social media; Licensing and registrations; Mental health; Product safety and quality; Right of privacy"
-        },
-        {
-          "area": "Privacy & Data Governance",
-          "field": "subject",
-          "term": "privacy",
-          "excerpt": "l media; Licensing and registrations; Mental health; Product safety and quality; Right of privacy"
-        }
-      ],
-      "relatedTo": [],
-      "summary": "Sammy’s Law This bill requires large social media platforms to permit certain providers of safety software to monitor and manage the activity of children under the age of 17 on such platforms. Specifically, large social media platforms must make available a mechanism by which a child or their parent or guardian may permit a provider of safety software to (1) manage the child’s interactions, content, and account settings on the platform; and (2) regularly access the child’s user data. A software provider may only disclose a child’s data under limited circumstances, including to the child’s parent or guardian if the child is experiencing or is at foreseeable risk of experiencing specified harms. Such harms include suicide, eating disorders, sexual abuse, harassment, and academic dishonesty. The provider may only share data necessary for a reasonable parent or caregiver to understand that the child is experiencing or is at risk of harm. To participate, a software provider must register with the Federal Trade Commission, undergo a security review, and demonstrate that, among other requirements, the provider is based in the United States and will use a child's data solely to protect them from harm. Under the bill, a large social media platform is generally a service that enables a child to share content through the internet with other users that the child has become aware of solely through the platform, and which has more than 100 million monthly global active users or generates more than $1 billion in gross annual revenue.",
-      "summaryDate": "2026-01-23T14:48:06Z",
-      "areas": [
-        "Online Speech & Platform Governance"
-      ],
-      "scopeReview": {
-        "scopeVersion": "material-ai-impact-reviewed-v1",
-        "reviewGroup": "AI impact needs verification",
-        "focusAreas": [
-          "Online Speech & Platform Governance"
-        ],
-        "rationale": "Requires social-media APIs and data transfers for third-party child-safety software. AI safety tools could benefit, but the text does not identify an AI implementation; verify a concrete AI-tool or recommendation-control connection.",
-        "basis": "Official-source review · defer · Introduced in House",
-        "excerpt": "3. Definitions: 3. Definitions In this Act: (1) Child The term child means any individual under the age of 17 years who has registered an account with a large social media platform. (2) Commerce The term commerce has the meaning given such term in section 4 of the Federal Trade Commission Act ( 15 U.S.C. 44 ). (3) Commission The term Commission means the Federal Trade Commission. (4) Large social media platform The term large social media platform — (A) means a service— (i) provided through an internet website or a mobile application (or both); (ii) the terms of service of which do not prohibit the use of the service by a child; (iii) with any feature or features that enable a child to share images, text, or video through the internet with other users of the service whom such child has met, identified, or become aware of solely through the use of the service; and (iv) that has more than 100,000,000 monthly global active users or generates more than $1,000,000,000 in gross revenue per year, adjusted yearly for inflation; and (B) does not include— (i) a service that primarily serves— (I) to facilitate— (aa) the sale or provision of professional services; or (bb) the sale of commercial products; or (II) to provide news or information, where the service does not offer the ability for content to be sent by a user directly to a child; or (ii) a service that— (I) has a feature that enables a user who communicates directly with a child through a message (including a text, audio, or video message) not otherwise available to other users of the service to add other users to that message that such chi\n\n4. Providing access to third-party safety software: 4. Providing access to third-party safety software (a) Duty of large social media platform providers (1) In general Not later than 30 days after the effective date of this Act (in the case of a service that is a large social media platform on such effective date) or not later than 30 days after a service becomes a large social media platform (in the case of a service that becomes a large social media platform after such effective date), the large social media platform provider shall create, maintain, and make available to any third-party safety software provider registered with the Commission under subsection (b)(1) a set of third-party-accessible real-time application programming interfaces, including any information necessary to use such interfaces, by which a child (if the child is 13 years of age or older) or a parent or legal guardian of a child may delegate permission to the third-party safety software provider to— (A) manage the online interactions, content, and account settings of such child on the large social media platform on the same terms as such child; and (B) initiate secure transfers of user data from the large social media platform in a commonly-used and machine-readable format to the third-party safety software provider, where the frequency of such transfers may not be limited by the large social media platform provider to less than once per hour. (2) Revocation Once a child or a parent or legal guardian of a child makes a delegation under paragraph (1), the large social media platform provider shall make the application programming interfaces and informat"
-      },
-      "reviewGroup": "AI impact needs verification",
-      "decision": "defer",
-      "note": "Requires social-media APIs and data transfers for third-party child-safety software. AI safety tools could benefit, but the text does not identify an AI implementation; verify a concrete AI-tool or recommendation-control connection. Section(s) 3, 4. https://www.govinfo.gov/content/pkg/BILLS-119hr2657ih/xml/BILLS-119hr2657ih.xml",
-      "reviewedAt": "2026-12-06T00:36:07.072Z",
-      "introduced": "2025-04-03",
-      "sponsor": "Wasserman Schultz (D-FL)",
-      "latestAction": {
-        "date": "2025-12-11",
-        "text": "Forwarded by Subcommittee to Full Committee by Voice Vote."
-      },
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2657",
-      "subjects": [
-        "Business records",
-        "Child safety and welfare",
-        "Computer security and identity theft",
-        "Computers and information technology",
-        "Consumer affairs",
-        "Digital media",
-        "Family relationships",
-        "Internet, web applications, social media",
-        "Licensing and registrations",
-        "Mental health",
-        "Product safety and quality",
-        "Right of privacy"
-      ],
-      "policyArea": "Science, Technology, Communications",
-      "automaticScopeReview": {
-        "scopeVersion": "material-ai-impact-v1",
-        "reviewGroup": "AI impact needs verification",
-        "focusAreas": [
-          "Online Speech & Platform Governance"
-        ],
-        "rationale": "Potential relevance to existing Atlas categories, but material AI impact is not established. Supply a concrete provision-to-AI impact rationale and official citation; category membership alone does not qualify.",
-        "basis": "title / latest summary purpose",
-        "excerpt": "This bill requires large social media platforms to permit certain providers of safety software to monitor and manage the activity of children under the age of 17 on such platforms"
-      },
-      "materialImpactReview": {
-        "title": "Sammy’s Law",
-        "officialTitle": "Sammy’s Law",
-        "decision": "defer",
-        "impactType": "unverified",
-        "focusAreas": [],
-        "rationale": "Requires social-media APIs and data transfers for third-party child-safety software. AI safety tools could benefit, but the text does not identify an AI implementation; verify a concrete AI-tool or recommendation-control connection.",
-        "reviewedAt": "2026-12-06T00:36:07.072Z",
-        "recordUpdatedAt": "2026-10-06T14:43:12Z",
-        "latestActionAtReview": {
-          "date": "2025-12-11",
-          "text": "Forwarded by Subcommittee to Full Committee by Voice Vote."
-        },
-        "summaryDateAtReview": "2026-01-23T14:48:06Z",
-        "source": {
-          "statusUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2657.xml",
-          "textUrl": "https://www.govinfo.gov/content/pkg/BILLS-119hr2657ih/xml/BILLS-119hr2657ih.xml",
-          "version": "Introduced in House",
-          "versionDate": "2025-04-03T04:00:00Z",
-          "sha256": "bdf78cdfc04f139f62845a1d7293ae288df46a797f7eba8825aa7bedbc765af4",
-          "textAvailable": true,
-          "crsSummaryAvailable": true
-        },
-        "sections": [
-          {
-            "section": "3",
-            "heading": "3. Definitions",
-            "excerpt": "3. Definitions In this Act: (1) Child The term child means any individual under the age of 17 years who has registered an account with a large social media platform. (2) Commerce The term commerce has the meaning given such term in section 4 of the Federal Trade Commission Act ( 15 U.S.C. 44 ). (3) Commission The term Commission means the Federal Trade Commission. (4) Large social media platform The term large social media platform — (A) means a service— (i) provided through an internet website or a mobile application (or both); (ii) the terms of service of which do not prohibit the use of the service by a child; (iii) with any feature or features that enable a child to share images, text, or video through the internet with other users of the service whom such child has met, identified, or become aware of solely through the use of the service; and (iv) that has more than 100,000,000 monthly global active users or generates more than $1,000,000,000 in gross revenue per year, adjusted yearly for inflation; and (B) does not include— (i) a service that primarily serves— (I) to facilitate— (aa) the sale or provision of professional services; or (bb) the sale of commercial products; or (II) to provide news or information, where the service does not offer the ability for content to be sent by a user directly to a child; or (ii) a service that— (I) has a feature that enables a user who communicates directly with a child through a message (including a text, audio, or video message) not otherwise available to other users of the service to add other users to that message that such chi",
-            "excerptOffset": 0
-          },
-          {
-            "section": "4",
-            "heading": "4. Providing access to third-party safety software",
-            "excerpt": "4. Providing access to third-party safety software (a) Duty of large social media platform providers (1) In general Not later than 30 days after the effective date of this Act (in the case of a service that is a large social media platform on such effective date) or not later than 30 days after a service becomes a large social media platform (in the case of a service that becomes a large social media platform after such effective date), the large social media platform provider shall create, maintain, and make available to any third-party safety software provider registered with the Commission under subsection (b)(1) a set of third-party-accessible real-time application programming interfaces, including any information necessary to use such interfaces, by which a child (if the child is 13 years of age or older) or a parent or legal guardian of a child may delegate permission to the third-party safety software provider to— (A) manage the online interactions, content, and account settings of such child on the large social media platform on the same terms as such child; and (B) initiate secure transfers of user data from the large social media platform in a commonly-used and machine-readable format to the third-party safety software provider, where the frequency of such transfers may not be limited by the large social media platform provider to less than once per hour. (2) Revocation Once a child or a parent or legal guardian of a child makes a delegation under paragraph (1), the large social media platform provider shall make the application programming interfaces and informat",
-            "excerptOffset": 0
-          }
-        ],
-        "backgroundSources": []
-      }
-    },
-    {
       "id": "H.R.2699",
       "title": "Veterans’ Telecommunication Protection Act",
       "chamber": "House",
@@ -6848,76 +6725,6 @@
         "rationale": "Potential relevance to existing Atlas categories, but material AI impact is not established. Supply a concrete provision-to-AI impact rationale and official citation; category membership alone does not qualify.",
         "basis": "title / latest summary purpose",
         "excerpt": "This bill provides statutory authority for a grant program that supports the provision of technical assistance and training to facilitate rural broadband expansion"
-      },
-      "materialImpactReview": null
-    },
-    {
-      "id": "H.R.3152",
-      "title": "Patent Eligibility Restoration Act of 2025",
-      "chamber": "House",
-      "evidence": [
-        {
-          "area": "Intellectual Property",
-          "field": "title",
-          "term": "Patent",
-          "excerpt": "Patent Eligibility Restoration Act of 2025"
-        },
-        {
-          "area": "Intellectual Property",
-          "field": "summary",
-          "term": "Patent",
-          "excerpt": "Patent Eligibility Restoration Act of 2025 This bill amends the law relating to patent subject matter eligibility to establish that only specified subject matter (e.g., a natural p",
-          "versionDate": "2026-01-22T17:43:13Z"
-        },
-        {
-          "area": "Intellectual Property",
-          "field": "subject",
-          "term": "Intellectual property",
-          "excerpt": "Intellectual property; Judicial procedure and administration; Judicial review and appeals"
-        }
-      ],
-      "relatedTo": [],
-      "summary": "Patent Eligibility Restoration Act of 2025 This bill amends the law relating to patent subject matter eligibility to establish that only specified subject matter (e.g., a natural process wholly independent of human activity) is ineligible for patenting. (Currently, subject matter eligibility is determined by examining whether the claimed invention is directed to certain ineligible categories, and if so, whether there is an inventive concept. Subject matter eligibility is one of several requirements that an invention must satisfy in order to receive patent protection.) Under this bill, an invention shall be considered to involve patent-ineligible subject matter only if it falls within specified categories, such as (1) a mathematical formula that is not part of a useful process, machine, manufacture, or composition; (2) a mental process that is performed solely in the human mind; or (3) an unmodified human gene as the gene exists in the human body.",
-      "summaryDate": "2026-01-22T17:43:13Z",
-      "areas": [
-        "Intellectual Property"
-      ],
-      "scopeReview": {
-        "scopeVersion": "material-ai-impact-v1",
-        "reviewGroup": "AI impact needs verification",
-        "focusAreas": [
-          "Intellectual Property"
-        ],
-        "rationale": "Potential relevance to existing Atlas categories, but material AI impact is not established. Supply a concrete provision-to-AI impact rationale and official citation; category membership alone does not qualify.",
-        "basis": "title / latest summary purpose",
-        "excerpt": "This bill amends the law relating to patent subject matter eligibility to establish that only specified subject matter (e"
-      },
-      "reviewGroup": "AI impact needs verification",
-      "decision": "pending",
-      "note": "",
-      "reviewedAt": "",
-      "introduced": "2025-05-01",
-      "sponsor": "Kiley (R-CA)",
-      "latestAction": {
-        "date": "2025-05-01",
-        "text": "Referred to the House Committee on the Judiciary."
-      },
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3152",
-      "subjects": [
-        "Intellectual property",
-        "Judicial procedure and administration",
-        "Judicial review and appeals"
-      ],
-      "policyArea": "Commerce",
-      "automaticScopeReview": {
-        "scopeVersion": "material-ai-impact-v1",
-        "reviewGroup": "AI impact needs verification",
-        "focusAreas": [
-          "Intellectual Property"
-        ],
-        "rationale": "Potential relevance to existing Atlas categories, but material AI impact is not established. Supply a concrete provision-to-AI impact rationale and official citation; category membership alone does not qualify.",
-        "basis": "title / latest summary purpose",
-        "excerpt": "This bill amends the law relating to patent subject matter eligibility to establish that only specified subject matter (e"
       },
       "materialImpactReview": null
     },
@@ -16200,9 +16007,9 @@
         "excerpt": "American Copyright Protection Act of 2026"
       },
       "reviewGroup": "AI impact needs verification",
-      "decision": "pending",
-      "note": "",
-      "reviewedAt": "",
+      "decision": "exclude",
+      "note": "Sets procedures for blocking or designating foreign piracy sites. The legal trigger is copyright piracy. The provisions reviewed establish no specific change to AI training, model outputs, or access to training material. https://www.govinfo.gov/content/pkg/BILLS-119hr10364ih/xml/BILLS-119hr10364ih.xml",
+      "reviewedAt": "2026-12-15T21:42:58.852Z",
       "introduced": "2026-09-14",
       "sponsor": "Issa (R-CA)",
       "latestAction": {
@@ -16253,9 +16060,9 @@
         "excerpt": "Deterring Extraterritorial Foreign Exploitation of Networks Damaging Intellectual Property (DEFEND IP) Act of 2026"
       },
       "reviewGroup": "AI impact needs verification",
-      "decision": "pending",
-      "note": "",
-      "reviewedAt": "",
+      "decision": "exclude",
+      "note": "Sets procedures for blocking or designating foreign piracy sites. The legal trigger is copyright piracy. The provisions reviewed establish no specific change to AI training, model outputs, or access to training material. https://www.govinfo.gov/content/pkg/BILLS-119hr10575ih/xml/BILLS-119hr10575ih.xml",
+      "reviewedAt": "2026-12-15T21:42:58.852Z",
       "introduced": "2026-09-24",
       "sponsor": "Lofgren (D-CA)",
       "latestAction": {
@@ -18243,9 +18050,9 @@
         "excerpt": "This bill establishes a rebuttable presumption for injunctive relief in patent infringement cases"
       },
       "reviewGroup": "AI impact needs verification",
-      "decision": "pending",
-      "note": "",
-      "reviewedAt": "",
+      "decision": "exclude",
+      "note": "Changes remedies or litigation procedure in patent cases generally. The provisions reviewed establish no specific effect on AI inventions or their deployment. https://www.govinfo.gov/content/pkg/BILLS-119s708is/xml/BILLS-119s708is.xml",
+      "reviewedAt": "2026-12-15T21:42:58.852Z",
       "introduced": "2025-02-25",
       "sponsor": "Coons (D-DE)",
       "latestAction": {
@@ -20050,76 +19857,6 @@
         "rationale": "Potential relevance to existing Atlas categories, but material AI impact is not established. Supply a concrete provision-to-AI impact rationale and official citation; category membership alone does not qualify.",
         "basis": "title / latest summary purpose",
         "excerpt": "This bill generally prohibits the President, Vice President, and Members of Congress (and their spouses and dependents) from owning, acquiring, or selling certain investments, including individual stocks and digital assets"
-      },
-      "materialImpactReview": null
-    },
-    {
-      "id": "S.1546",
-      "title": "Patent Eligibility Restoration Act of 2025",
-      "chamber": "Senate",
-      "evidence": [
-        {
-          "area": "Intellectual Property",
-          "field": "title",
-          "term": "Patent",
-          "excerpt": "Patent Eligibility Restoration Act of 2025"
-        },
-        {
-          "area": "Intellectual Property",
-          "field": "summary",
-          "term": "Patent",
-          "excerpt": "Patent Eligibility Restoration Act of 2025 This bill amends the law relating to patent subject matter eligibility to establish that only specified subject matter (e.g., a natural p",
-          "versionDate": "2026-01-23T00:01:44Z"
-        },
-        {
-          "area": "Intellectual Property",
-          "field": "subject",
-          "term": "Intellectual property",
-          "excerpt": "Intellectual property; Judicial procedure and administration; Judicial review and appeals"
-        }
-      ],
-      "relatedTo": [],
-      "summary": "Patent Eligibility Restoration Act of 2025 This bill amends the law relating to patent subject matter eligibility to establish that only specified subject matter (e.g., a natural process wholly independent of human activity) is ineligible for patenting. (Currently, subject matter eligibility is determined by examining whether the claimed invention is directed to certain ineligible categories, and if so, whether there is an inventive concept. Subject matter eligibility is one of several requirements that an invention must satisfy in order to receive patent protection.) Under this bill, an invention shall be considered to involve patent-ineligible subject matter only if it falls within specified categories, such as (1) a mathematical formula that is not part of a useful process, machine, manufacture, or composition; (2) a mental process that is performed solely in the human mind; or (3) an unmodified human gene as the gene exists in the human body.",
-      "summaryDate": "2026-01-23T00:01:44Z",
-      "areas": [
-        "Intellectual Property"
-      ],
-      "scopeReview": {
-        "scopeVersion": "material-ai-impact-v1",
-        "reviewGroup": "AI impact needs verification",
-        "focusAreas": [
-          "Intellectual Property"
-        ],
-        "rationale": "Potential relevance to existing Atlas categories, but material AI impact is not established. Supply a concrete provision-to-AI impact rationale and official citation; category membership alone does not qualify.",
-        "basis": "title / latest summary purpose",
-        "excerpt": "This bill amends the law relating to patent subject matter eligibility to establish that only specified subject matter (e"
-      },
-      "reviewGroup": "AI impact needs verification",
-      "decision": "pending",
-      "note": "",
-      "reviewedAt": "",
-      "introduced": "2025-05-01",
-      "sponsor": "Tillis (R-NC)",
-      "latestAction": {
-        "date": "2025-10-08",
-        "text": "Senate Subcommittee on Intellectual Property. Hearings held. With printed Hearing: S.Hrg. 119-282."
-      },
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1546",
-      "subjects": [
-        "Intellectual property",
-        "Judicial procedure and administration",
-        "Judicial review and appeals"
-      ],
-      "policyArea": "Commerce",
-      "automaticScopeReview": {
-        "scopeVersion": "material-ai-impact-v1",
-        "reviewGroup": "AI impact needs verification",
-        "focusAreas": [
-          "Intellectual Property"
-        ],
-        "rationale": "Potential relevance to existing Atlas categories, but material AI impact is not established. Supply a concrete provision-to-AI impact rationale and official citation; category membership alone does not qualify.",
-        "basis": "title / latest summary purpose",
-        "excerpt": "This bill amends the law relating to patent subject matter eligibility to establish that only specified subject matter (e"
       },
       "materialImpactReview": null
     },
@@ -23685,9 +23422,9 @@
         "excerpt": "Satellite and Telecommunications Streamlining Act"
       },
       "reviewGroup": "AI impact needs verification",
-      "decision": "pending",
-      "note": "",
-      "reviewedAt": "",
+      "decision": "exclude",
+      "note": "Changes satellite or radiofrequency licensing. The provisions reviewed establish no specific effect on AI compute infrastructure, deployment, or access. https://www.govinfo.gov/content/pkg/BILLS-119s3639rs/xml/BILLS-119s3639rs.xml",
+      "reviewedAt": "2026-12-15T21:42:58.852Z",
       "introduced": "2026-01-14",
       "sponsor": "Cruz (R-TX)",
       "latestAction": {
@@ -33250,9 +32987,9 @@
         "excerpt": "This bill addresses various issues relating to the U"
       },
       "reviewGroup": "Incidental or unsupported match",
-      "decision": "pending",
-      "note": "",
-      "reviewedAt": "",
+      "decision": "exclude",
+      "note": "Changes administrative patent challenges and USPTO operations. Findings cite the National Security Commission on AI, but the operative provisions establish no distinct change in AI patent eligibility or use. https://www.govinfo.gov/content/pkg/BILLS-119hr3160ih/xml/BILLS-119hr3160ih.xml",
+      "reviewedAt": "2026-12-15T21:42:58.852Z",
       "introduced": "2025-05-01",
       "sponsor": "Moran (R-TX)",
       "latestAction": {
@@ -49399,9 +49136,9 @@
         "excerpt": "This bill addresses various issues relating to the U"
       },
       "reviewGroup": "Incidental or unsupported match",
-      "decision": "pending",
-      "note": "",
-      "reviewedAt": "",
+      "decision": "exclude",
+      "note": "Changes administrative patent challenges and USPTO operations. Findings cite the National Security Commission on AI, but the operative provisions establish no distinct change in AI patent eligibility or use. https://www.govinfo.gov/content/pkg/BILLS-119s1553is/xml/BILLS-119s1553is.xml",
+      "reviewedAt": "2026-12-15T21:42:58.852Z",
       "introduced": "2025-05-01",
       "sponsor": "Coons (D-DE)",
       "latestAction": {
@@ -55529,7 +55266,7 @@
     }
   ],
   "scopeVersion": "material-ai-impact-v1",
-  "scopeScreenedAt": "2026-12-15T18:59:43.798Z",
+  "scopeScreenedAt": "2026-12-15T21:42:58.852Z",
   "focusDefinitions": {
     "AI Economy, Competition & Innovation": "Competition, market access, commercial innovation, investment, and economic incentives related to AI or the broader digital economy.",
     "AI Regulation & Governance": "Cross-sector AI regulatory frameworks, liability, preemption, regulatory sandboxes, and public oversight or ethical governance.",
@@ -55557,7 +55294,7 @@
   "materialImpactReview": {
     "reviewedAt": "2026-12-06T00:36:07.072Z",
     "counts": {
-      "defer": 26,
+      "defer": 25,
       "exclude": 95
     },
     "backgroundSources": {

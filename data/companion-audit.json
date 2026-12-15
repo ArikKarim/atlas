@@ -587,6 +587,27 @@
         "S.5640"
       ],
       "relationship": "Reviewed companion"
+    },
+    {
+      "ids": [
+        "H.R.3149",
+        "S.1586"
+      ],
+      "relationship": "Identical bill"
+    },
+    {
+      "ids": [
+        "H.R.3152",
+        "S.1546"
+      ],
+      "relationship": "Identical bill"
+    },
+    {
+      "ids": [
+        "H.R.3447",
+        "S.1705"
+      ],
+      "relationship": "Related bill"
     }
   ],
   "warnings": [

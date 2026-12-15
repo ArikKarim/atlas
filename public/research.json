@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "focusReviewedAt": "2026-12-06T00:44:26.891Z",
+  "focusReviewedAt": "2026-12-15T21:42:58.852Z",
   "definitions": {
     "AI Economy, Competition & Innovation": "Competition, market access, commercial innovation, investment, and economic incentives related to AI or the broader digital economy.",
     "AI Regulation & Governance": "Cross-sector AI regulatory frameworks, liability, preemption, regulatory sandboxes, and public oversight or ethical governance.",
@@ -314,9 +314,97 @@
     "S.5594": "2026-12-06T00:44:26.891Z",
     "S.5645": "2026-12-06T00:44:26.891Z",
     "S.5653": "2026-12-06T00:44:26.891Z",
-    "S.5658": "2026-12-06T00:44:26.891Z"
+    "S.5658": "2026-12-06T00:44:26.891Z",
+    "S.5252": "2026-12-15T21:42:58.852Z",
+    "H.R.4776": "2026-12-15T21:42:58.852Z",
+    "H.R.3152": "2026-12-15T21:42:58.852Z",
+    "S.1546": "2026-12-15T21:42:58.852Z",
+    "H.R.2657": "2026-12-15T21:42:58.852Z",
+    "S.1586": "2026-12-15T21:42:58.852Z",
+    "H.R.3149": "2026-12-15T21:42:58.852Z",
+    "H.R.3209": "2026-12-15T21:42:58.852Z"
   },
   "events": [
+    {
+      "date": "2026-12-15T21:42:58.852Z",
+      "kind": "Coverage expansion",
+      "title": "SIIA third-quarter filing review",
+      "description": "Reviewed 54 distinct bill references. Added eight bills with material AI effects and linked newly documented lobbying activity to the filing.",
+      "changes": [
+        {
+          "id": "S.5252",
+          "reason": "The Blocking Large-scale Adversarial Distillation Efforts Act of 2026 targets unauthorized replication of closed AI models and the networks that facilitate it.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/5252",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s5252is/xml/BILLS-119s5252is.xml"
+          ]
+        },
+        {
+          "id": "H.R.4776",
+          "reason": "CRS identifies the House bill as affecting federal permitting for energy infrastructure that supplies data centers, including facilities supporting AI workloads.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/4776",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr4776eh/xml/BILLS-119hr4776eh.xml",
+            "https://www.congress.gov/crs-product/R48762"
+          ]
+        },
+        {
+          "id": "H.R.3152",
+          "reason": "The revised eligibility test applies directly to AI methods claimed as part of a useful process or machine. The sponsors specifically identify AI inventions as affected.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/3152",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr3152ih/xml/BILLS-119hr3152ih.xml",
+            "https://www.tillis.senate.gov/2025/5/tillis-coons-kiley-and-peters-reintroduce-landmark-legislation-to-restore-american-innovation"
+          ]
+        },
+        {
+          "id": "S.1546",
+          "reason": "The revised eligibility test applies directly to AI methods claimed as part of a useful process or machine. The sponsors specifically identify AI inventions as affected.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/1546",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s1546is/xml/BILLS-119s1546is.xml",
+            "https://www.tillis.senate.gov/2025/5/tillis-coons-kiley-and-peters-reintroduce-landmark-legislation-to-restore-american-innovation"
+          ]
+        },
+        {
+          "id": "H.R.2657",
+          "reason": "The required data interface would allow AI monitoring tools to analyze messages for risks to children. Bark identifies the access limits addressed by this bill and documents its use of machine learning.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/2657",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr2657ih/xml/BILLS-119hr2657ih.xml",
+            "https://www.bark.us/blog/sammys-law/",
+            "https://support.bark.us/en/articles/13461068-how-does-monitoring-work"
+          ]
+        },
+        {
+          "id": "S.1586",
+          "reason": "Parental approval becomes a condition for a minor to download a covered mobile AI app, and chatbot developers must check the store’s age and consent signals. ChatGPT is one such mobile distribution example.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/1586",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s1586is/xml/BILLS-119s1586is.xml",
+            "https://play.google.com/store/apps/details?id=com.openai.chatgpt"
+          ]
+        },
+        {
+          "id": "H.R.3149",
+          "reason": "Parental approval becomes a condition for a minor to download a covered mobile AI app, and chatbot developers must check the store’s age and consent signals. ChatGPT is one such mobile distribution example.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/3149",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr3149ih/xml/BILLS-119hr3149ih.xml",
+            "https://play.google.com/store/apps/details?id=com.openai.chatgpt"
+          ]
+        },
+        {
+          "id": "H.R.3209",
+          "reason": "The default digital-assistant setting determines which AI assistant a phone invokes. Section 2 gives competing apps a right to default selection and equivalent interface access.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/house-bill/3209",
+            "https://www.govinfo.gov/content/pkg/BILLS-119hr3209ih/xml/BILLS-119hr3209ih.xml",
+            "https://support.google.com/gemini/answer/14554984"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-06T01:06:23.883Z",
       "kind": "Engagement review",
@@ -3403,6 +3491,22 @@
     "S.5594": "2026-12-06T01:06:23.883Z",
     "S.5645": "2026-12-06T01:06:23.883Z",
     "S.5653": "2026-12-06T01:06:23.883Z",
-    "S.5658": "2026-12-06T01:06:23.883Z"
+    "S.5658": "2026-12-06T01:06:23.883Z",
+    "H.R.9914": "2026-12-15T21:42:58.852Z",
+    "H.R.4776": "2026-12-15T21:42:58.852Z",
+    "H.R.3209": "2026-12-15T21:42:58.852Z",
+    "H.R.2657": "2026-12-15T21:42:58.852Z",
+    "H.R.3149": "2026-12-15T21:42:58.852Z",
+    "H.R.6875": "2026-12-15T21:42:58.852Z",
+    "H.R.8170": "2026-12-15T21:42:58.852Z",
+    "H.R.10025": "2026-12-15T21:42:58.852Z",
+    "H.R.3152": "2026-12-15T21:42:58.852Z",
+    "S.5105": "2026-12-15T21:42:58.852Z",
+    "S.5252": "2026-12-15T21:42:58.852Z",
+    "S.1748": "2026-12-15T21:42:58.852Z",
+    "S.1586": "2026-12-15T21:42:58.852Z",
+    "S.3519": "2026-12-15T21:42:58.852Z",
+    "S.4281": "2026-12-15T21:42:58.852Z",
+    "S.1546": "2026-12-15T21:42:58.852Z"
   }
 }

@@ -41,9 +41,9 @@ test("published expansion is all-or-nothing and preserves each separately introd
   const bills=normalize(await read("public/bills.json")),ids=new Set(bills.map(b=>b.id)),imported=plan.additions.filter(b=>ids.has(b.id));
   assert.ok(imported.length===0||imported.length===158);
   if(!imported.length)return;
-  assert.equal(bills.length,471);
+  assert.equal(bills.length,479);
   const snapshot=await read("public/congress-data.json"),lifecycle=await read("public/lifecycle.json");
-  for(const b of imported){const row=bills.find(v=>v.id===b.id);assert.equal(row.summary,b.summary);assert.equal(row.primary,b.primary);assert.equal(row.engagement,"");assert.equal(snapshot.records[b.id].status,"verified");assert.ok(lifecycle.records[b.id].actions.length);}
+  for(const b of imported){const row=bills.find(v=>v.id===b.id);assert.equal(row.summary,b.summary);assert.equal(row.primary,b.primary);assert.equal(row.engagement,b.id==="H.R.10025"?"Engaged, not endorsed.":"");assert.equal(snapshot.records[b.id].status,"verified");assert.ok(lifecycle.records[b.id].actions.length);}
   assert.ok(ids.has("H.R.8479")&&ids.has("H.R.8893"),'same title, separate House introductions');
 });
 

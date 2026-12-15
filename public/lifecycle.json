@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-15T18:43:21.822Z",
-  "trackedCount": 471,
+  "checkedAt": "2026-12-15T21:42:58.852Z",
+  "trackedCount": 479,
   "records": {
     "H.R.1495": {
       "id": "H.R.1495",
@@ -20475,6 +20475,511 @@
           "text": "Introduced in Senate",
           "type": "IntroReferral",
           "code": "10000",
+          "source": "Library of Congress"
+        }
+      ]
+    },
+    "S.5252": {
+      "id": "S.5252",
+      "stage": "Introduced",
+      "checkedAt": "2026-12-15T21:42:58.852Z",
+      "latestActionDate": "2026-08-05",
+      "actions": [
+        {
+          "date": "2026-08-05",
+          "text": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+          "type": "IntroReferral",
+          "code": "",
+          "source": "Senate"
+        },
+        {
+          "date": "2026-08-05",
+          "text": "Introduced in Senate",
+          "type": "IntroReferral",
+          "code": "10000",
+          "source": "Library of Congress"
+        }
+      ]
+    },
+    "H.R.4776": {
+      "id": "H.R.4776",
+      "stage": "Passed House",
+      "checkedAt": "2026-12-15T21:42:58.852Z",
+      "latestActionDate": "2025-12-18",
+      "actions": [
+        {
+          "date": "2025-07-25",
+          "text": "Referred to the House Committee on Natural Resources.",
+          "type": "IntroReferral",
+          "code": "H11100",
+          "source": "House floor actions"
+        },
+        {
+          "date": "2025-07-25",
+          "text": "Introduced in House",
+          "type": "IntroReferral",
+          "code": "Intro-H",
+          "source": "Library of Congress"
+        },
+        {
+          "date": "2025-07-25",
+          "text": "Introduced in House",
+          "type": "IntroReferral",
+          "code": "1000",
+          "source": "Library of Congress"
+        },
+        {
+          "date": "2025-09-10",
+          "text": "Committee Hearings Held",
+          "type": "Committee",
+          "code": "",
+          "source": "House committee actions"
+        },
+        {
+          "date": "2025-11-20",
+          "text": "Ordered to be Reported in the Nature of a Substitute (Amended) by the Yeas and Nays: 25 - 18.",
+          "type": "Committee",
+          "code": "",
+          "source": "House committee actions"
+        },
+        {
+          "date": "2025-11-20",
+          "text": "Committee Consideration and Mark-up Session Held",
+          "type": "Committee",
+          "code": "",
+          "source": "House committee actions"
+        },
+        {
+          "date": "2025-12-04",
+          "text": "Placed on the Union Calendar, Calendar No. 344.",
+          "type": "Calendars",
+          "code": "H12410",
+          "source": "House floor actions"
+        },
+        {
+          "date": "2025-12-04",
+          "text": "Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-395.",
+          "type": "Committee",
+          "code": "H12200",
+          "source": "House floor actions"
+        },
+        {
+          "date": "2025-12-04",
+          "text": "Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-395.",
+          "type": "Committee",
+          "code": "5000",
+          "source": "Library of Congress"
+        },
+        {
+          "date": "2025-12-15",
+          "text": "Supplemental report filed by the Committee on Natural Resources, H. Rept. 119-395, Part II.",
+          "type": "Committee",
+          "code": "H12210",
+          "source": "House floor actions"
+        },
+        {
+          "date": "2025-12-15",
+          "text": "Supplemental report filed by the Committee on Natural Resources, H. Rept. 119-395, Part II.",
+          "type": "Committee",
+          "code": "5000",
+          "source": "Library of Congress"
+        },
+        {
+          "date": "2025-12-16",
+          "text": "Rules Committee Resolution H. Res. 951 Reported to House. Rule provides for consideration of H.R. 4776, H.R. 1366, H.R. 845, H.R. 3616, H.R. 3632 and H.R. 4371. The resolution provides for consideration of H.R. 4776, under a structured rule and H.R. 1366, H.R. 845, H.R. 3616, H.R. 3632, and H.R. 4371 under a closed rule. The resolution provides one motion to recommit on each bill.",
+          "type": "Floor",
+          "code": "H1L210",
+          "source": "House floor actions"
+        },
+        {
+          "date": "2025-12-18",
+          "text": "Received in the Senate and Read twice and referred to the Committee on Environment and Public Works.",
+          "type": "IntroReferral",
+          "code": "",
+          "source": "Senate"
+        },
+        {
+          "date": "2025-12-18",
+          "text": "Motion to reconsider laid on the table Agreed to without objection.",
+          "type": "Floor",
+          "code": "H38310",
+          "source": "House floor actions"
+        },
+        {
+          "date": "2025-12-18",
+          "text": "On passage Passed by the Yeas and Nays: 221 - 196 (Roll no. 356). (text of amendment in the nature of a substitute: CR H6037-6040)",
+          "type": "Floor",
+          "code": "H37100",
+          "source": "House floor actions"
+        },
+        {
+          "date": "2025-12-18",
+          "text": "Passed/agreed to in House: On passage Passed by the Yeas and Nays: 221 - 196 (Roll no. 356).",
+          "type": "Floor",
+          "code": "8000",
+          "source": "Library of Congress"
+        },
+        {
+          "date": "2025-12-18",
+          "text": "On motion to recommit Failed by the Yeas and Nays: 206 - 211 (Roll no. 355).",
+          "type": "Floor",
+          "code": "H36210",
+          "source": "House floor actions"
+        },
+        {
+          "date": "2025-12-18",
+          "text": "The previous question on the motion to recommit was ordered pursuant to clause 2(b) of rule XIX.",
+          "type": "Floor",
+          "code": "H8A000",
+          "source": "House floor actions"
+        },
+        {
+          "date": "2025-12-18",
+          "text": "Ms. Lee (NV) moved to recommit to the Committee on Natural Resources. (text: CR H6068)",
+          "type": "Floor",
+          "code": "H36200",
+          "source": "House floor actions"
+        },
+        {
+          "date": "2025-12-18",
+          "text": "The previous question was ordered pursuant to the rule.",
+          "type": "Floor",
+          "code": "H35000",
+          "source": "House floor actions"
+        },
+        {
+          "date": "2025-12-18",
+          "text": "The House rose from the Committee of the Whole House on the state of the Union to report H.R. 4776.",
+          "type": "Floor",
+          "code": "H32600",
+          "source": "House floor actions"
+        },
+        {
+          "date": "2025-12-18",
+          "text": "The House resolved into Committee of the Whole House on the state of the Union for further consideration.",
+          "type": "Floor",
+          "code": "H32050",
+          "source": "House floor actions"
+        },
+        {
+          "date": "2025-12-18",
+          "text": "Considered as unfinished business. (consideration: CR H6065-6069)",
+          "type": "Floor",
+          "code": "H30000",
+          "source": "House floor actions"
+        },
+        {
+          "date": "2025-12-18",
+          "text": "Committee of the Whole House on the state of the Union rises leaving H.R. 4776 as unfinished business.",
+          "type": "Floor",
+          "code": "H32700",
+          "source": "House floor actions"
+        },
+        {
+          "date": "2025-12-18",
+          "text": "On motion that the committee rise Agreed to by voice vote.",
+          "type": "Floor",
+          "code": "H32341",
+          "source": "House floor actions"
+        },
+        {
+          "date": "2025-12-18",
+          "text": "Mr. Westerman moved that the committee rise.",
+          "type": "Floor",
+          "code": "H32340",
+          "source": "House floor actions"
+        },
+        {
+          "date": "2025-12-18",
+          "text": "POSTPONED PROCEEDINGS - At the conclusion of debate on the Roy amendment No. 6, the Chair put the question on agreeing to the amendment and by voice vote, announced the ayes had prevailed. Mr. Huffman demanded a recorded vote and the Chair postponed further proceedings until a time to be announced.",
+          "type": "Floor",
+          "code": "H8D000",
+          "source": "House floor actions"
+        },
+        {
+          "date": "2025-12-18",
+          "text": "DEBATE - Pursuant to the provisions of H. Res. 951, the Committee of the Whole proceeded with 10 minutes of debate on the Roy amendment No. 6.",
+          "type": "Floor",
+          "code": "H8D000",
+          "source": "House floor actions"
+        },
+        {
+          "date": "2025-12-18",
+          "text": "POSTPONED PROCEEDINGS - At the conclusion of debate on the Roy amendment No. 5, the Chair put the question on agreeing to the amendment and by voice vote, announced the ayes had prevailed. Mr. Huffman demanded a recorded vote and the Chair postponed further proceedings until a time to be announced.",
+          "type": "Floor",
+          "code": "H8D000",
+          "source": "House floor actions"
+        },
+        {
+          "date": "2025-12-18",
+          "text": "DEBATE - Pursuant to the provisions of H. Res. 951, the Committee of the Whole proceeded with 10 minutes of debate on the Roy amendment No. 5.",
+          "type": "Floor",
+          "code": "H8D000",
+          "source": "House floor actions"
+        },
+        {
+          "date": "2025-12-18",
+          "text": "POSTPONED PROCEEDINGS - At the conclusion of debate on the Clyde amendment No. 1, the Chair put the question on agreeing to the amendment and by voice vote, announced the ayes had prevailed. Mr. Huffman demanded a recorded vote and the Chair postponed further proceedings until a time to be announced.",
+          "type": "Floor",
+          "code": "H8D000",
+          "source": "House floor actions"
+        },
+        {
+          "date": "2025-12-18",
+          "text": "DEBATE - Pursuant to the provisions of H. Res. 951, the Committee of the Whole proceeded with 10 minutes of debate on the Clyde amendment No. 1.",
+          "type": "Floor",
+          "code": "H8D000",
+          "source": "House floor actions"
+        },
+        {
+          "date": "2025-12-18",
+          "text": "GENERAL DEBATE - The Committee of the Whole resumed general debate on H.R. 4776.",
+          "type": "Floor",
+          "code": "H8D000",
+          "source": "House floor actions"
+        },
+        {
+          "date": "2025-12-18",
+          "text": "GENERAL DEBATE - The Committee of the Whole proceeded with one hour of general debate on H.R. 4776.",
+          "type": "Floor",
+          "code": "H8D000",
+          "source": "House floor actions"
+        },
+        {
+          "date": "2025-12-18",
+          "text": "House resolved itself into the Committee of the Whole House on the state of the Union pursuant to H. Res. 951 and Rule XVIII.",
+          "type": "Floor",
+          "code": "H32020",
+          "source": "House floor actions"
+        },
+        {
+          "date": "2025-12-18",
+          "text": "The Speaker designated the Honorable Carol D. Miller to act as Chairwoman of the Committee.",
+          "type": "Floor",
+          "code": "H32400",
+          "source": "House floor actions"
+        },
+        {
+          "date": "2025-12-18",
+          "text": "Rule provides for consideration of H.R. 4776, H.R. 1366, H.R. 845, H.R. 3616, H.R. 3632 and H.R. 4371. The resolution provides for consideration of H.R. 4776, under a structured rule and H.R. 1366, H.R. 845, H.R. 3616, H.R. 3632, and H.R. 4371 under a closed rule. The resolution provides one motion to recommit on each bill.",
+          "type": "Floor",
+          "code": "H8D000",
+          "source": "House floor actions"
+        },
+        {
+          "date": "2025-12-18",
+          "text": "Considered under the provisions of rule H. Res. 951. (consideration: CR H6029-6044)",
+          "type": "Floor",
+          "code": "H30000",
+          "source": "House floor actions"
+        }
+      ]
+    },
+    "H.R.3152": {
+      "id": "H.R.3152",
+      "stage": "Introduced",
+      "checkedAt": "2026-12-15T21:42:58.852Z",
+      "latestActionDate": "2025-05-01",
+      "actions": [
+        {
+          "date": "2025-05-01",
+          "text": "Referred to the House Committee on the Judiciary.",
+          "type": "IntroReferral",
+          "code": "H11100",
+          "source": "House floor actions"
+        },
+        {
+          "date": "2025-05-01",
+          "text": "Introduced in House",
+          "type": "IntroReferral",
+          "code": "Intro-H",
+          "source": "Library of Congress"
+        },
+        {
+          "date": "2025-05-01",
+          "text": "Introduced in House",
+          "type": "IntroReferral",
+          "code": "1000",
+          "source": "Library of Congress"
+        }
+      ]
+    },
+    "S.1546": {
+      "id": "S.1546",
+      "stage": "Committee action",
+      "checkedAt": "2026-12-15T21:42:58.852Z",
+      "latestActionDate": "2025-10-08",
+      "actions": [
+        {
+          "date": "2025-05-01",
+          "text": "Read twice and referred to the Committee on the Judiciary.",
+          "type": "IntroReferral",
+          "code": "",
+          "source": "Senate"
+        },
+        {
+          "date": "2025-05-01",
+          "text": "Introduced in Senate",
+          "type": "IntroReferral",
+          "code": "10000",
+          "source": "Library of Congress"
+        },
+        {
+          "date": "2025-10-08",
+          "text": "Senate Subcommittee on Intellectual Property. Hearings held. With printed Hearing: S.Hrg. 119-282.",
+          "type": "Committee",
+          "code": "",
+          "source": "Senate"
+        }
+      ]
+    },
+    "H.R.2657": {
+      "id": "H.R.2657",
+      "stage": "Committee action",
+      "checkedAt": "2026-12-15T21:42:58.852Z",
+      "latestActionDate": "2025-12-11",
+      "actions": [
+        {
+          "date": "2025-04-03",
+          "text": "Referred to the Subcommittee on Commerce, Manufacturing, and Trade.",
+          "type": "Committee",
+          "code": "",
+          "source": "House committee actions"
+        },
+        {
+          "date": "2025-04-03",
+          "text": "Referred to the House Committee on Energy and Commerce.",
+          "type": "IntroReferral",
+          "code": "H11100",
+          "source": "House floor actions"
+        },
+        {
+          "date": "2025-04-03",
+          "text": "Introduced in House",
+          "type": "IntroReferral",
+          "code": "Intro-H",
+          "source": "Library of Congress"
+        },
+        {
+          "date": "2025-04-03",
+          "text": "Introduced in House",
+          "type": "IntroReferral",
+          "code": "1000",
+          "source": "Library of Congress"
+        },
+        {
+          "date": "2025-12-11",
+          "text": "Forwarded by Subcommittee to Full Committee by Voice Vote.",
+          "type": "Committee",
+          "code": "",
+          "source": "House committee actions"
+        },
+        {
+          "date": "2025-12-11",
+          "text": "Subcommittee Consideration and Mark-up Session Held",
+          "type": "Committee",
+          "code": "",
+          "source": "House committee actions"
+        }
+      ]
+    },
+    "S.1586": {
+      "id": "S.1586",
+      "stage": "Introduced",
+      "checkedAt": "2026-12-15T21:42:58.852Z",
+      "latestActionDate": "2025-05-01",
+      "actions": [
+        {
+          "date": "2025-05-01",
+          "text": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+          "type": "IntroReferral",
+          "code": "",
+          "source": "Senate"
+        },
+        {
+          "date": "2025-05-01",
+          "text": "Introduced in Senate",
+          "type": "IntroReferral",
+          "code": "10000",
+          "source": "Library of Congress"
+        }
+      ]
+    },
+    "H.R.3149": {
+      "id": "H.R.3149",
+      "stage": "Committee action",
+      "checkedAt": "2026-12-15T21:42:58.852Z",
+      "latestActionDate": "2025-12-11",
+      "actions": [
+        {
+          "date": "2025-05-01",
+          "text": "Referred to the Subcommittee on Commerce, Manufacturing, and Trade.",
+          "type": "Committee",
+          "code": "",
+          "source": "House committee actions"
+        },
+        {
+          "date": "2025-05-01",
+          "text": "Referred to the House Committee on Energy and Commerce.",
+          "type": "IntroReferral",
+          "code": "H11100",
+          "source": "House floor actions"
+        },
+        {
+          "date": "2025-05-01",
+          "text": "Introduced in House",
+          "type": "IntroReferral",
+          "code": "Intro-H",
+          "source": "Library of Congress"
+        },
+        {
+          "date": "2025-05-01",
+          "text": "Introduced in House",
+          "type": "IntroReferral",
+          "code": "1000",
+          "source": "Library of Congress"
+        },
+        {
+          "date": "2025-12-11",
+          "text": "Forwarded by Subcommittee to Full Committee (Amended) by Voice Vote.",
+          "type": "Committee",
+          "code": "",
+          "source": "House committee actions"
+        },
+        {
+          "date": "2025-12-11",
+          "text": "Subcommittee Consideration and Mark-up Session Held",
+          "type": "Committee",
+          "code": "",
+          "source": "House committee actions"
+        }
+      ]
+    },
+    "H.R.3209": {
+      "id": "H.R.3209",
+      "stage": "Introduced",
+      "checkedAt": "2026-12-15T21:42:58.852Z",
+      "latestActionDate": "2025-05-06",
+      "actions": [
+        {
+          "date": "2025-05-06",
+          "text": "Referred to the House Committee on Energy and Commerce.",
+          "type": "IntroReferral",
+          "code": "H11100",
+          "source": "House floor actions"
+        },
+        {
+          "date": "2025-05-06",
+          "text": "Introduced in House",
+          "type": "IntroReferral",
+          "code": "Intro-H",
+          "source": "Library of Congress"
+        },
+        {
+          "date": "2025-05-06",
+          "text": "Introduced in House",
+          "type": "IntroReferral",
+          "code": "1000",
           "source": "Library of Congress"
         }
       ]
