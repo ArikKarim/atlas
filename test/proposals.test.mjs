@@ -4,7 +4,7 @@ import { proposals, proposalStages } from "../public/proposals.js";
 import { matchingBills, routeState, trackerHash } from "../public/explore.js";
 
 test("proposal names, aliases and sponsors are searchable", () => {
-  for (const q of ["SAFE AI", "Frontier Model Visibility", "PATIENT AI", "Great American AI Act", "Andy Kim"])
+  for (const q of ["CLAIM Act", "Real-Time Regulatory Study Act", "Bill Foster", "SAFE AI", "Frontier Model Visibility", "PATIENT AI", "Great American AI Act", "Andy Kim"])
     assert.ok(matchingBills(proposals, { q }).length, q);
 });
 
