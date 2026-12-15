@@ -28,6 +28,7 @@ export function renderTracker({
   badge,
   onState,
   onChart,
+  freshness = "",
 }) {
   let filters = { ...initial },
     page = initialPage;
@@ -35,14 +36,14 @@ export function renderTracker({
   const records = drafts ? proposals : bills;
   const changeView = (view, selection = {}) => {
     const next = { size: filters.size, ...selection, view };
-    renderTracker({ main, bills, families, filters: next, badge, onState, onChart });
+    renderTracker({ main, bills, families, filters: next, badge, onState, onChart, freshness });
   };
   const topics = [
     ...new Set(records.flatMap((b) => [b.primary, b.secondary]).filter(Boolean)),
   ].sort();
   const filterLabel = (id, label, choices) =>
     `<label>${label}<select id="${id}" aria-label="${label}">${options(choices, filters[id])}</select></label>`;
-  main.innerHTML = `<section class="page-heading"><div><h1>${drafts ? "Discussion drafts & proposals" : "119th Congress AI bills"}</h1><p>${drafts ? "119th Congress · Excluded from bill totals and trends" : `2025–2026 · ${bills.length} bills · ${bills.filter((b) => b.chamber === "House").length} House · ${bills.filter((b) => b.chamber === "Senate").length} Senate`}</p></div></section><div id="chart-return"></div><form class="toolbar expanded-toolbar" id="filters"><label class="search-field">Search bills, proposals and sponsors<input id="search" type="search" placeholder="Title, sponsor, number or text" value="${esc(filters.q)}"></label>${filterLabel(
+  main.innerHTML = `<section class="page-heading"><div><h1>${drafts ? "Discussion drafts & proposals" : "119th Congress AI bills"}</h1><p>${drafts ? "119th Congress · Excluded from bill totals and trends" : `2025–2026 · ${bills.length} bills · ${bills.filter((b) => b.chamber === "House").length} House · ${bills.filter((b) => b.chamber === "Senate").length} Senate`}</p>${freshness ? `<p class="small-note">${esc(freshness)}</p>` : ""}</div></section><div id="chart-return"></div><form class="toolbar expanded-toolbar" id="filters"><label class="search-field">Search bills, proposals and sponsors<input id="search" type="search" placeholder="Title, sponsor, number or text" value="${esc(filters.q)}"></label>${filterLabel(
     "chamber",
     "Chamber",
     [
@@ -62,7 +63,7 @@ export function renderTracker({
     ],
   )}${filterLabel("status", "Status", [["", "All stages"], ...(drafts ? proposalStages : stages).map((t) => [t, t])])}${filterLabel(
     "recent",
-    "Last action",
+    drafts ? "Release date" : "Last action",
     [
       ["", "Any date"],
       ["7", "Past 7 days"],
@@ -89,7 +90,7 @@ export function renderTracker({
   const exportCsv = (rows) =>
     saveFile(
       "atlas-119th-congress.csv",
-      csv(rows, drafts ? ["title", "stage", "released", "chamber", "sponsor", "primary", "secondary", "summary", "source"] : [
+      csv(rows, drafts ? ["title", "stage", "released", "chamber", "sponsor", "primary", "secondary", "summary", "source", "announcement"] : [
         "id",
         "title",
         "chamber",
@@ -135,6 +136,7 @@ export function renderTracker({
       back.onclick = () =>
         onChart(filters.returnChamber || "", filters.returnChart);
     const special = [
+      filters.proposal && "Individual proposal · Clear filters to see all",
       filters.month && "Introduced " + filters.month,
       filters.sponsor && "Sponsor: " + filters.sponsor,
       filters.party && "Sponsor party: " + filters.party,
@@ -165,8 +167,13 @@ export function renderTracker({
       <div class="proposal-body">
         <p>${p.chamber} · ${esc(p.sponsor)}</p>
         <div>${esc(p.primary)}${p.secondary ? `<div class="sub">${esc(p.secondary)}</div>` : ""}</div>
+        ${p.stage === "Announced" ? "<p>Announcement only. Numbered legislation has not been verified.</p>" : ""}
         <p>${esc(p.summary)}</p>
-        <a class="text-button" href="${esc(p.source)}" target="_blank" rel="noopener">View official source ↗</a>
+        <div class="saved-views">
+          ${p.textUrl ? `<a class="text-button" href="${esc(p.textUrl)}" target="_blank" rel="noopener noreferrer">Draft text (PDF) ↗</a>` : ""}
+          ${p.announcement ? `<a class="text-button" href="${esc(p.announcement)}" target="_blank" rel="noopener noreferrer">Press release ↗</a>` : ""}
+          <a class="text-button" href="${esc(trackerHash({view:"proposals", proposal:p.id}))}">Permalink</a>
+        </div>
       </div>
     </article>`;
     const cell = (b) =>
@@ -221,6 +228,7 @@ export function renderTracker({
         badge,
         onState,
         onChart,
+        freshness,
       });
     };
     main.querySelector("#export").onclick = () =>
@@ -249,6 +257,7 @@ export function renderTracker({
   }
   main.querySelector("#filters").onsubmit = (e) => e.preventDefault();
   main.querySelector("#search").oninput = (e) => {
+    delete filters.proposal;
     filters.q = e.target.value;
     page = 1;
     renderResults();
@@ -299,6 +308,7 @@ export function renderTracker({
         badge,
         onState,
         onChart,
+        freshness,
       });
     };
   renderResults();
