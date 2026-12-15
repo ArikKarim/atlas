@@ -39,7 +39,10 @@ test('all 111 have identity-matched official facts, complete histories and searc
   assert.equal(official.status,'verified');assert.equal(official.id,b.id);
   assert.equal(official.sourceTitle,b.title);assert.ok(official.sponsor&&official.introduced);
   assert.ok(Number.isInteger(official.cosponsorCount));
-  assert.ok(official.verificationUrl.startsWith('https://www.govinfo.gov/bulkdata/BILLSTATUS/119/'));
+  const statusUrl=review.records[b.id].source.statusUrl;
+  assert.ok(b.sources.includes(statusUrl),b.id);
+  assert.ok(statusUrl.startsWith('https://www.govinfo.gov/bulkdata/BILLSTATUS/119/'),b.id);
+  if(official.verificationUrl!==undefined)assert.equal(official.verificationUrl,statusUrl,b.id);
   assert.ok(history.actions.length,b.id);
   assert.equal(history.latestActionDate,history.actions.at(-1).date);
   assert.ok(official.sponsorNames.length,b.id);
