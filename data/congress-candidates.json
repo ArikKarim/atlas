@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T18:59:43.798Z",
+  "generatedAt": "2026-12-15T22:19:40.759Z",
   "congress": 119,
   "coverage": {
     "warnings": [
@@ -66,12 +66,19 @@
         "expected": 29,
         "received": 28,
         "message": "API supplied fewer related bills than its count, without another page."
+      },
+      {
+        "id": "H.R.4776",
+        "field": "relatedBills",
+        "expected": 3,
+        "received": 2,
+        "message": "API supplied fewer related bills than its count, without another page."
       }
     ],
     "billCount": 17367,
-    "summaryVersions": 5628,
+    "summaryVersions": 5642,
     "trackedBills": 479,
-    "relatedBillChecks": 471,
+    "relatedBillChecks": 479,
     "fields": [
       "display title",
       "available CRS summary versions",
@@ -169,7 +176,7 @@
       "pattern": "\\b(?:AI transparency|AI accountability|AI disclosure|AI audits?|AI impact assessments?|AI whistleblowers?|automated decision(?:making|[- ]making)?)\\b"
     }
   ],
-  "candidateCount": 863,
+  "candidateCount": 865,
   "candidates": [
     {
       "id": "H.R.11305",
@@ -36274,6 +36281,51 @@
       "materialImpactReview": null
     },
     {
+      "id": "H.R.5313",
+      "title": "App Store Freedom Act",
+      "chamber": "House",
+      "evidence": [],
+      "relatedTo": [
+        {
+          "id": "H.R.3209",
+          "relationship": "Identical bill"
+        }
+      ],
+      "summary": "",
+      "summaryDate": null,
+      "areas": [],
+      "scopeReview": {
+        "scopeVersion": "material-ai-impact-v1",
+        "reviewGroup": "Incidental or unsupported match",
+        "focusAreas": [],
+        "rationale": "The available title and latest summary do not establish a substantive AI impact. Incidental mentions, routine technology use, historical matches, and related-bill links do not qualify by themselves.",
+        "basis": "title / latest summary purpose",
+        "excerpt": "App Store Freedom Act"
+      },
+      "reviewGroup": "Incidental or unsupported match",
+      "decision": "pending",
+      "note": "",
+      "reviewedAt": "",
+      "introduced": "2025-09-11",
+      "sponsor": "Fry (R-SC)",
+      "latestAction": {
+        "date": "2025-09-11",
+        "text": "Referred to the House Committee on Energy and Commerce."
+      },
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5313",
+      "subjects": [],
+      "policyArea": "Commerce",
+      "automaticScopeReview": {
+        "scopeVersion": "material-ai-impact-v1",
+        "reviewGroup": "Incidental or unsupported match",
+        "focusAreas": [],
+        "rationale": "The available title and latest summary do not establish a substantive AI impact. Incidental mentions, routine technology use, historical matches, and related-bill links do not qualify by themselves.",
+        "basis": "title / latest summary purpose",
+        "excerpt": "App Store Freedom Act"
+      },
+      "materialImpactReview": null
+    },
+    {
       "id": "H.R.5371",
       "title": "Continuing Appropriations, Agriculture, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2026",
       "chamber": "House",
@@ -44420,7 +44472,13 @@
           "area": "Privacy & Data Governance",
           "field": "subject",
           "term": "privacy",
-          "excerpt": "Intelligence activities, surveillance, classified information; Right of privacy"
+          "excerpt": "elligence activities, surveillance, classified information; Members of Congress; Right of privacy; Specialized courts; Telephone and wireless communication"
+        },
+        {
+          "area": "Telecommunications & Connectivity",
+          "field": "subject",
+          "term": "wireless",
+          "excerpt": "ied information; Members of Congress; Right of privacy; Specialized courts; Telephone and wireless communication"
         }
       ],
       "relatedTo": [],
@@ -44447,8 +44505,17 @@
       },
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11245",
       "subjects": [
+        "Congressional committees",
+        "Congressional oversight",
+        "Criminal investigation, prosecution, interrogation",
+        "Government ethics and transparency, public corruption",
+        "Government information and archives",
+        "Government studies and investigations",
         "Intelligence activities, surveillance, classified information",
-        "Right of privacy"
+        "Members of Congress",
+        "Right of privacy",
+        "Specialized courts",
+        "Telephone and wireless communication"
       ],
       "policyArea": "Armed Forces and National Security",
       "automaticScopeReview": {
@@ -52776,6 +52843,51 @@
       "materialImpactReview": null
     },
     {
+      "id": "S.4159",
+      "title": "Sammy’s Law",
+      "chamber": "Senate",
+      "evidence": [],
+      "relatedTo": [
+        {
+          "id": "H.R.2657",
+          "relationship": "Related bill"
+        }
+      ],
+      "summary": "",
+      "summaryDate": null,
+      "areas": [],
+      "scopeReview": {
+        "scopeVersion": "material-ai-impact-v1",
+        "reviewGroup": "Incidental or unsupported match",
+        "focusAreas": [],
+        "rationale": "The available title and latest summary do not establish a substantive AI impact. Incidental mentions, routine technology use, historical matches, and related-bill links do not qualify by themselves.",
+        "basis": "title / latest summary purpose",
+        "excerpt": "Sammy’s Law"
+      },
+      "reviewGroup": "Incidental or unsupported match",
+      "decision": "pending",
+      "note": "",
+      "reviewedAt": "",
+      "introduced": "2026-03-20",
+      "sponsor": "Husted (R-OH)",
+      "latestAction": {
+        "date": "2026-03-20",
+        "text": "Read twice and referred to the Committee on Commerce, Science, and Transportation."
+      },
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4159",
+      "subjects": [],
+      "policyArea": "Science, Technology, Communications",
+      "automaticScopeReview": {
+        "scopeVersion": "material-ai-impact-v1",
+        "reviewGroup": "Incidental or unsupported match",
+        "focusAreas": [],
+        "rationale": "The available title and latest summary do not establish a substantive AI impact. Incidental mentions, routine technology use, historical matches, and related-bill links do not qualify by themselves.",
+        "basis": "title / latest summary purpose",
+        "excerpt": "Sammy’s Law"
+      },
+      "materialImpactReview": null
+    },
+    {
       "id": "S.4161",
       "title": "Maverick Act",
       "chamber": "Senate",
@@ -55266,7 +55378,7 @@
     }
   ],
   "scopeVersion": "material-ai-impact-v1",
-  "scopeScreenedAt": "2026-12-15T21:42:58.852Z",
+  "scopeScreenedAt": "2026-12-15T22:19:40.759Z",
   "focusDefinitions": {
     "AI Economy, Competition & Innovation": "Competition, market access, commercial innovation, investment, and economic incentives related to AI or the broader digital economy.",
     "AI Regulation & Governance": "Cross-sector AI regulatory frameworks, liability, preemption, regulatory sandboxes, and public oversight or ethical governance.",
