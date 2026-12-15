@@ -1,0 +1,17 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { proposals, proposalStages } from "../public/proposals.js";
+import { matchingBills, routeState, trackerHash } from "../public/explore.js";
+
+test("proposal names, aliases and sponsors are searchable", () => {
+  for (const q of ["SAFE AI", "Cantwell framework", "Frontier Model Visibility", "PATIENT AI", "Great American AI Act", "Andy Kim"])
+    assert.ok(matchingBills(proposals, { q }).length, q);
+});
+
+test("proposal views preserve status and search in shared links", () => {
+  for (const status of proposalStages) {
+    const filters = { view: "proposals", status, q: "AI" };
+    assert.deepEqual(routeState(trackerHash(filters)).filters, filters);
+    assert.deepEqual(matchingBills(proposals, { status }), proposals.filter(p => p.stage === status));
+  }
+});

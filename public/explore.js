@@ -1,3 +1,4 @@
+import { proposalStages } from "./proposals.js";
 import { filterBills } from "./model.js";
 export const stages = [
   "Introduced",
@@ -166,9 +167,9 @@ export function routeState(hash) {
   for (const key of keys) if (p.has(key)) filters[key] = p.get(key);
   if (!["House", "Senate"].includes(filters.chamber)) delete filters.chamber;
   if (filters.sort && !allowedSorts.includes(filters.sort)) delete filters.sort;
-  if (filters.status && !stages.includes(filters.status)) delete filters.status;
+  if (filters.status && !(filters.view === "proposals" ? proposalStages : stages).includes(filters.status)) delete filters.status;
   if (!["25", "50", "all"].includes(filters.size)) delete filters.size;
-  if (!["bills", "families"].includes(filters.view)) delete filters.view;
+  if (!["bills", "families", "proposals"].includes(filters.view)) delete filters.view;
   return {
     view: "tracker",
     filters,
