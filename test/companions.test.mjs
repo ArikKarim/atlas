@@ -18,3 +18,23 @@ test('reviewed additions only contain the 32 approved cross-chamber companions',
  assert.ok(!plan.additions.some(b=>['H.R.7493','S.4351','H.R.9363','H.R.7158'].includes(b.id)));
  for(const b of plan.additions){assert.ok(b.summary&&b.primary);assert.ok(b.counterparts.length);for(const c of b.counterparts)assert.notEqual(b.id.startsWith('H.R.'),c.id.startsWith('H.R.'));if(b.engagement)assert.match(b.engagementUrl,/^https:\/\/(www\.siia\.net|lda\.gov)\//);}
 });
+
+test("reviewed counterparts count in families without inflating independent bill totals",async()=>{
+ const {withReviewedCompanions}=await import("../public/companions.js");
+ const {matchingBills}=await import("../public/explore.js");
+ const rows=withReviewedCompanions([
+   bill("H.R.3838","House","2025-06-09"),
+   bill("S.1071","Senate","2025-03-14"),
+   bill("S.4429","Senate","2026-04-29"),
+ ]);
+ const {coverage,families}=companionStats(rows);
+ assert.equal(coverage[0].total,2);
+ assert.equal(coverage[1].total,1);
+ assert.deepEqual(families.map(f=>f.gap),[12,36]);
+ assert.deepEqual(matchingBills(rows,{q:"H.R.8730"}).map(b=>b.id),["S.4429"]);
+ assert.deepEqual(matchingBills(rows,{q:"S.2296"}).map(b=>b.id),["H.R.3838"]);
+ const promoted=withReviewedCompanions([...rows,bill("S.2296","Senate","2025-07-15")]);
+ assert.deepEqual(promoted.at(-1).companions.map(c=>c.id),["H.R.3838"]);
+ assert.equal(promoted[0].companions[0].reference,undefined);
+ assert.equal(companionStats(promoted).families.length,2);
+});

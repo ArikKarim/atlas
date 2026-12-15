@@ -60,6 +60,7 @@ export function filterBills(
           b.id,
           b.title,
           b.originalTitle,
+          ...(b.companions || []).flatMap(c => c.reference ? [c.id, c.reference.title] : []),
           b.sponsor,
           b.summary,
           b.primary,
