@@ -38,8 +38,8 @@ test('opposition and provision-specific support remain distinct from endorsement
  for(const id of ['H.R.3838','H.R.6291','S.836','H.R.8800','S.4784','H.R.1'])assert.equal(bills.find(b=>b.id===id).engagement,'Engaged, not endorsed.');
  const escaped=billDetails({...opposed,engagementNote:'<script>test</script>'},research,()=> '');
  assert.ok(escaped.includes('&lt;script&gt;test&lt;/script&gt;'));assert.ok(!escaped.includes('<script>test</script>'));
- assert.deepEqual(summarize(bills).engagement,{endorsed:28,engaged:26,unrecorded:417});
- assert.equal(filterBills(bills,{engagement:'recorded'}).length,54);
+ assert.deepEqual(summarize(bills).engagement,{endorsed:28,engaged:42,unrecorded:409});
+ assert.equal(filterBills(bills,{engagement:'recorded'}).length,70);
 });
 
 test('historical positions, embedded bills and passing citations do not acquire engagement labels',()=>{
@@ -50,4 +50,21 @@ test('historical positions, embedded bills and passing citations do not acquire 
  }
  assert.ok(audit.records['S.1829'].rejectedLeads.some(r=>r.sourceId==='stopCsamCitation'));
  assert.ok(audit.records['H.R.1768'].rejectedLeads.some(r=>r.sourceId==='takeItDown'));
+});
+
+test('Q3 filing references resolve to reviewed federal bills or documented scope decisions',async()=>{
+ const filing=await read('data/filing-review-2026-q3.json');
+ const ids=new Set(filing.records.map(r=>r.id));
+ assert.equal(ids.size,54);
+ const added=filing.records.filter(r=>r.decision==='added').map(r=>r.id).sort();
+ assert.deepEqual(added,['H.R.2657','H.R.3149','H.R.3152','H.R.3209','H.R.4776','S.1546','S.1586','S.5252']);
+ for(const r of filing.records){
+  const b=bills.find(b=>b.id===r.id);
+  if(r.decision==='outside scope'){assert.ok(r.rationale&&r.textUrl);continue;}
+  assert.ok(b&&b.engagement&&engagementUrl(b),r.id);
+  if(r.decision==='added'){assert.equal(engagementUrl(b),filing.filing);assert.ok(b.summarySources.includes(r.textUrl));}
+ }
+ assert.equal(filing.records.find(r=>r.asFiled==='H.R.3477').id,'H.R.3447');
+ assert.ok(!ids.has('H.R.3477'));
+ assert.deepEqual(filterBills(bills,{q:'BLADE Act'}).map(b=>b.id),['S.5252']);
 });

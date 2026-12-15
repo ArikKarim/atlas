@@ -61,10 +61,11 @@ export async function auditTrends() {
     lifecycle = await json("public/lifecycle.json"),
     plan = await json("data/companion-additions.json"),
     candidatePlan = await json("data/candidate-additions.json"),
-    materialPlan = await json("data/material-impact-additions.json");
+    materialPlan = await json("data/material-impact-additions.json"),
+    filingReview = await json("data/filing-review-2026-q3.json");
   const bills = buildBills(raw, snapshot, lifecycle),
     added = new Set(plan.additions.map((b) => b.id)),
-    approvedCandidates = new Set([...candidatePlan.additions, ...materialPlan.additions].map(b => b.id)),
+    approvedCandidates = new Set([...candidatePlan.additions, ...materialPlan.additions, ...filingReview.records.filter(b => b.decision === "added")].map(b => b.id)),
     importedCandidates = bills.filter(b => approvedCandidates.has(b.id)),
     original = bills.filter((b) => !added.has(b.id) && !approvedCandidates.has(b.id)),
     companions = companionStats(bills);

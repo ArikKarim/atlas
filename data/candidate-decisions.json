@@ -1180,9 +1180,9 @@
     },
     "H.R.2657": {
       "title": "Sammy’s Law",
-      "decision": "defer",
-      "note": "Requires social-media APIs and data transfers for third-party child-safety software. AI safety tools could benefit, but the text does not identify an AI implementation; verify a concrete AI-tool or recommendation-control connection. Section(s) 3, 4. https://www.govinfo.gov/content/pkg/BILLS-119hr2657ih/xml/BILLS-119hr2657ih.xml",
-      "reviewedAt": "2026-12-06T00:36:07.072Z"
+      "decision": "include",
+      "note": "The required data interface would allow AI monitoring tools to analyze messages for risks to children. Bark identifies the access limits addressed by this bill and documents its use of machine learning. https://www.congress.gov/bill/119th-congress/house-bill/2657 https://www.govinfo.gov/content/pkg/BILLS-119hr2657ih/xml/BILLS-119hr2657ih.xml https://www.bark.us/blog/sammys-law/ https://support.bark.us/en/articles/13461068-how-does-monitoring-work",
+      "reviewedAt": "2026-12-15T21:42:58.852Z"
     },
     "H.R.2808": {
       "title": "Homebuyers Privacy Protection Act",
@@ -2383,6 +2383,90 @@
       "decision": "defer",
       "note": "Official bill status identifies semiconductor-investment coordination, but no bill text or CRS summary is available in the reviewed source. Defer rather than infer operative provisions from a title or a companion bill. https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5835.xml",
       "reviewedAt": "2026-12-06T00:36:07.072Z"
+    },
+    "S.5252": {
+      "title": "BLADE Act",
+      "decision": "include",
+      "note": "The Blocking Large-scale Adversarial Distillation Efforts Act of 2026 targets unauthorized replication of closed AI models and the networks that facilitate it. https://www.congress.gov/bill/119th-congress/senate-bill/5252 https://www.govinfo.gov/content/pkg/BILLS-119s5252is/xml/BILLS-119s5252is.xml",
+      "reviewedAt": "2026-12-15T21:42:58.852Z"
+    },
+    "H.R.4776": {
+      "title": "SPEED Act",
+      "decision": "include",
+      "note": "CRS identifies the House bill as affecting federal permitting for energy infrastructure that supplies data centers, including facilities supporting AI workloads. https://www.congress.gov/bill/119th-congress/house-bill/4776 https://www.govinfo.gov/content/pkg/BILLS-119hr4776eh/xml/BILLS-119hr4776eh.xml https://www.congress.gov/crs-product/R48762",
+      "reviewedAt": "2026-12-15T21:42:58.852Z"
+    },
+    "H.R.3152": {
+      "title": "Patent Eligibility Restoration Act of 2025",
+      "decision": "include",
+      "note": "The revised eligibility test applies directly to AI methods claimed as part of a useful process or machine. The sponsors specifically identify AI inventions as affected. https://www.congress.gov/bill/119th-congress/house-bill/3152 https://www.govinfo.gov/content/pkg/BILLS-119hr3152ih/xml/BILLS-119hr3152ih.xml https://www.tillis.senate.gov/2025/5/tillis-coons-kiley-and-peters-reintroduce-landmark-legislation-to-restore-american-innovation",
+      "reviewedAt": "2026-12-15T21:42:58.852Z"
+    },
+    "S.1546": {
+      "title": "Patent Eligibility Restoration Act of 2025",
+      "decision": "include",
+      "note": "The revised eligibility test applies directly to AI methods claimed as part of a useful process or machine. The sponsors specifically identify AI inventions as affected. https://www.congress.gov/bill/119th-congress/senate-bill/1546 https://www.govinfo.gov/content/pkg/BILLS-119s1546is/xml/BILLS-119s1546is.xml https://www.tillis.senate.gov/2025/5/tillis-coons-kiley-and-peters-reintroduce-landmark-legislation-to-restore-american-innovation",
+      "reviewedAt": "2026-12-15T21:42:58.852Z"
+    },
+    "S.1586": {
+      "title": "App Store Accountability Act",
+      "decision": "include",
+      "note": "Parental approval becomes a condition for a minor to download a covered mobile AI app, and chatbot developers must check the store’s age and consent signals. ChatGPT is one such mobile distribution example. https://www.congress.gov/bill/119th-congress/senate-bill/1586 https://www.govinfo.gov/content/pkg/BILLS-119s1586is/xml/BILLS-119s1586is.xml https://play.google.com/store/apps/details?id=com.openai.chatgpt",
+      "reviewedAt": "2026-12-15T21:42:58.852Z"
+    },
+    "H.R.3149": {
+      "title": "App Store Accountability Act",
+      "decision": "include",
+      "note": "Parental approval becomes a condition for a minor to download a covered mobile AI app, and chatbot developers must check the store’s age and consent signals. ChatGPT is one such mobile distribution example. https://www.congress.gov/bill/119th-congress/house-bill/3149 https://www.govinfo.gov/content/pkg/BILLS-119hr3149ih/xml/BILLS-119hr3149ih.xml https://play.google.com/store/apps/details?id=com.openai.chatgpt",
+      "reviewedAt": "2026-12-15T21:42:58.852Z"
+    },
+    "H.R.3209": {
+      "title": "App Store Freedom Act",
+      "decision": "include",
+      "note": "The default digital-assistant setting determines which AI assistant a phone invokes. Section 2 gives competing apps a right to default selection and equivalent interface access. https://www.congress.gov/bill/119th-congress/house-bill/3209 https://www.govinfo.gov/content/pkg/BILLS-119hr3209ih/xml/BILLS-119hr3209ih.xml https://support.google.com/gemini/answer/14554984",
+      "reviewedAt": "2026-12-15T21:42:58.852Z"
+    },
+    "H.R.10364": {
+      "title": "American Copyright Protection Act of 2026",
+      "decision": "exclude",
+      "note": "Sets procedures for blocking or designating foreign piracy sites. The legal trigger is copyright piracy. The provisions reviewed establish no specific change to AI training, model outputs, or access to training material. https://www.govinfo.gov/content/pkg/BILLS-119hr10364ih/xml/BILLS-119hr10364ih.xml",
+      "reviewedAt": "2026-12-15T21:42:58.852Z"
+    },
+    "H.R.10575": {
+      "title": "Deterring Extraterritorial Foreign Exploitation of Networks Damaging Intellectual Property (DEFEND IP) Act of 2026",
+      "decision": "exclude",
+      "note": "Sets procedures for blocking or designating foreign piracy sites. The legal trigger is copyright piracy. The provisions reviewed establish no specific change to AI training, model outputs, or access to training material. https://www.govinfo.gov/content/pkg/BILLS-119hr10575ih/xml/BILLS-119hr10575ih.xml",
+      "reviewedAt": "2026-12-15T21:42:58.852Z"
+    },
+    "H.R.3160": {
+      "title": "PREVAIL Act",
+      "decision": "exclude",
+      "note": "Changes administrative patent challenges and USPTO operations. Findings cite the National Security Commission on AI, but the operative provisions establish no distinct change in AI patent eligibility or use. https://www.govinfo.gov/content/pkg/BILLS-119hr3160ih/xml/BILLS-119hr3160ih.xml",
+      "reviewedAt": "2026-12-15T21:42:58.852Z"
+    },
+    "H.R.1574": {
+      "title": "RESTORE Patent Rights Act of 2025",
+      "decision": "exclude",
+      "note": "Changes remedies or litigation procedure in patent cases generally. The provisions reviewed establish no specific effect on AI inventions or their deployment. https://www.govinfo.gov/content/pkg/BILLS-119hr1574ih/xml/BILLS-119hr1574ih.xml",
+      "reviewedAt": "2026-12-15T21:42:58.852Z"
+    },
+    "S.1553": {
+      "title": "PREVAIL Act",
+      "decision": "exclude",
+      "note": "Changes administrative patent challenges and USPTO operations. Findings cite the National Security Commission on AI, but the operative provisions establish no distinct change in AI patent eligibility or use. https://www.govinfo.gov/content/pkg/BILLS-119s1553is/xml/BILLS-119s1553is.xml",
+      "reviewedAt": "2026-12-15T21:42:58.852Z"
+    },
+    "S.708": {
+      "title": "RESTORE Patent Rights Act of 2025",
+      "decision": "exclude",
+      "note": "Changes remedies or litigation procedure in patent cases generally. The provisions reviewed establish no specific effect on AI inventions or their deployment. https://www.govinfo.gov/content/pkg/BILLS-119s708is/xml/BILLS-119s708is.xml",
+      "reviewedAt": "2026-12-15T21:42:58.852Z"
+    },
+    "S.3639": {
+      "title": "Satellite and Telecommunications Streamlining Act",
+      "decision": "exclude",
+      "note": "Changes satellite or radiofrequency licensing. The provisions reviewed establish no specific effect on AI compute infrastructure, deployment, or access. https://www.govinfo.gov/content/pkg/BILLS-119s3639rs/xml/BILLS-119s3639rs.xml",
+      "reviewedAt": "2026-12-15T21:42:58.852Z"
     }
   }
 }

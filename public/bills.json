@@ -406,7 +406,12 @@
     "sourceSheet": "House",
     "sourceRow": 21,
     "url": "https://www.congress.gov/bill/119th-congress/house-bill/3447",
-    "companions": []
+    "companions": [
+      {
+        "id": "S.1705",
+        "relationship": "Related bill"
+      }
+    ]
   },
   {
     "id": "H.R.3562",
@@ -1403,11 +1408,13 @@
     "introduced": "2026-04-02",
     "action": "Ordered to be Reported in the Nature of a Substitute (Amended) by the Committee on Foreign Affairs on 4/22/26.",
     "summary": "Prevents strategic adversaries from accessing advanced U.S. and allied semiconductor manufacturing equipment through the enforcement of astronger, internationally synchronized technology controls to bolster U.S. national security",
-    "engagement": "",
+    "engagement": "Engaged, not endorsed.",
     "sourceSheet": "House",
     "sourceRow": 73,
     "url": "https://www.congress.gov/bill/119th-congress/house-bill/8170",
-    "companions": []
+    "companions": [],
+    "engagementMaterial": "https://lda.gov/filings/public/filing/ac082771-05ae-4460-85b7-e2130233bb8d/print/",
+    "engagementNote": "SIIA listed H.R.8170 in its third-quarter 2026 lobbying disclosure."
   },
   {
     "id": "H.R.6879",
@@ -1439,7 +1446,7 @@
     "introduced": "2025-12-18",
     "action": "Advanced by the House Foreign Affairs Committee on 1/21/26.",
     "summary": "Prioritizes national security by regulating the export of advanced dual-use AI semiconductor chips to foreign adversaries",
-    "engagement": "",
+    "engagement": "Engaged, not endorsed.",
     "sourceSheet": "House",
     "sourceRow": 75,
     "url": "https://www.congress.gov/bill/119th-congress/house-bill/6875",
@@ -1448,7 +1455,9 @@
         "id": "S.4456",
         "relationship": "Reviewed companion"
       }
-    ]
+    ],
+    "engagementMaterial": "https://lda.gov/filings/public/filing/ac082771-05ae-4460-85b7-e2130233bb8d/print/",
+    "engagementNote": "SIIA listed H.R.6875 in its third-quarter 2026 lobbying disclosure."
   },
   {
     "id": "H.R.6996",
@@ -1747,7 +1756,7 @@
     "introduced": "2026-07-23",
     "action": "Referred to the House Committee on the Judiciary on 7/23/26.",
     "summary": "Establishes the applicability of antitrust laws to the sharing of artificial intelligence frontier model risks, and for other purposes.",
-    "engagement": "",
+    "engagement": "Engaged, not endorsed.",
     "sourceSheet": "House",
     "sourceRow": 92,
     "url": "https://www.congress.gov/bill/119th-congress/house-bill/9914",
@@ -1756,7 +1765,9 @@
         "id": "S.5105",
         "relationship": "Identical bill"
       }
-    ]
+    ],
+    "engagementMaterial": "https://lda.gov/filings/public/filing/ac082771-05ae-4460-85b7-e2130233bb8d/print/",
+    "engagementNote": "SIIA listed H.R.9914 in its third-quarter 2026 lobbying disclosure."
   },
   {
     "id": "H.R.8462",
@@ -1997,7 +2008,12 @@
     "sourceSheet": "Senate",
     "sourceRow": 9,
     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1705",
-    "companions": []
+    "companions": [
+      {
+        "id": "H.R.3447",
+        "relationship": "Related bill"
+      }
+    ]
   },
   {
     "id": "S.1638",
@@ -3089,7 +3105,7 @@
     "introduced": "2026-07-23",
     "action": "Read twice and referred to the Committee on the Judiciary on 7/23/26.",
     "summary": "Establishes the applicability of antitrust laws to the sharing of artificial intelligence frontier model risks, and for other purposes.",
-    "engagement": "",
+    "engagement": "Engaged, not endorsed.",
     "sourceSheet": "Senate",
     "sourceRow": 65,
     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5105",
@@ -3098,7 +3114,9 @@
         "id": "H.R.9914",
         "relationship": "Identical bill"
       }
-    ]
+    ],
+    "engagementMaterial": "https://lda.gov/filings/public/filing/ac082771-05ae-4460-85b7-e2130233bb8d/print/",
+    "engagementNote": "SIIA listed S.5105 in its third-quarter 2026 lobbying disclosure."
   },
   {
     "id": "S.5187",
@@ -3171,7 +3189,7 @@
     "introduced": "2025-05-14",
     "action": "Ordered to be reported with an amendment in the nature of a substitute favorably out of the Committee on Commerce, Science, and Transportation on 8/5/26.",
     "summary": "Protects the safety of children on the internet.",
-    "engagement": "",
+    "engagement": "Engaged, not endorsed.",
     "sourceSheet": "Senate",
     "sourceRow": 69,
     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1748",
@@ -3180,7 +3198,9 @@
         "id": "H.R.6484",
         "relationship": "Reviewed companion"
       }
-    ]
+    ],
+    "engagementMaterial": "https://lda.gov/filings/public/filing/ac082771-05ae-4460-85b7-e2130233bb8d/print/",
+    "engagementNote": "SIIA listed S.1748 in its third-quarter 2026 lobbying disclosure."
   },
   {
     "id": "S.737",
@@ -3276,11 +3296,13 @@
     "introduced": "2026-04-13",
     "action": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs on 4/13/26.",
     "summary": "Provides for export restrictions on certain semiconductor manufacturing equipment and components therefor, and for other purposes.",
-    "engagement": "",
+    "engagement": "Engaged, not endorsed.",
     "sourceSheet": "Senate",
     "sourceRow": 75,
     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4281",
-    "companions": []
+    "companions": [],
+    "engagementMaterial": "https://lda.gov/filings/public/filing/ac082771-05ae-4460-85b7-e2130233bb8d/print/",
+    "engagementNote": "SIIA listed S.4281 in its third-quarter 2026 lobbying disclosure."
   },
   {
     "id": "S.3519",
@@ -3294,11 +3316,13 @@
     "introduced": "2025-12-17",
     "action": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs on 12/17/25.",
     "summary": "Amends the Export Control Reform Act of 2018 to provide for control of remote access to items, and for other purposes.",
-    "engagement": "",
+    "engagement": "Engaged, not endorsed.",
     "sourceSheet": "Senate",
     "sourceRow": 76,
     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3519",
-    "companions": []
+    "companions": [],
+    "engagementMaterial": "https://lda.gov/filings/public/filing/ac082771-05ae-4460-85b7-e2130233bb8d/print/",
+    "engagementNote": "SIIA listed S.3519 in its third-quarter 2026 lobbying disclosure."
   },
   {
     "id": "S.3597",
@@ -5645,13 +5669,15 @@
     "introduced": "2026-08-03",
     "action": "Referred to the House Committee on the Judiciary. (2026-08-03)",
     "summary": "Clarifies how federal trademark protections apply to digital replicas of individuals’ identifying characteristics.",
-    "engagement": "",
+    "engagement": "Engaged, not endorsed.",
     "url": "https://www.congress.gov/bill/119th-congress/house-bill/10025",
     "companions": [],
     "summarySources": [
       "https://www.congress.gov/bill/119th-congress/house-bill/10025",
       "https://www.govinfo.gov/content/pkg/BILLS-119hr10025ih/xml/BILLS-119hr10025ih.xml"
-    ]
+    ],
+    "engagementMaterial": "https://lda.gov/filings/public/filing/ac082771-05ae-4460-85b7-e2130233bb8d/print/",
+    "engagementNote": "SIIA listed H.R.10025 in its third-quarter 2026 lobbying disclosure."
   },
   {
     "id": "H.R.10042",
@@ -9934,5 +9960,201 @@
       "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5658.xml",
       "https://www.energy.gov/powering-americas-ai-future-data-center-resource-hub"
     ]
+  },
+  {
+    "id": "S.5252",
+    "title": "BLADE Act",
+    "chamber": "Senate",
+    "primary": "Trade & Export Controls",
+    "secondary": "Frontier AI Safety & Security",
+    "sponsor": "Hagerty (R-TN)",
+    "cosponsors": "Cortez Masto (D-NV); Kim (D-NJ); McCormick (R-PA); Scott (R-SC); Shaheen (D-NH)",
+    "cosponsorCount": "5",
+    "introduced": "2026-08-05",
+    "action": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs. (2026-08-05)",
+    "summary": "The Blocking Large-scale Adversarial Distillation Efforts Act directs Commerce to identify foreign actors that extract capabilities from U.S.-owned closed AI models without authorization, publish an attackers list, and issue defensive guidance. Requires Entity List restrictions and financial sanctions for specified actors, subject to exceptions and a national-interest waiver.",
+    "engagement": "Engaged, not endorsed.",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5252",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/5252",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s5252is/xml/BILLS-119s5252is.xml"
+    ],
+    "engagementMaterial": "https://lda.gov/filings/public/filing/ac082771-05ae-4460-85b7-e2130233bb8d/print/",
+    "engagementNote": "SIIA listed S.5252 in its third-quarter 2026 lobbying disclosure."
+  },
+  {
+    "id": "H.R.4776",
+    "title": "SPEED Act",
+    "chamber": "House",
+    "primary": "Data Centers, Energy & Infrastructure",
+    "secondary": "",
+    "sponsor": "Westerman (R-AR)",
+    "cosponsors": "Baumgartner (R-WA); Begich (R-AK); Costa (D-CA); Cuellar (D-TX); Davis (D-NC); Evans (R-CO); Golden (D-ME); Gonzalez (D-TX); Gray (D-CA); Hageman (R-WY); Kiggans (R-VA); Miller-Meeks (R-IA); Perez (D-WA); Stauber (R-MN)",
+    "cosponsorCount": "14",
+    "introduced": "2025-07-25",
+    "action": "Received in the Senate and Read twice and referred to the Committee on Environment and Public Works. (2025-12-18)",
+    "summary": "Narrows the federal actions and environmental effects subject to NEPA review and sets limits on judicial challenges. These changes affect the review of energy infrastructure serving data centers when a project needs federal approval.",
+    "engagement": "Engaged, not endorsed.",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/4776",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/4776",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr4776eh/xml/BILLS-119hr4776eh.xml"
+    ],
+    "engagementMaterial": "https://lda.gov/filings/public/filing/ac082771-05ae-4460-85b7-e2130233bb8d/print/",
+    "engagementNote": "SIIA listed H.R.4776 in its third-quarter 2026 lobbying disclosure."
+  },
+  {
+    "id": "H.R.3152",
+    "title": "Patent Eligibility Restoration Act of 2025",
+    "chamber": "House",
+    "primary": "Intellectual Property",
+    "secondary": "AI Economy, Competition & Innovation",
+    "sponsor": "Kiley (R-CA)",
+    "cosponsors": "Peters (D-CA)",
+    "cosponsorCount": "1",
+    "introduced": "2025-05-01",
+    "action": "Referred to the House Committee on the Judiciary. (2025-05-01)",
+    "summary": "Revises patent eligibility for useful inventions. It excludes a mathematical formula claimed on its own and a mental process performed solely in the human mind, changing how eligibility is assessed for computer-implemented inventions, including AI systems.",
+    "engagement": "Engaged, not endorsed.",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/3152",
+    "companions": [
+      {
+        "id": "S.1546",
+        "relationship": "Identical bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/3152",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr3152ih/xml/BILLS-119hr3152ih.xml"
+    ],
+    "engagementMaterial": "https://lda.gov/filings/public/filing/ac082771-05ae-4460-85b7-e2130233bb8d/print/",
+    "engagementNote": "SIIA listed H.R.3152 in its third-quarter 2026 lobbying disclosure."
+  },
+  {
+    "id": "S.1546",
+    "title": "Patent Eligibility Restoration Act of 2025",
+    "chamber": "Senate",
+    "primary": "Intellectual Property",
+    "secondary": "AI Economy, Competition & Innovation",
+    "sponsor": "Tillis (R-NC)",
+    "cosponsors": "Blackburn (R-TN); Coons (D-DE); Hirono (D-HI)",
+    "cosponsorCount": "3",
+    "introduced": "2025-05-01",
+    "action": "Senate Subcommittee on Intellectual Property. Hearings held. With printed Hearing: S.Hrg. 119-282. (2025-10-08)",
+    "summary": "Revises patent eligibility for useful inventions. It excludes a mathematical formula claimed on its own and a mental process performed solely in the human mind, changing how eligibility is assessed for computer-implemented inventions, including AI systems.",
+    "engagement": "Engaged, not endorsed.",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1546",
+    "companions": [
+      {
+        "id": "H.R.3152",
+        "relationship": "Identical bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/1546",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s1546is/xml/BILLS-119s1546is.xml"
+    ],
+    "engagementMaterial": "https://lda.gov/filings/public/filing/ac082771-05ae-4460-85b7-e2130233bb8d/print/",
+    "engagementNote": "SIIA listed S.1546 in its third-quarter 2026 lobbying disclosure."
+  },
+  {
+    "id": "H.R.2657",
+    "title": "Sammy’s Law",
+    "chamber": "House",
+    "primary": "Children & Youth",
+    "secondary": "Privacy & Data Governance",
+    "sponsor": "Wasserman Schultz (D-FL)",
+    "cosponsors": "Calvert (R-CA); Carter (R-GA); Deluzio (D-PA); Fine (R-FL); Fitzpatrick (R-PA); Gottheimer (D-NJ); Harshbarger (R-TN); Houchin (R-IN); Jackson (D-IL); Kean (R-NJ); Krishnamoorthi (D-IL); Miller-Meeks (R-IA); Moskowitz (D-FL); Moulton (D-MA); Neguse (D-CO); Rouzer (R-NC); Ruiz (D-CA); Schrier (D-WA); Stefanik (R-NY); Suozzi (D-NY); Vasquez (D-NM); Wittman (R-VA)",
+    "cosponsorCount": "22",
+    "introduced": "2025-04-03",
+    "action": "Forwarded by Subcommittee to Full Committee by Voice Vote. (2025-12-11)",
+    "summary": "Requires large social platforms to give registered child-safety software real-time access to specified account data when a child or guardian authorizes it. Limits how providers may use and disclose the data.",
+    "engagement": "Engaged, not endorsed.",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/2657",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/2657",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr2657ih/xml/BILLS-119hr2657ih.xml"
+    ],
+    "engagementMaterial": "https://lda.gov/filings/public/filing/ac082771-05ae-4460-85b7-e2130233bb8d/print/",
+    "engagementNote": "SIIA listed H.R.2657 in its third-quarter 2026 lobbying disclosure."
+  },
+  {
+    "id": "S.1586",
+    "title": "App Store Accountability Act",
+    "chamber": "Senate",
+    "primary": "Children & Youth",
+    "secondary": "Privacy & Data Governance",
+    "sponsor": "Lee (R-UT)",
+    "cosponsors": "",
+    "cosponsorCount": "0",
+    "introduced": "2025-05-01",
+    "action": "Read twice and referred to the Committee on Commerce, Science, and Transportation. (2025-05-01)",
+    "summary": "Requires covered app stores to verify users’ age categories and obtain parental consent before minors download apps or make purchases. Developers must check age and consent through the store, including when distributing mobile AI chatbots.",
+    "engagement": "Engaged, not endorsed.",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1586",
+    "companions": [
+      {
+        "id": "H.R.3149",
+        "relationship": "Identical bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/1586",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s1586is/xml/BILLS-119s1586is.xml"
+    ],
+    "engagementMaterial": "https://lda.gov/filings/public/filing/ac082771-05ae-4460-85b7-e2130233bb8d/print/",
+    "engagementNote": "SIIA listed S.1586 in its third-quarter 2026 lobbying disclosure."
+  },
+  {
+    "id": "H.R.3149",
+    "title": "App Store Accountability Act",
+    "chamber": "House",
+    "primary": "Children & Youth",
+    "secondary": "Privacy & Data Governance",
+    "sponsor": "James (R-MI)",
+    "cosponsors": "Bilirakis (R-FL); Houchin (R-IN)",
+    "cosponsorCount": "2",
+    "introduced": "2025-05-01",
+    "action": "Forwarded by Subcommittee to Full Committee (Amended) by Voice Vote. (2025-12-11)",
+    "summary": "Requires covered app stores to verify users’ age categories and obtain parental consent before minors download apps or make purchases. Developers must check age and consent through the store, including when distributing mobile AI chatbots.",
+    "engagement": "Engaged, not endorsed.",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/3149",
+    "companions": [
+      {
+        "id": "S.1586",
+        "relationship": "Identical bill"
+      }
+    ],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/3149",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr3149ih/xml/BILLS-119hr3149ih.xml"
+    ],
+    "engagementMaterial": "https://lda.gov/filings/public/filing/ac082771-05ae-4460-85b7-e2130233bb8d/print/",
+    "engagementNote": "SIIA listed H.R.3149 in its third-quarter 2026 lobbying disclosure."
+  },
+  {
+    "id": "H.R.3209",
+    "title": "App Store Freedom Act",
+    "chamber": "House",
+    "primary": "AI Economy, Competition & Innovation",
+    "secondary": "Online Speech & Platform Governance",
+    "sponsor": "Cammack (R-FL)",
+    "cosponsors": "Comer (R-KY); Jayapal (D-WA); Langworthy (R-NY); Mullin (D-CA); Soto (D-FL); Trahan (D-MA)",
+    "cosponsorCount": "6",
+    "introduced": "2025-05-06",
+    "action": "Referred to the House Committee on Energy and Commerce. (2025-05-06)",
+    "summary": "Requires large app-store operators to allow third-party defaults and outside installation, and to give developers equivalent access to operating-system interfaces and features. These rules would affect how rival AI assistants can become the default on a phone.",
+    "engagement": "Engaged, not endorsed.",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/3209",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/house-bill/3209",
+      "https://www.govinfo.gov/content/pkg/BILLS-119hr3209ih/xml/BILLS-119hr3209ih.xml"
+    ],
+    "engagementMaterial": "https://lda.gov/filings/public/filing/ac082771-05ae-4460-85b7-e2130233bb8d/print/",
+    "engagementNote": "SIIA listed H.R.3209 in its third-quarter 2026 lobbying disclosure."
   }
 ]

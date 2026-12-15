@@ -1,7 +1,7 @@
 {
-  "reviewedAt": "2026-12-06T00:44:26.891Z",
-  "billCount": 471,
-  "officialTextsChecked": 467,
+  "reviewedAt": "2026-12-15T21:42:58.852Z",
+  "billCount": 479,
+  "officialTextsChecked": 475,
   "method": "Preserves the original classification review and adds source-grounded summaries and focus areas for user-approved AI-impact candidates. Four earlier additions use only the official long title because introduced text and CRS summaries were unavailable; those limitations appear in bill details.",
   "rules": [
     "Primary focus reflects the main policy subject; secondary focus identifies one distinct, material additional subject.",
@@ -8735,6 +8735,142 @@
         "1. Prohibition of construction of data centers on Federal land"
       ],
       "reason": "Bars covered data-center construction on federal land. This directly constrains sites for AI-compute infrastructure alongside other computing facilities."
+    },
+    {
+      "id": "S.5252",
+      "title": "BLADE Act",
+      "primary": "Trade & Export Controls",
+      "secondary": "Frontier AI Safety & Security",
+      "decision": "added",
+      "basis": "Official bill text",
+      "sources": [
+        "https://www.congress.gov/bill/119th-congress/senate-bill/5252",
+        "https://www.govinfo.gov/content/pkg/BILLS-119s5252is/xml/BILLS-119s5252is.xml"
+      ],
+      "sections": [
+        "§§ 3–5"
+      ],
+      "reason": "The Blocking Large-scale Adversarial Distillation Efforts Act of 2026 targets unauthorized replication of closed AI models and the networks that facilitate it."
+    },
+    {
+      "id": "H.R.4776",
+      "title": "SPEED Act",
+      "primary": "Data Centers, Energy & Infrastructure",
+      "secondary": "",
+      "decision": "added",
+      "basis": "Official bill text",
+      "sources": [
+        "https://www.congress.gov/bill/119th-congress/house-bill/4776",
+        "https://www.govinfo.gov/content/pkg/BILLS-119hr4776eh/xml/BILLS-119hr4776eh.xml",
+        "https://www.congress.gov/crs-product/R48762"
+      ],
+      "sections": [
+        "§§ 2–3"
+      ],
+      "reason": "CRS identifies the House bill as affecting federal permitting for energy infrastructure that supplies data centers, including facilities supporting AI workloads."
+    },
+    {
+      "id": "H.R.3152",
+      "title": "Patent Eligibility Restoration Act of 2025",
+      "primary": "Intellectual Property",
+      "secondary": "AI Economy, Competition & Innovation",
+      "decision": "added",
+      "basis": "Official bill text",
+      "sources": [
+        "https://www.congress.gov/bill/119th-congress/house-bill/3152",
+        "https://www.govinfo.gov/content/pkg/BILLS-119hr3152ih/xml/BILLS-119hr3152ih.xml",
+        "https://www.tillis.senate.gov/2025/5/tillis-coons-kiley-and-peters-reintroduce-landmark-legislation-to-restore-american-innovation"
+      ],
+      "sections": [
+        "§ 3"
+      ],
+      "reason": "The revised eligibility test applies directly to AI methods claimed as part of a useful process or machine. The sponsors specifically identify AI inventions as affected."
+    },
+    {
+      "id": "S.1546",
+      "title": "Patent Eligibility Restoration Act of 2025",
+      "primary": "Intellectual Property",
+      "secondary": "AI Economy, Competition & Innovation",
+      "decision": "added",
+      "basis": "Official bill text",
+      "sources": [
+        "https://www.congress.gov/bill/119th-congress/senate-bill/1546",
+        "https://www.govinfo.gov/content/pkg/BILLS-119s1546is/xml/BILLS-119s1546is.xml",
+        "https://www.tillis.senate.gov/2025/5/tillis-coons-kiley-and-peters-reintroduce-landmark-legislation-to-restore-american-innovation"
+      ],
+      "sections": [
+        "§ 3"
+      ],
+      "reason": "The revised eligibility test applies directly to AI methods claimed as part of a useful process or machine. The sponsors specifically identify AI inventions as affected."
+    },
+    {
+      "id": "H.R.2657",
+      "title": "Sammy’s Law",
+      "primary": "Children & Youth",
+      "secondary": "Privacy & Data Governance",
+      "decision": "added",
+      "basis": "Official bill text",
+      "sources": [
+        "https://www.congress.gov/bill/119th-congress/house-bill/2657",
+        "https://www.govinfo.gov/content/pkg/BILLS-119hr2657ih/xml/BILLS-119hr2657ih.xml",
+        "https://www.bark.us/blog/sammys-law/",
+        "https://support.bark.us/en/articles/13461068-how-does-monitoring-work"
+      ],
+      "sections": [
+        "§§ 3–5"
+      ],
+      "reason": "The required data interface would allow AI monitoring tools to analyze messages for risks to children. Bark identifies the access limits addressed by this bill and documents its use of machine learning."
+    },
+    {
+      "id": "S.1586",
+      "title": "App Store Accountability Act",
+      "primary": "Children & Youth",
+      "secondary": "Privacy & Data Governance",
+      "decision": "added",
+      "basis": "Official bill text",
+      "sources": [
+        "https://www.congress.gov/bill/119th-congress/senate-bill/1586",
+        "https://www.govinfo.gov/content/pkg/BILLS-119s1586is/xml/BILLS-119s1586is.xml",
+        "https://play.google.com/store/apps/details?id=com.openai.chatgpt"
+      ],
+      "sections": [
+        "§§ 3–4"
+      ],
+      "reason": "Parental approval becomes a condition for a minor to download a covered mobile AI app, and chatbot developers must check the store’s age and consent signals. ChatGPT is one such mobile distribution example."
+    },
+    {
+      "id": "H.R.3149",
+      "title": "App Store Accountability Act",
+      "primary": "Children & Youth",
+      "secondary": "Privacy & Data Governance",
+      "decision": "added",
+      "basis": "Official bill text",
+      "sources": [
+        "https://www.congress.gov/bill/119th-congress/house-bill/3149",
+        "https://www.govinfo.gov/content/pkg/BILLS-119hr3149ih/xml/BILLS-119hr3149ih.xml",
+        "https://play.google.com/store/apps/details?id=com.openai.chatgpt"
+      ],
+      "sections": [
+        "§§ 3–4"
+      ],
+      "reason": "Parental approval becomes a condition for a minor to download a covered mobile AI app, and chatbot developers must check the store’s age and consent signals. ChatGPT is one such mobile distribution example."
+    },
+    {
+      "id": "H.R.3209",
+      "title": "App Store Freedom Act",
+      "primary": "AI Economy, Competition & Innovation",
+      "secondary": "Online Speech & Platform Governance",
+      "decision": "added",
+      "basis": "Official bill text",
+      "sources": [
+        "https://www.congress.gov/bill/119th-congress/house-bill/3209",
+        "https://www.govinfo.gov/content/pkg/BILLS-119hr3209ih/xml/BILLS-119hr3209ih.xml",
+        "https://support.google.com/gemini/answer/14554984"
+      ],
+      "sections": [
+        "§ 2(a)–(b)"
+      ],
+      "reason": "The default digital-assistant setting determines which AI assistant a phone invokes. Section 2 gives competing apps a right to default selection and equivalent interface access."
     }
   ],
   "companionFocusExceptions": [

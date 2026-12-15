@@ -15,9 +15,9 @@ test('exactly the 111 approved findings are published once with source-grounded 
  assert.deepEqual(plan.additions.map(b=>b.id).sort(),approved);
  assert.equal(selectAdditions(plan,[]).length,111);
  assert.deepEqual(selectAdditions(plan,raw),[]);
- assert.equal(normalize(raw).length,471);
- assert.equal(bills.filter(b=>b.chamber==='House').length,289);
- assert.equal(bills.filter(b=>b.chamber==='Senate').length,182);
+ assert.equal(normalize(raw).length,479);
+ assert.equal(bills.filter(b=>b.chamber==='House').length,294);
+ assert.equal(bills.filter(b=>b.chamber==='Senate').length,185);
  for(const b of plan.additions){
   const row=bills.find(x=>x.id===b.id);
   assert.equal(raw.filter(x=>x.id.trim()===b.id).length,1,b.id);
@@ -30,7 +30,8 @@ test('exactly the 111 approved findings are published once with source-grounded 
   assert.equal(b.sourceTextSha256,review.records[b.id].source.sha256);
   assert.ok(b.sections.length);assert.ok(!b.summarySourceNote);
  }
- assert.ok(!bills.some(b=>review.records[b.id]&&review.records[b.id].decision!=='include'));
+ const subsequentlyAdded=bills.filter(b=>review.records[b.id]&&review.records[b.id].decision!=='include');
+ assert.deepEqual(subsequentlyAdded.map(b=>b.id),['H.R.2657']);
 });
 
 test('all 111 have identity-matched official facts, complete histories and searchable sponsor aliases',()=>{
@@ -50,5 +51,5 @@ test('all 111 have identity-matched official facts, complete histories and searc
   assert.ok(name,b.id);
   assert.ok(filterBills(bills,{q:name.toUpperCase()}).some(x=>x.id===b.id),b.id);
  }
- assert.equal(snapshot.verifiedCount,471);assert.equal(lifecycle.trackedCount,471);
+ assert.equal(snapshot.verifiedCount,479);assert.equal(lifecycle.trackedCount,479);
 });

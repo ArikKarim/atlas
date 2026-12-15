@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-15T18:44:24.693Z",
+  "checkedAt": "2026-12-15T21:42:58.852Z",
   "source": "Congress.gov",
-  "trackedCount": 471,
-  "verifiedCount": 471,
-  "refreshedCount": 471,
+  "trackedCount": 479,
+  "verifiedCount": 479,
+  "refreshedCount": 8,
   "reviewCount": 0,
   "records": {
     "H.R.1000": {
@@ -9569,6 +9569,175 @@
       "summaryDate": null,
       "congressUpdatedAt": "2026-11-17T22:04:11Z",
       "verifiedAt": "2026-12-15T18:44:24.693Z"
+    },
+    "S.5252": {
+      "id": "S.5252",
+      "status": "verified",
+      "sourceTitle": "BLADE Act",
+      "officialTitle": "BLADE Act",
+      "introduced": "2026-08-05",
+      "sponsor": "Hagerty (R-TN)",
+      "sponsorNames": [
+        "Sen. Hagerty, Bill [R-TN]",
+        "Bill Hagerty"
+      ],
+      "cosponsors": "Cortez Masto (D-NV); Kim (D-NJ); McCormick (R-PA); Scott (R-SC); Shaheen (D-NH)",
+      "cosponsorCount": 5,
+      "action": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs. (2026-08-05)",
+      "latestActionDate": "2026-08-05",
+      "officialSummary": "",
+      "summaryDate": null,
+      "congressUpdatedAt": "2026-08-18T15:23:59Z",
+      "verifiedAt": "2026-12-15T21:42:58.852Z",
+      "verificationUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5252.xml"
+    },
+    "H.R.4776": {
+      "id": "H.R.4776",
+      "status": "verified",
+      "sourceTitle": "SPEED Act",
+      "officialTitle": "SPEED Act",
+      "introduced": "2025-07-25",
+      "sponsor": "Westerman (R-AR)",
+      "sponsorNames": [
+        "Rep. Westerman, Bruce [R-AR-4]",
+        "Bruce Westerman"
+      ],
+      "cosponsors": "Baumgartner (R-WA); Begich (R-AK); Costa (D-CA); Cuellar (D-TX); Davis (D-NC); Evans (R-CO); Golden (D-ME); Gonzalez (D-TX); Gray (D-CA); Hageman (R-WY); Kiggans (R-VA); Miller-Meeks (R-IA); Perez (D-WA); Stauber (R-MN)",
+      "cosponsorCount": 14,
+      "action": "Received in the Senate and Read twice and referred to the Committee on Environment and Public Works. (2025-12-18)",
+      "latestActionDate": "2025-12-18",
+      "officialSummary": "Standardizing Permitting and Expediting Economic Development Act or the SPEED Act\nThis bill limits the scope of the National Environmental Policy Act of 1969 (NEPA) and modifies the environmental review of major federal actions under NEPA to generally limit the number of federal actions that trigger NEPA review and to expedite the review process.\nFor example, the bill redefines major federal actions, including to specify that an agency may not determine that an action is a major federal action based solely on the provision of federal funds.\nIt also excludes from the requirement for NEPA review certain proposed agency actions that have already been reviewed under another federal, state, or tribal environmental review statute that meets the requirements of NEPA.\nThe bill directs an agency, when preparing an environmental document for a proposed agency action, to consider only those effects  proximately caused by the immediate project or action under consideration. Agencies may not consider effects that are speculative, attenuated from the project or action, separate in time or place from the project or action, or in relation to separate projects or actions.\nThe bill modifies the requirement for agencies to prepare an environmental assessment to apply to agency actions that are not likely to have a reasonably foreseeable significant effect on the quality of the human environment. (Currently, the requirement only applies to actions that do not have such an effect.) \nThe bill makes a variety of other modifications to NEPA, including by limiting judicial review of NEPA cases.",
+      "summaryDate": "2025-12-16T21:22:24Z",
+      "congressUpdatedAt": "2026-09-08T18:12:22Z",
+      "verifiedAt": "2026-12-15T21:42:58.852Z",
+      "verificationUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr4776.xml"
+    },
+    "H.R.3152": {
+      "id": "H.R.3152",
+      "status": "verified",
+      "sourceTitle": "Patent Eligibility Restoration Act of 2025",
+      "officialTitle": "Patent Eligibility Restoration Act of 2025",
+      "introduced": "2025-05-01",
+      "sponsor": "Kiley (R-CA)",
+      "sponsorNames": [
+        "Rep. Kiley, Kevin [R-CA-3]",
+        "Kevin Kiley"
+      ],
+      "cosponsors": "Peters (D-CA)",
+      "cosponsorCount": 1,
+      "action": "Referred to the House Committee on the Judiciary. (2025-05-01)",
+      "latestActionDate": "2025-05-01",
+      "officialSummary": "",
+      "summaryDate": "2026-01-22T17:43:01Z",
+      "congressUpdatedAt": "2026-01-22T17:43:13Z",
+      "verifiedAt": "2026-12-15T21:42:58.852Z",
+      "verificationUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3152.xml"
+    },
+    "S.1546": {
+      "id": "S.1546",
+      "status": "verified",
+      "sourceTitle": "Patent Eligibility Restoration Act of 2025",
+      "officialTitle": "Patent Eligibility Restoration Act of 2025",
+      "introduced": "2025-05-01",
+      "sponsor": "Tillis (R-NC)",
+      "sponsorNames": [
+        "Sen. Tillis, Thomas [R-NC]",
+        "Thomas Tillis",
+        "Thomas Roland Tillis"
+      ],
+      "cosponsors": "Blackburn (R-TN); Coons (D-DE); Hirono (D-HI)",
+      "cosponsorCount": 3,
+      "action": "Senate Subcommittee on Intellectual Property. Hearings held. With printed Hearing: S.Hrg. 119-282. (2025-10-08)",
+      "latestActionDate": "2025-10-08",
+      "officialSummary": "Patent Eligibility Restoration Act of 2025\nThis bill amends the law relating to patent subject matter eligibility to establish that only specified subject matter (e.g., a natural process wholly independent of human activity) is ineligible for patenting. (Currently, subject matter eligibility is determined by examining whether the claimed invention is directed to certain ineligible categories, and if so, whether there is an inventive concept. Subject matter eligibility is one of several requirements that an invention must satisfy in order to receive patent protection.)\nUnder this bill, an invention shall be considered to involve patent-ineligible subject matter only if it falls within specified categories, such as (1) a mathematical formula that is not part of a useful process, machine, manufacture, or composition; (2) a mental process that is performed solely in the human mind; or (3) an unmodified human gene as the gene exists in the human body.",
+      "summaryDate": "2026-01-23T00:01:31Z",
+      "congressUpdatedAt": "2026-10-24T11:03:39Z",
+      "verifiedAt": "2026-12-15T21:42:58.852Z",
+      "verificationUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1546.xml"
+    },
+    "H.R.2657": {
+      "id": "H.R.2657",
+      "status": "verified",
+      "sourceTitle": "Sammy’s Law",
+      "officialTitle": "Sammy’s Law",
+      "introduced": "2025-04-03",
+      "sponsor": "Wasserman Schultz (D-FL)",
+      "sponsorNames": [
+        "Rep. Wasserman Schultz, Debbie [D-FL-25]",
+        "Debbie Wasserman Schultz"
+      ],
+      "cosponsors": "Calvert (R-CA); Carter (R-GA); Deluzio (D-PA); Fine (R-FL); Fitzpatrick (R-PA); Gottheimer (D-NJ); Harshbarger (R-TN); Houchin (R-IN); Jackson (D-IL); Kean (R-NJ); Krishnamoorthi (D-IL); Miller-Meeks (R-IA); Moskowitz (D-FL); Moulton (D-MA); Neguse (D-CO); Rouzer (R-NC); Ruiz (D-CA); Schrier (D-WA); Stefanik (R-NY); Suozzi (D-NY); Vasquez (D-NM); Wittman (R-VA)",
+      "cosponsorCount": 22,
+      "action": "Forwarded by Subcommittee to Full Committee by Voice Vote. (2025-12-11)",
+      "latestActionDate": "2025-12-11",
+      "officialSummary": "Sammy’s Law\nThis bill requires large social media platforms to permit certain providers of safety software to monitor and manage the activity of children under the age of 17 on such platforms.\nSpecifically, large social media platforms must make available a mechanism by which a child or their parent or guardian may permit a provider of safety software to (1) manage the child’s interactions, content, and account settings on the platform; and (2) regularly access the child’s user data.\nA software provider may only disclose a child’s data under limited circumstances, including to the child’s parent or guardian if the child is experiencing or is at foreseeable risk of experiencing specified harms. Such harms include suicide, eating disorders, sexual abuse, harassment, and academic dishonesty. The provider may only share data necessary for a reasonable parent or caregiver to understand that the child is experiencing or is at risk of harm.\nTo participate, a software provider must register with the Federal Trade Commission, undergo a security review, and demonstrate that, among other requirements, the provider is based in the United States and will use a child's data solely to protect them from harm.\nUnder the bill, a large social media platform is generally a service that enables a child to share content through the internet with other users that the child has become aware of solely through the platform, and which has more than 100 million monthly global active users or generates more than $1 billion in gross annual revenue.",
+      "summaryDate": "2026-01-23T14:46:20Z",
+      "congressUpdatedAt": "2026-10-06T14:43:12Z",
+      "verifiedAt": "2026-12-15T21:42:58.852Z",
+      "verificationUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2657.xml"
+    },
+    "S.1586": {
+      "id": "S.1586",
+      "status": "verified",
+      "sourceTitle": "App Store Accountability Act",
+      "officialTitle": "App Store Accountability Act",
+      "introduced": "2025-05-01",
+      "sponsor": "Lee (R-UT)",
+      "sponsorNames": [
+        "Sen. Lee, Mike [R-UT]",
+        "Mike Lee"
+      ],
+      "cosponsors": "",
+      "cosponsorCount": 0,
+      "action": "Read twice and referred to the Committee on Commerce, Science, and Transportation. (2025-05-01)",
+      "latestActionDate": "2025-05-01",
+      "officialSummary": "",
+      "summaryDate": null,
+      "congressUpdatedAt": "2026-09-08T18:03:40Z",
+      "verifiedAt": "2026-12-15T21:42:58.852Z",
+      "verificationUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1586.xml"
+    },
+    "H.R.3149": {
+      "id": "H.R.3149",
+      "status": "verified",
+      "sourceTitle": "App Store Accountability Act",
+      "officialTitle": "App Store Accountability Act",
+      "introduced": "2025-05-01",
+      "sponsor": "James (R-MI)",
+      "sponsorNames": [
+        "Rep. James, John [R-MI-10]",
+        "John James"
+      ],
+      "cosponsors": "Bilirakis (R-FL); Houchin (R-IN)",
+      "cosponsorCount": 2,
+      "action": "Forwarded by Subcommittee to Full Committee (Amended) by Voice Vote. (2025-12-11)",
+      "latestActionDate": "2025-12-11",
+      "officialSummary": "",
+      "summaryDate": null,
+      "congressUpdatedAt": "2026-04-07T17:43:48Z",
+      "verifiedAt": "2026-12-15T21:42:58.852Z",
+      "verificationUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3149.xml"
+    },
+    "H.R.3209": {
+      "id": "H.R.3209",
+      "status": "verified",
+      "sourceTitle": "App Store Freedom Act",
+      "officialTitle": "App Store Freedom Act",
+      "introduced": "2025-05-06",
+      "sponsor": "Cammack (R-FL)",
+      "sponsorNames": [
+        "Rep. Cammack, Kat [R-FL-3]",
+        "Kat Cammack"
+      ],
+      "cosponsors": "Comer (R-KY); Jayapal (D-WA); Langworthy (R-NY); Mullin (D-CA); Soto (D-FL); Trahan (D-MA)",
+      "cosponsorCount": 6,
+      "action": "Referred to the House Committee on Energy and Commerce. (2025-05-06)",
+      "latestActionDate": "2025-05-06",
+      "officialSummary": "",
+      "summaryDate": null,
+      "congressUpdatedAt": "2026-01-21T09:05:34Z",
+      "verifiedAt": "2026-12-15T21:42:58.852Z",
+      "verificationUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3209.xml"
     }
   }
 }

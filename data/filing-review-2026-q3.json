@@ -1,0 +1,430 @@
+{
+  "congress": 119,
+  "filing": "https://lda.gov/filings/public/filing/ac082771-05ae-4460-85b7-e2130233bb8d/print/",
+  "reviewedAt": "2026-12-15",
+  "records": [
+    {
+      "id": "H.R.9925",
+      "title": "FRONTIER Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9925",
+      "decision": "already tracked"
+    },
+    {
+      "id": "H.R.2385",
+      "title": "CREATE AI Act of 2026",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2385",
+      "decision": "already tracked"
+    },
+    {
+      "id": "H.R.9914",
+      "title": "Collaboration on Adversarial Threats and Security Risks Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9914",
+      "decision": "already tracked"
+    },
+    {
+      "id": "H.R.2794",
+      "title": "NO FAKES Act of 2025",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2794",
+      "decision": "already tracked"
+    },
+    {
+      "id": "H.R.5351",
+      "title": "NSF AI Education Act of 2025",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5351",
+      "decision": "already tracked"
+    },
+    {
+      "id": "H.R.4776",
+      "title": "SPEED Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4776",
+      "decision": "added",
+      "rationale": "CRS identifies the House bill as affecting federal permitting for energy infrastructure that supplies data centers, including facilities supporting AI workloads.",
+      "sections": [
+        "§§ 2–3"
+      ],
+      "supportingSources": [
+        "https://www.congress.gov/crs-product/R48762"
+      ],
+      "textUrl": "https://www.govinfo.gov/content/pkg/BILLS-119hr4776eh/xml/BILLS-119hr4776eh.xml"
+    },
+    {
+      "id": "H.R.3209",
+      "title": "App Store Freedom Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3209",
+      "decision": "added",
+      "rationale": "The default digital-assistant setting determines which AI assistant a phone invokes. Section 2 gives competing apps a right to default selection and equivalent interface access.",
+      "sections": [
+        "§ 2(a)–(b)"
+      ],
+      "supportingSources": [
+        "https://support.google.com/gemini/answer/14554984"
+      ],
+      "textUrl": "https://www.govinfo.gov/content/pkg/BILLS-119hr3209ih/xml/BILLS-119hr3209ih.xml"
+    },
+    {
+      "id": "H.R.2657",
+      "title": "Sammy’s Law",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2657",
+      "decision": "added",
+      "rationale": "The required data interface would allow AI monitoring tools to analyze messages for risks to children. Bark identifies the access limits addressed by this bill and documents its use of machine learning.",
+      "sections": [
+        "§§ 3–5"
+      ],
+      "supportingSources": [
+        "https://www.bark.us/blog/sammys-law/",
+        "https://support.bark.us/en/articles/13461068-how-does-monitoring-work"
+      ],
+      "textUrl": "https://www.govinfo.gov/content/pkg/BILLS-119hr2657ih/xml/BILLS-119hr2657ih.xml"
+    },
+    {
+      "id": "H.R.7757",
+      "title": "KIDS Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7757",
+      "decision": "already tracked"
+    },
+    {
+      "id": "H.R.6291",
+      "title": "Children and Teens’ Online Privacy Protection Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6291",
+      "decision": "already tracked"
+    },
+    {
+      "id": "H.R.3149",
+      "title": "App Store Accountability Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3149",
+      "decision": "added",
+      "rationale": "Parental approval becomes a condition for a minor to download a covered mobile AI app, and chatbot developers must check the store’s age and consent signals. ChatGPT is one such mobile distribution example.",
+      "sections": [
+        "§§ 3–4"
+      ],
+      "supportingSources": [
+        "https://play.google.com/store/apps/details?id=com.openai.chatgpt"
+      ],
+      "textUrl": "https://www.govinfo.gov/content/pkg/BILLS-119hr3149ih/xml/BILLS-119hr3149ih.xml"
+    },
+    {
+      "id": "H.R.6875",
+      "title": "AI OVERWATCH Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6875",
+      "decision": "already tracked"
+    },
+    {
+      "id": "H.R.3447",
+      "title": "Chip Security Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3447",
+      "asFiled": "H.R.3477",
+      "identityNote": "The named House Chip Security Act is H.R.3447. H.R.3477 concerns airline resilience.",
+      "decision": "already tracked"
+    },
+    {
+      "id": "H.R.2683",
+      "title": "Remote Access Security Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2683",
+      "decision": "already tracked"
+    },
+    {
+      "id": "H.R.8170",
+      "title": "MATCH Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8170",
+      "decision": "already tracked"
+    },
+    {
+      "id": "H.R.8800",
+      "title": "National Defense Authorization Act for Fiscal Year 2027",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8800",
+      "decision": "already tracked"
+    },
+    {
+      "id": "H.R.10025",
+      "title": "Preventing Abuse of Digital Replicas Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/10025",
+      "decision": "already tracked"
+    },
+    {
+      "id": "H.R.10364",
+      "title": "American Copyright Protection Act of 2026",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/10364",
+      "decision": "outside scope",
+      "rationale": "Sets procedures for blocking or designating foreign piracy sites. The legal trigger is copyright piracy. The provisions reviewed establish no specific change to AI training, model outputs, or access to training material.",
+      "textUrl": "https://www.govinfo.gov/content/pkg/BILLS-119hr10364ih/xml/BILLS-119hr10364ih.xml"
+    },
+    {
+      "id": "H.R.10575",
+      "title": "Deterring Extraterritorial Foreign Exploitation of Networks Damaging Intellectual Property (DEFEND IP) Act of 2026",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/10575",
+      "decision": "outside scope",
+      "rationale": "Sets procedures for blocking or designating foreign piracy sites. The legal trigger is copyright piracy. The provisions reviewed establish no specific change to AI training, model outputs, or access to training material.",
+      "textUrl": "https://www.govinfo.gov/content/pkg/BILLS-119hr10575ih/xml/BILLS-119hr10575ih.xml"
+    },
+    {
+      "id": "H.R.3152",
+      "title": "Patent Eligibility Restoration Act of 2025",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3152",
+      "decision": "added",
+      "rationale": "The revised eligibility test applies directly to AI methods claimed as part of a useful process or machine. The sponsors specifically identify AI inventions as affected.",
+      "sections": [
+        "§ 3"
+      ],
+      "supportingSources": [
+        "https://www.tillis.senate.gov/2025/5/tillis-coons-kiley-and-peters-reintroduce-landmark-legislation-to-restore-american-innovation"
+      ],
+      "textUrl": "https://www.govinfo.gov/content/pkg/BILLS-119hr3152ih/xml/BILLS-119hr3152ih.xml"
+    },
+    {
+      "id": "H.R.3160",
+      "title": "PREVAIL Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3160",
+      "decision": "outside scope",
+      "rationale": "Changes administrative patent challenges and USPTO operations. Findings cite the National Security Commission on AI, but the operative provisions establish no distinct change in AI patent eligibility or use.",
+      "textUrl": "https://www.govinfo.gov/content/pkg/BILLS-119hr3160ih/xml/BILLS-119hr3160ih.xml"
+    },
+    {
+      "id": "H.R.1574",
+      "title": "RESTORE Patent Rights Act of 2025",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1574",
+      "decision": "outside scope",
+      "rationale": "Changes remedies or litigation procedure in patent cases generally. The provisions reviewed establish no specific effect on AI inventions or their deployment.",
+      "textUrl": "https://www.govinfo.gov/content/pkg/BILLS-119hr1574ih/xml/BILLS-119hr1574ih.xml"
+    },
+    {
+      "id": "H.R.7140",
+      "title": "CLEAR Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7140",
+      "decision": "outside scope",
+      "rationale": "Changes remedies or litigation procedure in patent cases generally. The provisions reviewed establish no specific effect on AI inventions or their deployment.",
+      "textUrl": "https://www.govinfo.gov/content/pkg/BILLS-119hr7140ih/xml/BILLS-119hr7140ih.xml"
+    },
+    {
+      "id": "H.R.2675",
+      "title": "Protecting Our Courts from Foreign Manipulation Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2675",
+      "decision": "outside scope",
+      "rationale": "Changes litigation financing, disclosure, or taxation across civil cases. The provisions reviewed establish no material link to AI.",
+      "textUrl": "https://www.govinfo.gov/content/pkg/BILLS-119hr2675rh/xml/BILLS-119hr2675rh.xml"
+    },
+    {
+      "id": "H.R.3512",
+      "title": "Tackling Predatory Litigation Funding Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3512",
+      "decision": "outside scope",
+      "rationale": "Changes litigation financing, disclosure, or taxation across civil cases. The provisions reviewed establish no material link to AI.",
+      "textUrl": "https://www.govinfo.gov/content/pkg/BILLS-119hr3512ih/xml/BILLS-119hr3512ih.xml"
+    },
+    {
+      "id": "H.R.1109",
+      "title": "Litigation Transparency Act of 2025",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/1109",
+      "decision": "outside scope",
+      "rationale": "Changes litigation financing, disclosure, or taxation across civil cases. The provisions reviewed establish no material link to AI.",
+      "textUrl": "https://www.govinfo.gov/content/pkg/BILLS-119hr1109ih/xml/BILLS-119hr1109ih.xml"
+    },
+    {
+      "id": "H.R.7015",
+      "title": "Protecting TPLF From Abuse Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/7015",
+      "decision": "outside scope",
+      "rationale": "Changes litigation financing, disclosure, or taxation across civil cases. The provisions reviewed establish no material link to AI.",
+      "textUrl": "https://www.govinfo.gov/content/pkg/BILLS-119hr7015ih/xml/BILLS-119hr7015ih.xml"
+    },
+    {
+      "id": "H.R.8255",
+      "title": "SAT Streamlining Act",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8255",
+      "decision": "outside scope",
+      "rationale": "Changes satellite or radiofrequency licensing. The provisions reviewed establish no specific effect on AI compute infrastructure, deployment, or access.",
+      "textUrl": "https://www.govinfo.gov/content/pkg/BILLS-119hr8255ih/xml/BILLS-119hr8255ih.xml"
+    },
+    {
+      "id": "S.5105",
+      "title": "Collaboration on Adversarial Threats and Security Risks Act",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5105",
+      "decision": "already tracked"
+    },
+    {
+      "id": "S.4591",
+      "title": "NO FAKES Act of 2026",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4591",
+      "decision": "already tracked"
+    },
+    {
+      "id": "S.2615",
+      "title": "VET Artificial Intelligence Act",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2615",
+      "decision": "already tracked"
+    },
+    {
+      "id": "S.3957",
+      "title": "NSF AI Education Act of 2026",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3957",
+      "decision": "already tracked"
+    },
+    {
+      "id": "S.3952",
+      "title": "Future of Artificial Intelligence Innovation Act of 2026",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3952",
+      "decision": "already tracked"
+    },
+    {
+      "id": "S.5252",
+      "title": "BLADE Act",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5252",
+      "decision": "added",
+      "rationale": "The Blocking Large-scale Adversarial Distillation Efforts Act of 2026 targets unauthorized replication of closed AI models and the networks that facilitate it.",
+      "sections": [
+        "§§ 3–5"
+      ],
+      "supportingSources": [],
+      "textUrl": "https://www.govinfo.gov/content/pkg/BILLS-119s5252is/xml/BILLS-119s5252is.xml"
+    },
+    {
+      "id": "S.1894",
+      "title": "SPEED Act",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1894",
+      "decision": "outside scope",
+      "rationale": "Raises funding thresholds for a transportation-project exclusion under MAP-21. This bill addresses different projects from H.R.4776, and its text establishes no specific AI infrastructure effect.",
+      "textUrl": "https://www.govinfo.gov/content/pkg/BILLS-119s1894is/xml/BILLS-119s1894is.xml"
+    },
+    {
+      "id": "S.1748",
+      "title": "Kids Online Safety Act",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1748",
+      "decision": "already tracked"
+    },
+    {
+      "id": "S.836",
+      "title": "Children and Teens’ Online Privacy Protection Act",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/836",
+      "decision": "already tracked"
+    },
+    {
+      "id": "S.278",
+      "title": "Kids Off Social Media Act",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/278",
+      "decision": "already tracked"
+    },
+    {
+      "id": "S.1586",
+      "title": "App Store Accountability Act",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1586",
+      "decision": "added",
+      "rationale": "Parental approval becomes a condition for a minor to download a covered mobile AI app, and chatbot developers must check the store’s age and consent signals. ChatGPT is one such mobile distribution example.",
+      "sections": [
+        "§§ 3–4"
+      ],
+      "supportingSources": [
+        "https://play.google.com/store/apps/details?id=com.openai.chatgpt"
+      ],
+      "textUrl": "https://www.govinfo.gov/content/pkg/BILLS-119s1586is/xml/BILLS-119s1586is.xml"
+    },
+    {
+      "id": "S.4407",
+      "title": "CHATBOT Act",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4407",
+      "decision": "already tracked"
+    },
+    {
+      "id": "S.3062",
+      "title": "GUARD Act",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3062",
+      "decision": "already tracked"
+    },
+    {
+      "id": "S.4456",
+      "title": "AI OVERWATCH Act",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4456",
+      "decision": "already tracked"
+    },
+    {
+      "id": "S.1705",
+      "title": "A bill to require the Secretary of Commerce to issue standards with respect to chip security mechanisms for integrated circuit products, and for other purposes.",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1705",
+      "decision": "already tracked"
+    },
+    {
+      "id": "S.3519",
+      "title": "Remote Access Security Act",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3519",
+      "decision": "already tracked"
+    },
+    {
+      "id": "S.4281",
+      "title": "Multilateral Alignment of Technology Controls on Hardware (MATCH) Act",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4281",
+      "decision": "already tracked"
+    },
+    {
+      "id": "S.4784",
+      "title": "National Defense Authorization Act for Fiscal Year 2027",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4784",
+      "decision": "already tracked"
+    },
+    {
+      "id": "S.1367",
+      "title": "NO FAKES Act of 2025",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1367",
+      "decision": "already tracked"
+    },
+    {
+      "id": "S.5529",
+      "title": "DEFEND IP Act",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5529",
+      "decision": "outside scope",
+      "rationale": "Sets procedures for blocking or designating foreign piracy sites. The legal trigger is copyright piracy. The provisions reviewed establish no specific change to AI training, model outputs, or access to training material.",
+      "textUrl": "https://www.govinfo.gov/content/pkg/BILLS-119s5529is/xml/BILLS-119s5529is.xml"
+    },
+    {
+      "id": "S.1546",
+      "title": "Patent Eligibility Restoration Act of 2025",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1546",
+      "decision": "added",
+      "rationale": "The revised eligibility test applies directly to AI methods claimed as part of a useful process or machine. The sponsors specifically identify AI inventions as affected.",
+      "sections": [
+        "§ 3"
+      ],
+      "supportingSources": [
+        "https://www.tillis.senate.gov/2025/5/tillis-coons-kiley-and-peters-reintroduce-landmark-legislation-to-restore-american-innovation"
+      ],
+      "textUrl": "https://www.govinfo.gov/content/pkg/BILLS-119s1546is/xml/BILLS-119s1546is.xml"
+    },
+    {
+      "id": "S.1553",
+      "title": "PREVAIL Act",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1553",
+      "decision": "outside scope",
+      "rationale": "Changes administrative patent challenges and USPTO operations. Findings cite the National Security Commission on AI, but the operative provisions establish no distinct change in AI patent eligibility or use.",
+      "textUrl": "https://www.govinfo.gov/content/pkg/BILLS-119s1553is/xml/BILLS-119s1553is.xml"
+    },
+    {
+      "id": "S.708",
+      "title": "RESTORE Patent Rights Act of 2025",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/708",
+      "decision": "outside scope",
+      "rationale": "Changes remedies or litigation procedure in patent cases generally. The provisions reviewed establish no specific effect on AI inventions or their deployment.",
+      "textUrl": "https://www.govinfo.gov/content/pkg/BILLS-119s708is/xml/BILLS-119s708is.xml"
+    },
+    {
+      "id": "S.1821",
+      "title": "Tackling Predatory Litigation Funding Act",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1821",
+      "decision": "outside scope",
+      "rationale": "Changes litigation financing, disclosure, or taxation across civil cases. The provisions reviewed establish no material link to AI.",
+      "textUrl": "https://www.govinfo.gov/content/pkg/BILLS-119s1821is/xml/BILLS-119s1821is.xml"
+    },
+    {
+      "id": "S.3826",
+      "title": "Litigation Funding Transparency Act of 2026",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3826",
+      "decision": "outside scope",
+      "rationale": "Changes litigation financing, disclosure, or taxation across civil cases. The provisions reviewed establish no material link to AI.",
+      "textUrl": "https://www.govinfo.gov/content/pkg/BILLS-119s3826is/xml/BILLS-119s3826is.xml"
+    },
+    {
+      "id": "S.3639",
+      "title": "Satellite and Telecommunications Streamlining Act",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3639",
+      "decision": "outside scope",
+      "rationale": "Changes satellite or radiofrequency licensing. The provisions reviewed establish no specific effect on AI compute infrastructure, deployment, or access.",
+      "textUrl": "https://www.govinfo.gov/content/pkg/BILLS-119s3639rs/xml/BILLS-119s3639rs.xml"
+    }
+  ]
+}
