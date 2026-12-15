@@ -15,3 +15,15 @@ test("proposal views preserve status and search in shared links", () => {
     assert.deepEqual(matchingBills(proposals, { status }), proposals.filter(p => p.stage === status));
   }
 });
+
+test("draft sponsor labels match bill formatting and preserve full-name searches", () => {
+  for (const proposal of proposals) {
+    const labels = proposal.sponsor.split("; ");
+    assert.equal(labels.length, proposal.congressData.sponsorNames.length);
+    proposal.congressData.sponsorNames.forEach((name, index) => {
+      assert.match(labels[index], /^.+ \([DRI]-[A-Z]{2}\)$/);
+      assert.ok(matchingBills(proposals, { q: name }).includes(proposal));
+      assert.ok(matchingBills(proposals, { q: labels[index] }).includes(proposal));
+    });
+  }
+});

@@ -8,7 +8,7 @@ export const proposals = [
     stage: "Announced",
     released: "2026-12-14",
     chamber: "Senate",
-    sponsor: "Jim Banks; Andy Kim",
+    sponsors: [["Jim Banks", "R-IN"], ["Andy Kim", "D-NJ"]],
     primary: frontier,
     secondary: "National Security & Defense",
     summary: "Banks and Kim announced plans to require developers to share information with the federal government about frontier models’ emerging national security capabilities, including cybersecurity.",
@@ -20,7 +20,7 @@ export const proposals = [
     stage: "Discussion draft",
     released: "2026-12-02",
     chamber: "House",
-    sponsor: "Sara Jacobs; Celeste Maloy; Don Beyer",
+    sponsors: [["Sara Jacobs", "D-CA"], ["Celeste Maloy", "R-UT"], ["Don Beyer", "D-VA"]],
     primary: frontier,
     secondary: "Standards, Testing & Research",
     summary: "Would set federal safety requirements for frontier AI developers, require safeguards to keep systems under human control and allow federal examiners to verify compliance.",
@@ -33,7 +33,7 @@ export const proposals = [
     stage: "Discussion draft",
     released: "2026-11-05",
     chamber: "House",
-    sponsor: "Bill Foster",
+    sponsors: [["Bill Foster", "D-IL"]],
     primary: "Sector-Specific AI",
     secondary: "Standards, Testing & Research",
     summary: "Would direct the Federal Reserve to develop and publish open-source software to test whether real-time reporting can reduce compliance costs and help regulators monitor financial institutions.",
@@ -45,7 +45,7 @@ export const proposals = [
     stage: "Discussion draft",
     released: "2026-10-29",
     chamber: "Senate",
-    sponsor: "Bill Cassidy",
+    sponsors: [["Bill Cassidy", "R-LA"]],
     primary: "Sector-Specific AI",
     secondary: "Privacy & Data Governance",
     summary: "Would expand access to AI in health care and direct HHS to issue guidance on protecting patient privacy and security when deploying AI.",
@@ -58,7 +58,7 @@ export const proposals = [
     stage: "Discussion draft",
     released: "2026-10-07",
     chamber: "House",
-    sponsor: "Lori Trahan",
+    sponsors: [["Lori Trahan", "D-MA"]],
     primary: governance,
     secondary: "Transparency & Accountability",
     summary: "Would let people harmed by AI agents sue developers for conduct that would be unlawful if a person carried it out.",
@@ -71,17 +71,20 @@ export const proposals = [
     stage: "Discussion draft",
     released: "2026-06-04",
     chamber: "House",
-    sponsor: "Jay Obernolte; Lori Trahan",
+    sponsors: [["Jay Obernolte", "R-CA"], ["Lori Trahan", "D-MA"]],
     primary: governance,
     secondary: "Standards, Testing & Research",
     summary: "Proposes a federal framework for AI governance, including a role for the Center for AI Standards and Innovation (CAISI) in developing standards and evaluating AI systems.",
     source: "https://trahan.house.gov/uploadedfiles/the_great_american_ai_act_discussion_draft.pdf",
   },
-].map(record => ({
+].map(({ sponsors, ...record }) => ({
   ...record,
   originalTitle: [record.aliases, record.stage].filter(Boolean).join(" "),
   lastActionDate: record.released,
-  congressData: { sponsorNames: record.sponsor.split("; ") },
+  sponsor: sponsors.map(([name, partyState]) =>
+    `${name.split(" ").at(-1)} (${partyState})`
+  ).join("; "),
+  congressData: { sponsorNames: sponsors.map(([name]) => name) },
 }));
 
 export const proposalStages = [...new Set(proposals.map(p => p.stage))];

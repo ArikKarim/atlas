@@ -161,9 +161,10 @@ export function renderTracker({
       main.querySelector("#active-selection").append(link);
     }
     const proposalCard = p => `<article class="family-card">
-      <div class="family-heading"><h2>${esc(p.title)}</h2><span>${esc(p.stage)} · ${day(p.released)}</span></div>
+      <div class="family-heading"><h2>${esc(p.title)}</h2><span><span class="stage-label">${esc(p.stage)}</span> · ${day(p.released)}</span></div>
       <div class="proposal-body">
-        <p>${p.chamber} · ${esc(p.sponsor)} · ${esc(p.primary)}</p>
+        <p>${p.chamber} · ${esc(p.sponsor)}</p>
+        <div>${esc(p.primary)}${p.secondary ? `<div class="sub">${esc(p.secondary)}</div>` : ""}</div>
         <p>${esc(p.summary)}</p>
         <a class="text-button" href="${esc(p.source)}" target="_blank" rel="noopener">View official source ↗</a>
       </div>
