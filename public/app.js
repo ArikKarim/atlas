@@ -15,7 +15,6 @@ import { billDetails } from "./bill-detail.js";
 import { renderTrends } from "./trends-view.js";
 import { buildBills } from "./data.js";
 const $ = (s) => document.querySelector(s);
-let freshness = "";
 let bills = [],
   page = 1,
   filters = { q: "", chamber: "", topic: "", engagement: "" };
@@ -23,7 +22,7 @@ const main = $("main"),
   dialog = $("#detail");
 let chartsChamber = "",
   requestedChart = "",
-  snapshot = {},
+  sourceDates = {},
   research = {},
   officialChanges = {},
   releases = [],
@@ -68,7 +67,6 @@ $("#changelog-link").href = pageUrl("changelog");
 
 function tracker() {
   renderTracker({
-    freshness,
     main,
     bills,
     families: familyData,
@@ -158,13 +156,12 @@ function showView(view, state, push = false) {
     renderState(main, view === "state-trends", state);
     if (state?.chart) requestAnimationFrame(() => document.getElementById(state.chart)?.scrollIntoView({ block: "start" }));
   } else if (view === "docs") {
-    main.innerHTML = docsPage({ research });
+    main.innerHTML = docsPage({ research, sourceDates });
     if (!state?.section) window.scrollTo({ top: 0 });
     disposeDocs = mountDocs(main, state?.section);
   } else if (view === "changelog")
     main.innerHTML = changelogPage({
       research,
-      snapshot,
       officialChanges,
       releases,
     });
@@ -275,20 +272,18 @@ try {
       optional("changelog.json", [], Array.isArray),
     ]);
 
-  const checked = data => data.checkedAt?.slice(0,10) || "unavailable";
-  freshness = "Federal records checked " + checked(official) + " · Action history checked " + checked(lifecycle);
+  sourceDates = { records: official.checkedAt, actions: lifecycle.checkedAt };
   if (missing.length) {
     const notice = document.createElement("p");
     notice.className = "notice";
     notice.setAttribute("role", "alert");
-    notice.textContent = "Partial data. Unavailable: " + missing.join(", ") + ". Some results may be incomplete. Refresh to retry.";
+    notice.textContent = "Partial data. Unavailable: " + missing.join(", ") + ". Refresh to retry.";
     main.before(notice);
   }
-  snapshot = official;
   research = review;
   officialChanges = activity;
   releases = updates;
-  bills = buildBills(source, snapshot, lifecycle);
+  bills = buildBills(source, official, lifecycle);
   familyData = companionStats(bills).families;
   restore();
 } catch (error) {

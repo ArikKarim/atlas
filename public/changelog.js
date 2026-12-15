@@ -1,4 +1,4 @@
-import { escapeHtml as esc, reviewedDate } from "./format.js";
+import { escapeHtml as esc } from "./format.js";
 import { referenceSection } from "./reference.js";
 const day = (value) =>
   /^\d{4}-\d{2}-\d{2}$/.test(value)
@@ -15,7 +15,6 @@ const label = (value) =>
   });
 export function changelogPage({
   research,
-  snapshot,
   officialChanges,
   releases = [],
 }) {
@@ -31,7 +30,7 @@ export function changelogPage({
             : event.title,
       description:
         event.kind === "Summary maintenance"
-          ? `Cleaned up ${event.changes.length} summaries by moving companion references and procedural details into their dedicated fields.`
+          ? `Moved companion references and procedural details out of ${event.changes.length} bill summaries.`
           : event.description,
     })),
     ...(officialChanges?.events || []).map((event) => ({
@@ -48,5 +47,5 @@ export function changelogPage({
     if (!groups.has(date)) groups.set(date, []);
     groups.get(date).push(entry);
   }
-  return `<section class="page-heading changelog-heading"><h1 id="changelog-title">Changelog</h1></section><div class="changelog">${[...groups].map(([date, items]) => referenceSection({ id: "changelog-" + date, title: label(date), className: "changelog-day", body: `<ul>${items.map((item) => `<li><h3>${esc(item.title)}</h3><p>${esc(item.description)}</p></li>`).join("")}</ul>` })).join("")}<p class="changelog-refresh">Official data last refreshed ${reviewedDate(snapshot?.checkedAt)}.</p></div>`;
+  return `<section class="page-heading changelog-heading"><h1 id="changelog-title">Changelog</h1></section><div class="changelog">${[...groups].map(([date, items]) => referenceSection({ id: "changelog-" + date, title: label(date), className: "changelog-day", body: `<ul>${items.map((item) => `<li><h3>${esc(item.title)}</h3><p>${esc(item.description)}</p></li>`).join("")}</ul>` })).join("")}</div>`;
 }

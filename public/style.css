@@ -3227,11 +3227,6 @@ footer #changelog-link[aria-current="page"] {
   line-height: 1.7;
   color: var(--muted);
 }
-.changelog-refresh {
-  font-size: 14px;
-  color: var(--muted);
-  margin: 10px 0 0;
-}
 @media (max-width: 1000px) {
   .docs-layout {
     grid-template-columns: 190px minmax(0, 1fr);

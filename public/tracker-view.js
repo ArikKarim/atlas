@@ -28,7 +28,6 @@ export function renderTracker({
   badge,
   onState,
   onChart,
-  freshness = "",
 }) {
   let filters = { ...initial },
     page = initialPage;
@@ -37,14 +36,14 @@ export function renderTracker({
   const changeView = (view, selection = {}) => {
     const next = { size: filters.size, ...selection, view };
     history.pushState(null, "", trackerHash(next));
-    renderTracker({ main, bills, families, filters: next, badge, onState, onChart, freshness });
+    renderTracker({ main, bills, families, filters: next, badge, onState, onChart });
   };
   const topics = [
     ...new Set(records.flatMap((b) => [b.primary, b.secondary]).filter(Boolean)),
   ].sort();
   const filterLabel = (id, label, choices) =>
     `<label>${label}<select id="${id}" aria-label="${label}">${options(choices, filters[id])}</select></label>`;
-  main.innerHTML = `<section class="page-heading"><div><h1>${drafts ? "Discussion drafts & proposals" : "119th Congress AI bills"}</h1><p>${drafts ? "119th Congress · Excluded from bill totals and trends" : `2025–2026 · ${bills.length} bills · ${bills.filter((b) => b.chamber === "House").length} House · ${bills.filter((b) => b.chamber === "Senate").length} Senate`}</p>${freshness ? `<p class="small-note">${esc(freshness)}</p>` : ""}</div></section><div id="chart-return"></div><form class="toolbar expanded-toolbar" id="filters"><label class="search-field">Search bills, proposals and sponsors<input id="search" type="search" placeholder="Title, sponsor, number or text" value="${esc(filters.q)}"></label>${filterLabel(
+  main.innerHTML = `<section class="page-heading"><div><h1>${drafts ? "Discussion drafts & proposals" : "119th Congress AI bills"}</h1><p>${drafts ? `2025–2026 · ${proposals.length} proposals` : `2025–2026 · ${bills.length} bills · ${bills.filter((b) => b.chamber === "House").length} House · ${bills.filter((b) => b.chamber === "Senate").length} Senate`}</p></div></section><div id="chart-return"></div><form class="toolbar expanded-toolbar" id="filters"><label class="search-field">Search bills, proposals and sponsors<input id="search" type="search" placeholder="Title, sponsor, number or text" value="${esc(filters.q)}"></label>${filterLabel(
     "chamber",
     "Chamber",
     [
@@ -172,7 +171,6 @@ export function renderTracker({
       <div class="proposal-body">
         <p>${p.chamber} · ${esc(p.sponsor)}</p>
         <div>${esc(p.primary)}${p.secondary ? `<div class="sub">${esc(p.secondary)}</div>` : ""}</div>
-        ${p.stage === "Announced" ? "<p>Announcement only. Numbered legislation has not been verified.</p>" : ""}
         <p>${esc(p.summary)}</p>
         <div class="saved-views">
           ${p.textUrl ? `<a class="text-button" href="${esc(p.textUrl)}" target="_blank" rel="noopener noreferrer">Draft text (PDF) ↗</a>` : ""}
@@ -196,7 +194,7 @@ export function renderTracker({
           </article>` : `<article class="family-version"><div class="family-version-top"><span class="chamber-label ${b.chamber.toLowerCase()}">${b.chamber}</span><button class="bill-number" data-bill="${esc(b.id)}">${esc(b.id)}</button>${ids.has(b.id) ? '<span class="matches-selection">Matches filters</span>' : ""}</div><h3><button class="bill-title" data-bill="${esc(b.id)}">${esc(b.title)}</button></h3><dl><dt>Status</dt><dd>${esc(b.stage)}</dd><dt>Introduced</dt><dd>${day(b.introduced)}</dd><dt>Last action</dt><dd>${day(b.lastActionDate)}</dd><dt>Lead sponsor</dt><dd>${esc(b.sponsor)}</dd><dt>Cosponsors</dt><dd>${esc(b.cosponsorCount)}</dd></dl><p>${badge(b)}</p></article>`).join("")}</div></section>`;
     };
     main.querySelector("#results").innerHTML =
-      `<div class="result-line"><span role="status" aria-live="polite"><strong>${items.length}</strong> ${drafts ? (items.length === 1 ? "proposal" : "proposals") : familyView ? "companion " + (items.length === 1 ? "family" : "families") : items.length === 1 ? "bill" : "bills"}${items.length ? " · Showing " + (start + 1) + "–" + Math.min(start + size, items.length) : ""}${familyView ? " · " + grouped.reduce((n, f) => n + f.ids.length, 0) + " versions" : ""}</span><div><button class="plain" id="copy-view">Copy view link</button><button class="plain" id="reset"${!active ? " disabled" : ""}>Clear filters</button><button class="plain" id="export"${!items.length ? " disabled" : ""}>Export CSV</button></div></div><div id="view-link-status" role="status"></div>${familyView || drafts ? '<div class="family-list">' + selected.map(drafts ? proposalCard : familyCard).join("") + "</div>" : `<div class="table-wrap" tabindex="0" role="region" aria-label="Bill results, scroll horizontally for more columns"><table><thead><tr>${["Bill", "Title", "Focus area", "Lead sponsors", "Status / last action", "SIIA engagement"].map((t) => `<th scope="col">${t}</th>`).join("")}</tr></thead><tbody>${selected.length ? selected.map(cell).join("") : '<tr><td colspan="6" class="empty">No results match this view. Adjust or clear the filters.</td></tr>'}</tbody></table></div>`}${(familyView || drafts) && !items.length ? '<div class="empty">No results match this view. Adjust or clear the filters.</div>' : ""}<div class="pager"><label>Rows per page <select id="page-size" aria-label="Rows per page">${options(
+      `<div class="result-line"><span role="status" aria-live="polite"><strong>${items.length}</strong> ${drafts ? (items.length === 1 ? "proposal" : "proposals") : familyView ? "companion " + (items.length === 1 ? "family" : "families") : items.length === 1 ? "bill" : "bills"}${pages > 1 ? " · Showing " + (start + 1) + "–" + Math.min(start + size, items.length) : ""}${familyView ? " · " + grouped.reduce((n, f) => n + f.ids.length, 0) + " versions" : ""}</span><div><button class="plain" id="copy-view">Copy view link</button><button class="plain" id="reset"${!active ? " disabled" : ""}>Clear filters</button><button class="plain" id="export"${!items.length ? " disabled" : ""}>Export CSV</button></div></div><div id="view-link-status" role="status"></div>${familyView || drafts ? '<div class="family-list">' + selected.map(drafts ? proposalCard : familyCard).join("") + "</div>" : `<div class="table-wrap" tabindex="0" role="region" aria-label="Bill results, scroll horizontally for more columns"><table><thead><tr>${["Bill", "Title", "Focus area", "Lead sponsors", "Status / last action", "SIIA engagement"].map((t) => `<th scope="col">${t}</th>`).join("")}</tr></thead><tbody>${selected.length ? selected.map(cell).join("") : '<tr><td colspan="6" class="empty">No matches. Adjust or clear filters.</td></tr>'}</tbody></table></div>`}${(familyView || drafts) && !items.length ? '<div class="empty">No matches. Adjust or clear filters.</div>' : ""}<div class="pager"><label>Rows per page <select id="page-size" aria-label="Rows per page">${options(
         [
           ["25", "25"],
           ["50", "50"],
@@ -239,7 +237,6 @@ export function renderTracker({
         badge,
         onState,
         onChart,
-        freshness,
       });
     };
     main.querySelector("#export").onclick = () =>
@@ -320,7 +317,6 @@ export function renderTracker({
         badge,
         onState,
         onChart,
-        freshness,
       });
     };
   renderResults();
