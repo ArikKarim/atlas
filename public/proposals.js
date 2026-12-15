@@ -95,4 +95,10 @@ export const proposals = [
   congressData: { sponsorNames: sponsors.map(([name]) => name) },
 }));
 
-export const proposalStages = [...new Set(proposals.map(p => p.stage))];
+export const proposalStages = ["Discussion draft", "Announced"];
+
+export function draftOrder(a, b) {
+  return Number(Boolean(b.textUrl)) - Number(Boolean(a.textUrl))
+    || b.released.localeCompare(a.released)
+    || a.title.localeCompare(b.title);
+}

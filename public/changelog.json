@@ -1,6 +1,11 @@
 [
   {
     "date": "2026-12-15",
+    "title": "Companion review and draft ordering",
+    "description": "Linked H.R.3838 to S.2296 and S.4429 to H.R.8730 in the federal tracker and companion families. Published draft text appears before announcements, newest first in each group."
+  },
+  {
+    "date": "2026-12-15",
     "title": "Federal proposals and state data reconciliation",
     "description": "Added draft and announcement links, sponsor labels, release filters and proposal review flags. Aligned action text with dates, consolidated duplicate bills, and added data freshness notices. State charts now identify worksheets and use map totals for AI and chatbots."
   },

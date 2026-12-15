@@ -27,3 +27,11 @@ test("draft sponsor labels match bill formatting and preserve full-name searches
     });
   }
 });
+
+test("published drafts come first, newest release first within each group",async()=>{
+  const {draftOrder}=await import("../public/proposals.js");
+  const ordered=[...proposals].reverse().sort(draftOrder);
+  const dates=ordered.filter(p=>p.textUrl).map(p=>p.released);
+  assert.deepEqual(dates,[...dates].sort().reverse());
+  assert.ok(ordered.slice(dates.length).every(p=>!p.textUrl));
+});

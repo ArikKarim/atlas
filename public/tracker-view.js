@@ -1,4 +1,4 @@
-import { proposals, proposalStages } from "./proposals.js";
+import { proposals, proposalStages, draftOrder } from "./proposals.js";
 import {
   matchingBills,
   sortedBills,
@@ -70,7 +70,7 @@ export function renderTracker({
       ["30", "Past 30 days"],
       ["90", "Past 90 days"],
     ],
-  )}${filterLabel("sort", "Sort by", drafts ? [["activity", "Newest release"], ["title", "Title A-Z"]] : sortOptions)}</form><div class="tracker-tools"><div class="saved-views" role="group" aria-label="Quick views"><button class="plain" data-preset="all">All bills</button><button class="plain" id="drafts" aria-pressed="${drafts}">Drafts & proposals (${proposals.length})</button><button class="plain" data-preset="engaged">SIIA engagement</button><button class="plain" data-preset="recent">Recently active</button></div><label>View<select id="record-view" aria-label="Tracker view">${options(
+  )}${filterLabel("sort", "Sort by", drafts ? [["", "Drafts first · newest first"], ["activity", "Newest release"], ["title", "Title A-Z"]] : sortOptions)}</form><div class="tracker-tools"><div class="saved-views" role="group" aria-label="Quick views"><button class="plain" data-preset="all">All bills</button><button class="plain" id="drafts" aria-pressed="${drafts}">Drafts & proposals (${proposals.length})</button><button class="plain" data-preset="engaged">SIIA engagement</button><button class="plain" data-preset="recent">Recently active</button></div><label>View<select id="record-view" aria-label="Tracker view">${options(
     [
       ["bills", "Bills"],
       ["proposals", "Drafts & proposals"],
@@ -90,7 +90,9 @@ export function renderTracker({
   const exportCsv = (rows) =>
     saveFile(
       "atlas-119th-congress.csv",
-      csv(rows, drafts ? ["title", "stage", "released", "chamber", "sponsor", "primary", "secondary", "summary", "source", "announcement"] : [
+      csv(drafts ? rows : rows.map(b => ({ ...b,
+        companionIds: (b.companions || []).map(c => c.id).join("; "),
+      })), drafts ? ["title", "stage", "released", "chamber", "sponsor", "primary", "secondary", "summary", "source", "announcement"] : [
         "id",
         "title",
         "chamber",
@@ -105,11 +107,13 @@ export function renderTracker({
         "action",
         "summary",
         "engagement",
+        "companionIds",
       ]),
       "text/csv;charset=utf-8",
     );
   function renderResults() {
-    const rows = sortedBills(matchingBills(records, filters), filters.sort || (drafts ? "activity" : undefined)),
+    const matchesView = matchingBills(records, filters),
+      rows = drafts && !filters.sort ? matchesView.sort(draftOrder) : sortedBills(matchesView, filters.sort),
       ids = new Set(rows.map((b) => b.id)),
       grouped = families.filter((f) => familyMatches(f, ids, filters.gap)),
       familyView = filters.view === "families",
@@ -180,12 +184,18 @@ export function renderTracker({
       `<tr><td class="id-cell"><button class="bill-number" data-bill="${esc(b.id)}">${esc(b.id)}</button><span class="sub">${b.chamber}</span></td><td class="title-cell"><button class="bill-title" data-bill="${esc(b.id)}">${esc(b.title)}</button><span class="sub">Introduced ${day(b.introduced)} · ${esc(b.cosponsorCount)} ${Number(b.cosponsorCount) === 1 ? "cosponsor" : "cosponsors"}</span></td><td class="topic-cell">${esc(b.primary)}${b.secondary ? `<div class="sub">${esc(b.secondary)}</div>` : ""}</td><td>${esc(b.sponsor)}</td><td class="action-cell"><span class="stage-label">${esc(b.stage)}</span><div class="sub">${day(b.lastActionDate)}</div><button class="detail-link" data-bill="${esc(b.id)}" aria-label="Details for ${esc(b.id)}">Details</button></td><td class="engagement-cell">${badge(b)}</td></tr>`;
     const familyCard = (f) => {
       const versions = f.ids
-        .map((id) => bills.find((b) => b.id === id))
+        .map((id) => bills.find((b) => b.id === id) || f.references?.find(r => r.id === id))
         .filter(Boolean);
-      return `<section class="family-card"><div class="family-heading"><h2>${esc(f.house.title)}</h2><span>${versions.length} tracked versions · ${f.gap === 0 ? "Same-day introductions" : f.gap + " days between introductions"}</span></div><div class="family-versions">${versions.map((b) => `<article class="family-version"><div class="family-version-top"><span class="chamber-label ${b.chamber.toLowerCase()}">${b.chamber}</span><button class="bill-number" data-bill="${esc(b.id)}">${esc(b.id)}</button>${ids.has(b.id) ? '<span class="matches-selection">Matches filters</span>' : ""}</div><h3><button class="bill-title" data-bill="${esc(b.id)}">${esc(b.title)}</button></h3><dl><dt>Status</dt><dd>${esc(b.stage)}</dd><dt>Introduced</dt><dd>${day(b.introduced)}</dd><dt>Last action</dt><dd>${day(b.lastActionDate)}</dd><dt>Lead sponsor</dt><dd>${esc(b.sponsor)}</dd><dt>Cosponsors</dt><dd>${esc(b.cosponsorCount)}</dd></dl><p>${badge(b)}</p></article>`).join("")}</div></section>`;
+      return `<section class="family-card"><div class="family-heading"><h2>${esc(f.house.title)}</h2><span>${versions.length} versions · ${f.gap === 0 ? "Same-day introductions" : f.gap + " days between introductions"}</span></div><div class="family-versions">${versions.map((b) => b.tracked ? `<article class="family-version">
+          <div class="family-version-top"><span class="chamber-label ${b.chamber.toLowerCase()}">${b.chamber}</span>
+          <a class="bill-number" href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.id)} ↗</a></div>
+          <h3>${esc(b.title)}</h3>
+          <dl><dt>Introduced</dt><dd>${day(b.introduced)}</dd><dt>Lead sponsor</dt><dd>${esc(b.sponsor)}</dd></dl>
+          <p>Companion only · <a href="${esc(b.source)}" target="_blank" rel="noopener">Official source ↗</a></p>
+          </article>` : `<article class="family-version"><div class="family-version-top"><span class="chamber-label ${b.chamber.toLowerCase()}">${b.chamber}</span><button class="bill-number" data-bill="${esc(b.id)}">${esc(b.id)}</button>${ids.has(b.id) ? '<span class="matches-selection">Matches filters</span>' : ""}</div><h3><button class="bill-title" data-bill="${esc(b.id)}">${esc(b.title)}</button></h3><dl><dt>Status</dt><dd>${esc(b.stage)}</dd><dt>Introduced</dt><dd>${day(b.introduced)}</dd><dt>Last action</dt><dd>${day(b.lastActionDate)}</dd><dt>Lead sponsor</dt><dd>${esc(b.sponsor)}</dd><dt>Cosponsors</dt><dd>${esc(b.cosponsorCount)}</dd></dl><p>${badge(b)}</p></article>`).join("")}</div></section>`;
     };
     main.querySelector("#results").innerHTML =
-      `<div class="result-line"><span role="status" aria-live="polite"><strong>${items.length}</strong> ${drafts ? (items.length === 1 ? "proposal" : "proposals") : familyView ? "companion " + (items.length === 1 ? "family" : "families") : items.length === 1 ? "bill" : "bills"}${items.length ? " · Showing " + (start + 1) + "–" + Math.min(start + size, items.length) : ""}${familyView ? " · " + grouped.reduce((n, f) => n + f.ids.length, 0) + " tracked versions" : ""}</span><div><button class="plain" id="copy-view">Copy view link</button><button class="plain" id="reset"${!active ? " disabled" : ""}>Clear filters</button><button class="plain" id="export"${!items.length ? " disabled" : ""}>Export CSV</button></div></div><div id="view-link-status" role="status"></div>${familyView || drafts ? '<div class="family-list">' + selected.map(drafts ? proposalCard : familyCard).join("") + "</div>" : `<div class="table-wrap" tabindex="0" role="region" aria-label="Bill results, scroll horizontally for more columns"><table><thead><tr>${["Bill", "Title", "Focus area", "Lead sponsors", "Status / last action", "SIIA engagement"].map((t) => `<th scope="col">${t}</th>`).join("")}</tr></thead><tbody>${selected.length ? selected.map(cell).join("") : '<tr><td colspan="6" class="empty">No results match this view. Adjust or clear the filters.</td></tr>'}</tbody></table></div>`}${(familyView || drafts) && !items.length ? '<div class="empty">No results match this view. Adjust or clear the filters.</div>' : ""}<div class="pager"><label>Rows per page <select id="page-size" aria-label="Rows per page">${options(
+      `<div class="result-line"><span role="status" aria-live="polite"><strong>${items.length}</strong> ${drafts ? (items.length === 1 ? "proposal" : "proposals") : familyView ? "companion " + (items.length === 1 ? "family" : "families") : items.length === 1 ? "bill" : "bills"}${items.length ? " · Showing " + (start + 1) + "–" + Math.min(start + size, items.length) : ""}${familyView ? " · " + grouped.reduce((n, f) => n + f.ids.length, 0) + " versions" : ""}</span><div><button class="plain" id="copy-view">Copy view link</button><button class="plain" id="reset"${!active ? " disabled" : ""}>Clear filters</button><button class="plain" id="export"${!items.length ? " disabled" : ""}>Export CSV</button></div></div><div id="view-link-status" role="status"></div>${familyView || drafts ? '<div class="family-list">' + selected.map(drafts ? proposalCard : familyCard).join("") + "</div>" : `<div class="table-wrap" tabindex="0" role="region" aria-label="Bill results, scroll horizontally for more columns"><table><thead><tr>${["Bill", "Title", "Focus area", "Lead sponsors", "Status / last action", "SIIA engagement"].map((t) => `<th scope="col">${t}</th>`).join("")}</tr></thead><tbody>${selected.length ? selected.map(cell).join("") : '<tr><td colspan="6" class="empty">No results match this view. Adjust or clear the filters.</td></tr>'}</tbody></table></div>`}${(familyView || drafts) && !items.length ? '<div class="empty">No results match this view. Adjust or clear the filters.</div>' : ""}<div class="pager"><label>Rows per page <select id="page-size" aria-label="Rows per page">${options(
         [
           ["25", "25"],
           ["50", "50"],
