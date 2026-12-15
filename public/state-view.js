@@ -23,7 +23,6 @@ export const topicSummary = policyCounts.filter(([topic, provision]) => topic &&
     }
     return [name, bills, laws, bills ? laws / bills : null, reach, enactedReach];
   });
-const sourceNote = "2026 workbook · Imported Dec 8, 2026";
 function worksheet(id) {
   if (id === "state-subcategories") return "Analysis Dashboard and Raw Data";
   if (id === "state-trifectas") return "Analysis Dashboard";
@@ -81,13 +80,13 @@ function trendPanels() {
   return [
     panel("state-enactment", "Enactment rate by state",
       bars(states.map(([name, [bills, laws]]) => [name, bills ? laws / bills : null]), true, 10),
-      disclosure("View state-by-state figures", ["State", ...stateHeaders, "Enactment rate", "AI share"], stateRows, "Ten highest shares of introduced bills enacted. States with zero introductions have no rate.")),
+      disclosure("View state-by-state figures", ["State", ...stateHeaders, "Enactment rate", "AI share"], stateRows, "Top 10 by share of introduced bills enacted. A dash means no introductions.")),
     panel("state-topics", "Bills by policy topic",
       bars(topicSummary.map(([name, introduced]) => [name, introduced])),
       comparison + disclosure("View original worksheet counts", countHeaders, policyRows(policyCounts), "Raw Data uses different AI and chatbot totals from the map. Maryland-style enactments come from Analysis Dashboard. A dash means unavailable.")),
     panel("state-topic-reach", "States introducing bills by topic",
       bars(topicSummary.map(row => [row[0], row[4]])),
-      disclosure("View state counts by topic", ["Policy topic", "States introducing bills", "States enacting laws"], topicSummary.map(row => [row[0], row[4], row[5]]), "Each state counts once per topic, regardless of how many bills it introduced. AI and chatbots use State by State. Other topics use Raw Data.")),
+      disclosure("View state counts by topic", ["Policy topic", "States introducing bills", "States enacting laws"], topicSummary.map(row => [row[0], row[4], row[5]]), "Each state counts once per topic. AI and chatbots use State by State. Other topics use Raw Data.")),
     panel("state-topic-rates", "Enactment rate by policy topic",
       bars(topicSummary.map(([name,,, enacted]) => [name, enacted]), true),
       comparison + disclosure("View original worksheet rates", rateHeaders, policyRows(policyRates, true), "Analysis uses its own topic totals. A dash marks missing data or a broken California/NY Model formula.")),
@@ -96,12 +95,12 @@ function trendPanels() {
       '<div class="subcategory-detail"></div>'),
     panel("state-trifectas", "Legislative trifectas",
       bars([["Blue trifectas", enactedByTrifecta[1]], ["Red trifectas", enactedByTrifecta[2]]]),
-      disclosure("View trifecta comparisons", ["Measure", "Blue states", "Red states", "Difference (blue − red)"], trifectas, "Laws enacted in states the workbook classifies as blue or red trifectas. The table includes introductions and topic breakdowns.")),
+      disclosure("View trifecta comparisons", ["Measure", "Blue states", "Red states", "Difference (blue − red)"], trifectas, "Blue and red indicate Democratic and Republican trifectas.")),
     panel("state-ai-share", "AI share of introduced bills by state",
       bars(states.map(([name, [introduced], , [ai]]) => [name, introduced ? ai / introduced : null]), true, 10),
       disclosure("View AI shares for all states", ["State", "AI bills introduced", "All bills introduced", "AI share"],
         states.map(([name, [introduced], , [ai]]) => [name, ai, introduced, percent(introduced ? ai / introduced : null)]),
-        "Ten highest shares of tracked technology bill introductions classified as artificial intelligence. Denominator: all tracked technology bills introduced in that state, not all legislation. States with zero introductions have no rate; topics can overlap.")),
+        "Top 10 by AI bills as a share of all tracked technology bills introduced in each state. A dash means no introductions.")),
   ].join("");
 }
 
@@ -115,7 +114,7 @@ function mountSubcategories(main) {
     const detail = main.querySelector(".subcategory-detail");
     const open = detail.querySelector("details")?.open;
     detail.innerHTML = disclosure("View subcategory counts and rates", ["Subcategory", "Introduced", "Enacted", "Enactment rate"],
-      rows.map(([,name,bills,laws,rate]) => [name, bills, laws, percent(rate)]), "Analysis Dashboard, with Provenance reconciled to Raw Data and Analysis (4 of 17).");
+      rows.map(([,name,bills,laws,rate]) => [name, bills, laws, percent(rate)]), "Provenance figures use Raw Data and Analysis (4 of 17 enacted).");
     detail.querySelector("details").open = Boolean(open);
   }
   category.onchange = measure.onchange = update;
@@ -150,7 +149,7 @@ function mountSharing(main, route) {
           denominator: isRate ? 100 : undefined, display: bar.querySelector("strong").textContent};
       });
       const unit = isRate ? metric + " (%)" : metric;
-      return {id, title, scope: topicName || (id === "state-trifectas" ? "Trifecta states" : "All states"), note: metric + " · " + worksheet(id) + " · " + sourceNote,
+      return {id, title, scope: topicName || (id === "state-trifectas" ? "Trifecta states" : "All states"), note: metric + " · " + worksheet(id),
         edition: "STATE LEGISLATION · 2026", unit, percentage: isRate, rows,
         series: [{label: unit, color: "#64748b"}], csvHeaders: ["Category", unit],
         filename: [id, topicName, metric].filter(Boolean).join("-").toLowerCase().replace(/[^a-z0-9]+/g, "-"),
@@ -179,7 +178,7 @@ export function renderState(main, trends = false, route = null) {
       </g></svg>
     <div class="state-legend"></div></section>
     <aside class="state-profile"><h2>State profile</h2>${select("state-place","Jurisdiction",["All states", ...states.map(([name]) => name)])}<div id="state-profile-data" aria-live="polite"></div></aside></div>`;
-  main.innerHTML = `<div class="state-page"><section class="page-heading"><h1>${trends ? "State legislative trends" : "State technology legislation"}</h1><p>2026 · 50 states · ${number(totals[0][0])} introduced bills · ${number(totals[0][1])} enacted laws</p></section><p class="small-note">State by State · ${sourceNote} · Updated when a new workbook is imported</p>${content}</div>`;
+  main.innerHTML = `<div class="state-page"><section class="page-heading"><h1>${trends ? "State legislative trends" : "State technology legislation"}</h1><p>2026 · 50 states · ${number(totals[0][0])} introduced bills · ${number(totals[0][1])} enacted laws</p></section>${content}</div>`;
   if (trends) mountSubcategories(main);
   const find = selector => main.querySelector(selector);
   const measure = find("#state-measure"), topic = find("#state-topic"), place = find("#state-place");
@@ -200,7 +199,7 @@ export function renderState(main, trends = false, route = null) {
       <div class="state-stats"><div><strong>${number(introduced)}</strong>Introduced bills</div><div><strong>${number(enacted)}</strong>Enacted laws</div></div>
       <p class="state-rates">Enactment rate <b>${percent(introduced ? enacted / introduced : null)}</b><br>AI share of introduced bills <b>${percent(introduced ? counts[2][0] / introduced : null)}</b></p>
       ${table(["Topic","Introduced","Enacted"], topics.slice(1).map((name, i) => [name,...counts[i+1]]))}
-      ${selected ? `<h4>Legislators and committees</h4>${people ? `<ul>${people.map(person => `<li>${esc(person)}</li>`).join("")}</ul>` : "<p>No entry in the workbook.</p>"}` : ""}`;
+      ${selected ? `<h4>Legislators and committees</h4>${people ? `<ul>${people.map(person => `<li>${esc(person)}</li>`).join("")}</ul>` : "<p>None listed.</p>"}` : ""}`;
     outline("selected", paths[Number(place.value) - 1]);
     for (const path of paths) path.setAttribute("aria-pressed", String(path.dataset.index === String(Number(place.value) - 1)));
   }

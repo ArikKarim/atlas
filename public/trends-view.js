@@ -189,7 +189,7 @@ export function renderTrends({ main, bills, chamber = "", onChamber }) {
     "companion-coverage",
     "companion-gaps",
   ];
-  main.innerHTML = `<section class="page-heading charts-heading"><div><h1>AI policy trends</h1><p>${context.data.rows.length} bills tracked · 2025–2026</p></div><label>Chamber<select id="chart-chamber" aria-label="Chart chamber">${[
+  main.innerHTML = `<section class="page-heading charts-heading"><div><h1>AI policy trends</h1><p>2025–2026 · ${context.data.rows.length} ${context.data.rows.length === 1 ? "bill" : "bills"}</p></div><label>Chamber<select id="chart-chamber" aria-label="Chart chamber">${[
     ["", "All chambers"],
     ["House", "House"],
     ["Senate", "Senate"],
