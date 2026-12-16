@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-15T22:09:27.304Z",
+  "checkedAt": "2026-12-16T20:24:08.728Z",
   "added": [
     "H.R.2794",
     "H.R.5885",
@@ -58,13 +58,6 @@
     },
     {
       "ids": [
-        "H.R.3434",
-        "S.1775"
-      ],
-      "relationship": "Identical bill"
-    },
-    {
-      "ids": [
         "H.R.8915",
         "S.4591"
       ],
@@ -79,15 +72,15 @@
     },
     {
       "ids": [
-        "H.R.1734",
-        "S.2117"
+        "H.R.3434",
+        "S.1775"
       ],
-      "relationship": "Related bill"
+      "relationship": "Identical bill"
     },
     {
       "ids": [
-        "H.R.3220",
-        "S.1344"
+        "H.R.1734",
+        "S.2117"
       ],
       "relationship": "Related bill"
     },
@@ -100,10 +93,10 @@
     },
     {
       "ids": [
-        "H.R.3562",
-        "S.1837"
+        "H.R.3220",
+        "S.1344"
       ],
-      "relationship": "Identical bill"
+      "relationship": "Related bill"
     },
     {
       "ids": [
@@ -114,10 +107,17 @@
     },
     {
       "ids": [
-        "H.R.4801",
-        "S.2528"
+        "H.R.3562",
+        "S.1837"
       ],
       "relationship": "Identical bill"
+    },
+    {
+      "ids": [
+        "H.R.6621",
+        "S.3319"
+      ],
+      "relationship": "Related bill"
     },
     {
       "ids": [
@@ -128,10 +128,10 @@
     },
     {
       "ids": [
-        "H.R.6621",
-        "S.3319"
+        "H.R.4801",
+        "S.2528"
       ],
-      "relationship": "Related bill"
+      "relationship": "Identical bill"
     },
     {
       "ids": [
@@ -177,15 +177,15 @@
     },
     {
       "ids": [
-        "H.R.6425",
-        "S.3355"
+        "H.R.6426",
+        "S.4821"
       ],
       "relationship": "Identical bill"
     },
     {
       "ids": [
-        "H.R.6426",
-        "S.4821"
+        "H.R.6425",
+        "S.3355"
       ],
       "relationship": "Identical bill"
     },
@@ -226,15 +226,15 @@
     },
     {
       "ids": [
-        "H.R.2794",
-        "S.1367"
+        "H.R.6322",
+        "S.1473"
       ],
       "relationship": "Related bill"
     },
     {
       "ids": [
-        "H.R.6322",
-        "S.1473"
+        "H.R.2794",
+        "S.1367"
       ],
       "relationship": "Related bill"
     },
@@ -247,13 +247,6 @@
     },
     {
       "ids": [
-        "H.R.8623",
-        "S.3062"
-      ],
-      "relationship": "Related bill"
-    },
-    {
-      "ids": [
         "H.R.7434",
         "S.3809"
       ],
@@ -261,10 +254,10 @@
     },
     {
       "ids": [
-        "H.R.9825",
-        "S.4213"
+        "H.R.8623",
+        "S.3062"
       ],
-      "relationship": "Identical bill"
+      "relationship": "Related bill"
     },
     {
       "ids": [
@@ -272,6 +265,13 @@
         "S.3682"
       ],
       "relationship": "Related bill"
+    },
+    {
+      "ids": [
+        "H.R.9825",
+        "S.4213"
+      ],
+      "relationship": "Identical bill"
     },
     {
       "ids": [
@@ -359,17 +359,17 @@
     },
     {
       "ids": [
-        "H.R.6356",
-        "S.3308"
-      ],
-      "relationship": "Identical bill"
-    },
-    {
-      "ids": [
         "H.R.6275",
         "S.5382"
       ],
       "relationship": "Related bill"
+    },
+    {
+      "ids": [
+        "H.R.6356",
+        "S.3308"
+      ],
+      "relationship": "Identical bill"
     },
     {
       "ids": [
@@ -443,8 +443,8 @@
     },
     {
       "ids": [
-        "H.R.1316",
-        "S.744"
+        "H.R.564",
+        "S.153"
       ],
       "relationship": "Identical bill"
     },
@@ -457,15 +457,8 @@
     },
     {
       "ids": [
-        "H.R.564",
-        "S.153"
-      ],
-      "relationship": "Identical bill"
-    },
-    {
-      "ids": [
-        "H.R.1615",
-        "S.753"
+        "H.R.1316",
+        "S.744"
       ],
       "relationship": "Identical bill"
     },
@@ -478,15 +471,15 @@
     },
     {
       "ids": [
-        "H.R.3921",
-        "S.1829"
+        "H.R.1615",
+        "S.753"
       ],
       "relationship": "Identical bill"
     },
     {
       "ids": [
-        "H.R.6179",
-        "S.1475"
+        "H.R.3921",
+        "S.1829"
       ],
       "relationship": "Identical bill"
     },
@@ -499,8 +492,22 @@
     },
     {
       "ids": [
+        "H.R.6179",
+        "S.1475"
+      ],
+      "relationship": "Identical bill"
+    },
+    {
+      "ids": [
         "H.R.7110",
         "S.3680"
+      ],
+      "relationship": "Identical bill"
+    },
+    {
+      "ids": [
+        "H.R.7734",
+        "S.4067"
       ],
       "relationship": "Identical bill"
     },
@@ -520,10 +527,10 @@
     },
     {
       "ids": [
-        "H.R.7734",
-        "S.4067"
+        "H.R.8800",
+        "S.4784"
       ],
-      "relationship": "Identical bill"
+      "relationship": "Related bill; Related bill"
     },
     {
       "ids": [
@@ -538,13 +545,6 @@
         "S.4946"
       ],
       "relationship": "Identical bill"
-    },
-    {
-      "ids": [
-        "H.R.8800",
-        "S.4784"
-      ],
-      "relationship": "Related bill; Related bill"
     },
     {
       "ids": [
@@ -647,14 +647,14 @@
       "received": 77
     },
     {
-      "id": "S.4784",
-      "expected": 29,
-      "received": 28
-    },
-    {
       "id": "S.4429",
       "expected": 2,
       "received": 1
+    },
+    {
+      "id": "S.4784",
+      "expected": 29,
+      "received": 28
     },
     {
       "id": "H.R.4776",

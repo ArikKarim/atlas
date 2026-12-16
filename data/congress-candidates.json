@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T22:19:40.759Z",
+  "generatedAt": "2026-12-16T20:37:01.106Z",
   "congress": 119,
   "coverage": {
     "warnings": [
@@ -12,17 +12,17 @@
         "message": "API supplied fewer related bills than its count, without another page."
       },
       {
-        "id": "H.R.1",
-        "field": "relatedBills",
-        "expected": 39,
-        "received": 35,
-        "message": "API supplied fewer related bills than its count, without another page."
-      },
-      {
         "id": "H.R.1316",
         "field": "relatedBills",
         "expected": 2,
         "received": 1,
+        "message": "API supplied fewer related bills than its count, without another page."
+      },
+      {
+        "id": "H.R.1",
+        "field": "relatedBills",
+        "expected": 39,
+        "received": 35,
         "message": "API supplied fewer related bills than its count, without another page."
       },
       {
@@ -61,22 +61,22 @@
         "message": "API supplied fewer related bills than its count, without another page."
       },
       {
-        "id": "S.4784",
-        "field": "relatedBills",
-        "expected": 29,
-        "received": 28,
-        "message": "API supplied fewer related bills than its count, without another page."
-      },
-      {
         "id": "H.R.4776",
         "field": "relatedBills",
         "expected": 3,
         "received": 2,
         "message": "API supplied fewer related bills than its count, without another page."
+      },
+      {
+        "id": "S.4784",
+        "field": "relatedBills",
+        "expected": 29,
+        "received": 28,
+        "message": "API supplied fewer related bills than its count, without another page."
       }
     ],
-    "billCount": 17367,
-    "summaryVersions": 5642,
+    "billCount": 17436,
+    "summaryVersions": 5649,
     "trackedBills": 479,
     "relatedBillChecks": 479,
     "fields": [
@@ -176,149 +176,35 @@
       "pattern": "\\b(?:AI transparency|AI accountability|AI disclosure|AI audits?|AI impact assessments?|AI whistleblowers?|automated decision(?:making|[- ]making)?)\\b"
     }
   ],
-  "candidateCount": 865,
+  "candidateCount": 867,
   "candidates": [
     {
-      "id": "H.R.11305",
-      "title": "To require the Director of National Intelligence to establish a pilot program to assess the feasibility and advisability of facilitating the secure sharing or exchange of threat information with certain United States developers, deployers, and operators of artificial intelligence models and critical enabling infrastructure, and for other purposes.",
-      "chamber": "House",
-      "evidence": [
-        {
-          "area": "AI Regulation & Governance",
-          "field": "title",
-          "term": "artificial intelligence",
-          "excerpt": " of threat information with certain United States developers, deployers, and operators of artificial intelligence models and critical enabling infrastructure, and for other purposes."
-        }
-      ],
-      "relatedTo": [],
-      "summary": "",
-      "summaryDate": null,
-      "areas": [
-        "AI Regulation & Governance"
-      ],
-      "scopeReview": {
-        "scopeVersion": "material-ai-impact-v1",
-        "reviewGroup": "AI policy / impact evidence",
-        "focusAreas": [
-          "AI Regulation & Governance"
-        ],
-        "rationale": "The title identifies AI as a policy subject. Verify the operative provisions and document material AI impact before inclusion.",
-        "basis": "title",
-        "excerpt": "To require the Director of National Intelligence to establish a pilot program to assess the feasibility and advisability of facilitating the secure sharing or exchange of threat information with certain United States developers, deployers, and operators of artificial intelligence models and critical enabling infrastructure, and for other purposes."
-      },
-      "reviewGroup": "AI policy / impact evidence",
-      "decision": "pending",
-      "note": "",
-      "reviewedAt": "",
-      "introduced": "2026-12-09",
-      "sponsor": "LaHood (R-IL)",
-      "latestAction": {
-        "date": "2026-12-09",
-        "text": "Referred to the House Permanent Select Committee on Intelligence."
-      },
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11305",
-      "subjects": [],
-      "policyArea": "",
-      "automaticScopeReview": {
-        "scopeVersion": "material-ai-impact-v1",
-        "reviewGroup": "AI policy / impact evidence",
-        "focusAreas": [
-          "AI Regulation & Governance"
-        ],
-        "rationale": "The title identifies AI as a policy subject. Verify the operative provisions and document material AI impact before inclusion.",
-        "basis": "title",
-        "excerpt": "To require the Director of National Intelligence to establish a pilot program to assess the feasibility and advisability of facilitating the secure sharing or exchange of threat information with certain United States developers, deployers, and operators of artificial intelligence models and critical enabling infrastructure, and for other purposes."
-      },
-      "materialImpactReview": null
-    },
-    {
-      "id": "H.R.11312",
-      "title": "To establish liability for injuries to nonusers caused by artificial intelligence, and for other purposes.",
-      "chamber": "House",
-      "evidence": [
-        {
-          "area": "AI Regulation & Governance",
-          "field": "title",
-          "term": "artificial intelligence",
-          "excerpt": "To establish liability for injuries to nonusers caused by artificial intelligence, and for other purposes."
-        }
-      ],
-      "relatedTo": [],
-      "summary": "",
-      "summaryDate": null,
-      "areas": [
-        "AI Regulation & Governance"
-      ],
-      "scopeReview": {
-        "scopeVersion": "material-ai-impact-v1",
-        "reviewGroup": "AI policy / impact evidence",
-        "focusAreas": [
-          "AI Regulation & Governance"
-        ],
-        "rationale": "The title identifies AI as a policy subject. Verify the operative provisions and document material AI impact before inclusion.",
-        "basis": "title",
-        "excerpt": "To establish liability for injuries to nonusers caused by artificial intelligence, and for other purposes."
-      },
-      "reviewGroup": "AI policy / impact evidence",
-      "decision": "pending",
-      "note": "",
-      "reviewedAt": "",
-      "introduced": "2026-12-09",
-      "sponsor": "Trahan (D-MA)",
-      "latestAction": {
-        "date": "2026-12-09",
-        "text": "Referred to the House Committee on the Judiciary."
-      },
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11312",
-      "subjects": [],
-      "policyArea": "",
-      "automaticScopeReview": {
-        "scopeVersion": "material-ai-impact-v1",
-        "reviewGroup": "AI policy / impact evidence",
-        "focusAreas": [
-          "AI Regulation & Governance"
-        ],
-        "rationale": "The title identifies AI as a policy subject. Verify the operative provisions and document material AI impact before inclusion.",
-        "basis": "title",
-        "excerpt": "To establish liability for injuries to nonusers caused by artificial intelligence, and for other purposes."
-      },
-      "materialImpactReview": null
-    },
-    {
       "id": "H.R.11337",
-      "title": "To prohibit persons from distributing certain AI-generated content to impersonate covered individuals in connection with commercial use, to provide medical advice, and for other purposes.",
+      "title": "Stop Medical Deepfakes Act",
       "chamber": "House",
       "evidence": [
-        {
-          "area": "AI Regulation & Governance",
-          "field": "title",
-          "term": "AI",
-          "excerpt": "To prohibit persons from distributing certain AI-generated content to impersonate covered individuals in connection with commercial use, to provide medical advice, and for other purposes."
-        },
         {
           "area": "Synthetic Media & Content",
           "field": "title",
-          "term": "AI-generated",
-          "excerpt": "To prohibit persons from distributing certain AI-generated content to impersonate covered individuals in connection with commercial use, to provide medical advice, and for other purposes."
+          "term": "Deepfakes",
+          "excerpt": "Stop Medical Deepfakes Act"
         }
       ],
       "relatedTo": [],
       "summary": "",
       "summaryDate": null,
       "areas": [
-        "AI Regulation & Governance",
         "Synthetic Media & Content"
       ],
       "scopeReview": {
         "scopeVersion": "material-ai-impact-v1",
         "reviewGroup": "AI policy / impact evidence",
         "focusAreas": [
-          "AI Regulation & Governance",
           "Synthetic Media & Content"
         ],
         "rationale": "The title identifies AI as a policy subject. Verify the operative provisions and document material AI impact before inclusion.",
         "basis": "title",
-        "excerpt": "To prohibit persons from distributing certain AI-generated content to impersonate covered individuals in connection with commercial use, to provide medical advice, and for other purposes."
+        "excerpt": "Stop Medical Deepfakes Act"
       },
       "reviewGroup": "AI policy / impact evidence",
       "decision": "pending",
@@ -337,12 +223,11 @@
         "scopeVersion": "material-ai-impact-v1",
         "reviewGroup": "AI policy / impact evidence",
         "focusAreas": [
-          "AI Regulation & Governance",
           "Synthetic Media & Content"
         ],
         "rationale": "The title identifies AI as a policy subject. Verify the operative provisions and document material AI impact before inclusion.",
         "basis": "title",
-        "excerpt": "To prohibit persons from distributing certain AI-generated content to impersonate covered individuals in connection with commercial use, to provide medical advice, and for other purposes."
+        "excerpt": "Stop Medical Deepfakes Act"
       },
       "materialImpactReview": null
     },
@@ -405,6 +290,121 @@
         "rationale": "The title identifies AI as a policy subject. Verify the operative provisions and document material AI impact before inclusion.",
         "basis": "title",
         "excerpt": "To advance artificial intelligence safety and mitigate catastrophic risk through development of common standards for artificial intelligence model testing, evaluation, and verification, establish artificial intelligence diplomacy with the People's Republic of China, and for other purposes."
+      },
+      "materialImpactReview": null
+    },
+    {
+      "id": "H.R.11453",
+      "title": "To establish independent oversight of artificial intelligence, duties for developers and deployers, protections for individuals affected by consequential decisions, and remedies for violations, and for other purposes.",
+      "chamber": "House",
+      "evidence": [
+        {
+          "area": "AI Regulation & Governance",
+          "field": "title",
+          "term": "artificial intelligence",
+          "excerpt": "To establish independent oversight of artificial intelligence, duties for developers and deployers, protections for individuals affected by consequential decisions, and remedies for violations, and for other purposes."
+        }
+      ],
+      "relatedTo": [],
+      "summary": "",
+      "summaryDate": null,
+      "areas": [
+        "AI Regulation & Governance"
+      ],
+      "scopeReview": {
+        "scopeVersion": "material-ai-impact-v1",
+        "reviewGroup": "AI policy / impact evidence",
+        "focusAreas": [
+          "AI Regulation & Governance"
+        ],
+        "rationale": "The title identifies AI as a policy subject. Verify the operative provisions and document material AI impact before inclusion.",
+        "basis": "title",
+        "excerpt": "To establish independent oversight of artificial intelligence, duties for developers and deployers, protections for individuals affected by consequential decisions, and remedies for violations, and for other purposes."
+      },
+      "reviewGroup": "AI policy / impact evidence",
+      "decision": "pending",
+      "note": "",
+      "reviewedAt": "",
+      "introduced": "2026-12-15",
+      "sponsor": "Menendez (D-NJ)",
+      "latestAction": {
+        "date": "2026-12-15",
+        "text": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on Oversight and Government Reform, and Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned."
+      },
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11453",
+      "subjects": [],
+      "policyArea": "",
+      "automaticScopeReview": {
+        "scopeVersion": "material-ai-impact-v1",
+        "reviewGroup": "AI policy / impact evidence",
+        "focusAreas": [
+          "AI Regulation & Governance"
+        ],
+        "rationale": "The title identifies AI as a policy subject. Verify the operative provisions and document material AI impact before inclusion.",
+        "basis": "title",
+        "excerpt": "To establish independent oversight of artificial intelligence, duties for developers and deployers, protections for individuals affected by consequential decisions, and remedies for violations, and for other purposes."
+      },
+      "materialImpactReview": null
+    },
+    {
+      "id": "H.R.11462",
+      "title": "To amend the Internal Revenue Code of 1986 to establish an excise tax on energy usage by artificial intelligence data centers.",
+      "chamber": "House",
+      "evidence": [
+        {
+          "area": "AI Regulation & Governance",
+          "field": "title",
+          "term": "artificial intelligence",
+          "excerpt": "To amend the Internal Revenue Code of 1986 to establish an excise tax on energy usage by artificial intelligence data centers."
+        },
+        {
+          "area": "Data Centers, Energy & Infrastructure",
+          "field": "title",
+          "term": "data centers",
+          "excerpt": "evenue Code of 1986 to establish an excise tax on energy usage by artificial intelligence data centers."
+        }
+      ],
+      "relatedTo": [],
+      "summary": "",
+      "summaryDate": null,
+      "areas": [
+        "AI Regulation & Governance",
+        "Data Centers, Energy & Infrastructure"
+      ],
+      "scopeReview": {
+        "scopeVersion": "material-ai-impact-v1",
+        "reviewGroup": "AI policy / impact evidence",
+        "focusAreas": [
+          "AI Regulation & Governance",
+          "Data Centers, Energy & Infrastructure"
+        ],
+        "rationale": "The title identifies AI as a policy subject. Verify the operative provisions and document material AI impact before inclusion.",
+        "basis": "title",
+        "excerpt": "To amend the Internal Revenue Code of 1986 to establish an excise tax on energy usage by artificial intelligence data centers."
+      },
+      "reviewGroup": "AI policy / impact evidence",
+      "decision": "pending",
+      "note": "",
+      "reviewedAt": "",
+      "introduced": "2026-12-15",
+      "sponsor": "Schneider (D-IL)",
+      "latestAction": {
+        "date": "2026-12-15",
+        "text": "Referred to the House Committee on Ways and Means."
+      },
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11462",
+      "subjects": [],
+      "policyArea": "",
+      "automaticScopeReview": {
+        "scopeVersion": "material-ai-impact-v1",
+        "reviewGroup": "AI policy / impact evidence",
+        "focusAreas": [
+          "AI Regulation & Governance",
+          "Data Centers, Energy & Infrastructure"
+        ],
+        "rationale": "The title identifies AI as a policy subject. Verify the operative provisions and document material AI impact before inclusion.",
+        "basis": "title",
+        "excerpt": "To amend the Internal Revenue Code of 1986 to establish an excise tax on energy usage by artificial intelligence data centers."
       },
       "materialImpactReview": null
     },
@@ -485,20 +485,20 @@
     },
     {
       "id": "S.5889",
-      "title": "A bill to impose a moratorium on the construction or upgrading of artificial intelligence data centers for 1 year.",
+      "title": "Moratorium on AI Data Centers Act",
       "chamber": "Senate",
       "evidence": [
         {
           "area": "AI Regulation & Governance",
           "field": "title",
-          "term": "artificial intelligence",
-          "excerpt": "A bill to impose a moratorium on the construction or upgrading of artificial intelligence data centers for 1 year."
+          "term": "AI",
+          "excerpt": "Moratorium on AI Data Centers Act"
         },
         {
           "area": "Data Centers, Energy & Infrastructure",
           "field": "title",
-          "term": "data centers",
-          "excerpt": "A bill to impose a moratorium on the construction or upgrading of artificial intelligence data centers for 1 year."
+          "term": "Data Centers",
+          "excerpt": "Moratorium on AI Data Centers Act"
         }
       ],
       "relatedTo": [],
@@ -517,7 +517,7 @@
         ],
         "rationale": "The title identifies AI as a policy subject. Verify the operative provisions and document material AI impact before inclusion.",
         "basis": "title",
-        "excerpt": "A bill to impose a moratorium on the construction or upgrading of artificial intelligence data centers for 1 year."
+        "excerpt": "Moratorium on AI Data Centers Act"
       },
       "reviewGroup": "AI policy / impact evidence",
       "decision": "pending",
@@ -541,7 +541,7 @@
         ],
         "rationale": "The title identifies AI as a policy subject. Verify the operative provisions and document material AI impact before inclusion.",
         "basis": "title",
-        "excerpt": "A bill to impose a moratorium on the construction or upgrading of artificial intelligence data centers for 1 year."
+        "excerpt": "Moratorium on AI Data Centers Act"
       },
       "materialImpactReview": null
     },
@@ -816,6 +816,68 @@
         "rationale": "The title identifies AI as a policy subject. Verify the operative provisions and document material AI impact before inclusion.",
         "basis": "title",
         "excerpt": "A bill to amend title 18, United States Code, to prohibit United States persons from advancing artificial intelligence capabilities within the People's Republic of China, and for other purposes."
+      },
+      "materialImpactReview": null
+    },
+    {
+      "id": "S.5962",
+      "title": "A bill to amend the Internal Revenue Code of 1986 to establish an excise tax on energy usage by artificial intelligence data centers.",
+      "chamber": "Senate",
+      "evidence": [
+        {
+          "area": "AI Regulation & Governance",
+          "field": "title",
+          "term": "artificial intelligence",
+          "excerpt": " to amend the Internal Revenue Code of 1986 to establish an excise tax on energy usage by artificial intelligence data centers."
+        },
+        {
+          "area": "Data Centers, Energy & Infrastructure",
+          "field": "title",
+          "term": "data centers",
+          "excerpt": "evenue Code of 1986 to establish an excise tax on energy usage by artificial intelligence data centers."
+        }
+      ],
+      "relatedTo": [],
+      "summary": "",
+      "summaryDate": null,
+      "areas": [
+        "AI Regulation & Governance",
+        "Data Centers, Energy & Infrastructure"
+      ],
+      "scopeReview": {
+        "scopeVersion": "material-ai-impact-v1",
+        "reviewGroup": "AI policy / impact evidence",
+        "focusAreas": [
+          "AI Regulation & Governance",
+          "Data Centers, Energy & Infrastructure"
+        ],
+        "rationale": "The title identifies AI as a policy subject. Verify the operative provisions and document material AI impact before inclusion.",
+        "basis": "title",
+        "excerpt": "A bill to amend the Internal Revenue Code of 1986 to establish an excise tax on energy usage by artificial intelligence data centers."
+      },
+      "reviewGroup": "AI policy / impact evidence",
+      "decision": "pending",
+      "note": "",
+      "reviewedAt": "",
+      "introduced": "2026-12-15",
+      "sponsor": "Warren (D-MA)",
+      "latestAction": {
+        "date": "2026-12-15",
+        "text": "Read twice and referred to the Committee on Finance."
+      },
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5962",
+      "subjects": [],
+      "policyArea": "",
+      "automaticScopeReview": {
+        "scopeVersion": "material-ai-impact-v1",
+        "reviewGroup": "AI policy / impact evidence",
+        "focusAreas": [
+          "AI Regulation & Governance",
+          "Data Centers, Energy & Infrastructure"
+        ],
+        "rationale": "The title identifies AI as a policy subject. Verify the operative provisions and document material AI impact before inclusion.",
+        "basis": "title",
+        "excerpt": "A bill to amend the Internal Revenue Code of 1986 to establish an excise tax on energy usage by artificial intelligence data centers."
       },
       "materialImpactReview": null
     },
@@ -2907,7 +2969,7 @@
       "sponsor": "Cammack (R-FL)",
       "latestAction": {
         "date": "2026-12-12",
-        "text": "Signed by President."
+        "text": "Became Public Law No: 119-163."
       },
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/1520",
       "subjects": [
@@ -3491,8 +3553,8 @@
       "introduced": "2025-02-27",
       "sponsor": "Evans (R-CO)",
       "latestAction": {
-        "date": "2026-12-14",
-        "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6505)"
+        "date": "2026-12-15",
+        "text": "Message on Senate action sent to the House."
       },
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/1681",
       "subjects": [
@@ -6158,8 +6220,8 @@
       "introduced": "2025-04-09",
       "sponsor": "Walberg (R-MI)",
       "latestAction": {
-        "date": "2026-12-14",
-        "text": "Motion to reconsider laid on the table Agreed to without objection."
+        "date": "2026-12-15",
+        "text": "Received in the Senate."
       },
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/2805",
       "subjects": [
@@ -16457,8 +16519,8 @@
       "introduced": "2026-12-08",
       "sponsor": "Rogers (R-AL)",
       "latestAction": {
-        "date": "2026-12-14",
-        "text": "Rules Committee Resolution H. Res. 1699 Reported to House. Rule provides for consideration of H.R. 11244 with 1 hour of general debate. Motion to recommit allowed. Bill is closed to amendments. The resolution provides for the disposition of the Senate amendment to H.R. 2306."
+        "date": "2026-12-15",
+        "text": "Rule H. Res. 1699 failed passage of House."
       },
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11244",
       "subjects": [],
@@ -16527,68 +16589,15 @@
       "materialImpactReview": null
     },
     {
-      "id": "H.R.11318",
-      "title": "To prohibit Members of Congress and Members-elect from receiving advance payments on copyright royalties unless such payments are donated to charity, and for other purposes.",
-      "chamber": "House",
-      "evidence": [
-        {
-          "area": "Intellectual Property",
-          "field": "title",
-          "term": "copyright",
-          "excerpt": "To prohibit Members of Congress and Members-elect from receiving advance payments on copyright royalties unless such payments are donated to charity, and for other purposes."
-        }
-      ],
-      "relatedTo": [],
-      "summary": "",
-      "summaryDate": null,
-      "areas": [
-        "Intellectual Property"
-      ],
-      "scopeReview": {
-        "scopeVersion": "material-ai-impact-v1",
-        "reviewGroup": "AI impact needs verification",
-        "focusAreas": [
-          "Intellectual Property"
-        ],
-        "rationale": "Potential relevance to existing Atlas categories, but material AI impact is not established. Supply a concrete provision-to-AI impact rationale and official citation; category membership alone does not qualify.",
-        "basis": "title / latest summary purpose",
-        "excerpt": "To prohibit Members of Congress and Members-elect from receiving advance payments on copyright royalties unless such payments are donated to charity, and for other purposes."
-      },
-      "reviewGroup": "AI impact needs verification",
-      "decision": "pending",
-      "note": "",
-      "reviewedAt": "",
-      "introduced": "2026-12-10",
-      "sponsor": "Stevens (D-MI)",
-      "latestAction": {
-        "date": "2026-12-10",
-        "text": "Referred to the Committee on House Administration, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned."
-      },
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11318",
-      "subjects": [],
-      "policyArea": "",
-      "automaticScopeReview": {
-        "scopeVersion": "material-ai-impact-v1",
-        "reviewGroup": "AI impact needs verification",
-        "focusAreas": [
-          "Intellectual Property"
-        ],
-        "rationale": "Potential relevance to existing Atlas categories, but material AI impact is not established. Supply a concrete provision-to-AI impact rationale and official citation; category membership alone does not qualify.",
-        "basis": "title / latest summary purpose",
-        "excerpt": "To prohibit Members of Congress and Members-elect from receiving advance payments on copyright royalties unless such payments are donated to charity, and for other purposes."
-      },
-      "materialImpactReview": null
-    },
-    {
       "id": "H.R.11338",
-      "title": "To establish requirements for the construction and operation of data centers on land managed by the Department of Defense and the Department of Energy.",
+      "title": "Federal Land Data Center Safeguards and Community Protection Act",
       "chamber": "House",
       "evidence": [
         {
           "area": "Data Centers, Energy & Infrastructure",
           "field": "title",
-          "term": "data centers",
-          "excerpt": "To establish requirements for the construction and operation of data centers on land managed by the Department of Defense and the Department of Energy."
+          "term": "Data Center",
+          "excerpt": "Federal Land Data Center Safeguards and Community Protection Act"
         }
       ],
       "relatedTo": [],
@@ -16605,7 +16614,7 @@
         ],
         "rationale": "Potential relevance to existing Atlas categories, but material AI impact is not established. Supply a concrete provision-to-AI impact rationale and official citation; category membership alone does not qualify.",
         "basis": "title / latest summary purpose",
-        "excerpt": "To establish requirements for the construction and operation of data centers on land managed by the Department of Defense and the Department of Energy."
+        "excerpt": "Federal Land Data Center Safeguards and Community Protection Act"
       },
       "reviewGroup": "AI impact needs verification",
       "decision": "pending",
@@ -16628,7 +16637,7 @@
         ],
         "rationale": "Potential relevance to existing Atlas categories, but material AI impact is not established. Supply a concrete provision-to-AI impact rationale and official citation; category membership alone does not qualify.",
         "basis": "title / latest summary purpose",
-        "excerpt": "To establish requirements for the construction and operation of data centers on land managed by the Department of Defense and the Department of Energy."
+        "excerpt": "Federal Land Data Center Safeguards and Community Protection Act"
       },
       "materialImpactReview": null
     },
@@ -16894,6 +16903,112 @@
         "rationale": "Potential relevance to existing Atlas categories, but material AI impact is not established. Supply a concrete provision-to-AI impact rationale and official citation; category membership alone does not qualify.",
         "basis": "title / latest summary purpose",
         "excerpt": "To reauthorize the China and Transformational Exports Program of the Export-Import Bank of the United States, to expand CTEP's telecommunications coverage, and for other purposes."
+      },
+      "materialImpactReview": null
+    },
+    {
+      "id": "H.R.11459",
+      "title": "To establish the Office of Global Competition Analysis, and for other purposes.",
+      "chamber": "House",
+      "evidence": [
+        {
+          "area": "AI Economy, Competition & Innovation",
+          "field": "title",
+          "term": "Competition",
+          "excerpt": "To establish the Office of Global Competition Analysis, and for other purposes."
+        }
+      ],
+      "relatedTo": [],
+      "summary": "",
+      "summaryDate": null,
+      "areas": [
+        "AI Economy, Competition & Innovation"
+      ],
+      "scopeReview": {
+        "scopeVersion": "material-ai-impact-v1",
+        "reviewGroup": "AI impact needs verification",
+        "focusAreas": [
+          "AI Economy, Competition & Innovation"
+        ],
+        "rationale": "Potential relevance to existing Atlas categories, but material AI impact is not established. Supply a concrete provision-to-AI impact rationale and official citation; category membership alone does not qualify.",
+        "basis": "title / latest summary purpose",
+        "excerpt": "To establish the Office of Global Competition Analysis, and for other purposes."
+      },
+      "reviewGroup": "AI impact needs verification",
+      "decision": "pending",
+      "note": "",
+      "reviewedAt": "",
+      "introduced": "2026-12-15",
+      "sponsor": "Peters (D-CA)",
+      "latestAction": {
+        "date": "2026-12-15",
+        "text": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on Foreign Affairs, Science, Space, and Technology, Armed Services, and Intelligence (Permanent Select), for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned."
+      },
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11459",
+      "subjects": [],
+      "policyArea": "",
+      "automaticScopeReview": {
+        "scopeVersion": "material-ai-impact-v1",
+        "reviewGroup": "AI impact needs verification",
+        "focusAreas": [
+          "AI Economy, Competition & Innovation"
+        ],
+        "rationale": "Potential relevance to existing Atlas categories, but material AI impact is not established. Supply a concrete provision-to-AI impact rationale and official citation; category membership alone does not qualify.",
+        "basis": "title / latest summary purpose",
+        "excerpt": "To establish the Office of Global Competition Analysis, and for other purposes."
+      },
+      "materialImpactReview": null
+    },
+    {
+      "id": "H.R.11466",
+      "title": "To amend the Internal Revenue Code of 1986 to impose an excise tax on the sale of certain computer chips and to allow a credit for the purchase of products.",
+      "chamber": "House",
+      "evidence": [
+        {
+          "area": "Semiconductors & Advanced Tech",
+          "field": "title",
+          "term": "chips",
+          "excerpt": "the Internal Revenue Code of 1986 to impose an excise tax on the sale of certain computer chips and to allow a credit for the purchase of products."
+        }
+      ],
+      "relatedTo": [],
+      "summary": "",
+      "summaryDate": null,
+      "areas": [
+        "Semiconductors & Advanced Tech"
+      ],
+      "scopeReview": {
+        "scopeVersion": "material-ai-impact-v1",
+        "reviewGroup": "AI impact needs verification",
+        "focusAreas": [
+          "Semiconductors & Advanced Tech"
+        ],
+        "rationale": "Potential relevance to existing Atlas categories, but material AI impact is not established. Supply a concrete provision-to-AI impact rationale and official citation; category membership alone does not qualify.",
+        "basis": "title / latest summary purpose",
+        "excerpt": "To amend the Internal Revenue Code of 1986 to impose an excise tax on the sale of certain computer chips and to allow a credit for the purchase of products."
+      },
+      "reviewGroup": "AI impact needs verification",
+      "decision": "pending",
+      "note": "",
+      "reviewedAt": "",
+      "introduced": "2026-12-15",
+      "sponsor": "Whitesides (D-CA)",
+      "latestAction": {
+        "date": "2026-12-15",
+        "text": "Referred to the House Committee on Ways and Means."
+      },
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11466",
+      "subjects": [],
+      "policyArea": "",
+      "automaticScopeReview": {
+        "scopeVersion": "material-ai-impact-v1",
+        "reviewGroup": "AI impact needs verification",
+        "focusAreas": [
+          "Semiconductors & Advanced Tech"
+        ],
+        "rationale": "Potential relevance to existing Atlas categories, but material AI impact is not established. Supply a concrete provision-to-AI impact rationale and official citation; category membership alone does not qualify.",
+        "basis": "title / latest summary purpose",
+        "excerpt": "To amend the Internal Revenue Code of 1986 to impose an excise tax on the sale of certain computer chips and to allow a credit for the purchase of products."
       },
       "materialImpactReview": null
     },
@@ -23289,6 +23404,73 @@
       "materialImpactReview": null
     },
     {
+      "id": "S.3618",
+      "title": "No Fentanyl on Social Media Act of 2026",
+      "chamber": "Senate",
+      "evidence": [
+        {
+          "area": "Online Speech & Platform Governance",
+          "field": "title",
+          "term": "Social Media",
+          "excerpt": "No Fentanyl on Social Media Act of 2026"
+        },
+        {
+          "area": "Online Speech & Platform Governance",
+          "field": "subject",
+          "term": "social media",
+          "excerpt": " Trade Commission (FTC); Government information and archives; Internet, web applications, social media"
+        }
+      ],
+      "relatedTo": [],
+      "summary": "",
+      "summaryDate": null,
+      "areas": [
+        "Online Speech & Platform Governance"
+      ],
+      "scopeReview": {
+        "scopeVersion": "material-ai-impact-v1",
+        "reviewGroup": "AI impact needs verification",
+        "focusAreas": [
+          "Online Speech & Platform Governance"
+        ],
+        "rationale": "Potential relevance to existing Atlas categories, but material AI impact is not established. Supply a concrete provision-to-AI impact rationale and official citation; category membership alone does not qualify.",
+        "basis": "title / latest summary purpose",
+        "excerpt": "No Fentanyl on Social Media Act of 2026"
+      },
+      "reviewGroup": "AI impact needs verification",
+      "decision": "exclude",
+      "note": "Requires a report on minors' fentanyl access through social media. No specified AI recommendation or detection-system requirement is established. Section(s) 2. https://www.govinfo.gov/content/pkg/BILLS-119s3618rs/xml/BILLS-119s3618rs.xml",
+      "reviewedAt": "2026-12-06T00:36:07.072Z",
+      "introduced": "2026-01-13",
+      "sponsor": "Husted (R-OH)",
+      "latestAction": {
+        "date": "2026-12-15",
+        "text": "Passed Senate with amendments by Unanimous Consent."
+      },
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3618",
+      "subjects": [
+        "Child safety and welfare",
+        "Congressional oversight",
+        "Drug trafficking and controlled substances",
+        "Drug, alcohol, tobacco use",
+        "Federal Trade Commission (FTC)",
+        "Government information and archives",
+        "Internet, web applications, social media"
+      ],
+      "policyArea": "Commerce",
+      "automaticScopeReview": {
+        "scopeVersion": "material-ai-impact-v1",
+        "reviewGroup": "AI impact needs verification",
+        "focusAreas": [
+          "Online Speech & Platform Governance"
+        ],
+        "rationale": "Potential relevance to existing Atlas categories, but material AI impact is not established. Supply a concrete provision-to-AI impact rationale and official citation; category membership alone does not qualify.",
+        "basis": "title / latest summary purpose",
+        "excerpt": "No Fentanyl on Social Media Act of 2026"
+      },
+      "materialImpactReview": null
+    },
+    {
       "id": "S.3623",
       "title": "Credit Card Competition Act of 2026",
       "chamber": "Senate",
@@ -24659,8 +24841,8 @@
       "introduced": "2026-06-02",
       "sponsor": "Cruz (R-TX)",
       "latestAction": {
-        "date": "2026-12-14",
-        "text": "Rules Committee Resolution H. Res. 1698 Reported to House. Rule provides for consideration of S. 4668 with 1 hour of general debate. Bill is closed to amendments. The resolution provides that the amendment printed in the Rules Committee report is considered adopted and the bill, as amended shall be considered as read. The resolution provides for a motion to commit."
+        "date": "2026-12-15",
+        "text": "Motion to reconsider laid on the table Agreed to without objection."
       },
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4668",
       "subjects": [
@@ -44482,8 +44664,8 @@
         }
       ],
       "relatedTo": [],
-      "summary": "Foreign Intelligence Accountability Act This bill reauthorizes Title VII of the Foreign Intelligence Surveillance Act (FISA) until December 31, 2029. (Among other things, Title VII authorizes the United States to conduct programmatic surveillance [i.e., surveillance without individual court orders] targeting non-U.S. persons abroad.) The bill also expands related privacy and civil liberties protections. In general, Title VII addresses electronic surveillance and other methods of acquiring foreign intelligence information that are directed at targets outside the United States. This includes Section 702, which concerns surveillance of non-U.S. persons believed to be abroad. Information about U.S. persons may incidentally be acquired by this type of surveillance and subsequently queried (searched) under certain circumstances. In addition to reauthorizing Title VII, the bill requires the Office of the Director of National Intelligence and the Foreign Intelligence Surveillance Court to review all U.S. person queries on a monthly basis. Queries that do not comply with established standards or involve potential civil liberties or privacy abuses are subject to further investigation. The bill also requires the Federal Bureau of Investigation to keep records of sensitive queries (e.g., queries identifying U.S. elected officials) and subjects those records to further review. Additionally, the bill prohibits U.S. person queries designed solely to (1) extract information on legally protected activities, including First Amendment activities; or (2) affect or interfere with the U.S. political process. For additional information, see CRS In Focus, IF11451 Foreign Intelligence Surveillance Act (FISA) ; and CRS Legal Sidebar, LSB11444 The Impact of FISA Section 702’s Repeal .",
-      "summaryDate": "2026-12-09T19:28:51Z",
+      "summary": "The following analysis is based on draft bill text that was made available by the House of Representatives. Foreign Intelligence Accountability Act This bill reauthorizes Title VII of the Foreign Intelligence Surveillance Act (FISA) until September 30, 2027. (Among other things, Title VII authorizes the United States to conduct programmatic surveillance [i.e., surveillance without individual court orders] targeting non-U.S. persons abroad.) The bill also expands related privacy and civil liberties protections. In general, Title VII addresses electronic surveillance and other methods of acquiring foreign intelligence information that are directed at targets outside the United States. This includes Section 702, which concerns surveillance of non-U.S. persons believed to be abroad. Information about U.S. persons may incidentally be acquired by this type of surveillance and subsequently queried (searched) under certain circumstances. In addition to reauthorizing Title VII, the bill requires the Office of the Director of National Intelligence and the Foreign Intelligence Surveillance Court to review all U.S. person queries on a monthly basis. Queries that do not comply with established standards or involve potential civil liberties or privacy abuses are subject to further investigation. The bill also requires the Federal Bureau of Investigation to keep records of sensitive queries (e.g., queries identifying U.S. elected officials) and subjects those records to further review. Additionally, the bill prohibits U.S. person queries designed solely to (1) extract information on legally protected activities, including First Amendment activities; or (2) affect or interfere with the U.S. political process. For additional information, see CRS In Focus, IF11451 Foreign Intelligence Surveillance Act (FISA) ; and CRS Legal Sidebar, LSB11444 The Impact of FISA Section 702’s Repeal .",
+      "summaryDate": "2026-12-16T17:37:51Z",
       "areas": [],
       "scopeReview": {
         "scopeVersion": "material-ai-impact-v1",
@@ -44491,7 +44673,7 @@
         "focusAreas": [],
         "rationale": "The available title and latest summary do not establish a substantive AI impact. Incidental mentions, routine technology use, historical matches, and related-bill links do not qualify by themselves.",
         "basis": "title / latest summary purpose",
-        "excerpt": "This bill reauthorizes Title VII of the Foreign Intelligence Surveillance Act (FISA) until December 31, 2029"
+        "excerpt": "This bill reauthorizes Title VII of the Foreign Intelligence Surveillance Act (FISA) until September 30, 2027"
       },
       "reviewGroup": "Incidental or unsupported match",
       "decision": "pending",
@@ -44524,7 +44706,7 @@
         "focusAreas": [],
         "rationale": "The available title and latest summary do not establish a substantive AI impact. Incidental mentions, routine technology use, historical matches, and related-bill links do not qualify by themselves.",
         "basis": "title / latest summary purpose",
-        "excerpt": "This bill reauthorizes Title VII of the Foreign Intelligence Surveillance Act (FISA) until December 31, 2029"
+        "excerpt": "This bill reauthorizes Title VII of the Foreign Intelligence Surveillance Act (FISA) until September 30, 2027"
       },
       "materialImpactReview": null
     },
@@ -44560,8 +44742,8 @@
       "introduced": "2026-12-10",
       "sponsor": "Cammack (R-FL)",
       "latestAction": {
-        "date": "2026-12-14",
-        "text": "Motion to reconsider laid on the table Agreed to without objection."
+        "date": "2026-12-15",
+        "text": "Received in the Senate."
       },
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11333",
       "subjects": [],
@@ -52384,105 +52566,6 @@
       "materialImpactReview": null
     },
     {
-      "id": "S.3618",
-      "title": "No Fentanyl on Social Media Act of 2026",
-      "chamber": "Senate",
-      "evidence": [
-        {
-          "area": "Online Speech & Platform Governance",
-          "field": "title",
-          "term": "Social Media",
-          "excerpt": "No Fentanyl on Social Media Act of 2026"
-        },
-        {
-          "area": "Online Speech & Platform Governance",
-          "field": "subject",
-          "term": "social media",
-          "excerpt": " Trade Commission (FTC); Government information and archives; Internet, web applications, social media"
-        }
-      ],
-      "relatedTo": [],
-      "summary": "",
-      "summaryDate": null,
-      "areas": [
-        "Online Speech & Platform Governance"
-      ],
-      "scopeReview": {
-        "scopeVersion": "material-ai-impact-reviewed-v1",
-        "reviewGroup": "Incidental or unsupported match",
-        "focusAreas": [
-          "Online Speech & Platform Governance"
-        ],
-        "rationale": "Requires a report on minors' fentanyl access through social media. No specified AI recommendation or detection-system requirement is established.",
-        "basis": "Official-source review · exclude · Reported to Senate",
-        "excerpt": "2. Report on the ability of minors to access fentanyl through social media platforms: nd measures. (6) Other measures taken by law enforcement, the medical community, treatment providers, and others to address the issues described in paragraphs (1) through (4). (7) Recommendations for Congress to eliminate the prevalence and ability for minors to access fentanyl on social media platforms. (b) Consultation required In developing the report required under subsection (a), the Commission shall consult with stakeholders including parents, social media platforms, law enforcement, medical professionals, licensed or certified substance use treatment providers, substance use researchers, and other relevant experts. (c) Redaction permitted In publishing the report required under subsection (a), the Commission, in consultation with the Attorney General, may redact any information relating to paragraphs (3) and (6) of such subsection that may compromise any law enforcement tactic, strategy, or technique. (d) Definitions In this section: (1) Commission The term Commission means the Federal Trade Commission. (2) Fentanyl The term fentanyl includes any fentanyl analogue and fentanyl-related substance. (3) Fentanyl-related substance The term fentanyl-related substance has the meaning given that term in subsection (e) of schedule I of section 202(c) of the Controlled Substances Act ( 21 U.S.C. 812(c) ). (4) Minor The term minor means an individual who is under the age of 18. (5) Relevant congressional committees The term relevant congressional committees means the Committee on Energy and Commerce of the House of Representatives and the Committee on Commerce, Science, and Tra"
-      },
-      "reviewGroup": "Incidental or unsupported match",
-      "decision": "exclude",
-      "note": "Requires a report on minors' fentanyl access through social media. No specified AI recommendation or detection-system requirement is established. Section(s) 2. https://www.govinfo.gov/content/pkg/BILLS-119s3618rs/xml/BILLS-119s3618rs.xml",
-      "reviewedAt": "2026-12-06T00:36:07.072Z",
-      "introduced": "2026-01-13",
-      "sponsor": "Husted (R-OH)",
-      "latestAction": {
-        "date": "2026-09-14",
-        "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 561."
-      },
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3618",
-      "subjects": [
-        "Child safety and welfare",
-        "Congressional oversight",
-        "Drug trafficking and controlled substances",
-        "Drug, alcohol, tobacco use",
-        "Federal Trade Commission (FTC)",
-        "Government information and archives",
-        "Internet, web applications, social media"
-      ],
-      "policyArea": "Commerce",
-      "automaticScopeReview": {
-        "scopeVersion": "material-ai-impact-v1",
-        "reviewGroup": "AI impact needs verification",
-        "focusAreas": [
-          "Online Speech & Platform Governance"
-        ],
-        "rationale": "Potential relevance to existing Atlas categories, but material AI impact is not established. Supply a concrete provision-to-AI impact rationale and official citation; category membership alone does not qualify.",
-        "basis": "title / latest summary purpose",
-        "excerpt": "No Fentanyl on Social Media Act of 2026"
-      },
-      "materialImpactReview": {
-        "title": "No Fentanyl on Social Media Act of 2026",
-        "officialTitle": "No Fentanyl on Social Media Act of 2026",
-        "decision": "exclude",
-        "impactType": "not established",
-        "focusAreas": [],
-        "rationale": "Requires a report on minors' fentanyl access through social media. No specified AI recommendation or detection-system requirement is established.",
-        "reviewedAt": "2026-12-06T00:36:07.072Z",
-        "recordUpdatedAt": "2026-10-31T02:42:10Z",
-        "latestActionAtReview": {
-          "date": "2026-09-14",
-          "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 561."
-        },
-        "summaryDateAtReview": "",
-        "source": {
-          "statusUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3618.xml",
-          "textUrl": "https://www.govinfo.gov/content/pkg/BILLS-119s3618rs/xml/BILLS-119s3618rs.xml",
-          "version": "Reported to Senate",
-          "versionDate": "2026-09-14T04:00:00Z",
-          "sha256": "a05c5f3bf306abd560e552005a5406d8ccf40c1aefc1b22c655cb6c5bc621c16",
-          "textAvailable": true,
-          "crsSummaryAvailable": false
-        },
-        "sections": [
-          {
-            "section": "2",
-            "heading": "2. Report on the ability of minors to access fentanyl through social media platforms",
-            "excerpt": "nd measures. (6) Other measures taken by law enforcement, the medical community, treatment providers, and others to address the issues described in paragraphs (1) through (4). (7) Recommendations for Congress to eliminate the prevalence and ability for minors to access fentanyl on social media platforms. (b) Consultation required In developing the report required under subsection (a), the Commission shall consult with stakeholders including parents, social media platforms, law enforcement, medical professionals, licensed or certified substance use treatment providers, substance use researchers, and other relevant experts. (c) Redaction permitted In publishing the report required under subsection (a), the Commission, in consultation with the Attorney General, may redact any information relating to paragraphs (3) and (6) of such subsection that may compromise any law enforcement tactic, strategy, or technique. (d) Definitions In this section: (1) Commission The term Commission means the Federal Trade Commission. (2) Fentanyl The term fentanyl includes any fentanyl analogue and fentanyl-related substance. (3) Fentanyl-related substance The term fentanyl-related substance has the meaning given that term in subsection (e) of schedule I of section 202(c) of the Controlled Substances Act ( 21 U.S.C. 812(c) ). (4) Minor The term minor means an individual who is under the age of 18. (5) Relevant congressional committees The term relevant congressional committees means the Committee on Energy and Commerce of the House of Representatives and the Committee on Commerce, Science, and Tra",
-            "excerptOffset": 1338
-          }
-        ],
-        "backgroundSources": []
-      }
-    },
-    {
       "id": "S.3633",
       "title": "Middle Mile for Rural America Act",
       "chamber": "Senate",
@@ -55378,7 +55461,7 @@
     }
   ],
   "scopeVersion": "material-ai-impact-v1",
-  "scopeScreenedAt": "2026-12-15T22:19:40.759Z",
+  "scopeScreenedAt": "2026-12-16T20:37:01.106Z",
   "focusDefinitions": {
     "AI Economy, Competition & Innovation": "Competition, market access, commercial innovation, investment, and economic incentives related to AI or the broader digital economy.",
     "AI Regulation & Governance": "Cross-sector AI regulatory frameworks, liability, preemption, regulatory sandboxes, and public oversight or ethical governance.",
@@ -55407,7 +55490,7 @@
     "reviewedAt": "2026-12-06T00:36:07.072Z",
     "counts": {
       "defer": 25,
-      "exclude": 95
+      "exclude": 94
     },
     "backgroundSources": {
       "semiconductors": {
@@ -55461,6 +55544,11 @@
     {
       "proposal": "Clear Liability for Artificial Intelligence Misconduct (CLAIM) Act",
       "id": "H.R.10471",
+      "title": "CLAIM Act"
+    },
+    {
+      "proposal": "Clear Liability for Artificial Intelligence Misconduct (CLAIM) Act",
+      "id": "H.R.11312",
       "title": "CLAIM Act"
     },
     {

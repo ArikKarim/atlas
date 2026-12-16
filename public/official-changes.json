@@ -527,6 +527,74 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-16T20:24:08.925Z",
+      "changes": [
+        {
+          "id": "H.R.2385",
+          "fields": [
+            "action"
+          ],
+          "before": {
+            "action": "Motion to reconsider laid on the table Agreed to without objection. (2026-12-14)"
+          },
+          "after": {
+            "action": "Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation. (2026-12-15)"
+          }
+        },
+        {
+          "id": "H.R.5584",
+          "fields": [
+            "action"
+          ],
+          "before": {
+            "action": "Motion to reconsider laid on the table Agreed to without objection. (2026-12-14)"
+          },
+          "after": {
+            "action": "Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation. (2026-12-15)"
+          }
+        },
+        {
+          "id": "S.4441",
+          "fields": [
+            "cosponsors",
+            "cosponsorCount"
+          ],
+          "before": {
+            "cosponsors": "Blunt Rochester (D-DE); Booker (D-NJ); Heinrich (D-NM); Husted (R-OH); Rounds (R-SD); Schumer (D-NY); Wicker (R-MS)",
+            "cosponsorCount": 7
+          },
+          "after": {
+            "cosponsors": "Blunt Rochester (D-DE); Booker (D-NJ); Heinrich (D-NM); Husted (R-OH); McCormick (R-PA); Rounds (R-SD); Schumer (D-NY); Wicker (R-MS)",
+            "cosponsorCount": 8
+          }
+        },
+        {
+          "id": "H.R.2480",
+          "fields": [
+            "action"
+          ],
+          "before": {
+            "action": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6505) (2026-12-14)"
+          },
+          "after": {
+            "action": "Message on Senate action sent to the House. (2026-12-15)"
+          }
+        },
+        {
+          "id": "H.R.6207",
+          "fields": [
+            "action"
+          ],
+          "before": {
+            "action": "Motion to reconsider laid on the table Agreed to without objection. (2026-12-14)"
+          },
+          "after": {
+            "action": "Received in the Senate. (2026-12-15)"
+          }
+        }
+      ]
     }
   ]
 }
