@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T20:37:01.106Z",
+  "generatedAt": "2026-12-17T17:24:26.571Z",
   "congress": 119,
   "coverage": {
     "warnings": [
@@ -12,17 +12,17 @@
         "message": "API supplied fewer related bills than its count, without another page."
       },
       {
-        "id": "H.R.1316",
-        "field": "relatedBills",
-        "expected": 2,
-        "received": 1,
-        "message": "API supplied fewer related bills than its count, without another page."
-      },
-      {
         "id": "H.R.1",
         "field": "relatedBills",
         "expected": 39,
         "received": 35,
+        "message": "API supplied fewer related bills than its count, without another page."
+      },
+      {
+        "id": "H.R.1316",
+        "field": "relatedBills",
+        "expected": 2,
+        "received": 1,
         "message": "API supplied fewer related bills than its count, without another page."
       },
       {
@@ -61,22 +61,22 @@
         "message": "API supplied fewer related bills than its count, without another page."
       },
       {
-        "id": "H.R.4776",
-        "field": "relatedBills",
-        "expected": 3,
-        "received": 2,
-        "message": "API supplied fewer related bills than its count, without another page."
-      },
-      {
         "id": "S.4784",
         "field": "relatedBills",
         "expected": 29,
         "received": 28,
         "message": "API supplied fewer related bills than its count, without another page."
+      },
+      {
+        "id": "H.R.4776",
+        "field": "relatedBills",
+        "expected": 3,
+        "received": 2,
+        "message": "API supplied fewer related bills than its count, without another page."
       }
     ],
-    "billCount": 17436,
-    "summaryVersions": 5649,
+    "billCount": 17550,
+    "summaryVersions": 5653,
     "trackedBills": 479,
     "relatedBillChecks": 479,
     "fields": [
@@ -176,7 +176,7 @@
       "pattern": "\\b(?:AI transparency|AI accountability|AI disclosure|AI audits?|AI impact assessments?|AI whistleblowers?|automated decision(?:making|[- ]making)?)\\b"
     }
   ],
-  "candidateCount": 867,
+  "candidateCount": 877,
   "candidates": [
     {
       "id": "H.R.11337",
@@ -405,6 +405,183 @@
         "rationale": "The title identifies AI as a policy subject. Verify the operative provisions and document material AI impact before inclusion.",
         "basis": "title",
         "excerpt": "To amend the Internal Revenue Code of 1986 to establish an excise tax on energy usage by artificial intelligence data centers."
+      },
+      "materialImpactReview": null
+    },
+    {
+      "id": "H.R.11474",
+      "title": "To establish certain requirements with respect to AI-generated content and to establish the Commission on Artificial Intelligence Transparency, and for other purposes.",
+      "chamber": "House",
+      "evidence": [
+        {
+          "area": "AI Regulation & Governance",
+          "field": "title",
+          "term": "AI",
+          "excerpt": "To establish certain requirements with respect to AI-generated content and to establish the Commission on Artificial Intelligence Transparency, and for other purposes."
+        },
+        {
+          "area": "Synthetic Media & Content",
+          "field": "title",
+          "term": "AI-generated",
+          "excerpt": "To establish certain requirements with respect to AI-generated content and to establish the Commission on Artificial Intelligence Transparency, and for other purposes."
+        }
+      ],
+      "relatedTo": [],
+      "summary": "",
+      "summaryDate": null,
+      "areas": [
+        "AI Regulation & Governance",
+        "Synthetic Media & Content"
+      ],
+      "scopeReview": {
+        "scopeVersion": "material-ai-impact-v1",
+        "reviewGroup": "AI policy / impact evidence",
+        "focusAreas": [
+          "AI Regulation & Governance",
+          "Synthetic Media & Content"
+        ],
+        "rationale": "The title identifies AI as a policy subject. Verify the operative provisions and document material AI impact before inclusion.",
+        "basis": "title",
+        "excerpt": "To establish certain requirements with respect to AI-generated content and to establish the Commission on Artificial Intelligence Transparency, and for other purposes."
+      },
+      "reviewGroup": "AI policy / impact evidence",
+      "decision": "pending",
+      "note": "",
+      "reviewedAt": "",
+      "introduced": "2026-12-16",
+      "sponsor": "Carter (D-LA)",
+      "latestAction": {
+        "date": "2026-12-16",
+        "text": "Referred to the House Committee on Energy and Commerce."
+      },
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11474",
+      "subjects": [],
+      "policyArea": "",
+      "automaticScopeReview": {
+        "scopeVersion": "material-ai-impact-v1",
+        "reviewGroup": "AI policy / impact evidence",
+        "focusAreas": [
+          "AI Regulation & Governance",
+          "Synthetic Media & Content"
+        ],
+        "rationale": "The title identifies AI as a policy subject. Verify the operative provisions and document material AI impact before inclusion.",
+        "basis": "title",
+        "excerpt": "To establish certain requirements with respect to AI-generated content and to establish the Commission on Artificial Intelligence Transparency, and for other purposes."
+      },
+      "materialImpactReview": null
+    },
+    {
+      "id": "H.R.11487",
+      "title": "To direct the Secretary of Energy to publish guidance for electric utilities relating to artificial intelligence and cybersecurity, and to direct the Federal Energy Regulatory Commission to submit a report on applications for incentive-based rate treatments.",
+      "chamber": "House",
+      "evidence": [
+        {
+          "area": "AI Regulation & Governance",
+          "field": "title",
+          "term": "artificial intelligence",
+          "excerpt": "To direct the Secretary of Energy to publish guidance for electric utilities relating to artificial intelligence and cybersecurity, and to direct the Federal Energy Regulatory Commission to submit a report on applications for incentive-based rate treatments."
+        },
+        {
+          "area": "Cybersecurity",
+          "field": "title",
+          "term": "cybersecurity",
+          "excerpt": "Energy to publish guidance for electric utilities relating to artificial intelligence and cybersecurity, and to direct the Federal Energy Regulatory Commission to submit a report on applications for incentive-based rate treatments."
+        }
+      ],
+      "relatedTo": [],
+      "summary": "",
+      "summaryDate": null,
+      "areas": [
+        "AI Regulation & Governance",
+        "Cybersecurity"
+      ],
+      "scopeReview": {
+        "scopeVersion": "material-ai-impact-v1",
+        "reviewGroup": "AI policy / impact evidence",
+        "focusAreas": [
+          "AI Regulation & Governance",
+          "Cybersecurity"
+        ],
+        "rationale": "The title identifies AI as a policy subject. Verify the operative provisions and document material AI impact before inclusion.",
+        "basis": "title",
+        "excerpt": "To direct the Secretary of Energy to publish guidance for electric utilities relating to artificial intelligence and cybersecurity, and to direct the Federal Energy Regulatory Commission to submit a report on applications for incentive-based rate treatments."
+      },
+      "reviewGroup": "AI policy / impact evidence",
+      "decision": "pending",
+      "note": "",
+      "reviewedAt": "",
+      "introduced": "2026-12-16",
+      "sponsor": "Fedorchak (R-ND)",
+      "latestAction": {
+        "date": "2026-12-16",
+        "text": "Referred to the House Committee on Energy and Commerce."
+      },
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11487",
+      "subjects": [],
+      "policyArea": "",
+      "automaticScopeReview": {
+        "scopeVersion": "material-ai-impact-v1",
+        "reviewGroup": "AI policy / impact evidence",
+        "focusAreas": [
+          "AI Regulation & Governance",
+          "Cybersecurity"
+        ],
+        "rationale": "The title identifies AI as a policy subject. Verify the operative provisions and document material AI impact before inclusion.",
+        "basis": "title",
+        "excerpt": "To direct the Secretary of Energy to publish guidance for electric utilities relating to artificial intelligence and cybersecurity, and to direct the Federal Energy Regulatory Commission to submit a report on applications for incentive-based rate treatments."
+      },
+      "materialImpactReview": null
+    },
+    {
+      "id": "H.R.11497",
+      "title": "To establish the Federal Artificial Intelligence Commission, to require general purpose AI models with systemic risk be reviewed before public access, and for other purposes.",
+      "chamber": "House",
+      "evidence": [
+        {
+          "area": "AI Regulation & Governance",
+          "field": "title",
+          "term": "Artificial Intelligence",
+          "excerpt": "To establish the Federal Artificial Intelligence Commission, to require general purpose AI models with systemic risk be reviewed before public access, and for other purposes."
+        }
+      ],
+      "relatedTo": [],
+      "summary": "",
+      "summaryDate": null,
+      "areas": [
+        "AI Regulation & Governance"
+      ],
+      "scopeReview": {
+        "scopeVersion": "material-ai-impact-v1",
+        "reviewGroup": "AI policy / impact evidence",
+        "focusAreas": [
+          "AI Regulation & Governance"
+        ],
+        "rationale": "The title identifies AI as a policy subject. Verify the operative provisions and document material AI impact before inclusion.",
+        "basis": "title",
+        "excerpt": "To establish the Federal Artificial Intelligence Commission, to require general purpose AI models with systemic risk be reviewed before public access, and for other purposes."
+      },
+      "reviewGroup": "AI policy / impact evidence",
+      "decision": "pending",
+      "note": "",
+      "reviewedAt": "",
+      "introduced": "2026-12-16",
+      "sponsor": "Landsman (D-OH)",
+      "latestAction": {
+        "date": "2026-12-16",
+        "text": "Referred to the House Committee on Energy and Commerce."
+      },
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11497",
+      "subjects": [],
+      "policyArea": "",
+      "automaticScopeReview": {
+        "scopeVersion": "material-ai-impact-v1",
+        "reviewGroup": "AI policy / impact evidence",
+        "focusAreas": [
+          "AI Regulation & Governance"
+        ],
+        "rationale": "The title identifies AI as a policy subject. Verify the operative provisions and document material AI impact before inclusion.",
+        "basis": "title",
+        "excerpt": "To establish the Federal Artificial Intelligence Commission, to require general purpose AI models with systemic risk be reviewed before public access, and for other purposes."
       },
       "materialImpactReview": null
     },
@@ -878,6 +1055,236 @@
         "rationale": "The title identifies AI as a policy subject. Verify the operative provisions and document material AI impact before inclusion.",
         "basis": "title",
         "excerpt": "A bill to amend the Internal Revenue Code of 1986 to establish an excise tax on energy usage by artificial intelligence data centers."
+      },
+      "materialImpactReview": null
+    },
+    {
+      "id": "S.5981",
+      "title": "A bill to require the Secretary of Homeland Security to partner with artificial intelligence cybersecurity defense providers, to reauthorize the State and Local Cybersecurity Grant Program, to establish a Federal cause of action and an affirmative defense regarding frontier artificial intelligence developers, to establish the Critical Infrastructure Cyber Recovery Fund, to authorize the National Laboratories to develop open-source artificial intelligence models, and for other purposes.",
+      "chamber": "Senate",
+      "evidence": [
+        {
+          "area": "AI Regulation & Governance",
+          "field": "title",
+          "term": "artificial intelligence",
+          "excerpt": "A bill to require the Secretary of Homeland Security to partner with artificial intelligence cybersecurity defense providers, to reauthorize the State and Local Cybersecurity Grant Program, to establish a Federal cause of action and an affirmative d"
+        },
+        {
+          "area": "Cybersecurity",
+          "field": "title",
+          "term": "cybersecurity",
+          "excerpt": "ill to require the Secretary of Homeland Security to partner with artificial intelligence cybersecurity defense providers, to reauthorize the State and Local Cybersecurity Grant Program, to establish a Federal cause of action and an affirmative defense regarding frontie"
+        },
+        {
+          "area": "National Security & Defense",
+          "field": "title",
+          "term": "artificial intelligence cybersecurity defense",
+          "excerpt": "A bill to require the Secretary of Homeland Security to partner with artificial intelligence cybersecurity defense providers, to reauthorize the State and Local Cybersecurity Grant Program, to establish a Federal cause of action and an affirmative d"
+        }
+      ],
+      "relatedTo": [],
+      "summary": "",
+      "summaryDate": null,
+      "areas": [
+        "AI Regulation & Governance",
+        "Cybersecurity",
+        "National Security & Defense"
+      ],
+      "scopeReview": {
+        "scopeVersion": "material-ai-impact-v1",
+        "reviewGroup": "AI policy / impact evidence",
+        "focusAreas": [
+          "AI Regulation & Governance",
+          "Cybersecurity",
+          "National Security & Defense"
+        ],
+        "rationale": "The title identifies AI as a policy subject. Verify the operative provisions and document material AI impact before inclusion.",
+        "basis": "title",
+        "excerpt": "A bill to require the Secretary of Homeland Security to partner with artificial intelligence cybersecurity defense providers, to reauthorize the State and Local Cybersecurity Grant Program, to establish a Federal cause of action and an affirmative defense regarding frontier artificial intelligence developers, to establish the Critical Infrastructure Cyber Recovery Fund, to authorize the National Laboratories to develop open-source artificial intelligence models, and for other purposes."
+      },
+      "reviewGroup": "AI policy / impact evidence",
+      "decision": "pending",
+      "note": "",
+      "reviewedAt": "",
+      "introduced": "2026-12-16",
+      "sponsor": "King (I-ME)",
+      "latestAction": {
+        "date": "2026-12-16",
+        "text": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs."
+      },
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5981",
+      "subjects": [],
+      "policyArea": "",
+      "automaticScopeReview": {
+        "scopeVersion": "material-ai-impact-v1",
+        "reviewGroup": "AI policy / impact evidence",
+        "focusAreas": [
+          "AI Regulation & Governance",
+          "Cybersecurity",
+          "National Security & Defense"
+        ],
+        "rationale": "The title identifies AI as a policy subject. Verify the operative provisions and document material AI impact before inclusion.",
+        "basis": "title",
+        "excerpt": "A bill to require the Secretary of Homeland Security to partner with artificial intelligence cybersecurity defense providers, to reauthorize the State and Local Cybersecurity Grant Program, to establish a Federal cause of action and an affirmative defense regarding frontier artificial intelligence developers, to establish the Critical Infrastructure Cyber Recovery Fund, to authorize the National Laboratories to develop open-source artificial intelligence models, and for other purposes."
+      },
+      "materialImpactReview": null
+    },
+    {
+      "id": "S.5995",
+      "title": "A bill to develop, validate, and maintain a Federal artificial intelligence risk assessment and safety framework for artificial intelligence applications across consequential domains.",
+      "chamber": "Senate",
+      "evidence": [
+        {
+          "area": "AI Regulation & Governance",
+          "field": "title",
+          "term": "artificial intelligence",
+          "excerpt": "A bill to develop, validate, and maintain a Federal artificial intelligence risk assessment and safety framework for artificial intelligence applications across consequential domains."
+        }
+      ],
+      "relatedTo": [],
+      "summary": "",
+      "summaryDate": null,
+      "areas": [
+        "AI Regulation & Governance"
+      ],
+      "scopeReview": {
+        "scopeVersion": "material-ai-impact-v1",
+        "reviewGroup": "AI policy / impact evidence",
+        "focusAreas": [
+          "AI Regulation & Governance"
+        ],
+        "rationale": "The title identifies AI as a policy subject. Verify the operative provisions and document material AI impact before inclusion.",
+        "basis": "title",
+        "excerpt": "A bill to develop, validate, and maintain a Federal artificial intelligence risk assessment and safety framework for artificial intelligence applications across consequential domains."
+      },
+      "reviewGroup": "AI policy / impact evidence",
+      "decision": "pending",
+      "note": "",
+      "reviewedAt": "",
+      "introduced": "2026-12-16",
+      "sponsor": "Kelly (D-AZ)",
+      "latestAction": {
+        "date": "2026-12-16",
+        "text": "Read twice and referred to the Committee on Commerce, Science, and Transportation."
+      },
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5995",
+      "subjects": [],
+      "policyArea": "",
+      "automaticScopeReview": {
+        "scopeVersion": "material-ai-impact-v1",
+        "reviewGroup": "AI policy / impact evidence",
+        "focusAreas": [
+          "AI Regulation & Governance"
+        ],
+        "rationale": "The title identifies AI as a policy subject. Verify the operative provisions and document material AI impact before inclusion.",
+        "basis": "title",
+        "excerpt": "A bill to develop, validate, and maintain a Federal artificial intelligence risk assessment and safety framework for artificial intelligence applications across consequential domains."
+      },
+      "materialImpactReview": null
+    },
+    {
+      "id": "S.5996",
+      "title": "A bill to require evidence-based safety cases for artificial intelligence systems used in high-risk military missions, establish requirements for approval of specific operational uses, ensure disclosure of material hazards, and provide accountability for undisclosed risks, and for other purposes.",
+      "chamber": "Senate",
+      "evidence": [
+        {
+          "area": "AI Regulation & Governance",
+          "field": "title",
+          "term": "artificial intelligence",
+          "excerpt": "A bill to require evidence-based safety cases for artificial intelligence systems used in high-risk military missions, establish requirements for approval of specific operational uses, ensure disclosure of material hazards, and pr"
+        }
+      ],
+      "relatedTo": [],
+      "summary": "",
+      "summaryDate": null,
+      "areas": [
+        "AI Regulation & Governance"
+      ],
+      "scopeReview": {
+        "scopeVersion": "material-ai-impact-v1",
+        "reviewGroup": "AI policy / impact evidence",
+        "focusAreas": [
+          "AI Regulation & Governance"
+        ],
+        "rationale": "The title identifies AI as a policy subject. Verify the operative provisions and document material AI impact before inclusion.",
+        "basis": "title",
+        "excerpt": "A bill to require evidence-based safety cases for artificial intelligence systems used in high-risk military missions, establish requirements for approval of specific operational uses, ensure disclosure of material hazards, and provide accountability for undisclosed risks, and for other purposes."
+      },
+      "reviewGroup": "AI policy / impact evidence",
+      "decision": "pending",
+      "note": "",
+      "reviewedAt": "",
+      "introduced": "2026-12-16",
+      "sponsor": "Kelly (D-AZ)",
+      "latestAction": {
+        "date": "2026-12-16",
+        "text": "Read twice and referred to the Committee on Armed Services."
+      },
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5996",
+      "subjects": [],
+      "policyArea": "",
+      "automaticScopeReview": {
+        "scopeVersion": "material-ai-impact-v1",
+        "reviewGroup": "AI policy / impact evidence",
+        "focusAreas": [
+          "AI Regulation & Governance"
+        ],
+        "rationale": "The title identifies AI as a policy subject. Verify the operative provisions and document material AI impact before inclusion.",
+        "basis": "title",
+        "excerpt": "A bill to require evidence-based safety cases for artificial intelligence systems used in high-risk military missions, establish requirements for approval of specific operational uses, ensure disclosure of material hazards, and provide accountability for undisclosed risks, and for other purposes."
+      },
+      "materialImpactReview": null
+    },
+    {
+      "id": "S.6004",
+      "title": "A bill to establish a Federal examination program for certain developers of frontier artificial intelligence models to identify, assess, and monitor risks to the national security of the United States, and for other purposes.",
+      "chamber": "Senate",
+      "evidence": [
+        {
+          "area": "AI Regulation & Governance",
+          "field": "title",
+          "term": "artificial intelligence",
+          "excerpt": "A bill to establish a Federal examination program for certain developers of frontier artificial intelligence models to identify, assess, and monitor risks to the national security of the United States, and for other purposes."
+        }
+      ],
+      "relatedTo": [],
+      "summary": "",
+      "summaryDate": null,
+      "areas": [
+        "AI Regulation & Governance"
+      ],
+      "scopeReview": {
+        "scopeVersion": "material-ai-impact-v1",
+        "reviewGroup": "AI policy / impact evidence",
+        "focusAreas": [
+          "AI Regulation & Governance"
+        ],
+        "rationale": "The title identifies AI as a policy subject. Verify the operative provisions and document material AI impact before inclusion.",
+        "basis": "title",
+        "excerpt": "A bill to establish a Federal examination program for certain developers of frontier artificial intelligence models to identify, assess, and monitor risks to the national security of the United States, and for other purposes."
+      },
+      "reviewGroup": "AI policy / impact evidence",
+      "decision": "pending",
+      "note": "",
+      "reviewedAt": "",
+      "introduced": "2026-12-16",
+      "sponsor": "Kelly (D-AZ)",
+      "latestAction": {
+        "date": "2026-12-16",
+        "text": "Read twice and referred to the Committee on Commerce, Science, and Transportation."
+      },
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6004",
+      "subjects": [],
+      "policyArea": "",
+      "automaticScopeReview": {
+        "scopeVersion": "material-ai-impact-v1",
+        "reviewGroup": "AI policy / impact evidence",
+        "focusAreas": [
+          "AI Regulation & Governance"
+        ],
+        "rationale": "The title identifies AI as a policy subject. Verify the operative provisions and document material AI impact before inclusion.",
+        "basis": "title",
+        "excerpt": "A bill to establish a Federal examination program for certain developers of frontier artificial intelligence models to identify, assess, and monitor risks to the national security of the United States, and for other purposes."
       },
       "materialImpactReview": null
     },
@@ -6220,8 +6627,8 @@
       "introduced": "2025-04-09",
       "sponsor": "Walberg (R-MI)",
       "latestAction": {
-        "date": "2026-12-15",
-        "text": "Received in the Senate."
+        "date": "2026-12-16",
+        "text": "Message on Senate action sent to the House."
       },
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/2805",
       "subjects": [
@@ -16519,8 +16926,8 @@
       "introduced": "2026-12-08",
       "sponsor": "Rogers (R-AL)",
       "latestAction": {
-        "date": "2026-12-15",
-        "text": "Rule H. Res. 1699 failed passage of House."
+        "date": "2026-12-16",
+        "text": "On motion to suspend the rules and pass the bill Failed by the Yeas and Nays: (2/3 required): 205 - 216 (Roll no. 366)."
       },
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11244",
       "subjects": [],
@@ -17009,6 +17416,174 @@
         "rationale": "Potential relevance to existing Atlas categories, but material AI impact is not established. Supply a concrete provision-to-AI impact rationale and official citation; category membership alone does not qualify.",
         "basis": "title / latest summary purpose",
         "excerpt": "To amend the Internal Revenue Code of 1986 to impose an excise tax on the sale of certain computer chips and to allow a credit for the purchase of products."
+      },
+      "materialImpactReview": null
+    },
+    {
+      "id": "H.R.11476",
+      "title": "To amend the National Defense Authorization Act for Fiscal Year 2021 to reauthorize the Center for Artificial Intelligence of the National Oceanic and Atmospheric Administration, and for other purposes.",
+      "chamber": "House",
+      "evidence": [
+        {
+          "area": "AI Regulation & Governance",
+          "field": "title",
+          "term": "Artificial Intelligence",
+          "excerpt": "the National Defense Authorization Act for Fiscal Year 2021 to reauthorize the Center for Artificial Intelligence of the National Oceanic and Atmospheric Administration, and for other purposes."
+        }
+      ],
+      "relatedTo": [],
+      "summary": "",
+      "summaryDate": null,
+      "areas": [
+        "AI Regulation & Governance"
+      ],
+      "scopeReview": {
+        "scopeVersion": "material-ai-impact-v1",
+        "reviewGroup": "AI impact needs verification",
+        "focusAreas": [
+          "AI Regulation & Governance"
+        ],
+        "rationale": "Omnibus measure: cite a specific current section and explain its material AI impact. A keyword or related-bill link is insufficient.",
+        "basis": "title / summary",
+        "excerpt": "To amend the National Defense Authorization Act for Fiscal Year 2021 to reauthorize the Center for Artificial Intelligence of the National Oceanic and Atmospheric Administration, and for other purposes."
+      },
+      "reviewGroup": "AI impact needs verification",
+      "decision": "pending",
+      "note": "",
+      "reviewedAt": "",
+      "introduced": "2026-12-16",
+      "sponsor": "Correa (D-CA)",
+      "latestAction": {
+        "date": "2026-12-16",
+        "text": "Referred to the Committee on Natural Resources, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned."
+      },
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11476",
+      "subjects": [],
+      "policyArea": "",
+      "automaticScopeReview": {
+        "scopeVersion": "material-ai-impact-v1",
+        "reviewGroup": "AI impact needs verification",
+        "focusAreas": [
+          "AI Regulation & Governance"
+        ],
+        "rationale": "Omnibus measure: cite a specific current section and explain its material AI impact. A keyword or related-bill link is insufficient.",
+        "basis": "title / summary",
+        "excerpt": "To amend the National Defense Authorization Act for Fiscal Year 2021 to reauthorize the Center for Artificial Intelligence of the National Oceanic and Atmospheric Administration, and for other purposes."
+      },
+      "materialImpactReview": null
+    },
+    {
+      "id": "H.R.11485",
+      "title": "To require the Federal Energy Regulatory Commission to consider cybersecurity risks from quantum computers, and for other purposes.",
+      "chamber": "House",
+      "evidence": [
+        {
+          "area": "Cybersecurity",
+          "field": "title",
+          "term": "cybersecurity",
+          "excerpt": "To require the Federal Energy Regulatory Commission to consider cybersecurity risks from quantum computers, and for other purposes."
+        },
+        {
+          "area": "Quantum Technology",
+          "field": "title",
+          "term": "quantum",
+          "excerpt": "To require the Federal Energy Regulatory Commission to consider cybersecurity risks from quantum computers, and for other purposes."
+        }
+      ],
+      "relatedTo": [],
+      "summary": "",
+      "summaryDate": null,
+      "areas": [
+        "Cybersecurity",
+        "Quantum Technology"
+      ],
+      "scopeReview": {
+        "scopeVersion": "material-ai-impact-v1",
+        "reviewGroup": "AI impact needs verification",
+        "focusAreas": [
+          "Cybersecurity",
+          "Quantum Technology"
+        ],
+        "rationale": "Potential relevance to existing Atlas categories, but material AI impact is not established. Supply a concrete provision-to-AI impact rationale and official citation; category membership alone does not qualify.",
+        "basis": "title / latest summary purpose",
+        "excerpt": "To require the Federal Energy Regulatory Commission to consider cybersecurity risks from quantum computers, and for other purposes."
+      },
+      "reviewGroup": "AI impact needs verification",
+      "decision": "pending",
+      "note": "",
+      "reviewedAt": "",
+      "introduced": "2026-12-16",
+      "sponsor": "Fedorchak (R-ND)",
+      "latestAction": {
+        "date": "2026-12-16",
+        "text": "Referred to the House Committee on Energy and Commerce."
+      },
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11485",
+      "subjects": [],
+      "policyArea": "",
+      "automaticScopeReview": {
+        "scopeVersion": "material-ai-impact-v1",
+        "reviewGroup": "AI impact needs verification",
+        "focusAreas": [
+          "Cybersecurity",
+          "Quantum Technology"
+        ],
+        "rationale": "Potential relevance to existing Atlas categories, but material AI impact is not established. Supply a concrete provision-to-AI impact rationale and official citation; category membership alone does not qualify.",
+        "basis": "title / latest summary purpose",
+        "excerpt": "To require the Federal Energy Regulatory Commission to consider cybersecurity risks from quantum computers, and for other purposes."
+      },
+      "materialImpactReview": null
+    },
+    {
+      "id": "H.R.11505",
+      "title": "To establish United States policy to promote the appropriate graduation of the People's Republic of China from international financial institution assistance, to promote fair competition in international financial institution procurement involving state-owned enterprises, and for other purposes.",
+      "chamber": "House",
+      "evidence": [
+        {
+          "area": "AI Economy, Competition & Innovation",
+          "field": "title",
+          "term": "competition",
+          "excerpt": "'s Republic of China from international financial institution assistance, to promote fair competition in international financial institution procurement involving state-owned enterprises, and for other purposes."
+        }
+      ],
+      "relatedTo": [],
+      "summary": "",
+      "summaryDate": null,
+      "areas": [
+        "AI Economy, Competition & Innovation"
+      ],
+      "scopeReview": {
+        "scopeVersion": "material-ai-impact-v1",
+        "reviewGroup": "AI impact needs verification",
+        "focusAreas": [
+          "AI Economy, Competition & Innovation"
+        ],
+        "rationale": "Potential relevance to existing Atlas categories, but material AI impact is not established. Supply a concrete provision-to-AI impact rationale and official citation; category membership alone does not qualify.",
+        "basis": "title / latest summary purpose",
+        "excerpt": "To establish United States policy to promote the appropriate graduation of the People's Republic of China from international financial institution assistance, to promote fair competition in international financial institution procurement involving state-owned enterprises, and for other purposes."
+      },
+      "reviewGroup": "AI impact needs verification",
+      "decision": "pending",
+      "note": "",
+      "reviewedAt": "",
+      "introduced": "2026-12-16",
+      "sponsor": "Moolenaar (R-MI)",
+      "latestAction": {
+        "date": "2026-12-16",
+        "text": "Referred to the House Committee on Financial Services."
+      },
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11505",
+      "subjects": [],
+      "policyArea": "",
+      "automaticScopeReview": {
+        "scopeVersion": "material-ai-impact-v1",
+        "reviewGroup": "AI impact needs verification",
+        "focusAreas": [
+          "AI Economy, Competition & Innovation"
+        ],
+        "rationale": "Potential relevance to existing Atlas categories, but material AI impact is not established. Supply a concrete provision-to-AI impact rationale and official citation; category membership alone does not qualify.",
+        "basis": "title / latest summary purpose",
+        "excerpt": "To establish United States policy to promote the appropriate graduation of the People's Republic of China from international financial institution assistance, to promote fair competition in international financial institution procurement involving state-owned enterprises, and for other purposes."
       },
       "materialImpactReview": null
     },
@@ -20379,8 +20954,8 @@
       "introduced": "2025-05-13",
       "sponsor": "Ricketts (R-NE)",
       "latestAction": {
-        "date": "2025-12-15",
-        "text": "Held at the desk."
+        "date": "2026-12-16",
+        "text": "Motion to reconsider laid on the table Agreed to without objection."
       },
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1744",
       "subjects": [
@@ -21564,8 +22139,8 @@
       "introduced": "2025-07-29",
       "sponsor": "Cassidy (R-LA)",
       "latestAction": {
-        "date": "2026-08-04",
-        "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 537."
+        "date": "2026-12-16",
+        "text": "Held at the desk."
       },
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2511",
       "subjects": [
@@ -23444,8 +24019,8 @@
       "introduced": "2026-01-13",
       "sponsor": "Husted (R-OH)",
       "latestAction": {
-        "date": "2026-12-15",
-        "text": "Passed Senate with amendments by Unanimous Consent."
+        "date": "2026-12-16",
+        "text": "Held at the desk."
       },
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3618",
       "subjects": [
@@ -24841,8 +25416,8 @@
       "introduced": "2026-06-02",
       "sponsor": "Cruz (R-TX)",
       "latestAction": {
-        "date": "2026-12-15",
-        "text": "Motion to reconsider laid on the table Agreed to without objection."
+        "date": "2026-12-17",
+        "text": "Motion by Senator Thune to refer to Senate Committee on Commerce, Science, and Transportation the House message to accompany S. 4668 with instructions to report back forthwith with the following amendment (SA 7117) made in Senate."
       },
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4668",
       "subjects": [
@@ -26357,7 +26932,7 @@
           "field": "summary",
           "term": "semiconductor",
           "excerpt": "he Department of Commerce must report on efforts to increase foreign direct investment in semiconductor-related manufacturing and production. The Federal Maritime Commission must evaluate the effect of foreign ownership of marine terminals at the 15 largest U.S. contain",
-          "versionDate": "2026-12-01T15:42:05Z"
+          "versionDate": "2026-12-17T16:34:08Z"
         }
       ],
       "relatedTo": [
@@ -26370,8 +26945,8 @@
           "relationship": "Related bill"
         }
       ],
-      "summary": "Two analyses are included below. The first, updated analysis below is based on draft bill text that was made available by the House of Representatives and differs from the bill text as introduced. The second analysis is based on the bill text as originally introduced. Epstein Files Transparency Act II This bill strengthens the disclosure requirements under the Epstein Files Transparency Act (EFTA) and establishes a mechanism to enforce the requirements. EFTA, enacted in 2025, requires the Department of Justice (DOJ) to make publicly available all unclassified records in its possession related to Jeffrey Epstein, subject to limited exceptions. Among the exceptions, the law permits withholding or redacting identifying information about victims and materials that could jeopardize an active federal investigation. This bill expressly prohibits DOJ from withholding, delaying, or redacting a file based on common law legal privileges, including attorney-client privilege and work-product privilege. The bill also requires each redaction (currently, all redactions) to have a written justification. To enforce EFTA's disclosure requirements, the bill allows victims, state prosecutors or authorized officials, and Members of Congress to sue DOJ in federal court for failing to comply. Under the bill, victims may access full, unredacted records related to them or the harm they suffered, including handwritten notes of Federal Bureau of Investigation (FBI) officials during witness interviews; state prosecutors or authorized officials may review full, unredacted records (including classified records) and use them in investigations and judicial proceedings; and Members of Congress may access full, unredacted versions of Epstein-related records that are made publicly available under EFTA. Finally, the bill subjects officials or employees of the DOJ, FBI, or U.S. attorneys' offices to federal criminal penalties for concealing, removing, destroying, mutilating, falsifying, withholding, misrepresenting, or making false statements or certifications concerning Epstein-related records. The analysis below is based on the bill text as originally introduced. Draft bill text would make this…",
-      "summaryDate": "2026-12-01T15:42:05Z",
+      "summary": "Responsible Legislating Act This bill establishes or modifies various federal programs and requirements, including those related to retirement accounts, penalties for certain sex offenses, foreign investment and ownership, and appropriations. The bill makes changes to retirement account contributions and distributions, including increasing the maximum amount that may be contributed to a Roth Individual Retirement Account (IRA) to include certain contributions to a Savings Incentive Match Plan for Employees (SIMPLE IRA) or Simplified Employee Pension (SEP) plan, subject to limitations. The bill establishes an enhanced penalty—an additional prison term of up to five years—for certain interstate human trafficking offenses or coercion of sexual activity that occurs in a school zone or related area. The Department of Commerce must report on efforts to increase foreign direct investment in semiconductor-related manufacturing and production. The Federal Maritime Commission must evaluate the effect of foreign ownership of marine terminals at the 15 largest U.S. container ports on U.S. economic security. The bill provides additional appropriations for the Departments of Health and Human Services, Agriculture, State, Defense, Homeland Security, and Energy. The bill extends mandatory livestock market reporting requirements through FY2025. The bill revises the required frequency of meetings held by a credit union's board of directors by decreasing the frequency for existing credit unions with satisfactory soundness ratings. The National Aeronautics and Space Administration's (NASA's) enhanced-use leasing authority is reauthorized through 2033. The bill requires hearings on the bill's implementation within one year of the date of enactment.",
+      "summaryDate": "2026-12-17T16:34:08Z",
       "areas": [],
       "scopeReview": {
         "scopeVersion": "material-ai-impact-v1",
@@ -26379,7 +26954,7 @@
         "focusAreas": [],
         "rationale": "The available title and latest summary do not establish a substantive AI impact. Incidental mentions, routine technology use, historical matches, and related-bill links do not qualify by themselves.",
         "basis": "title / latest summary purpose",
-        "excerpt": "This bill strengthens the disclosure requirements under the Epstein Files Transparency Act (EFTA) and establishes a mechanism to enforce the requirements"
+        "excerpt": "This bill establishes or modifies various federal programs and requirements, including those related to retirement accounts, penalties for certain sex offenses, foreign investment and ownership, and appropriations"
       },
       "reviewGroup": "Incidental or unsupported match",
       "decision": "exclude",
@@ -26388,8 +26963,8 @@
       "introduced": "2025-01-03",
       "sponsor": "McGovern (D-MA)",
       "latestAction": {
-        "date": "2026-12-04",
-        "text": "Presented to President."
+        "date": "2026-12-16",
+        "text": "Vetoed by President."
       },
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/185",
       "subjects": [
@@ -26466,7 +27041,7 @@
         "focusAreas": [],
         "rationale": "The available title and latest summary do not establish a substantive AI impact. Incidental mentions, routine technology use, historical matches, and related-bill links do not qualify by themselves.",
         "basis": "title / latest summary purpose",
-        "excerpt": "This bill strengthens the disclosure requirements under the Epstein Files Transparency Act (EFTA) and establishes a mechanism to enforce the requirements"
+        "excerpt": "This bill establishes or modifies various federal programs and requirements, including those related to retirement accounts, penalties for certain sex offenses, foreign investment and ownership, and appropriations"
       },
       "materialImpactReview": null
     },
@@ -41295,8 +41870,8 @@
       "introduced": "2026-05-11",
       "sponsor": "Moolenaar (R-MI)",
       "latestAction": {
-        "date": "2026-12-14",
-        "text": "Read the second time. Placed on Senate Legislative Calendar under General Orders. Calendar No. 773."
+        "date": "2026-12-16",
+        "text": "At the conclusion of debate, the Yeas and Nays were demanded and ordered. Pursuant to the provisions of clause 8, rule XX, the chair announced that further proceedings on the motion would be postponed."
       },
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730",
       "subjects": [
@@ -42115,8 +42690,8 @@
       "introduced": "2026-06-18",
       "sponsor": "Bice (R-OK)",
       "latestAction": {
-        "date": "2026-09-15",
-        "text": "Received in the Senate."
+        "date": "2026-12-17",
+        "text": "Passed Senate without amendment by Unanimous Consent."
       },
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/9342",
       "subjects": [
@@ -44425,7 +45000,7 @@
       },
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11034",
       "subjects": [],
-      "policyArea": "",
+      "policyArea": "Public Lands and Natural Resources",
       "automaticScopeReview": {
         "scopeVersion": "material-ai-impact-v1",
         "reviewGroup": "Incidental or unsupported match",
@@ -50912,8 +51487,8 @@
       "introduced": "2025-08-01",
       "sponsor": "Graham (R-SC)",
       "latestAction": {
-        "date": "2026-12-03",
-        "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 758."
+        "date": "2026-12-16",
+        "text": "Held at the desk."
       },
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2644",
       "subjects": [
@@ -55461,7 +56036,7 @@
     }
   ],
   "scopeVersion": "material-ai-impact-v1",
-  "scopeScreenedAt": "2026-12-16T20:37:01.106Z",
+  "scopeScreenedAt": "2026-12-17T17:24:26.571Z",
   "focusDefinitions": {
     "AI Economy, Competition & Innovation": "Competition, market access, commercial innovation, investment, and economic incentives related to AI or the broader digital economy.",
     "AI Regulation & Governance": "Cross-sector AI regulatory frameworks, liability, preemption, regulatory sandboxes, and public oversight or ethical governance.",

@@ -595,6 +595,83 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-17T17:16:28.465Z",
+      "changes": [
+        {
+          "id": "H.R.3447",
+          "fields": [
+            "cosponsors",
+            "cosponsorCount"
+          ],
+          "before": {
+            "cosponsors": "Bacon (R-NE); Barr (R-KY); Bilirakis (R-FL); Carson (D-IN); Carter (R-TX); Case (D-HI); Cherfilus-McCormick (D-FL); Cline (R-VA); Cohen (D-TN); Crawford (R-AR); Dunn (R-FL); Fine (R-FL); Fitzpatrick (R-PA); Fleischmann (R-TN); Foster (D-IL); Fuller (R-GA); Goodlander (D-NH); Gottheimer (D-NJ); Harder (D-CA); Harrigan (R-NC); Kean (R-NJ); Khanna (D-CA); Kiggans (R-VA); Krishnamoorthi (D-IL); LaHood (R-IL); Landsman (D-OH); Latta (R-OH); Lawler (R-NY); Lieu (D-CA); McClain Delaney (D-MD); Messmer (R-IN); Miller (R-OH); Moolenaar (R-MI); Moran (R-TX); Obernolte (R-CA); Ryan (D-NY); Self (R-TX); Sherman (D-CA); Shreve (R-IN); Stefanik (R-NY); Suozzi (D-NY); Tokuda (D-HI); Veasey (D-TX); Whitesides (D-CA)",
+            "cosponsorCount": 44
+          },
+          "after": {
+            "cosponsors": "Bacon (R-NE); Barr (R-KY); Bilirakis (R-FL); Carson (D-IN); Carter (R-TX); Case (D-HI); Cherfilus-McCormick (D-FL); Cline (R-VA); Cohen (D-TN); Crawford (R-AR); Dunn (R-FL); Escobar (D-TX); Fine (R-FL); Fitzpatrick (R-PA); Fleischmann (R-TN); Foster (D-IL); Fuller (R-GA); Goodlander (D-NH); Gottheimer (D-NJ); Harder (D-CA); Harrigan (R-NC); Kean (R-NJ); Khanna (D-CA); Kiggans (R-VA); Krishnamoorthi (D-IL); LaHood (R-IL); Landsman (D-OH); Latta (R-OH); Lawler (R-NY); Lieu (D-CA); McClain Delaney (D-MD); Messmer (R-IN); Miller (R-OH); Moolenaar (R-MI); Moran (R-TX); Obernolte (R-CA); Ryan (D-NY); Self (R-TX); Sherman (D-CA); Shreve (R-IN); Stefanik (R-NY); Suozzi (D-NY); Tokuda (D-HI); Veasey (D-TX); Whitesides (D-CA)",
+            "cosponsorCount": 45
+          }
+        },
+        {
+          "id": "H.R.9352",
+          "fields": [
+            "cosponsors",
+            "cosponsorCount"
+          ],
+          "before": {
+            "cosponsors": "Jacobs (D-CA); Moylan (R-GU); Walkinshaw (D-VA)",
+            "cosponsorCount": 3
+          },
+          "after": {
+            "cosponsors": "Hoyle (D-OR); Jacobs (D-CA); Moylan (R-GU); Walkinshaw (D-VA)",
+            "cosponsorCount": 4
+          }
+        },
+        {
+          "id": "S.1792",
+          "fields": [
+            "cosponsors",
+            "cosponsorCount"
+          ],
+          "before": {
+            "cosponsors": "Blackburn (R-TN); Blumenthal (D-CT); Coons (D-DE); Curtis (R-UT); Durbin (D-IL); Gillibrand (D-NY); Hawley (R-MO); Kelly (D-AZ); Klobuchar (D-MN); Schatz (D-HI); Schiff (D-CA); Schumer (D-NY); Slotkin (D-MI)",
+            "cosponsorCount": 13
+          },
+          "after": {
+            "cosponsors": "Blackburn (R-TN); Blumenthal (D-CT); Blunt Rochester (D-DE); Coons (D-DE); Curtis (R-UT); Durbin (D-IL); Gillibrand (D-NY); Hawley (R-MO); Kelly (D-AZ); Klobuchar (D-MN); Schatz (D-HI); Schiff (D-CA); Schumer (D-NY); Slotkin (D-MI)",
+            "cosponsorCount": 14
+          }
+        },
+        {
+          "id": "S.4774",
+          "fields": [
+            "cosponsors",
+            "cosponsorCount"
+          ],
+          "before": {
+            "cosponsors": "Hirono (D-HI); Padilla (D-CA); Sanders (I-VT); Welch (D-VT); Whitehouse (D-RI)",
+            "cosponsorCount": 5
+          },
+          "after": {
+            "cosponsors": "Alsobrooks (D-MD); Hirono (D-HI); Padilla (D-CA); Sanders (I-VT); Welch (D-VT); Whitehouse (D-RI)",
+            "cosponsorCount": 6
+          }
+        },
+        {
+          "id": "H.R.6207",
+          "fields": [
+            "action"
+          ],
+          "before": {
+            "action": "Received in the Senate. (2026-12-15)"
+          },
+          "after": {
+            "action": "Message on Senate action sent to the House. (2026-12-16)"
+          }
+        }
+      ]
     }
   ]
 }
