@@ -41,10 +41,17 @@ export function normalize(rows) {
   }
   return [...map.values()];
 }
+export function canonicalBillId(value = "") {
+  const match = /^\s*(h\.?\s*r|s)\.?\s*([1-9]\d*)\s*$/i.exec(value);
+  return match ? (/^h/i.test(match[1]) ? "H.R." : "S.") + match[2] : "";
+}
+
 export function filterBills(
   bills,
   { q = "", chamber = "", topic = "", engagement = "" } = {},
 ) {
+  const billId = canonicalBillId(q);
+  const needle = (billId || q).toLowerCase();
   return bills.filter(
     (b) =>
       (q.match(/\(([DRI]-[A-Z]{2})\)/i)
@@ -69,8 +76,8 @@ export function filterBills(
         ]
           .join(" ")
           .toLowerCase()
-          .includes(q.toLowerCase()) ||
-        matchesSponsor(b, q)) &&
+          .includes(needle) ||
+        (!billId && matchesSponsor(b, q))) &&
       (!chamber || b.chamber === chamber) &&
       (!topic || b.primary === topic || b.secondary === topic) &&
       (!engagement ||

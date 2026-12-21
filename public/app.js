@@ -1,4 +1,5 @@
-import { pageUrl } from "./routes.js";
+import {copyLink} from "./copy-link.js";
+import { billUrl, pageUrl } from "./routes.js";
 import { engagementKind } from "./model.js";
 import { renderState } from "./state-view.js";
 import { renderTracker } from "./tracker-view.js";
@@ -54,22 +55,31 @@ const badge = (b) => {
 };
 function show(html) {
   $("#dialog-body").innerHTML = html;
-  dialog.showModal();
+  if (!dialog.open) dialog.showModal();
+  dialog.scrollTop = 0;
 }
-$(".close").onclick = () => dialog.close();
+function closeDetail() {
+  const depth = history.state?.atlasBillDepth || 0;
+  if (depth) { history.go(-depth); return; }
+  dialog.close();
+  if (routeState(location.href).bill) showView("tracker",{filters:{},page:1});
+}
+$(".close").onclick = closeDetail;
+dialog.addEventListener("cancel", event => { event.preventDefault(); closeDetail(); });
 dialog.addEventListener("click", (e) => {
-  if (e.target === dialog) dialog.close();
+  if (e.target === dialog) closeDetail();
 });
 
 initializeTheme();
 $(".brand").href = new URL("./", import.meta.url).href;
 $("#changelog-link").href = pageUrl("changelog");
 
-function tracker() {
+function tracker(preserveInitialUrl = false) {
   renderTracker({
     main,
     bills,
     families: familyData,
+    preserveInitialUrl,
     filters,
     page,
     badge,
@@ -86,9 +96,19 @@ function navigateChart(chamber, chart) {
   showView("charts", { chamber, chart }, true);
 }
 
-function billDetail(id) {
+function billDetail(id, push = true) {
   const bill = bills.find((b) => b.id === id);
-  if (bill) show(billDetails(bill, research, badge));
+  if (push && routeState(location.href).bill !== id) {
+    if (!dialog.open) history.replaceState({...history.state, atlasScroll:window.scrollY, atlasFocus:id},"",location.href);
+    if (dialog.open) history.replaceState(history.state,"",billUrl(id));
+    else history.pushState({atlasBillDepth:1},"",billUrl(id));
+  }
+  if (!bill) {
+    show("<h2>Bill unavailable</h2><p>This record could not be found in the federal tracker.</p>");
+    return;
+  }
+  show(billDetails(bill, research, badge));
+  $("#copy-bill").onclick = () => copyLink(billUrl(id),$("#bill-link-status"),"Bill link");
 }
 function charts() {
   renderTrends({
@@ -139,8 +159,9 @@ function showView(view, state, push = false) {
     view === "charts"
       ? patternsHash(chartsChamber, requestedChart)
       : view === "tracker"
-        ? trackerHash(filters, page)
+        ? (state?.bill ? billUrl(state.bill) : trackerHash(filters, page))
         : view === "state-trends" ? stateChartHash(state || {})
+        : view === "state" ? pageUrl("state",state?.profile || {})
         : pageUrl(view, state?.section ? { section: state.section } : {});
   if (location.pathname + location.search !== path || location.hash)
     history[push ? "pushState" : "replaceState"](null, "", path);
@@ -165,7 +186,10 @@ function showView(view, state, push = false) {
       officialChanges,
       releases,
     });
-  else tracker();
+  else {
+    tracker(Boolean(state?.bill));
+    if (state?.bill) billDetail(state.bill,false);
+  }
   if (
     view !== "docs" &&
     !state?.section &&
@@ -197,7 +221,12 @@ for (const button of document.querySelectorAll("[data-view]")) {
 const restore = () => {
   if (dialog.open) dialog.close();
   const state = routeState(location.href);
+  const previous = history.state;
   showView(state.view, state);
+  if (!state.bill && previous?.atlasFocus) {
+    main.querySelector('[data-bill="' + CSS.escape(previous.atlasFocus) + '"]')?.focus({preventScroll:true});
+    window.scrollTo(0, previous.atlasScroll || 0);
+  }
 };
 window.addEventListener("popstate", restore);
 window.addEventListener("hashchange", () => { if (location.hash) restore(); });
@@ -212,6 +241,8 @@ function openTrackerSelection(selection, chart) {
 document.addEventListener("click", (e) => {
   const bill = e.target.closest("[data-bill]");
   if (bill) {
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    e.preventDefault();
     billDetail(bill.dataset.bill);
     return;
   }

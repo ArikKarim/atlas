@@ -49,6 +49,10 @@ export function pageUrl(view, values = {}) {
   return root + best + (query.size ? "?" + query : "");
 }
 
+export function billUrl(id) {
+  return pageUrl("federal", {bill:id, congress:"119"});
+}
+
 export function parsePage(input) {
   const url = new URL(input || root, "https://atlas.invalid" + root);
   if (url.hash) {

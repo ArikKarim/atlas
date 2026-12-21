@@ -3324,3 +3324,37 @@ footer #changelog-link[aria-current="page"] {
 .state-bar i { display: block; height: .55rem; background: var(--accent); }
 .state-bar strong { text-align: right; font-variant-numeric: tabular-nums; }
 .state-grid .chart-table th[scope="row"] { font-weight: normal; }
+
+#filter-fields { display: contents; }
+#filter-toggle, .mobile-label { display: none; }
+#bill-link-status, #profile-link-status { font-size: .85rem; }
+#bill-link-status input, #profile-link-status input { width: min(100%, 24rem); }
+
+@media (max-width: 650px) {
+  #filters.expanded-toolbar {
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: end;
+  }
+  #filters .search-field { grid-column: 1; }
+  #filter-toggle { display: block; min-height: 42px; }
+  #filter-fields { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 10px; }
+  #filter-fields select { min-width: 0; width: 100%; }
+  #filters:not(.filters-open) #filter-fields,
+  #filters:not(.filters-open) + #tracker-views { display: none; }
+  #results .table-wrap { max-height: none; overflow: visible; border: 0; }
+  #results .table-wrap table, #results .table-wrap tbody { display: block; width: 100%; min-width: 0; }
+  #results .table-wrap thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  #results .table-wrap tr {
+    display: grid; gap: .35rem; padding: .85rem 0; border-top: 1px solid var(--line);
+  }
+  #results .table-wrap td {
+    position: static; display: block; padding: 0; width: auto; min-width: 0;
+    border: 0; box-shadow: none; white-space: normal; overflow-wrap: anywhere; background: transparent;
+  }
+  #results .table-wrap td:nth-child(3), #results .table-wrap td:nth-child(4),
+  #results .table-wrap td:nth-child(6), #results .table-wrap .id-cell .sub,
+  #results .table-wrap .title-cell .sub, #results .table-wrap .detail-link { display: none; }
+  #results .action-cell { display: flex; align-items: center; gap: .65rem; flex-wrap: wrap; }
+  #results .action-cell .sub { margin: 0; }
+  .mobile-label { display: inline; }
+}
