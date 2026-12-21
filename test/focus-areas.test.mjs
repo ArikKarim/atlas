@@ -1,3 +1,4 @@
+import {baseline} from "./intake-baseline.mjs";
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
@@ -10,7 +11,7 @@ test('every bill has a reviewed, defined focus area and no placeholder or duplic
  assert.equal(byId.size,bills.length);assert.equal(review.billCount,bills.length);
  for(const b of raw){assert.ok(review.definitions[b.primary],b.id+' primary');assert.ok(!b.secondary||review.definitions[b.secondary],b.id+' secondary');assert.notEqual(b.primary,b.secondary);const checked=byId.get(b.id.trim());assert.equal(b.primary,checked.primary);assert.equal(b.secondary,checked.secondary);assert.ok(checked.sources.length);}
  assert.equal(bills.find(b=>b.id==='H.R.3633').primary,'Digital Assets & Financial Regulation');
- assert.deepEqual(filterBills(bills,{topic:'Telecommunications & Connectivity'}).map(b=>b.id).sort(),['H.R.334','H.R.7294','H.R.7783','H.R.9151','S.5333']);
+ assert.deepEqual(filterBills(baseline(bills),{topic:'Telecommunications & Connectivity'}).map(b=>b.id).sort(),['H.R.334','H.R.7294','H.R.7783','H.R.9151','S.5333']);
  assert.equal(summarize(bills).topics.reduce((n,t)=>n+t.total,0),bills.length);
 });
 

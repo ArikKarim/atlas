@@ -4,7 +4,7 @@ I built Atlas to make the AI legislation I tracked during my Fall 2026 fellowshi
 
 ## What's in it
 
-The **Tracker** has 480 distinct bills, sorted by bill number by default. You can search by bill number, title, sponsor, or text; filter by chamber, focus area, and SIIA engagement; and open summaries and Congress.gov records. Green labels mark bills SIIA endorsed, and yellow labels mark bills SIIA engaged on without endorsing. Where public materials are available, the labels link to them.
+The **Tracker** lists distinct bills, sorted by bill number by default. You can search by bill number, title, sponsor, or text; filter by chamber, focus area, and SIIA engagement; and open summaries and Congress.gov records. Green labels mark bills SIIA endorsed, and yellow labels mark bills SIIA engaged on without endorsing. Where public materials are available, the labels link to them.
 
 The **Trends** tab looks at introductions over time, policy focus areas, lead sponsors, cosponsors, sponsor party, and SIIA engagement. You can switch between chambers and expand exact counts. Two companion charts show coverage across the House and Senate and the time between the first introduction in each chamber. Bill details link to tracked companions. The SIIA engagement card also has an expandable list of endorsed and engaged bills, with links to bill details and public SIIA materials. Each chart has a Share button for PNG, SVG, CSV, or a link to that chart.
 
@@ -62,7 +62,7 @@ npm test
 
 They cover the bill data, filters, counts, engagement links, exports, chart links, build, and server.
 
-`npm run start:secure` starts the protected server after `ATLAS_PASSWORD` is set in its environment. `npm start` remains the local static preview. `npm run audit:trends` checks all chart scopes against the expanded 480-bill dataset, including reviewed companions and approved candidate additions; the last audit is saved in `data/trends-audit.json`.
+`npm run start:secure` starts the protected server after `ATLAS_PASSWORD` is set in its environment. `npm start` remains the local static preview. `npm run audit:trends` checks all chart scopes against the current federal dataset, including reviewed companions and approved candidate additions; the last audit is saved in `data/trends-audit.json`.
 
 © 2026 Arik Karim
 
@@ -82,9 +82,28 @@ The source dataset is `public/bills.json`, the official snapshot is `public/cong
 
 For local refreshes, set `CONGRESS_GOV_API_KEY` in the process environment and run `npm run sync:congress`. No API key is needed to view the site or run the tests.
 
+## Reviewing new federal introductions
+
+Every six hours [independent discovery](.github/workflows/federal-discovery.yml) checks both GovInfo BILLSTATUS archives for new and changed House and Senate introductions. It compares Congress, chamber, number, and source fingerprints against its last successful checkpoint and reads available official text and CRS summaries. An unchanged archive produces the same review entries. Missing text is reconsidered when GovInfo updates the record. Source retrieval errors stay on the retry list.
+
+Open the [federal review checklists](https://github.com/ArikKarim/atlas/issues?q=is%3Aissue+is%3Aopen+in%3Atitle+%22Federal+intake+review%22). Read the proposed summary, focus areas, and cited provision, then check **Publish** on the bill. A repository writer’s checkbox approval rechecks the current official source, fills in the sponsor, cosponsors and action history, and updates the tracker, review ledger, and trends in one commit. Tests and the production build must pass before the workflow pushes and deploys the entry. Repeating an approval is safe. A changed draft needs a new approval. Separate issue batches preserve existing approvals when new bills arrive.
+
+The [editorial queue](data/intake/REVIEW.md) also lists ambiguous and text-pending leads. An official purpose and specific provision or substantive CRS passage must support a proposed entry. Apply the existing material AI-impact test before approving. Source-linked discussion-draft matches still need an identity check. SIIA engagement requires its own evidence.
+
+The currently published tracker covers the 119th Congress. The discovery repository variable `ATLAS_INTAKE_CONGRESS` selects a separate Congress-qualified checkpoint. A later Congress can be staged independently while the public tracker still uses 119th Congress identifiers.
+
+### Reproducing the monthly backtest
+
+Run these commands from the repository root with Node 24 and Python 3.11 or newer. The backtest creates a disposable copy, simulates checkboxes, reruns publication, tests the expanded dataset and builds the site. The [December 21 results](data/intake/backtest-2026-12-21.json) cover November 22 through December 21, 2026. Later GovInfo revisions can change a replay.
+
+```sh
+python3 scripts/intake/sources.py --cache /tmp/atlas-intake --from-date 2026-11-22 --to-date 2026-12-21 > /tmp/atlas-intake.jsonl
+node scripts/intake/backtest.mjs /tmp/atlas-intake.jsonl /tmp/atlas-backtest.json
+```
+
 ## Finding bills I may have missed
 
-The daily Congress.gov workflow also builds a candidate review queue. It scans all 119th Congress House and Senate bill titles, available CRS summary versions from the start of the Congress, and related-bill links for bills already in Atlas. Discovery rules cover all 22 existing Atlas focus areas as leads, without prioritizing any category. It retrieves official sponsors, actions, and subjects for discovered candidates. It does not search full bill text or scan every bill's subjects.
+A separate weekly Congress.gov reconciliation builds a candidate review queue. It scans all 119th Congress House and Senate bill titles, available CRS summary versions from the start of the Congress, and related-bill links for bills already in Atlas. Discovery rules cover all 22 existing Atlas focus areas as leads, without prioritizing any category. It retrieves official sponsors, actions, and subjects for discovered candidates. It does not search full bill text or scan every bill's subjects.
 
 I review candidates in `data/candidate-review.html`, a standalone page I can download and open locally. Every included bill must materially affect AI; an explicit AI mention is neither necessary nor sufficient. Existing focus areas describe the kind of impact, but category membership alone does not qualify a bill. The same threshold applies to all categories, both chambers, and companions. Automated screening separates apparent AI policy from cases needing AI-impact verification, incidental matches, and unrelated acronyms. It never makes inclusion decisions. The review page shows category definitions and evidence, requires an AI-impact rationale and official citation before Include, and supports notes, search, filters, and JSON or CSV export. Omnibus bills need a relevant section citation. The source-scan date stays separate from the scope-screening date. This review page is kept outside the public site; [the Markdown list](data/CANDIDATE-REVIEW.md) preserves the complete audit queue.
 

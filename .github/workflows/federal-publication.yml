@@ -1,0 +1,31 @@
+name: Publish approved federal bills
+on:
+  issues:
+    types: [edited]
+permissions:
+  contents: write
+  issues: read
+  actions: write
+jobs:
+  publish:
+    if: github.event.issue.user.login == 'github-actions[bot]' && startsWith(github.event.issue.title, 'Federal intake review · ') && github.event.changes.body != null
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Verify approval and publish checked entries
+        id: publication
+        run: bash scripts/intake/run.sh publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+
+      - name: Deploy the verified tracker
+        if: steps.publication.outputs.approved == 'true'
+        run: gh workflow run pages.yml --ref main
+        env:
+          GH_TOKEN: ${{ github.token }}

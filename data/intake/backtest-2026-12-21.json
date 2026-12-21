@@ -1,0 +1,72 @@
+{
+  "congress": 119,
+  "since": "2026-11-22",
+  "through": "2026-12-21",
+  "source": "GovInfo BILLSTATUS archives and available official bill text",
+  "screened": 721,
+  "chambers": {
+    "hr": 437,
+    "s": 284
+  },
+  "withText": 417,
+  "withCrsSummary": 14,
+  "dispositions": {
+    "no signal": 585,
+    "needs review": 118,
+    "ready for review": 18
+  },
+  "sourceErrors": [],
+  "trackedControls": [
+    {
+      "id": "H.R.11175",
+      "disposition": "ready for review"
+    },
+    {
+      "id": "H.R.11193",
+      "disposition": "needs review"
+    },
+    {
+      "id": "H.R.11216",
+      "disposition": "ready for review"
+    },
+    {
+      "id": "S.5856",
+      "disposition": "ready for review"
+    },
+    {
+      "id": "S.5824",
+      "disposition": "needs review"
+    },
+    {
+      "id": "S.6088",
+      "disposition": "ready for review"
+    }
+  ],
+  "reviewDrafts": [
+    "H.R.11352",
+    "H.R.11337",
+    "H.R.11157",
+    "H.R.11301",
+    "H.R.11305",
+    "H.R.11312",
+    "H.R.11339",
+    "H.R.11338",
+    "S.5886",
+    "S.5889",
+    "S.5927",
+    "S.5962",
+    "S.5932",
+    "S.5933"
+  ],
+  "materializedInIsolation": 14,
+  "addedOnRepeat": 0,
+  "checks": [
+    "Known tracker IDs hidden during scoring",
+    "Identical checkpoint on empty incremental scan",
+    "Rendered checkbox approval",
+    "Verified metadata, action history and unique public entries",
+    "Repeated approval",
+    "Full test suite and production build on expanded dataset"
+  ],
+  "interpretation": "Retrospective cohort using source versions available at replay. Tracked bills are known positives. Untracked bills have no comprehensive relevance labels."
+}

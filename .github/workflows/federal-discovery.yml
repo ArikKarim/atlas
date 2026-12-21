@@ -1,0 +1,30 @@
+name: Discover federal introductions
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['scripts/intake/**', '.github/workflows/federal-discovery.yml']
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: federal-introduction-discovery
+  cancel-in-progress: false
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Screen changed GovInfo records and prepare review checklists
+        run: bash scripts/intake/run.sh discover
+        env:
+          ATLAS_INTAKE_CONGRESS: ${{ vars.ATLAS_INTAKE_CONGRESS || '119' }}
+          GH_TOKEN: ${{ github.token }}
