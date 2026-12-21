@@ -35,7 +35,7 @@ test('all 239 source reviews remain auditable after explicit approval of 111 add
  assert.equal(materialReview.records['S.5835'].decision,'defer');
  const approved=Object.entries(materialReview.records).filter(([,r])=>r.decision==='include').map(([id])=>id);
  const ids=new Set(normalize(published).map(b=>b.id));
- assert.equal(ids.size,479);
+ assert.equal(ids.size,480);
  assert.equal(approved.filter(id=>ids.has(id)).length,111);
  const unpublished=report.candidates.filter(b=>!ids.has(b.id));
  assert.equal(unpublished.length,127);

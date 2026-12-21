@@ -10156,5 +10156,25 @@
     ],
     "engagementMaterial": "https://lda.gov/filings/public/filing/ac082771-05ae-4460-85b7-e2130233bb8d/print/",
     "engagementNote": "SIIA listed H.R.3209 in its third-quarter 2026 lobbying disclosure."
+  },
+  {
+    "id": "S.6088",
+    "title": "Export Controls Modernization Act of 2026",
+    "chamber": "Senate",
+    "primary": "Trade & Export Controls",
+    "secondary": "Semiconductors & Advanced Tech",
+    "sponsor": "Cotton (R-AR)",
+    "cosponsors": "Banks (R-IN); Kennedy (R-LA); Kim (D-NJ); McCormick (R-PA); Ricketts (R-NE); Schumer (D-NY); Warren (D-MA)",
+    "cosponsorCount": "7",
+    "introduced": "2026-12-20",
+    "action": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent. (2026-12-20)",
+    "summary": "Requires licenses for exports of advanced AI chips to entities tied to countries of concern and for remote access to those chips, including through cloud services. It also directs the Commerce Department to coordinate semiconductor equipment controls with allies and establish security requirements to detect chip diversion.",
+    "engagement": "",
+    "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088",
+    "companions": [],
+    "summarySources": [
+      "https://www.congress.gov/bill/119th-congress/senate-bill/6088",
+      "https://www.govinfo.gov/content/pkg/BILLS-119s6088es/xhtml/BILLS-119s6088es.html"
+    ]
   }
 ]

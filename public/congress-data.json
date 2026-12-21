@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-17T17:16:28.465Z",
+  "checkedAt": "2026-12-21T17:23:17.232Z",
   "source": "Congress.gov",
-  "trackedCount": 479,
-  "verifiedCount": 479,
-  "refreshedCount": 479,
+  "trackedCount": 480,
+  "verifiedCount": 480,
+  "refreshedCount": 1,
   "reviewCount": 0,
   "records": {
     "H.R.1000": {
@@ -9730,6 +9730,27 @@
       "summaryDate": null,
       "congressUpdatedAt": "2026-01-21T09:05:34Z",
       "verifiedAt": "2026-12-17T17:16:28.465Z"
+    },
+    "S.6088": {
+      "id": "S.6088",
+      "status": "verified",
+      "sourceTitle": "Export Controls Modernization Act of 2026",
+      "officialTitle": "Export Controls Modernization Act of 2026",
+      "introduced": "2026-12-20",
+      "sponsor": "Cotton (R-AR)",
+      "sponsorNames": [
+        "Sen. Cotton, Tom [R-AR]",
+        "Tom Cotton"
+      ],
+      "cosponsors": "Banks (R-IN); Kennedy (R-LA); Kim (D-NJ); McCormick (R-PA); Ricketts (R-NE); Schumer (D-NY); Warren (D-MA)",
+      "cosponsorCount": 7,
+      "action": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent. (2026-12-20)",
+      "latestActionDate": "2026-12-20",
+      "officialSummary": "",
+      "summaryDate": null,
+      "congressUpdatedAt": "2026-12-21T08:18:29Z",
+      "verifiedAt": "2026-12-21T17:23:17.232Z",
+      "verificationUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml"
     }
   }
 }

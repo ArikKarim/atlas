@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "focusReviewedAt": "2026-12-15T21:42:58.852Z",
+  "focusReviewedAt": "2026-12-21T17:23:17.232Z",
   "definitions": {
     "AI Economy, Competition & Innovation": "Competition, market access, commercial innovation, investment, and economic incentives related to AI or the broader digital economy.",
     "AI Regulation & Governance": "Cross-sector AI regulatory frameworks, liability, preemption, regulatory sandboxes, and public oversight or ethical governance.",
@@ -322,9 +322,26 @@
     "H.R.2657": "2026-12-15T21:42:58.852Z",
     "S.1586": "2026-12-15T21:42:58.852Z",
     "H.R.3149": "2026-12-15T21:42:58.852Z",
-    "H.R.3209": "2026-12-15T21:42:58.852Z"
+    "H.R.3209": "2026-12-15T21:42:58.852Z",
+    "S.6088": "2026-12-21T17:23:17.232Z"
   },
   "events": [
+    {
+      "date": "2026-12-21T17:23:17.232Z",
+      "kind": "Coverage expansion",
+      "title": "Export Controls Modernization Act of 2026",
+      "description": "Added S.6088 following Senate passage on December 20.",
+      "changes": [
+        {
+          "id": "S.6088",
+          "reason": "Section 2 regulates who can acquire advanced AI chips or access their computing power remotely. Sections 3 and 4 address semiconductor equipment controls and detection of chip diversion.",
+          "sources": [
+            "https://www.congress.gov/bill/119th-congress/senate-bill/6088",
+            "https://www.govinfo.gov/content/pkg/BILLS-119s6088es/xhtml/BILLS-119s6088es.html"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-15T21:42:58.852Z",
       "kind": "Coverage expansion",

@@ -15,9 +15,9 @@ test('exactly the 111 approved findings are published once with source-grounded 
  assert.deepEqual(plan.additions.map(b=>b.id).sort(),approved);
  assert.equal(selectAdditions(plan,[]).length,111);
  assert.deepEqual(selectAdditions(plan,raw),[]);
- assert.equal(normalize(raw).length,479);
+ assert.equal(normalize(raw).length,480);
  assert.equal(bills.filter(b=>b.chamber==='House').length,294);
- assert.equal(bills.filter(b=>b.chamber==='Senate').length,185);
+ assert.equal(bills.filter(b=>b.chamber==='Senate').length,186);
  for(const b of plan.additions){
   const row=bills.find(x=>x.id===b.id);
   assert.equal(raw.filter(x=>x.id.trim()===b.id).length,1,b.id);
@@ -51,5 +51,5 @@ test('all 111 have identity-matched official facts, complete histories and searc
   assert.ok(name,b.id);
   assert.ok(filterBills(bills,{q:name.toUpperCase()}).some(x=>x.id===b.id),b.id);
  }
- assert.equal(snapshot.verifiedCount,479);assert.equal(lifecycle.trackedCount,479);
+ assert.equal(snapshot.verifiedCount,480);assert.equal(lifecycle.trackedCount,480);
 });
