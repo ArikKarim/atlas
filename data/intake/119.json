@@ -61,7 +61,7 @@
       "introduced": "2026-11-24"
     },
     "119-hr-11244": {
-      "stamp": "65533f2167806312e6465bc0ef3888279c0fbc6baed458fb3247b7adc5937eb8",
+      "stamp": "fc9e47bdc37405cd6f2256e4c4819fba6fb02d6557989ec28187d9946f9159f2",
       "introduced": "2026-12-08"
     },
     "119-hr-11228": {
@@ -1788,9 +1788,9 @@
       "stamp": "d04c9847068a54d809a358032c1aa767ba05f53808f84a700351076a57b83d03",
       "introduced": "2026-12-08"
     },
-    "119-s-6019": {
-      "stamp": "d43464b8b4bee85e995862b73263b4ab63e6958c3002328d50ddd21d1f1e27da",
-      "introduced": "2026-12-16"
+    "119-s-5823": {
+      "stamp": "b84a9a057ea2882c32d9d26034847471287ee46b9faf974fc6bf8b25844f722e",
+      "introduced": "2026-11-30"
     },
     "119-s-6072": {
       "stamp": "45d11f9aed991bef268205ca7441eccdb3973a36469287d03f4e096a43d7664a",
@@ -1819,6 +1819,10 @@
     "119-s-5915": {
       "stamp": "630934b3a5279291046f23f31ea2fcae5a9cc0edf0530c867618ea35de9de69e",
       "introduced": "2026-12-10"
+    },
+    "119-s-6019": {
+      "stamp": "ab9260755be74e934c9518fa11143605e0a34a585774d6609cd693b0a7ed293c",
+      "introduced": "2026-12-16"
     },
     "119-s-5914": {
       "stamp": "4d55af20cffaeae62cf1d41957502a720342bec5ab42a9ce115a3dcb1109db43",
@@ -1863,10 +1867,6 @@
     "119-s-5967": {
       "stamp": "6fe4c0271e50021cc9e26a28f38aab94249ef314fab197c63b22fefb774807bd",
       "introduced": "2026-12-15"
-    },
-    "119-s-5823": {
-      "stamp": "dea4f2e823a67006d1028eb8980844166b22b5fb2a93a5e54c316bf7bead7c2d",
-      "introduced": "2026-11-30"
     },
     "119-s-5919": {
       "stamp": "ba1591b7c48ae781b973845ff8bde64ae250144490a5e7128f6d50133a11bf70",
@@ -3162,7 +3162,8 @@
         "?1699",
         "H.R.11310",
         "H.R.7613",
-        "H.R.11219"
+        "H.R.11219",
+        "S.6019"
       ],
       "proposalMatches": [],
       "textAvailable": true,
@@ -10492,7 +10493,13 @@
       "title": "James T. Woods Act",
       "introduced": "2026-12-16",
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6019",
-      "related": [],
+      "related": [
+        "S.3398",
+        "S.3394",
+        "H.R.6719",
+        "S.5823",
+        "H.R.11244"
+      ],
       "proposalMatches": [],
       "textAvailable": true,
       "hasCrsSummary": false,
@@ -10889,7 +10896,8 @@
         "H.R.3353",
         "S.3398",
         "S.3394",
-        "H.R.6719"
+        "H.R.6719",
+        "S.6019"
       ],
       "proposalMatches": [],
       "textAvailable": true,
