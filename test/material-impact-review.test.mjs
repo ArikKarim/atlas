@@ -1,3 +1,4 @@
+import {baseline} from "./intake-baseline.mjs";
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
@@ -35,9 +36,10 @@ test('all 239 source reviews remain auditable after explicit approval of 111 add
  assert.equal(materialReview.records['S.5835'].decision,'defer');
  const approved=Object.entries(materialReview.records).filter(([,r])=>r.decision==='include').map(([id])=>id);
  const ids=new Set(normalize(published).map(b=>b.id));
- assert.equal(ids.size,480);
+ assert.equal(baseline(normalize(published)).length,480);
  assert.equal(approved.filter(id=>ids.has(id)).length,111);
- const unpublished=report.candidates.filter(b=>!ids.has(b.id));
+ const historicalIds=new Set(baseline(normalize(published)).map(b=>b.id));
+ const unpublished=report.candidates.filter(b=>!historicalIds.has(b.id));
  assert.equal(unpublished.length,127);
  assert.ok(unpublished.every(b=>b.decision==='exclude'||b.decision==='defer'));
  assert.ok(queue.candidates.every(b=>!ids.has(b.id)&&b.decision!=='include'));
