@@ -35,7 +35,7 @@ export function approvedCandidates(event,state) {
   const unchecked=body.replace(pattern,line=>line.replace(/\[[xX]\]/,"[ ]"));
   return toggles(event.changes?.body?.from||"",body).map(({key,revision})=>{
     const c=state.results[key];
-    if(!c || c.revision!==revision || !unchecked.includes(block(c))) throw Error("Review has changed. Use the current source-linked entry for "+key);
+    if(!c || c.revision!==revision || !unchecked.includes(block(c))) throw Object.assign(Error("Review has changed. Use the current source-linked entry for "+key), {staleKey:key});
     return c;
   });
 }
@@ -45,15 +45,22 @@ function gh(args,input) {
 export function announce(state,repo) {
   const endpoint="repos/"+repo+"/issues";
   const pages=JSON.parse(gh(["api","--paginate","--slurp",endpoint+"?state=all&creator=github-actions%5Bbot%5D&per_page=100"]));
-  const announced=new Set();
+  const announced=new Set(), earlier=new Map();
   for(const i of pages.flat()) if(i.user?.login==="github-actions[bot]"&&i.title.startsWith(titlePrefix))
-    for(const m of (i.body||"").replaceAll("\r\n","\n").matchAll(pattern)) announced.add(m[2]+m[3]);
+    for(const m of (i.body||"").replaceAll("\r\n","\n").matchAll(pattern)) {
+      announced.add(m[2]+m[3]);
+      if(!earlier.has(m[2])) earlier.set(m[2],i.number);
+    }
   const candidates=Object.values(state.results).filter(c=>actionable(c)&&!announced.has(c.key+c.revision)).sort((a,b)=>a.key.localeCompare(b.key,"en",{numeric:true}));
   for(let at=0;at<candidates.length;at+=8) {
     const group=candidates.slice(at,at+8);
-    const body="Check **Publish** on a bill to approve its summary, focus areas, and cited provision for the public federal tracker. A repository writer must make the selection. Leave uncertain matches unchecked.\n\n"+group.map(block).join("\n\n---\n\n");
+    const body="Check **Publish** on a bill to approve its summary, focus areas, and cited provision for the public federal tracker. A repository writer must make the selection. Leave uncertain matches unchecked.\n\n"+group.map(c=>'<a name="'+c.key+'"></a>\n\n'+block(c)).join("\n\n---\n\n");
     const response=JSON.parse(gh(["api",endpoint,"--method","POST","--input","-"],JSON.stringify({title:titlePrefix+group[0].id+" through "+group.at(-1).id,body})));
     console.log(response.html_url);
+    for(const c of group) if(earlier.has(c.key)){
+      const body=`**${c.id}** · [Review updated text and replacement entry](${response.html_url}#${c.key})`;
+      gh(["api",endpoint+"/"+earlier.get(c.key)+"/comments","--method","POST","--input","-"],JSON.stringify({body}));
+    }
   }
 }
 if(process.argv[1]===fileURLToPath(import.meta.url)) {

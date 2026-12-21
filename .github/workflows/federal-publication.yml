@@ -2,15 +2,20 @@ name: Publish approved federal bills
 on:
   issues:
     types: [edited]
-permissions:
-  contents: write
-  issues: read
-  actions: write
+permissions: {}
 jobs:
   publish:
+    permissions:
+      contents: write
+      issues: write
+      actions: write
     if: github.event.issue.user.login == 'github-actions[bot]' && startsWith(github.event.issue.title, 'Federal intake review · ') && github.event.changes.body != null
     runs-on: ubuntu-latest
     timeout-minutes: 25
+    outputs:
+      comment: ${{ steps.status.outputs.comment }}
+      approved: ${{ steps.publication.outputs.approved }}
+      stale: ${{ steps.publication.outputs.stale }}
     steps:
       - uses: actions/checkout@v6
         with:
@@ -18,14 +23,48 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
+      - name: Mark selected bills as publishing
+        id: status
+        run: node scripts/intake/publication-status.mjs publishing
+        env:
+          GH_TOKEN: ${{ github.token }}
       - name: Verify approval and publish checked entries
         id: publication
         run: bash scripts/intake/run.sh publish
         env:
           GH_TOKEN: ${{ github.token }}
 
-      - name: Deploy the verified tracker
-        if: steps.publication.outputs.approved == 'true'
-        run: gh workflow run pages.yml --ref main
+      - name: Refresh stale review entries
+        if: failure() && steps.publication.outputs.stale != ''
+        run: gh workflow run federal-discovery.yml --ref main
         env:
           GH_TOKEN: ${{ github.token }}
+  deploy:
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    needs: publish
+    if: needs.publish.outputs.approved == 'true'
+    uses: ./.github/workflows/pages.yml
+  report:
+    needs: [publish, deploy]
+    if: always() && needs.publish.outputs.comment != ''
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Report per-bill deployment results
+        run: node scripts/intake/publication-status.mjs "$DEPLOYMENT"
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DEPLOYMENT: ${{ needs.deploy.result }}
+          COMMENT_ID: ${{ needs.publish.outputs.comment }}
+          STALE_KEY: ${{ needs.publish.outputs.stale }}

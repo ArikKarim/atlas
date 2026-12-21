@@ -11,8 +11,9 @@ import {approvedCandidates} from "./review.mjs";
 
 export function verify(c,row,now) {
   const fresh=screen(row);
-  if(!fresh.draft || row.problem || revision(fresh)!==c.revision || c.key!==row.key)
-    throw Error("The source changed or could not be verified. Review the next intake version of "+c.id);
+  if(row.problem)throw Error("Official text could not be retrieved for "+c.id);
+  if(!fresh.draft || revision(fresh)!==c.revision || c.key!==row.key)
+    throw Object.assign(Error("The source changed. Review the next intake version of "+c.id),{staleKey:c.key});
   if(!c.key.startsWith("119-") || !identityMatches(c,row.bill,row.titles))throw Error("Unsupported or mismatched identity "+c.key);
   const r=officialRecord(c,row.bill,row.cosponsors,row.summaries,now);
   r.verificationUrl=`https://www.govinfo.gov/bulkdata/BILLSTATUS/119/${row.bill.type.toLowerCase()}/BILLSTATUS-119${row.bill.type.toLowerCase()}${row.bill.number}.xml`;
@@ -44,7 +45,7 @@ export async function publish(candidates,loadOfficial,eventUrl,stateFile="data/i
   await save("data/trends-audit.json",await auditTrends());
   return additions.length;
 }
-if(process.argv[1]===fileURLToPath(import.meta.url)){
+async function main(){
   const state=await read("data/intake/119.json"), event=await read(process.env.GITHUB_EVENT_PATH);
   const selected=approvedCandidates(event,state);
   if(selected.length){
@@ -63,5 +64,12 @@ if(process.argv[1]===fileURLToPath(import.meta.url)){
     }
     console.log("Published bills:",await publish(selected,current,event.issue.html_url));
     if (process.env.GITHUB_OUTPUT) await appendFile(process.env.GITHUB_OUTPUT,"approved=true\n");
+  }
+}
+
+if(process.argv[1]===fileURLToPath(import.meta.url)){
+  try { await main(); } catch(error) {
+    if(error.staleKey && process.env.GITHUB_OUTPUT) await appendFile(process.env.GITHUB_OUTPUT,"stale="+error.staleKey+"\n");
+    throw error;
   }
 }

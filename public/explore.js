@@ -1,6 +1,6 @@
 import { pageUrl, parsePage } from "./routes.js";
 import { proposalStages } from "./proposals.js";
-import { filterBills } from "./model.js";
+import { canonicalBillId, filterBills } from "./model.js";
 export const stages = [
   "Introduced",
   "Committee action",
@@ -96,6 +96,7 @@ const keys = [
   "size",
   "status",
   "recent",
+  "introducedWithin",
   "month",
   "sponsor",
   "party",
@@ -147,7 +148,11 @@ export function routeState(hash) {
   if (view === "state-trends" && ["state-rankings", "state-topics", "state-topic-rates", "state-enactment", "state-subcategories", "state-topic-reach", "state-trifectas", "state-ai-share"].includes(p.get("chart"))) {
     return {view, chart: p.get("chart"), topic: p.get("topic"), measure: p.get("measure")};
   }
-  if (view === "state" || view === "state-trends") return { view };
+  if (view === "state") {
+    const profile = Object.fromEntries(["state","topic","measure"].filter(key=>p.has(key)).map(key=>[key,p.get(key)]));
+    return Object.keys(profile).length ? {view,profile} : {view};
+  }
+  if (view === "state-trends") return {view};
   if (["changelog", "history"].includes(view))
     return { view: "changelog", filters: {}, page: 1 };
   if (["docs", "documentation", "methodology"].includes(view)) {
@@ -169,6 +174,8 @@ export function routeState(hash) {
   }
   if (["trends", "patterns", "charts"].includes(view))
     return readPatternsHash(hash);
+  const bill = view === "federal" && (!p.has("congress") || p.get("congress")==="119") && canonicalBillId(p.get("bill") || "");
+  if (bill) return {view:"tracker", bill, filters:{}, page:1};
   const filters = {};
   for (const key of keys) if (p.has(key)) filters[key] = p.get(key);
   if (!["House", "Senate"].includes(filters.chamber)) delete filters.chamber;
@@ -179,6 +186,7 @@ export function routeState(hash) {
     if (!["activity","title"].includes(filters.sort)) delete filters.sort;
     if (filters.proposal && !/^DD-119-\d+$/.test(filters.proposal)) delete filters.proposal;
   } else delete filters.proposal;
+  if (!["7","30"].includes(filters.introducedWithin)) delete filters.introducedWithin;
   if (filters.status && !(filters.view === "proposals" ? proposalStages : stages).includes(filters.status)) delete filters.status;
   if (!["25", "50", "all"].includes(filters.size)) delete filters.size;
   if (!["bills", "families", "proposals"].includes(filters.view)) delete filters.view;
@@ -197,7 +205,8 @@ export function matchingBills(bills, filters = {}, today = new Date()) {
     if (filters.proposal && b.id !== filters.proposal) return false;
     if (filters.primaryOnly && filters.topic && b.primary !== filters.topic)
       return false;
-    if (filters.status && b.stage !== filters.status) return false;
+    if (!["7","30"].includes(filters.introducedWithin)) delete filters.introducedWithin;
+  if (filters.status && b.stage !== filters.status) return false;
     if (filters.month && (b.introduced || b.released).slice(0, 7) !== filters.month)
       return false;
     if (
@@ -209,6 +218,10 @@ export function matchingBills(bills, filters = {}, today = new Date()) {
       return false;
     if (filters.party && !(b.sponsor || "").includes("(" + filters.party + "-"))
       return false;
+    if (filters.introducedWithin) {
+      const age = (now - Date.parse(b.introduced + "T00:00:00Z")) / 86400000;
+      if (!Number.isFinite(age) || age < 0 || age >= Number(filters.introducedWithin)) return false;
+    }
     if (filters.recent) {
       const age =
         (now - Date.parse(b.lastActionDate + "T00:00:00Z")) / 86400000;
@@ -246,9 +259,11 @@ export function matchingBills(bills, filters = {}, today = new Date()) {
     return true;
   });
 }
-export function sortedBills(rows, sort = "bill-number") {
-  return [...rows].sort((a, b) =>
-    sort === "newest"
+export function sortedBills(rows, sort = "bill-number", query = "") {
+  const exact = canonicalBillId(query);
+  return [...rows].sort((a, b) => {
+    if (exact && (a.id === exact || b.id === exact)) return Number(b.id === exact) - Number(a.id === exact);
+    return sort === "newest"
       ? (b.introduced || b.released).localeCompare(a.introduced || a.released) ||
         a.id.localeCompare(b.id, "en", { numeric: true })
       : sort === "oldest"
@@ -262,8 +277,8 @@ export function sortedBills(rows, sort = "bill-number") {
             : sort === "activity"
               ? b.lastActionDate.localeCompare(a.lastActionDate) ||
                 a.id.localeCompare(b.id, "en", { numeric: true })
-              : a.id.localeCompare(b.id, "en", { numeric: true }),
-  );
+              : a.id.localeCompare(b.id, "en", { numeric: true });
+  });
 }
 export function familyMatches(family, matchingIds, gap = "") {
   if (!family.ids.some((id) => matchingIds.has(id))) return false;

@@ -1,3 +1,5 @@
+import { copyLink } from "./copy-link.js";
+import { billUrl } from "./routes.js";
 import { proposals, proposalStages, draftOrder } from "./proposals.js";
 import {
   matchingBills,
@@ -28,6 +30,7 @@ export function renderTracker({
   badge,
   onState,
   onChart,
+  preserveInitialUrl = false,
 }) {
   let filters = { ...initial },
     page = initialPage;
@@ -43,7 +46,7 @@ export function renderTracker({
   ].sort();
   const filterLabel = (id, label, choices) =>
     `<label>${label}<select id="${id}" aria-label="${label}">${options(choices, filters[id])}</select></label>`;
-  main.innerHTML = `<section class="page-heading"><div><h1>${drafts ? "Discussion drafts & proposals" : "119th Congress AI bills"}</h1><p>${drafts ? `2025–2026 · ${proposals.length} proposals` : `2025–2026 · ${bills.length} bills · ${bills.filter((b) => b.chamber === "House").length} House · ${bills.filter((b) => b.chamber === "Senate").length} Senate`}</p></div></section><div id="chart-return"></div><form class="toolbar expanded-toolbar" id="filters"><label class="search-field">Search bills, proposals and sponsors<input id="search" type="search" placeholder="Title, sponsor, number or text" value="${esc(filters.q)}"></label>${filterLabel(
+  main.innerHTML = `<section class="page-heading"><div><h1>${drafts ? "Discussion drafts & proposals" : "119th Congress AI bills"}</h1><p>${drafts ? `2025–2026 · ${proposals.length} proposals` : `2025–2026 · ${bills.length} bills · ${bills.filter((b) => b.chamber === "House").length} House · ${bills.filter((b) => b.chamber === "Senate").length} Senate`}</p></div></section><div id="chart-return"></div><form class="toolbar expanded-toolbar" id="filters"><label class="search-field">Search bills, proposals and sponsors<input id="search" type="search" placeholder="Title, sponsor, number or text" value="${esc(filters.q)}"></label><button type="button" id="filter-toggle" class="plain" aria-expanded="false" aria-controls="filter-fields tracker-views">Filters (0)</button><div id="filter-fields">${filterLabel(
     "chamber",
     "Chamber",
     [
@@ -70,7 +73,7 @@ export function renderTracker({
       ["30", "Past 30 days"],
       ["90", "Past 90 days"],
     ],
-  )}${filterLabel("sort", "Sort by", drafts ? [["", "Drafts first · newest first"], ["activity", "Newest release"], ["title", "Title A-Z"]] : sortOptions)}</form><div class="tracker-tools"><div class="saved-views" role="group" aria-label="Quick views"><button class="plain" data-preset="all">All bills</button><button class="plain" id="drafts" aria-pressed="${drafts}">Drafts & proposals (${proposals.length})</button><button class="plain" data-preset="engaged">SIIA engagement</button><button class="plain" data-preset="recent">Recently active</button></div><label>View<select id="record-view" aria-label="Tracker view">${options(
+  )}${drafts ? "" : filterLabel("introducedWithin", "Introduced", [["", "Any date"], ["7", "Past 7 days"], ["30", "Past 30 days"]])}${filterLabel("sort", "Sort by", drafts ? [["", "Drafts first · newest first"], ["activity", "Newest release"], ["title", "Title A-Z"]] : sortOptions)}</div></form><div class="tracker-tools" id="tracker-views"><div class="saved-views" role="group" aria-label="Quick views"><button class="plain" data-preset="all">All bills</button><button class="plain" id="drafts" aria-pressed="${drafts}">Drafts & proposals (${proposals.length})</button><button class="plain" data-preset="engaged">SIIA engagement</button><button class="plain" data-preset="introduced">Recently introduced</button><button class="plain" data-preset="recent">Recently active</button></div><label>View<select id="record-view" aria-label="Tracker view">${options(
     [
       ["bills", "Bills"],
       ["proposals", "Drafts & proposals"],
@@ -83,9 +86,18 @@ export function renderTracker({
     main.querySelector("#engagement").parentElement.style.display = "none";
   }
   main.querySelector("#drafts").onclick = () => changeView("proposals");
+  const toggle = main.querySelector("#filter-toggle");
+  toggle.onclick = () => {
+    const open = toggle.getAttribute("aria-expanded") !== "true";
+    toggle.setAttribute("aria-expanded", String(open));
+    main.querySelector("#filters").classList.toggle("filters-open",open);
+  };
   const sync = () => {
+    const count = Object.entries(filters).filter(([k,v])=>v && !["q","view","size","sort","returnChart","returnChamber"].includes(k)).length;
+    toggle.textContent = "Filters (" + count + ")";
     onState(filters, page);
-    history.replaceState(null, "", trackerHash(filters, page));
+    if (!preserveInitialUrl) history.replaceState(null, "", trackerHash(filters, page));
+    preserveInitialUrl = false;
   };
   const exportCsv = (rows) =>
     saveFile(
@@ -113,7 +125,7 @@ export function renderTracker({
     );
   function renderResults() {
     const matchesView = matchingBills(records, filters),
-      rows = drafts && !filters.sort ? matchesView.sort(draftOrder) : sortedBills(matchesView, filters.sort),
+      rows = drafts && !filters.sort ? matchesView.sort(draftOrder) : sortedBills(matchesView, filters.sort, filters.q),
       ids = new Set(rows.map((b) => b.id)),
       grouped = families.filter((f) => familyMatches(f, ids, filters.gap)),
       familyView = filters.view === "families",
@@ -180,7 +192,7 @@ export function renderTracker({
       </div>
     </article>`;
     const cell = (b) =>
-      `<tr><td class="id-cell"><button class="bill-number" data-bill="${esc(b.id)}">${esc(b.id)}</button><span class="sub">${b.chamber}</span></td><td class="title-cell"><button class="bill-title" data-bill="${esc(b.id)}">${esc(b.title)}</button><span class="sub">Introduced ${day(b.introduced)} · ${esc(b.cosponsorCount)} ${Number(b.cosponsorCount) === 1 ? "cosponsor" : "cosponsors"}</span></td><td class="topic-cell">${esc(b.primary)}${b.secondary ? `<div class="sub">${esc(b.secondary)}</div>` : ""}</td><td>${esc(b.sponsor)}</td><td class="action-cell"><span class="stage-label">${esc(b.stage)}</span><div class="sub">${day(b.lastActionDate)}</div><button class="detail-link" data-bill="${esc(b.id)}" aria-label="Details for ${esc(b.id)}">Details</button></td><td class="engagement-cell">${badge(b)}</td></tr>`;
+      `<tr><td class="id-cell"><a class="bill-number" href="${esc(billUrl(b.id))}" data-bill="${esc(b.id)}">${esc(b.id)}</a><span class="sub">${b.chamber}</span></td><td class="title-cell"><a class="bill-title" href="${esc(billUrl(b.id))}" data-bill="${esc(b.id)}">${esc(b.title)}</a><span class="sub">Introduced ${day(b.introduced)} · ${esc(b.cosponsorCount)} ${Number(b.cosponsorCount) === 1 ? "cosponsor" : "cosponsors"}</span></td><td class="topic-cell">${esc(b.primary)}${b.secondary ? `<div class="sub">${esc(b.secondary)}</div>` : ""}</td><td>${esc(b.sponsor)}</td><td class="action-cell"><span class="stage-label">${esc(b.stage)}</span><div class="sub"><span class="mobile-label">Last action </span>${day(b.lastActionDate)}</div><button class="detail-link" data-bill="${esc(b.id)}" aria-label="Details for ${esc(b.id)}">Details</button></td><td class="engagement-cell">${badge(b)}</td></tr>`;
     const familyCard = (f) => {
       const versions = f.ids
         .map((id) => bills.find((b) => b.id === id) || f.references?.find(r => r.id === id))
@@ -191,7 +203,7 @@ export function renderTracker({
           <h3>${esc(b.title)}</h3>
           <dl><dt>Introduced</dt><dd>${day(b.introduced)}</dd><dt>Lead sponsor</dt><dd>${esc(b.sponsor)}</dd></dl>
           <p>Companion only · <a href="${esc(b.source)}" target="_blank" rel="noopener">Official source ↗</a></p>
-          </article>` : `<article class="family-version"><div class="family-version-top"><span class="chamber-label ${b.chamber.toLowerCase()}">${b.chamber}</span><button class="bill-number" data-bill="${esc(b.id)}">${esc(b.id)}</button>${ids.has(b.id) ? '<span class="matches-selection">Matches filters</span>' : ""}</div><h3><button class="bill-title" data-bill="${esc(b.id)}">${esc(b.title)}</button></h3><dl><dt>Status</dt><dd>${esc(b.stage)}</dd><dt>Introduced</dt><dd>${day(b.introduced)}</dd><dt>Last action</dt><dd>${day(b.lastActionDate)}</dd><dt>Lead sponsor</dt><dd>${esc(b.sponsor)}</dd><dt>Cosponsors</dt><dd>${esc(b.cosponsorCount)}</dd></dl><p>${badge(b)}</p></article>`).join("")}</div></section>`;
+          </article>` : `<article class="family-version"><div class="family-version-top"><span class="chamber-label ${b.chamber.toLowerCase()}">${b.chamber}</span><a class="bill-number" href="${esc(billUrl(b.id))}" data-bill="${esc(b.id)}">${esc(b.id)}</a>${ids.has(b.id) ? '<span class="matches-selection">Matches filters</span>' : ""}</div><h3><a class="bill-title" href="${esc(billUrl(b.id))}" data-bill="${esc(b.id)}">${esc(b.title)}</a></h3><dl><dt>Status</dt><dd>${esc(b.stage)}</dd><dt>Introduced</dt><dd>${day(b.introduced)}</dd><dt>Last action</dt><dd>${day(b.lastActionDate)}</dd><dt>Lead sponsor</dt><dd>${esc(b.sponsor)}</dd><dt>Cosponsors</dt><dd>${esc(b.cosponsorCount)}</dd></dl><p>${badge(b)}</p></article>`).join("")}</div></section>`;
     };
     main.querySelector("#results").innerHTML =
       `<div class="result-line"><span role="status" aria-live="polite"><strong>${items.length}</strong> ${drafts ? (items.length === 1 ? "proposal" : "proposals") : familyView ? "companion " + (items.length === 1 ? "family" : "families") : items.length === 1 ? "bill" : "bills"}${pages > 1 ? " · Showing " + (start + 1) + "–" + Math.min(start + size, items.length) : ""}${familyView ? " · " + grouped.reduce((n, f) => n + f.ids.length, 0) + " versions" : ""}</span><div><button class="plain" id="copy-view">Copy view link</button><button class="plain" id="reset"${!active ? " disabled" : ""}>Clear filters</button><button class="plain" id="export"${!items.length ? " disabled" : ""}>Export CSV</button></div></div><div id="view-link-status" role="status"></div>${familyView || drafts ? '<div class="family-list">' + selected.map(drafts ? proposalCard : familyCard).join("") + "</div>" : `<div class="table-wrap" tabindex="0" role="region" aria-label="Bill results, scroll horizontally for more columns"><table><thead><tr>${["Bill", "Title", "Focus area", "Lead sponsors", "Status / last action", "SIIA engagement"].map((t) => `<th scope="col">${t}</th>`).join("")}</tr></thead><tbody>${selected.length ? selected.map(cell).join("") : '<tr><td colspan="6" class="empty">No matches. Adjust or clear filters.</td></tr>'}</tbody></table></div>`}${(familyView || drafts) && !items.length ? '<div class="empty">No matches. Adjust or clear filters.</div>' : ""}<div class="pager"><label>Rows per page <select id="page-size" aria-label="Rows per page">${options(
@@ -247,20 +259,8 @@ export function renderTracker({
             )
           : rows,
       );
-    main.querySelector("#copy-view").onclick = async () => {
-      const url = new URL(trackerHash(filters, page), location.href);
-      const status = main.querySelector("#view-link-status");
-      try {
-        await navigator.clipboard.writeText(url.href);
-        status.textContent = "View link copied.";
-      } catch {
-        status.innerHTML =
-          '<label class="copy-fallback">View link<input readonly aria-label="View link" value="' +
-          esc(url.href) +
-          '"></label>';
-        status.querySelector("input").select();
-      }
-    };
+    main.querySelector("#copy-view").onclick = () =>
+      copyLink(trackerHash(filters, page), main.querySelector("#view-link-status"), "View link");
   }
   main.querySelector("#filters").onsubmit = (e) => e.preventDefault();
   main.querySelector("#search").oninput = (e) => {
@@ -275,6 +275,7 @@ export function renderTracker({
     "engagement",
     "status",
     "recent",
+    ...(drafts ? [] : ["introducedWithin"]),
     "sort",
   ])
     main.querySelector("#" + id).onchange = (e) => {
@@ -302,6 +303,8 @@ export function renderTracker({
         size: filters.size,
         ...(type === "engaged"
           ? { engagement: "recorded" }
+          : type === "introduced"
+            ? { introducedWithin: "30", sort: "newest" }
           : type === "recent"
             ? { recent: "30", sort: "activity" }
             : {}),

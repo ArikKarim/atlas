@@ -1,4 +1,6 @@
 import { addChartActions } from "./chart-actions.js";
+import {pageUrl} from "./routes.js";
+import {copyLink} from "./copy-link.js";
 import { stateChartHash } from "./explore.js";
 import { states, topics } from "./state-counts.js";
 import { boundaries } from "./state-boundaries.js";
@@ -121,7 +123,8 @@ function mountSubcategories(main) {
   update();
 }
 
-const selection = { topic: "0", measure: "0", place: "0" };
+const selection = {topic:"0", measure:"0", place:"0"};
+const profileSlug = value => value.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/-$/,"");
 
 function mountSharing(main, route) {
   for (const card of main.querySelectorAll(".trends-card[id]")) {
@@ -177,11 +180,28 @@ export function renderState(main, trends = false, route = null) {
         ${["selected", "hover", "focus"].map(kind => `<g class="map-${kind}"><path class="map-halo"></path><path class="map-line"></path></g>`).join("")}
       </g></svg>
     <div class="state-legend"></div></section>
-    <aside class="state-profile"><h2>State profile</h2>${select("state-place","Jurisdiction",["All states", ...states.map(([name]) => name)])}<div id="state-profile-data" aria-live="polite"></div></aside></div>`;
+    <aside class="state-profile"><h2>State profile</h2><button class="text-button" id="copy-profile">Copy profile link</button> <span id="profile-link-status" role="status"></span>${select("state-place","Jurisdiction",["All states", ...states.map(([name]) => name)])}<div id="state-profile-data" aria-live="polite"></div></aside></div>`;
   main.innerHTML = `<div class="state-page"><section class="page-heading"><h1>${trends ? "State legislative trends" : "State technology legislation"}</h1><p>2026 · 50 states · ${number(totals[0][0])} introduced bills · ${number(totals[0][1])} enacted laws</p></section>${content}</div>`;
   if (trends) mountSubcategories(main);
   const find = selector => main.querySelector(selector);
   const measure = find("#state-measure"), topic = find("#state-topic"), place = find("#state-place");
+  if (place && route) {
+    const index = (labels, slug) => String(Math.max(0, labels.indexOf(slug)));
+    selection.topic = index(topics.map(profileSlug),route?.profile?.topic);
+    selection.measure = index(["introduced","enacted"],route?.profile?.measure);
+    selection.place = index(["all",...states.map(([name])=>profileSlug(name))],route?.profile?.state);
+  }
+  function profileUrl() {
+    const params = {};
+    if (Number(place.value)) params.state = profileSlug(states[Number(place.value)-1][0]);
+    if (Number(topic.value)) params.topic = profileSlug(topics[Number(topic.value)]);
+    if (Number(measure.value)) params.measure = "enacted";
+    return pageUrl("state",params);
+  }
+  function syncProfile(push) {
+    const path=profileUrl();
+    if (location.pathname+location.search !== path) history[push ? "pushState" : "replaceState"](null,"",path);
+  }
   const paths = [...main.querySelectorAll(".state-map > path")];
   function outline(kind, path) {
     for (const stroke of main.querySelectorAll(`.map-${kind} path`)) {
@@ -232,7 +252,7 @@ export function renderState(main, trends = false, route = null) {
     path.onpointerleave = () => outline("hover", null);
     path.onfocus = () => outline("focus", path);
     path.onblur = () => outline("focus", null);
-    path.onclick = () => { place.value = Number(path.dataset.index) + 1; profile(); };
+    path.onclick = () => { place.value = Number(path.dataset.index) + 1; profile(); syncProfile(true); };
     path.onkeydown = event => {
       if (event.key === "Enter" || event.key === " ") { event.preventDefault(); path.onclick(); }
     };
@@ -245,13 +265,15 @@ export function renderState(main, trends = false, route = null) {
     const render = trends ? updateRankings : updateMap;
     render(Number(measure.value), Number(topic.value) + 1);
   }
-  measure.onchange = topic.onchange = update;
+  measure.onchange = topic.onchange = () => {update(); if(place) syncProfile(true);};
   if (place) {
     place.value = selection.place;
-    place.onchange = profile;
+    place.onchange = () => {profile(); syncProfile(true);};
+    find("#copy-profile").onclick = () => copyLink(profileUrl(),find("#profile-link-status"),"Profile link");
     profile();
   }
   update();
+  if (place) syncProfile(false);
   if (trends) {
     const grid = main.querySelector(".state-trends-layout");
     grid.classList.add("overview-grid");
