@@ -38,7 +38,7 @@ test('opposition and provision-specific support remain distinct from endorsement
  for(const id of ['H.R.3838','H.R.6291','S.836','H.R.8800','S.4784','H.R.1'])assert.equal(bills.find(b=>b.id===id).engagement,'Engaged, not endorsed.');
  const escaped=billDetails({...opposed,engagementNote:'<script>test</script>'},research,()=> '');
  assert.ok(escaped.includes('&lt;script&gt;test&lt;/script&gt;'));assert.ok(!escaped.includes('<script>test</script>'));
- assert.deepEqual(summarize(bills).engagement,{endorsed:28,engaged:42,unrecorded:409});
+ assert.deepEqual(summarize(bills).engagement,{endorsed:28,engaged:42,unrecorded:410});
  assert.equal(filterBills(bills,{engagement:'recorded'}).length,70);
 });
 

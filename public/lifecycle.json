@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-20T16:21:43.406Z",
-  "trackedCount": 479,
+  "checkedAt": "2026-12-21T17:23:17.232Z",
+  "trackedCount": 480,
   "records": {
     "H.R.1000": {
       "id": "H.R.1000",
@@ -21044,6 +21044,35 @@
           "type": "Committee",
           "code": "H22000",
           "source": "House committee actions"
+        }
+      ]
+    },
+    "S.6088": {
+      "id": "S.6088",
+      "stage": "Passed Senate",
+      "checkedAt": "2026-12-21T17:23:17.232Z",
+      "latestActionDate": "2026-12-20",
+      "actions": [
+        {
+          "date": "2026-12-20",
+          "text": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent.",
+          "type": "Floor",
+          "code": "",
+          "source": "Senate"
+        },
+        {
+          "date": "2026-12-20",
+          "text": "Passed Senate: Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent.",
+          "type": "Floor",
+          "code": "17000",
+          "source": "Library of Congress"
+        },
+        {
+          "date": "2026-12-20",
+          "text": "Introduced in Senate",
+          "type": "IntroReferral",
+          "code": "10000",
+          "source": "Library of Congress"
         }
       ]
     }

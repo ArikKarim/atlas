@@ -13,7 +13,7 @@ Verify the text and sponsors before replacing a draft.
 - Clear Liability for Artificial Intelligence Misconduct (CLAIM) Act → S.5049 · CLAIM Act
 - Clear Liability for Artificial Intelligence Misconduct (CLAIM) Act → S.5886 · CLAIM Act
 
-Generated 2026-12-17T17:24:26.571Z. 877 candidates; 479 tracked bills remain unchanged.
+Generated 2026-12-17T17:24:26.571Z. 877 candidates; 480 tracked bills remain unchanged.
 
 Open `candidate-review.html` for filters, evidence, and Include / Exclude / Defer decisions. Export your decisions and import them with `npm run review:candidates -- --import path/to/decisions.json`. Included candidates still require an explicit reviewed change to the Tracker.
 

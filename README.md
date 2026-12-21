@@ -4,7 +4,7 @@ I built Atlas to make the AI legislation I tracked during my Fall 2026 fellowshi
 
 ## What's in it
 
-The **Tracker** has 479 distinct bills, sorted by bill number by default. You can search by bill number, title, sponsor, or text; filter by chamber, focus area, and SIIA engagement; and open summaries and Congress.gov records. Green labels mark bills SIIA endorsed, and yellow labels mark bills SIIA engaged on without endorsing. Where public materials are available, the labels link to them.
+The **Tracker** has 480 distinct bills, sorted by bill number by default. You can search by bill number, title, sponsor, or text; filter by chamber, focus area, and SIIA engagement; and open summaries and Congress.gov records. Green labels mark bills SIIA endorsed, and yellow labels mark bills SIIA engaged on without endorsing. Where public materials are available, the labels link to them.
 
 The **Trends** tab looks at introductions over time, policy focus areas, lead sponsors, cosponsors, sponsor party, and SIIA engagement. You can switch between chambers and expand exact counts. Two companion charts show coverage across the House and Senate and the time between the first introduction in each chamber. Bill details link to tracked companions. The SIIA engagement card also has an expandable list of endorsed and engaged bills, with links to bill details and public SIIA materials. Each chart has a Share button for PNG, SVG, CSV, or a link to that chart.
 
@@ -42,7 +42,7 @@ Chart links use the address where you're running Atlas, so a localhost link only
 
 ## About the data
 
-I started with the spreadsheet I maintained during my fellowship. The imported data contains 173 records, representing 170 distinct bills: 94 in the House and 76 in the Senate. The app combines duplicate bill records for the tracker and charts. I subsequently added 32 reviewed House–Senate companion bills, bringing that baseline to 202 bills. A further 158 bills from the user-approved AI-impact shortlist expanded the tracker to 360 distinct bills, with official facts and complete action histories verified against official GovInfo BILLSTATUS records. Bill identity is Congress, chamber, and bill number: separate introductions remain separate, even when titles match. The user then approved 111 additional bills from a full 239-candidate material-impact review, bringing Atlas to 471 distinct bills (289 House and 182 Senate). Their summaries, official facts, action histories, and companion links follow the same source-grounded process. A [review of SIIA’s third-quarter 2026 filing](data/filing-review-2026-q3.json) added eight bills, including the BLADE Act. New evidence on AI-powered child-safety tools resolved the earlier deferral of Sammy’s Law. The tracker now covers 479 bills (294 House and 185 Senate).
+I started with the spreadsheet I maintained during my fellowship. The imported data contains 173 records, representing 170 distinct bills: 94 in the House and 76 in the Senate. The app combines duplicate bill records for the tracker and charts. I subsequently added 32 reviewed House–Senate companion bills, bringing that baseline to 202 bills. A further 158 bills from the user-approved AI-impact shortlist expanded the tracker to 360 distinct bills, with official facts and complete action histories verified against official GovInfo BILLSTATUS records. Bill identity is Congress, chamber, and bill number: separate introductions remain separate, even when titles match. The user then approved 111 additional bills from a full 239-candidate material-impact review, bringing Atlas to 471 distinct bills (289 House and 182 Senate). Their summaries, official facts, action histories, and companion links follow the same source-grounded process. A [review of SIIA’s third-quarter 2026 filing](data/filing-review-2026-q3.json) added eight bills, including the BLADE Act. New evidence on AI-powered child-safety tools resolved the earlier deferral of Sammy’s Law. The Export Controls Modernization Act of 2026 (S.6088) brings the tracker to 480 bills (294 House and 186 Senate).
 
 I keep the original tracker as my research dataset. Atlas supplements it with official Congress.gov titles, dates, sponsors, cosponsors, and legislative actions. Bill details show my research summary. Public SIIA materials are linked for 68 of the 70 bills with recorded engagement. Companion bills receive their own engagement labels only when there is bill-specific evidence.
 
@@ -62,7 +62,7 @@ npm test
 
 They cover the bill data, filters, counts, engagement links, exports, chart links, build, and server.
 
-`npm run start:secure` starts the protected server after `ATLAS_PASSWORD` is set in its environment. `npm start` remains the local static preview. `npm run audit:trends` checks all chart scopes against the expanded 479-bill dataset, including reviewed companions and approved candidate additions; the last audit is saved in `data/trends-audit.json`.
+`npm run start:secure` starts the protected server after `ATLAS_PASSWORD` is set in its environment. `npm start` remains the local static preview. `npm run audit:trends` checks all chart scopes against the expanded 480-bill dataset, including reviewed companions and approved candidate additions; the last audit is saved in `data/trends-audit.json`.
 
 © 2026 Arik Karim
 

@@ -1,7 +1,7 @@
 {
-  "reviewedAt": "2026-12-15T21:42:58.852Z",
-  "billCount": 479,
-  "officialTextsChecked": 475,
+  "reviewedAt": "2026-12-21T17:23:17.232Z",
+  "billCount": 480,
+  "officialTextsChecked": 476,
   "method": "Preserves the original classification review and adds source-grounded summaries and focus areas for user-approved AI-impact candidates. Four earlier additions use only the official long title because introduced text and CRS summaries were unavailable; those limitations appear in bill details.",
   "rules": [
     "Primary focus reflects the main policy subject; secondary focus identifies one distinct, material additional subject.",
@@ -8871,6 +8871,23 @@
         "§ 2(a)–(b)"
       ],
       "reason": "The default digital-assistant setting determines which AI assistant a phone invokes. Section 2 gives competing apps a right to default selection and equivalent interface access."
+    },
+    {
+      "id": "S.6088",
+      "title": "Export Controls Modernization Act of 2026",
+      "primary": "Trade & Export Controls",
+      "secondary": "Semiconductors & Advanced Tech",
+      "decision": "added",
+      "basis": "Official bill text",
+      "sources": [
+        "https://www.congress.gov/bill/119th-congress/senate-bill/6088",
+        "https://www.govinfo.gov/content/pkg/BILLS-119s6088es/xhtml/BILLS-119s6088es.html"
+      ],
+      "sections": [
+        "§ 2 (proposed § 1758A(a), (f))",
+        "§§ 3–4"
+      ],
+      "reason": "Section 2 regulates who can acquire advanced AI chips or access their computing power remotely. Sections 3 and 4 address semiconductor equipment controls and detection of chip diversion."
     }
   ],
   "companionFocusExceptions": [

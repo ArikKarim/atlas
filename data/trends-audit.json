@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-15T21:43:31.943Z",
-  "officialSnapshotCheckedAt": "2026-12-15T21:42:58.852Z",
-  "sourceSha256": "99d689c73de800c0cb35f9aaaccf00fd085f7e6fdf70c2d4904a9ca971ef92ce",
+  "checkedAt": "2026-12-21T17:23:19.261Z",
+  "officialSnapshotCheckedAt": "2026-12-21T17:23:17.232Z",
+  "sourceSha256": "07106a36e7a3c0f64d86fa02979e787f31d5edae1ea7ff4dacbfa15d6f7df86c",
   "verifiedCardCount": 32,
-  "billCount": 479,
+  "billCount": 480,
   "originalBillCount": 170,
   "addedCompanions": 32,
-  "addedCandidates": 277,
+  "addedCandidates": 278,
   "missingCandidateAdditions": [],
   "missingAdditions": [],
   "coverage": [
@@ -19,8 +19,8 @@
     {
       "label": "No recorded companion",
       "House": 213,
-      "Senate": 105,
-      "total": 318
+      "Senate": 106,
+      "total": 319
     }
   ],
   "companionFamilies": 80,
@@ -52,23 +52,23 @@
   ],
   "scopes": {
     "All chambers": {
-      "billCount": 479,
-      "monthlyTotal": 479,
-      "focusAreaTotal": 479,
+      "billCount": 480,
+      "monthlyTotal": 480,
+      "focusAreaTotal": 480,
       "engagement": {
         "endorsed": 28,
         "engaged": 42,
-        "unrecorded": 409
+        "unrecorded": 410
       },
-      "cosponsorBandTotal": 479,
+      "cosponsorBandTotal": 480,
       "charts": [
         {
           "verifiedAgainstTracker": true,
           "rowsVerified": 2,
-          "dataSha256": "f172d32ccfaa525b4aa8961a5a5e3a2a634db054326af7a419cbdd48f7ee7b60",
-          "csvSha256": "804cb5dca72fc1987723b5903b44fbf393cc3521da70f5b1ce7fde76099961c9",
-          "lightSvgSha256": "e77b6bcc5793b2b9481d6d4618af7161f519df33c9c2174bca52edae568b916c",
-          "darkSvgSha256": "aa0d0c104a6dffbcfc3b9d36299148c51ca70a5bc30ea3e80d3c8b8b76bd3772",
+          "dataSha256": "b0c05bcca07cfe6133886a23d6c9ac14f37bc21ac701cfb7b6aebc003160c091",
+          "csvSha256": "f12b7b842b3c2ac52db03375b50a98ec47a75fd4676f4a208a5f9c9dcc9d3bfb",
+          "lightSvgSha256": "7b57875deff6db1b6802e50bb919e1404d3a2ab0f1ccbdc8ccd8ca3db74e3ebc",
+          "darkSvgSha256": "6d723073a861f18cf09d620dfcc0a40194d398505441591001afcb2369b1b2b1",
           "id": "companion-coverage",
           "title": "House–Senate companion coverage",
           "updatedByCompanions": true,
@@ -84,7 +84,7 @@
               "label": "No recorded companion",
               "values": [
                 213,
-                105
+                106
               ]
             }
           ]
@@ -141,10 +141,10 @@
         {
           "verifiedAgainstTracker": true,
           "rowsVerified": 24,
-          "dataSha256": "f234362132597743b860e7a0ec68b1154c747d58420d09fb6a5faefb5eeb6829",
-          "csvSha256": "e7a056c40255f099cea45f2b6821ea4bb045d53dc47e1212a7761d46be35a25e",
-          "lightSvgSha256": "cd1cdd990000b5e69c9cbef8179e75da08d4b0301a75b788e0750495dd460400",
-          "darkSvgSha256": "6e888c2a0ceef6eac9fc65bcc46004dac76011167ac380c67c22b7496969d2d1",
+          "dataSha256": "e35ba325b631e977e6baab1fe7cada434c1e8fcacdf6cb03460d226bce897daf",
+          "csvSha256": "75998969e5137a3b53f544068255b4189a312a68f430730fb1878d871c3565fa",
+          "lightSvgSha256": "7cdf9217694a32efdc85417267676b16410b2615d6d65b817ab6b4005261cec3",
+          "darkSvgSha256": "ae35a052bd4d873b3f372d84e1a8cad6682c20ef32910f99c1c21ec31c26c6c7",
           "id": "monthly-introductions",
           "title": "Bill introductions by month",
           "updatedByCompanions": true,
@@ -314,7 +314,7 @@
               "label": "2026-12",
               "values": [
                 3,
-                1
+                2
               ]
             }
           ]
@@ -322,10 +322,10 @@
         {
           "verifiedAgainstTracker": true,
           "rowsVerified": 10,
-          "dataSha256": "5471506f835b6e03e5105d30ce95e154bcce9c18c3b1db08383bfff831f077bc",
-          "csvSha256": "d611c9c70490d1e957682e5bc1c513175878ced75fac2516c9f010ce37e41a4b",
-          "lightSvgSha256": "d0ebf66a732a34ac8443e1d5f29a7c12d9d8008fdde88c0f859f16cd0ba369d8",
-          "darkSvgSha256": "ec879fb6a5cfa43e8ec3b9496862bd1ecc0a76592b77646eb524617296dc505d",
+          "dataSha256": "1141643d74e71746259b53dedaee49605357a7494b24524453922839157b9c55",
+          "csvSha256": "2e6c937880ef04830b08c74301ac81cd4f5320bd189c9ffc88e705ac01ff2373",
+          "lightSvgSha256": "38b6b0b96a8d968e3f7981ff216e9de45e70edba308aca4a5190a3a0b8f528e7",
+          "darkSvgSha256": "2b7d2cb80661c704208d878cc76de8cc3ff03c766b2c5ff8cb1431b2711069f6",
           "id": "focus-areas",
           "title": "Top 10 focus areas by bill count",
           "updatedByCompanions": true,
@@ -341,7 +341,7 @@
               "label": "Trade & Export Controls",
               "values": [
                 26,
-                16
+                17
               ]
             },
             {
@@ -551,10 +551,10 @@
         {
           "verifiedAgainstTracker": true,
           "rowsVerified": 8,
-          "dataSha256": "5f764e5b7a63c0ef69a49e9d41756c7b17b527588ea2654ab6c8c6d237f8ddec",
-          "csvSha256": "fd5ce64777196f5b88d87308a38bfa8dc03d45a3c1e5c2ff1c8a8055fb94ccda",
-          "lightSvgSha256": "e4948717097fe74bfc8d45bd8fde6d549307d999b557dcdbd716724b00a56ee1",
-          "darkSvgSha256": "c9a3c282174da69c81b0f5731dfd0ca5dc36efc5941cb55239c9a30a7f45b0dc",
+          "dataSha256": "8abf32db49222d95040dddc8c11c00b2c973c3a84a206ce9d49544875a137eaf",
+          "csvSha256": "2ffe4b7d4a6e0df86214855b6f154bf2e1d3365d09248f5e3acebe24ca62b94e",
+          "lightSvgSha256": "8d4ffc10f796a274dfe878ea45d74f73d7a83f05700555b5ad597123cbcf852e",
+          "darkSvgSha256": "9f55c62cf6783c8f674316dd8350a3c310388cd6ccf16ee8cd299cfd6916b96b",
           "id": "policy-overlap",
           "title": "Top 8 primary–secondary focus-area pairs",
           "updatedByCompanions": true,
@@ -563,7 +563,7 @@
               "label": "Semiconductors & Advanced Tech + Trade & Export Controls",
               "values": [
                 12,
-                9
+                10
               ]
             },
             {
@@ -620,10 +620,10 @@
         {
           "verifiedAgainstTracker": true,
           "rowsVerified": 17,
-          "dataSha256": "3f408001a5bc85bb2c2e17f64f8be0a449696d24f471206837ba4f2313a2ba50",
-          "csvSha256": "c13d40f90f0c7d79dce9196767eaf4b73d644dd327449f3bd6f3b4b5aeb32a9e",
-          "lightSvgSha256": "b7b792d4a78a32cd4318c9c39d8c86b6f145c11a6aa0975c2357d458281a1f58",
-          "darkSvgSha256": "42895ccdc2ce17ac61ce549d305b82722cae717698fd3e46459cd6b586933e29",
+          "dataSha256": "9f984aea825e7587ed6217f23e2ff25f5eced40c67cbab6fca7a149581c30cf5",
+          "csvSha256": "7b5655f2a676eebdcd265ac017c739d102c7df856c8a36e2c0b85759ebf4c2e4",
+          "lightSvgSha256": "a18ed36329fdd68ab90b8c9337042291124f04bec439c605dc717641bf34d28b",
+          "darkSvgSha256": "4138f5e76b1261a1d47646776e6784a7c40a336082cdf76c8283aba461c12def",
           "id": "engagement-by-area",
           "title": "SIIA engagement across policy areas",
           "updatedByCompanions": true,
@@ -643,8 +643,8 @@
                 1,
                 11
               ],
-              "denominator": 42,
-              "display": "12 / 42 (29%)"
+              "denominator": 43,
+              "display": "12 / 43 (28%)"
             },
             {
               "label": "Synthetic Media & Content",
@@ -786,10 +786,10 @@
         {
           "verifiedAgainstTracker": true,
           "rowsVerified": 6,
-          "dataSha256": "cabee152bd027c22029cb6908a1387be81e43e4db9da44a642797c3e2d575999",
-          "csvSha256": "ad68c752a6bb5869a7c56beab269b4ba2bdf7f95e289f494788be0f5f194ebef",
-          "lightSvgSha256": "f229e67c0dd1e2fbe7069290472667d50dfffa4c5f80e18fe0412beaf9db19df",
-          "darkSvgSha256": "57a216d01919767e8350fdc5e8248b637c86e095c86f6b28f5b5f2be8adf2fd9",
+          "dataSha256": "60f1763a995b03d6612a81ae05abe4d6330d8cccf15080b71bb1866545a42aa1",
+          "csvSha256": "0dfbbebdb0a79cb7e182514fd3cb01af21804393ec67756b4e725ea6b506385e",
+          "lightSvgSha256": "f139b2e1d84be02946ddb9eeb1057d28adc3fde122869955bff26caec6f93cfe",
+          "darkSvgSha256": "f8fd4c320c4ee4ca82c96526880465d4ddb1fa542140ac9681533f4bfd1f8b22",
           "id": "cosponsor-distribution",
           "title": "Cosponsor distribution",
           "updatedByCompanions": true,
@@ -812,7 +812,7 @@
               "label": "5–9 cosponsors",
               "values": [
                 38,
-                25
+                26
               ]
             },
             {
@@ -841,10 +841,10 @@
         {
           "verifiedAgainstTracker": true,
           "rowsVerified": 10,
-          "dataSha256": "e874274983a75687d368cf3999b173674467b54d183d536e1330cc61b13f3d16",
-          "csvSha256": "c97c8a23b3725f1883f4235fd2b72e99c5eb96890e2e93edd53ff794cc5bb7f7",
-          "lightSvgSha256": "99654ca6c02469742aff2ee49f019c9bfb29cff2a03eee60d486a36a28e1be04",
-          "darkSvgSha256": "4bb49be92e664e7b09474f526cde5c62bc7e7465af603353bc9531800591fffd",
+          "dataSha256": "c866b062808f3c9eca3932bc5323a3fa878ff32e302aea09c0a3550dd93278b0",
+          "csvSha256": "9c84512faf93ab470b4a1faa6d0949de634b27bbb78e749dd8fe6e2853551a15",
+          "lightSvgSha256": "97dd26d5734f39291de4c1153379022a622967ae596a075d11c1068184c7b359",
+          "darkSvgSha256": "c69754710384483b1c0f640362ba43b36ebe3b40b34f40ebb89fc95676efdf91",
           "id": "most-cosponsors",
           "title": "Top 10 bills by cosponsor count",
           "updatedByCompanions": true,
@@ -898,15 +898,15 @@
               ]
             },
             {
-              "label": "H.R.4640 · Stop AI Price Gouging and Wage Fixing Act of 2025",
+              "label": "H.R.3447 · Chip Security Act",
               "values": [
                 45
               ]
             },
             {
-              "label": "H.R.3447 · Chip Security Act",
+              "label": "H.R.4640 · Stop AI Price Gouging and Wage Fixing Act of 2025",
               "values": [
-                44
+                45
               ]
             }
           ]
@@ -914,10 +914,10 @@
         {
           "verifiedAgainstTracker": true,
           "rowsVerified": 3,
-          "dataSha256": "8d39780b070a89ea52b29244a26a5c4c1f49663b12ad7e0591492259d32d930f",
-          "csvSha256": "2266eac22172176016594ebc8ef28037e80de0b744e03add8c15fccae2396345",
-          "lightSvgSha256": "aabf8232c79a84f82ea763e5059c2754929d8720451d0cc5a0a4d9c0a57a489a",
-          "darkSvgSha256": "27330dc87bed4a7d4287d0bf71210fd4ada058f02a9e6807173557557e195601",
+          "dataSha256": "b731da951a44eac53e27f01c8e13da32780c6a94558fee031af0f548b5861231",
+          "csvSha256": "8a161d8ca6813a692bfc17d6e1e0648a2ca766bc31ff533e66c11928ee6aaf10",
+          "lightSvgSha256": "a2d87b1038621b9310e071f70b8d306a3ad7db113c74a52c157a6580e77f1408",
+          "darkSvgSha256": "77e1080ab86bf84988c14b7382eed9c863455181f2e34d31c1abd77b1a1c11ab",
           "id": "sponsor-party",
           "title": "Lead sponsor party by chamber",
           "updatedByCompanions": true,
@@ -933,7 +933,7 @@
               "label": "Republican",
               "values": [
                 153,
-                94
+                95
               ]
             },
             {
@@ -948,10 +948,10 @@
         {
           "verifiedAgainstTracker": true,
           "rowsVerified": 3,
-          "dataSha256": "b28b671f2f1843fd62805fbf5360c8ee04ae43a98c1e121e69b973f18cba3c86",
-          "csvSha256": "89f386298e83aa7191ca4b8241f4d5b9160c2c33124da34a45e9a11d4d2b28d2",
-          "lightSvgSha256": "0ec049c60a9b8d2f47efb63d8e47530dc4abd0ba5186d2f2724b8b56bd4d5041",
-          "darkSvgSha256": "98f82d35c3ded1ba6ea6ff525116fd3bc5037093c5993e4e4fc2b5917ea39f6c",
+          "dataSha256": "066c9c22bef1f46ca5add3cd84d0434d3cc16a68be3250fef1e6f03bf9013fe5",
+          "csvSha256": "d94ff790b25c3f1710101bcda49360f770b2b3a84d26cc9bebacc9b6a7df23e2",
+          "lightSvgSha256": "1c69fee38ebac4f4261bbc7a4be61553542094911f27f686a2718550afc37c54",
+          "darkSvgSha256": "412845a1669a99ce81be74fae73fc353fa717d6e93a345d3c44fa240e8cba4c6",
           "id": "siia-engagement",
           "title": "SIIA engagement",
           "updatedByCompanions": true,
@@ -973,7 +973,7 @@
             {
               "label": "No engagement recorded",
               "values": [
-                409
+                410
               ],
               "color": "#a3abb4"
             }
@@ -1680,10 +1680,10 @@
         {
           "verifiedAgainstTracker": true,
           "rowsVerified": 10,
-          "dataSha256": "7b9b8736341dd6b5c143ee817529a027328c29e7bb73b5fe52741413d13c562b",
-          "csvSha256": "4339f2a44b8dc031d335a4be864f0450cc773533e9868817cc6212cd26639dd6",
-          "lightSvgSha256": "f99d086c26bce40acd44cf01480d10525eec5a20b88c23c6bdf2445ae3d959b4",
-          "darkSvgSha256": "6fdbd52fa98d3588313e1ab1ac0a5898194b1781d446cb2b00b51a10fe32998e",
+          "dataSha256": "e76c99bdfb3e121a4ed5e8688cf1c9b42004059c3efa508b3b0a75c2a589a2a3",
+          "csvSha256": "d94dbd9ff105dcdffd9a6ffb58e2aaceacc7aa88a4ed48f4b65d40674408078f",
+          "lightSvgSha256": "444c37479a7a76cb2590491909c178347c8932916ecf051f014f38cfe8fa4cd0",
+          "darkSvgSha256": "034ddebf927613d003eec55c148891b8c946143406b90be04f2e5e8189a7a33f",
           "id": "most-cosponsors",
           "title": "Top 10 bills by cosponsor count",
           "updatedByCompanions": true,
@@ -1719,15 +1719,15 @@
               ]
             },
             {
-              "label": "H.R.4640 · Stop AI Price Gouging and Wage Fixing Act of 2025",
+              "label": "H.R.3447 · Chip Security Act",
               "values": [
                 45
               ]
             },
             {
-              "label": "H.R.3447 · Chip Security Act",
+              "label": "H.R.4640 · Stop AI Price Gouging and Wage Fixing Act of 2025",
               "values": [
-                44
+                45
               ]
             },
             {
@@ -1787,23 +1787,23 @@
       ]
     },
     "Senate": {
-      "billCount": 185,
-      "monthlyTotal": 185,
-      "focusAreaTotal": 185,
+      "billCount": 186,
+      "monthlyTotal": 186,
+      "focusAreaTotal": 186,
       "engagement": {
         "endorsed": 12,
         "engaged": 18,
-        "unrecorded": 155
+        "unrecorded": 156
       },
-      "cosponsorBandTotal": 185,
+      "cosponsorBandTotal": 186,
       "charts": [
         {
           "verifiedAgainstTracker": true,
           "rowsVerified": 2,
-          "dataSha256": "d75339c96083a54ea968517262e43e147234f78beeb4970bd2ff82e5f52ae703",
-          "csvSha256": "e11cd0dcbfe1e788761cdc9e39f9535a6d45ff94bcbb70fbefca4007b5a308a2",
-          "lightSvgSha256": "cee23f38de1ab977c92e4e0829120cbd6bb04d3ad92f9d0170515787103079d1",
-          "darkSvgSha256": "0e8b08ab0006af6f7522d7f24205e668c61afb5af02c8e83cd50a4a88c063f0a",
+          "dataSha256": "c3aa7cedf4ed45fd1dba61b639b35509c4656cb24a0e93dd3380f2e2fcc4b193",
+          "csvSha256": "c23711941cbdb78e40558324535913616b74aecb752b36151d944731680dd9b5",
+          "lightSvgSha256": "c197342e2e1b51886d3eb169865717d9303284556ec3275e85809948b1b5d681",
+          "darkSvgSha256": "3cf0a25f8dd2c21cc14ea8d9386df5bf0e7269624d9a6535a521e9ce9b57af35",
           "id": "companion-coverage",
           "title": "House–Senate companion coverage",
           "updatedByCompanions": true,
@@ -1819,7 +1819,7 @@
               "label": "No recorded companion",
               "values": [
                 0,
-                105
+                106
               ]
             }
           ]
@@ -1876,10 +1876,10 @@
         {
           "verifiedAgainstTracker": true,
           "rowsVerified": 24,
-          "dataSha256": "7dda9dfa770ec09f1a1c4340b76d31d2ab725370afb3d364e88ed9bd3e1df932",
-          "csvSha256": "93a760f01f609f6414e31d81577d9f57161bc2eec9c409881395055e9ec6532a",
-          "lightSvgSha256": "6e3248fd4edbab3aa000bdca3161dbbf01dea766924fe3c06e9e0adc6d76ba3f",
-          "darkSvgSha256": "3a1b241ee84af65f492c3fdabfa105cf3bacb4004e1cfbe5895124435df0cebb",
+          "dataSha256": "35d941edef073d7c2dbcbe0143e6a6fcedc45a9b39bc9eb4f1d4805b5e76aa85",
+          "csvSha256": "8d1c65345dc1544bf64e19f598a3bebad5e6ee3dc2dc2fb8a36ea216b74d86a9",
+          "lightSvgSha256": "ab2f87cf5f01f03ccbc50502db40b0c18a6f528ac2faf0808de3b8de10b49e27",
+          "darkSvgSha256": "8fb695d7aa2ef904fb103802dfbc75378e9e5cdfceb0ee8d3a2a0977b1f760e2",
           "id": "monthly-introductions",
           "title": "Bill introductions by month",
           "updatedByCompanions": true,
@@ -2049,7 +2049,7 @@
               "label": "2026-12",
               "values": [
                 0,
-                1
+                2
               ]
             }
           ]
@@ -2057,10 +2057,10 @@
         {
           "verifiedAgainstTracker": true,
           "rowsVerified": 10,
-          "dataSha256": "0e9e1b25a7f6e25f193242ed08c2516c4aec84ef4d28ebadf2d05445d4d45a65",
-          "csvSha256": "a61e8e6a095a2c6df116ea53668143670534160de934afb03a8e8698b7e722a2",
-          "lightSvgSha256": "68699526e9018590d0c80e5019fb75988c39b4316a2fdf9dc7725b2a6a4c6337",
-          "darkSvgSha256": "864dec98ffa93b31e036b799b6b5058bb23740cae8f3a82d9d246e995e645faf",
+          "dataSha256": "33c6e025448f6562bead5b41cbee4d70890fb0a347492d327598960a94c5e5a2",
+          "csvSha256": "47c4ac9f9f7e142ad1c7385d51081b04775fd0518fd920ff78861d1a7aabebb7",
+          "lightSvgSha256": "5a73121639dad7785fee584912d293d48479e1a2a6b4e8bae35895e27de55913",
+          "darkSvgSha256": "f2dba001adb942f17b1b08c5153071fb38d6d07e17bd6b5afd67d348c8d6ff9a",
           "id": "focus-areas",
           "title": "Top 10 focus areas by bill count",
           "updatedByCompanions": true,
@@ -2069,7 +2069,7 @@
               "label": "Trade & Export Controls",
               "values": [
                 0,
-                16
+                17
               ]
             },
             {
@@ -2213,10 +2213,10 @@
         {
           "verifiedAgainstTracker": true,
           "rowsVerified": 8,
-          "dataSha256": "bcf34739e1e8cd77afe8ca9cd678f5f6f6a1cd9871fe4fa5727c1cbd5806c6b4",
-          "csvSha256": "60b43407ccc423ab8ded14c74fc7c38c20cdaf2fd87a1bca91322da1ffbf48e0",
-          "lightSvgSha256": "50c46b9a841e9332273a6e9d81279f4041c4be7765ff030f7e5a73c57b09770c",
-          "darkSvgSha256": "18fdb562191136d315b0c3e18e38fb61bf6d5bd7b28f8e994526acc8e7142f07",
+          "dataSha256": "2d87a28b817db95022a8f773607605018518e05cbc6c8419ced76c51c7cb6f02",
+          "csvSha256": "8e8848eab98758f2bae131fb168a501f282bc0839fa3bd51fb2d117b1b1b925e",
+          "lightSvgSha256": "2821c3b9c1ff10140d4395f2c4b9dd6adbc2184b1ba3e81e09ee57ff67423cd3",
+          "darkSvgSha256": "a27bfdabab80fdb6f85937788c17b090c94fcac0a2359e11198784df0d22f97b",
           "id": "policy-overlap",
           "title": "Top 8 primary–secondary focus-area pairs",
           "updatedByCompanions": true,
@@ -2225,7 +2225,7 @@
               "label": "Semiconductors & Advanced Tech + Trade & Export Controls",
               "values": [
                 0,
-                9
+                10
               ]
             },
             {
@@ -2282,10 +2282,10 @@
         {
           "verifiedAgainstTracker": true,
           "rowsVerified": 13,
-          "dataSha256": "2b1040e4f25eb82c7259ad86bb56de4b315b3c87a918abdfd7858efbd34caa84",
-          "csvSha256": "1ca8de3a7398968943138152be8cc0e09e3a317df4409448f14b4b9ab8489186",
-          "lightSvgSha256": "4051f53e83d6ede36ea1a0ce0d7de61980515bf1d26aa39c8f91bebdc0152cb4",
-          "darkSvgSha256": "33f1c47cb73efed0cc107f320b9c5d7f2a400cb8063647a38ec49ec898dcab20",
+          "dataSha256": "32b51db12ff48a30e2ec998de1efa1a4d5534d24e280662368845b76b8076ba4",
+          "csvSha256": "eaf3136f06223ae1f70843e5f6dacab7372f3b6f28c0c39c10b768425cc2da98",
+          "lightSvgSha256": "1e43d403c748359facd60dc8261e155be5278bd3036d3d9d4295360f3fc9b2fb",
+          "darkSvgSha256": "3b20745eaa33581e97960c8a385ca67edd7262480aa973b1133de57d9d1522d1",
           "id": "engagement-by-area",
           "title": "SIIA engagement across policy areas",
           "updatedByCompanions": true,
@@ -2296,8 +2296,8 @@
                 0,
                 6
               ],
-              "denominator": 16,
-              "display": "6 / 16 (38%)"
+              "denominator": 17,
+              "display": "6 / 17 (35%)"
             },
             {
               "label": "Children & Youth",
@@ -2412,10 +2412,10 @@
         {
           "verifiedAgainstTracker": true,
           "rowsVerified": 6,
-          "dataSha256": "b5a6d02b14d4b65b66406f5720fa8e0f2af25e64ef26b6a46b3b0d014dea1095",
-          "csvSha256": "e8a1f325533dbdca4d2e9921bce3a57b9332e303d658c56bdbe5fa27e0160100",
-          "lightSvgSha256": "d68b6567eed4f8cf4f12792a9a34dc615d955060f2cf15d7e48f5dd629bf13db",
-          "darkSvgSha256": "5f625b23f4a16a48340d8b320b0ee745facf6aec7103952ada9fe19ceb30ca56",
+          "dataSha256": "dcf7a9b53fea64f594cc030f33c69a1fe14d4d46298d722dffd092595aed9937",
+          "csvSha256": "9982e5deeba568892f20ff16d9fcab4995f3889192b56b06b75f0e40d0ba37be",
+          "lightSvgSha256": "3a82d599df3d4ffa85381194a7aacd38dbea005cd3d74917479160df04a26842",
+          "darkSvgSha256": "51d07d085c4abdc1ec6ced13123ba1818b4a01fc8de818392b99b8daaccb81bd",
           "id": "cosponsor-distribution",
           "title": "Cosponsor distribution",
           "updatedByCompanions": true,
@@ -2438,7 +2438,7 @@
               "label": "5–9 cosponsors",
               "values": [
                 0,
-                25
+                26
               ]
             },
             {
@@ -2540,10 +2540,10 @@
         {
           "verifiedAgainstTracker": true,
           "rowsVerified": 3,
-          "dataSha256": "088f57a29bfa7cea17fd975735c00a0b8881f37eb62e3aa30fe269557161dcd1",
-          "csvSha256": "f80e86cd66e2bca66b83618ec7ac0d9d2e43f778407d7068b410c1e4382d9604",
-          "lightSvgSha256": "d881a67c13550264f06f132aa5c633027cf3b9b4ab3ce1d9cae4f94d3d651107",
-          "darkSvgSha256": "d0445c09db30aaec26f1bfe279563a267cc2e2f0253903dd772dfb37c1d7f3cf",
+          "dataSha256": "fa0a9e9a1cc827ced82f397062cc1f17e10096a22ff7195c6c0fdb4560a35ed0",
+          "csvSha256": "b4d2d01dda2c695421cd857b6d8c57a6c9e6afaa4e4109dbfecc450cb434423c",
+          "lightSvgSha256": "631bf57d47e2b028cf49ac0b2591b34fb4457d553b0d127f1c06246809338943",
+          "darkSvgSha256": "bfadabb16e163d5b63ad7145ef7bdd7cf7f2fe82c697d7b6a8db6fa4580a337c",
           "id": "siia-engagement",
           "title": "SIIA engagement",
           "updatedByCompanions": true,
@@ -2565,7 +2565,7 @@
             {
               "label": "No engagement recorded",
               "values": [
-                155
+                156
               ],
               "color": "#a3abb4"
             }
