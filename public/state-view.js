@@ -180,7 +180,18 @@ export function renderState(main, trends = false, route = null) {
         ${["selected", "hover", "focus"].map(kind => `<g class="map-${kind}"><path class="map-halo"></path><path class="map-line"></path></g>`).join("")}
       </g></svg>
     <div class="state-legend"></div></section>
-    <aside class="state-profile"><h2>State profile</h2><button class="text-button" id="copy-profile">Copy profile link</button> <span id="profile-link-status" role="status"></span>${select("state-place","Jurisdiction",["All states", ...states.map(([name]) => name)])}<div id="state-profile-data" aria-live="polite"></div></aside></div>`;
+    <aside class="state-profile">
+      <h2>State profile</h2>
+      ${select("state-place","Jurisdiction",["All states", ...states.map(([name]) => name)])}
+      <div id="state-profile-data">
+        <div class="state-profile-heading">
+          <h3 id="state-profile-name" aria-live="polite"></h3>
+          <button class="plain" type="button" id="copy-profile">Copy profile link</button>
+        </div>
+        <div id="profile-link-status" role="status"></div>
+        <div id="state-profile-facts" aria-live="polite"></div>
+      </div>
+    </aside></div>`;
   main.innerHTML = `<div class="state-page"><section class="page-heading"><h1>${trends ? "State legislative trends" : "State technology legislation"}</h1><p>2026 · 50 states · ${number(totals[0][0])} introduced bills · ${number(totals[0][1])} enacted laws</p></section>${content}</div>`;
   if (trends) mountSubcategories(main);
   const find = selector => main.querySelector(selector);
@@ -200,7 +211,10 @@ export function renderState(main, trends = false, route = null) {
   }
   function syncProfile(push) {
     const path=profileUrl();
-    if (location.pathname+location.search !== path) history[push ? "pushState" : "replaceState"](null,"",path);
+    if (location.pathname+location.search !== path) {
+      find("#profile-link-status").replaceChildren();
+      history[push ? "pushState" : "replaceState"](null,"",path);
+    }
   }
   const paths = [...main.querySelectorAll(".state-map > path")];
   function outline(kind, path) {
@@ -215,7 +229,8 @@ export function renderState(main, trends = false, route = null) {
     const counts = selected ? selected.slice(1) : totals;
     const [introduced, enacted] = counts[0];
     const people = selected && officials[selected[0]];
-    find("#state-profile-data").innerHTML = `<h3>${esc(selected?.[0] || "All states")}</h3>
+    find("#state-profile-name").textContent = selected?.[0] || "All states";
+    find("#state-profile-facts").innerHTML = `
       <div class="state-stats"><div><strong>${number(introduced)}</strong>Introduced bills</div><div><strong>${number(enacted)}</strong>Enacted laws</div></div>
       <p class="state-rates">Enactment rate <b>${percent(introduced ? enacted / introduced : null)}</b><br>AI share of introduced bills <b>${percent(introduced ? counts[2][0] / introduced : null)}</b></p>
       ${table(["Topic","Introduced","Enacted"], topics.slice(1).map((name, i) => [name,...counts[i+1]]))}
