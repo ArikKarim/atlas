@@ -1,6 +1,6 @@
 # Federal intake review
 
-Congress 119 · Introductions from 2026-11-22 through 2026-12-21 · 721 screened.
+Congress 119 · Introductions from 2026-11-22 through 2026-12-22 · 721 screened.
 
 Open the [GitHub review checklists](https://github.com/ArikKarim/atlas/issues?q=is%3Aissue+is%3Aopen+in%3Atitle+%22Federal+intake+review%22). Check **Publish** beside a bill to approve the displayed entry.
 
