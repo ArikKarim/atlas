@@ -56,6 +56,10 @@
       "stamp": "01509a6310381a51a9351e43e7ad8afab8d0da0e535f49402ea862d91f8e3584",
       "introduced": "2026-12-15"
     },
+    "119-hr-11570": {
+      "stamp": "286cb6c02978bb6b574977edbd0263ed80a1ae2a3bdaf2b562e89df5a5b4b747",
+      "introduced": "2026-12-17"
+    },
     "119-hr-11320": {
       "stamp": "89dea36143dabe9b04901a56570eae3e486db2f256a4e2b985afe51edfda4475",
       "introduced": "2026-12-10"
@@ -181,7 +185,7 @@
       "introduced": "2026-12-02"
     },
     "119-hr-11535": {
-      "stamp": "007180e66ef8bbd0c7b89c6ba79296440c57e566893044b770ef31723cbe7d83",
+      "stamp": "5ba4d10f99f13ede5a1fbd891230f61bfd6983ab8d95c97f7049e1cb6a9911f7",
       "introduced": "2026-12-17"
     },
     "119-hr-11515": {
@@ -193,7 +197,7 @@
       "introduced": "2026-12-03"
     },
     "119-hr-11373": {
-      "stamp": "19a674d604dd1deba29644715559e7f958e67e1954a511194afb99b5b7d3fc68",
+      "stamp": "df32abf090232b778737102b641caf6b64f0d14becb5efe31d251b5b2190f439",
       "introduced": "2026-12-11"
     },
     "119-hr-11205": {
@@ -597,7 +601,7 @@
       "introduced": "2026-12-03"
     },
     "119-hr-11383": {
-      "stamp": "d46ed96846c3f09d147e58dad7982041f2aad8bf98c9292d54f83acc764b88d5",
+      "stamp": "355388746d690fefe494e602e974e8b22c0f0e2b26ca76f632ce539467cd7934",
       "introduced": "2026-12-11"
     },
     "119-hr-11289": {
@@ -837,7 +841,7 @@
       "introduced": "2026-12-09"
     },
     "119-hr-11398": {
-      "stamp": "1f955b9d31fa52249054bbe4e9bae0ba7e86d65688c07a00d5e433e4b880c624",
+      "stamp": "4948e9e8e9b28b2897b341141f24b9f59dd7648ebf0fd7c902caed5d6bab33ae",
       "introduced": "2026-12-14"
     },
     "119-hr-11460": {
@@ -1293,7 +1297,7 @@
       "introduced": "2026-12-15"
     },
     "119-hr-11433": {
-      "stamp": "a2601ab0adaeb6351ddf589c3a49682afefa145aae4a8ec9ded223a59d75b166",
+      "stamp": "84626f434e31f838554b9b25848c58f7c827cfb4db5c431e990277b0f7242cd7",
       "introduced": "2026-12-15"
     },
     "119-hr-11443": {
@@ -1573,7 +1577,7 @@
       "introduced": "2026-12-16"
     },
     "119-hr-11547": {
-      "stamp": "658cfbaf9efae81cb5443999ff32ae2d23a9bcf030b2d07788cd6ee99127b421",
+      "stamp": "71dc49a8c7825659603deca9aef2071c465259c702bde9a98b7ceccabe57b34a",
       "introduced": "2026-12-17"
     },
     "119-hr-11473": {
@@ -1581,7 +1585,7 @@
       "introduced": "2026-12-16"
     },
     "119-hr-11568": {
-      "stamp": "b57b8933e47981b86b8053bc97b55c50385f3cca2c8a095e4e184ecd78d5e66a",
+      "stamp": "31eb5216b03c1e3303b07bb58e69846cbaf95b5a9a0a899169fbfa34b7840828",
       "introduced": "2026-12-17"
     },
     "119-hr-11572": {
@@ -1597,11 +1601,11 @@
       "introduced": "2026-12-17"
     },
     "119-hr-11544": {
-      "stamp": "98a4f66c80322865bd81e8082515b3b2e751e7465a7ddf7a4f01b7c669fa3e1d",
+      "stamp": "896450ea096181e8be2027b5fc751282ec236ccbcb6954232e6a66ae68c6a6e6",
       "introduced": "2026-12-17"
     },
     "119-hr-11543": {
-      "stamp": "2286543b614029e3f2e24f4cdf73cce563fe7821c02dc2cb3522ab37c209b054",
+      "stamp": "8516c9ed4fc3028e4ff70b46f5df000a4a55deb7a641a4f731fcbbc1393b6aa4",
       "introduced": "2026-12-17"
     },
     "119-hr-11573": {
@@ -1617,15 +1621,15 @@
       "introduced": "2026-12-17"
     },
     "119-hr-11538": {
-      "stamp": "f19fa577d781ab1923d93855e9cb33ea396c56ee5b08917acfed61da24907da8",
+      "stamp": "eef6f47abff358271ef15ec320031c5c6730f88adbc36bb1e743a3b981608090",
       "introduced": "2026-12-17"
     },
     "119-hr-11549": {
-      "stamp": "c3e624216ad3a805dbe4cefa0b69a1c031e3d53796c562981352e85822e328cf",
+      "stamp": "23dfe9a3a3bae0bd7c28a6ef8ec7516b0b823d679c01a93bb802a2b01a2aac9c",
       "introduced": "2026-12-17"
     },
     "119-hr-11554": {
-      "stamp": "eb5ea3a78b6e375245f4b3f3e17f476eea09b2643bf5cfee82d08cc76c361450",
+      "stamp": "76ba130cdf37400b1cd798fe6be30a4f990ae9260fbfb3abb4c6b2d298b34bc8",
       "introduced": "2026-12-17"
     },
     "119-hr-11553": {
@@ -1637,7 +1641,7 @@
       "introduced": "2026-12-17"
     },
     "119-hr-11558": {
-      "stamp": "1cdec4634d82e933d21d85d9187ab1d2b87276d87aee7f20bcc2a2815e68dad5",
+      "stamp": "5307d9372b7054731e5283ca0b073b88f0406b010a15cf52f330a64697101db1",
       "introduced": "2026-12-17"
     },
     "119-hr-11571": {
@@ -1652,12 +1656,12 @@
       "stamp": "8f6d760372316ab9315c4a6b46a6932f45d0df2cd65fb2bbb263c710d50ab223",
       "introduced": "2026-12-17"
     },
-    "119-hr-11570": {
-      "stamp": "6671d9e269db588d265e3486f4e2e6942da444f6f56d10f1f8c41b6ba79516c5",
+    "119-hr-11542": {
+      "stamp": "c2243095224ad600e58bf05ce24d1e1c9b7c872e3a798791a5b86763ad9c177b",
       "introduced": "2026-12-17"
     },
-    "119-hr-11542": {
-      "stamp": "e80f10f0034999612e9d1ea0d250a7d664cf6911bcea74a4ad27899546fa4fba",
+    "119-hr-11550": {
+      "stamp": "d7be2d6ef242955e35a88a497bba610f24576c726b03d0bfa41108e2d35d220e",
       "introduced": "2026-12-17"
     },
     "119-hr-11545": {
@@ -1688,12 +1692,12 @@
       "stamp": "17495d02b182597779be856f4a3f4a8b9e9aee35218dda2ff0ce166e5ea078ff",
       "introduced": "2026-12-17"
     },
-    "119-hr-11550": {
-      "stamp": "c6424bb64ceb1ec91d2efba1c3dad438a91d63716c57782e214cbd957d70e519",
+    "119-hr-11539": {
+      "stamp": "4dea11cb3647b09d5d453e5f70b4ac5696e14f2d698c03bc23b00a0e8cacb092",
       "introduced": "2026-12-17"
     },
     "119-hr-11567": {
-      "stamp": "2e3ccc32b535a40caa445131b9a7ea6e5e2b2e24c29389f72a106dcf36891ef8",
+      "stamp": "3509c0ab69158281c8c455074f87b1aa603db63ad47e5e0ede34e8c16bbe3879",
       "introduced": "2026-12-17"
     },
     "119-hr-11557": {
@@ -1706,10 +1710,6 @@
     },
     "119-hr-11563": {
       "stamp": "78ddabddb1d276368d673494ea71b52478c2bcc36a9f12c14ceef35af12b5d17",
-      "introduced": "2026-12-17"
-    },
-    "119-hr-11539": {
-      "stamp": "a45312c09c24c683a7d15db151f07bb8cffa9acf2a29cc42a1ad17791338d419",
       "introduced": "2026-12-17"
     },
     "119-hr-11566": {
@@ -1775,6 +1775,10 @@
     "119-s-19": {
       "stamp": "4ff17ade5363dfd820b910cfc72c45a41cf29a49e316791a6d16a90edd42292c",
       "introduced": "2026-12-08"
+    },
+    "119-s-5920": {
+      "stamp": "23d8f2912a1deae2ea63e49bbc8801329a54aaa5150d0849902d311fe8e810c4",
+      "introduced": "2026-12-10"
     },
     "119-s-17": {
       "stamp": "0cd867194249dbb47e53d92a007d3474e6911d050b3d32ed16df94cb1acd3579",
@@ -1873,7 +1877,7 @@
       "introduced": "2026-12-10"
     },
     "119-s-5952": {
-      "stamp": "626f2cdb3ae78491090f853a7c37f1bb916a546b33499913fb28fd733c5d64d9",
+      "stamp": "5e8df75795112de28bb28b3bf75648bd3b7049b1b1c7f733a5320b9fdd553363",
       "introduced": "2026-12-14"
     },
     "119-s-5853": {
@@ -2137,7 +2141,7 @@
       "introduced": "2026-12-08"
     },
     "119-s-5946": {
-      "stamp": "159c803ff1eb502795194fd4d56b5740d5166b8e7666eee84c50b2607b4a233a",
+      "stamp": "ccfff347627a38ac403fbf59bd4dafbfcc317850b74030a762e4caabeb9feb77",
       "introduced": "2026-12-11"
     },
     "119-s-5873": {
@@ -2224,20 +2228,20 @@
       "stamp": "3648a1d979ccd522f9cadc366479491dcefcc109cd52341b6307f5bf737568f6",
       "introduced": "2026-12-15"
     },
-    "119-s-5920": {
-      "stamp": "059b9dab2f0484d386d2f4f601d36b4ef93dc99eac4f6c3fb31bd29ef0399d2e",
-      "introduced": "2026-12-10"
+    "119-s-5972": {
+      "stamp": "bd30b5d8b1f1420ff5e3c7a87ae7eab11e148e92425684e2716891df8d51140c",
+      "introduced": "2026-12-15"
     },
     "119-s-5922": {
       "stamp": "7ad5859c8fb7d50c683ec425485acdae60d74fa37bb295eeb7188de53c9aa491",
       "introduced": "2026-12-10"
     },
     "119-s-5924": {
-      "stamp": "90fa6c560ec82ec260824f7d27973119bd2149738dc7ba99dbb94a9a7491cc62",
+      "stamp": "eb362cadb7a7e46878f817bebce9a755b59db33e9a9ee658bb53aec10d840918",
       "introduced": "2026-12-10"
     },
     "119-s-5916": {
-      "stamp": "1b2c7aed9e604b9a3c23ae7bdc3031969de1930c69e32e1408394da9035fb9e5",
+      "stamp": "b2047a3c3555cb8c0be32e3c57c43419e9112246f0eb7e8d5ff6af03dda2a16d",
       "introduced": "2026-12-10"
     },
     "119-s-5895": {
@@ -2265,7 +2269,7 @@
       "introduced": "2026-12-03"
     },
     "119-s-5918": {
-      "stamp": "4588024c0e330986e5f376a430859ecdce16765f7cf158611bb9081703e623db",
+      "stamp": "b4ccbdf2cae696d10e9c5052e11c676131ffff4f9562e193ff44fe4f55e0817d",
       "introduced": "2026-12-10"
     },
     "119-s-5905": {
@@ -2281,7 +2285,7 @@
       "introduced": "2026-12-10"
     },
     "119-s-5893": {
-      "stamp": "24e85d738d10546d998f18ae720504da8de4b8879b9e293678a5b94d16268822",
+      "stamp": "2abf1d7b34f0df47884cc5f6e3b366d96e9f988bd7e3e2bf57890c73087ed8c9",
       "introduced": "2026-12-10"
     },
     "119-s-5917": {
@@ -2337,7 +2341,7 @@
       "introduced": "2026-12-11"
     },
     "119-s-5945": {
-      "stamp": "3c022b880176aa1bcbda171ef38122937fca7e54024741d190f75a6f5130bd6c",
+      "stamp": "229909726a966d774912e6f290d31e31577057ac6f8674f653967c2dd2e99703",
       "introduced": "2026-12-11"
     },
     "119-s-5960": {
@@ -2345,7 +2349,7 @@
       "introduced": "2026-12-15"
     },
     "119-s-5944": {
-      "stamp": "1da7cfeb13d4c251f6304a86b22d5d887fa657ebb31204cd9e37414953e4d7ee",
+      "stamp": "3a48c28511c107a6fbdd53047047f7a32f7783d9fd875b4e14b6573865894e6e",
       "introduced": "2026-12-11"
     },
     "119-s-5959": {
@@ -2377,15 +2381,15 @@
       "introduced": "2026-12-14"
     },
     "119-s-5953": {
-      "stamp": "8cba52bbf48140304300615ab8a0a7f282bd8049060539cef88dd99555c36937",
+      "stamp": "4c945ad70f0156b85941fdbff1ac47fd9f8a97f021d44886dcb23755be00e342",
       "introduced": "2026-12-14"
     },
     "119-s-5949": {
-      "stamp": "84e052ecee243437bda4a1380ea732a09d307a857b7d2b2c5d2099a8b60a5ba0",
+      "stamp": "57289ef2091a34fd81127c412862beb6da9d7e59dbb0ddadb65c9671f8613095",
       "introduced": "2026-12-14"
     },
     "119-s-5951": {
-      "stamp": "0b437fa3bcd9207d145ea44a0ddd60bb13988f154766436639807c4207fca799",
+      "stamp": "5a7c955d51c1312b1a2849a5acb177b0895067eaa3b4b93f3f5e54cfdc9e3b07",
       "introduced": "2026-12-14"
     },
     "119-s-5973": {
@@ -2421,7 +2425,7 @@
       "introduced": "2026-12-10"
     },
     "119-s-5975": {
-      "stamp": "03e2211c3fa0142190dff723c892e99bd12d301413d03a974a2dbb74da3d5d8a",
+      "stamp": "a1725dc6768084c0ade5d61afd40745998a1d51e2ebb70282c54e783d04ea231",
       "introduced": "2026-12-15"
     },
     "119-s-5971": {
@@ -2443,10 +2447,6 @@
     "119-s-5928": {
       "stamp": "0b8ca7ad5b9b7fb27e9b1d0a82e6be6562b7dfd7b9f6cc228a9c4f162e831c29",
       "introduced": "2026-12-11"
-    },
-    "119-s-5972": {
-      "stamp": "23b667738205f357f0641d0c0effb22a8bcab36d935a50e1ecc55ebac4664b51",
-      "introduced": "2026-12-15"
     },
     "119-s-5849": {
       "stamp": "cfe9cd5e83783ba28f9c6bf254abc32a80015fa7ddf914bf1d383e38547a6142",
@@ -3721,12 +3721,12 @@
     "119-hr-11535": {
       "key": "119-hr-11535",
       "id": "H.R.11535",
-      "title": "To direct the Secretary of Defense to provide funding to solar photovoltaic and battery storage projects to certain military installations to improve the resiliency of electrical grids at such military installations, and for other purposes.",
+      "title": "BRIGHT Act of 2026",
       "introduced": "2026-12-17",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11535",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -5636,14 +5636,25 @@
     "119-hr-11383": {
       "key": "119-hr-11383",
       "id": "H.R.11383",
-      "title": "To require accurate, actionable service delivery performance metrics for Federal agencies providing essential services to the American people, and for other purposes.",
+      "title": "Good Government Service Act",
       "introduced": "2026-12-11",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11383",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
-      "disposition": "no signal",
+      "disposition": "needs review",
+      "evidence": {
+        "section": "§ 2",
+        "heading": "Customer service performance metrics for essential Government services",
+        "passage": "in paragraph (8), as so redesignated by inserting through technology that is automated or enabled by artificial intelligence (including a chatbot or virtual agent), after website, ; and",
+        "basis": "Official bill text",
+        "score": 1
+      },
+      "draft": null,
+      "version": "Introduced in House",
+      "textHash": "6bad54489a93e11bf429756169e0be53205affd588419b2a6fb2658a9c0d3538",
+      "problem": "",
       "tracked": false,
       "reviewDecision": "",
       "trackedRelations": []
@@ -6712,12 +6723,12 @@
     "119-hr-11398": {
       "key": "119-hr-11398",
       "id": "H.R.11398",
-      "title": "To amend section 207 of title 18, United States Code, to prohibit certain former Federal officials from investing in or serving in a managerial role in an investment fund in which a foreign principal owns shares within a certain time period if such investment or managerial role is based on conversations between such former officials and such foreign principal while such former official was employed by the Federal Government, and for other purposes.",
+      "title": "PAID Act",
       "introduced": "2026-12-14",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11398",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -8679,12 +8690,12 @@
     "119-hr-11433": {
       "key": "119-hr-11433",
       "id": "H.R.11433",
-      "title": "To amend the Internal Revenue Code of 1986 to qualify homeless youth and veterans who are full-time students for purposes of the low-income housing tax credit.",
+      "title": "Housing for Homeless Students Act of 2026",
       "introduced": "2026-12-15",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11433",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -9798,12 +9809,12 @@
     "119-hr-11547": {
       "key": "119-hr-11547",
       "id": "H.R.11547",
-      "title": "To amend the Federal Election Campaign Act of 1971 to modify the prohibition on contributions by government contractors.",
+      "title": "Close the Campaign Cash-for-Contracts Loophole Act",
       "introduced": "2026-12-17",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11547",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -9828,22 +9839,44 @@
     "119-hr-11568": {
       "key": "119-hr-11568",
       "id": "H.R.11568",
-      "title": "To exempt AI data centers from bonus depreciation and require data center operators to submit certain information relating to electricity and water use by data centers, and for other purposes.",
+      "title": "Data Center Tax Accountability and Disclosure Act of 2026",
       "introduced": "2026-12-17",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11568",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
-      "disposition": "needs review",
-      "evidence": null,
-      "draft": null,
-      "version": "",
-      "textHash": "",
+      "disposition": "ready for review",
+      "evidence": {
+        "section": "§ 2",
+        "heading": "Exempting AI data centers from bonus depreciation",
+        "passage": "For purposes of paragraph (9)(C), the term AI data center shall not include any structure or group of structures described in subparagraph (A) which has obtained the LEED Green Building Rating System certification at the Platinum or Gold level.",
+        "basis": "Official bill text",
+        "score": 11
+      },
+      "draft": {
+        "id": "H.R.11568",
+        "title": "Data Center Tax Accountability and Disclosure Act of 2026",
+        "primary": "Data Centers, Energy & Infrastructure",
+        "secondary": "AI Regulation & Governance",
+        "summary": "The bill would exempt AI data centers from bonus depreciation and require data center operators to submit certain information relating to electricity and water use by data centers.",
+        "summaryBasis": "Official bill text",
+        "sections": [
+          "§ 2 · Exempting AI data centers from bonus depreciation"
+        ],
+        "sources": [
+          "https://www.congress.gov/bill/119th-congress/house-bill/11568",
+          "https://www.govinfo.gov/content/pkg/BILLS-119hr11568ih/xml/BILLS-119hr11568ih.xml"
+        ],
+        "aiImpactRationale": "§ 2 — “For purposes of paragraph (9)(C), the term AI data center shall not include any structure or group of structures described in subparagraph (A) which has obtained the LEED Green Building Rating System certification at the Platinum or Gold level.”"
+      },
+      "version": "Introduced in House",
+      "textHash": "87b08651d78b364d0e1aa79daa3bddbe62e6a775bd37c9409d9096c3b4da5745",
       "problem": "",
       "tracked": false,
       "reviewDecision": "",
-      "trackedRelations": []
+      "trackedRelations": [],
+      "revision": "84615fd0c00aa6f8ed335acfe0a1c30f5da722ab07b82ced8d9f2d850d9cb76e"
     },
     "119-hr-11572": {
       "key": "119-hr-11572",
@@ -9903,12 +9936,12 @@
     "119-hr-11544": {
       "key": "119-hr-11544",
       "id": "H.R.11544",
-      "title": "To direct the Secretary of the Navy to conduct a pilot program for the expansion of the use of additive manufacturing and advanced manufacturing technologies, and for other purposes.",
+      "title": "Expanding Additive and Advanced Manufacturing for Naval Shipbuilding Act",
       "introduced": "2026-12-17",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11544",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -9918,12 +9951,12 @@
     "119-hr-11543": {
       "key": "119-hr-11543",
       "id": "H.R.11543",
-      "title": "To amend the Pittman-Robertson Wildlife Restoration Act to make supplemental funds available for management of fish and wildlife species of greatest conservation need as determined by State fish and wildlife agencies, and for other purposes.",
+      "title": "Recovering America’s Wildlife Act of 2026",
       "introduced": "2026-12-17",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11543",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -9978,12 +10011,12 @@
     "119-hr-11538": {
       "key": "119-hr-11538",
       "id": "H.R.11538",
-      "title": "To amend the Internal Revenue Code of 1986 to impose an excise tax on luxury private jets, and for other purposes.",
+      "title": "Safe Skies Over Luxury Jets Act",
       "introduced": "2026-12-17",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11538",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -9993,12 +10026,12 @@
     "119-hr-11549": {
       "key": "119-hr-11549",
       "id": "H.R.11549",
-      "title": "To amend the Internal Revenue Code of 1986 to waive the 10-percent additional tax on early distributions from qualified retirement plans in the case of withdrawals for family caregiving expenses.",
+      "title": "Caregiver Financial Relief Act",
       "introduced": "2026-12-17",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11549",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -10008,22 +10041,44 @@
     "119-hr-11554": {
       "key": "119-hr-11554",
       "id": "H.R.11554",
-      "title": "To require reporting to the Energy Information Administration of energy and water consumption by artificial intelligence data centers, and for other purposes.",
+      "title": "Artificial Intelligence Data Center Energy and Water Transparency Act of 2026",
       "introduced": "2026-12-17",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11554",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
-      "disposition": "needs review",
-      "evidence": null,
-      "draft": null,
-      "version": "",
-      "textHash": "",
+      "disposition": "ready for review",
+      "evidence": {
+        "section": "§ 2",
+        "heading": "Energy and water consumption reporting",
+        "passage": "…basis thereafter, each covered entity shall submit to the Administrator a report on energy consumption metrics of any artificial intelligence data center owned or operated by the covered entity.",
+        "basis": "Official bill text",
+        "score": 9
+      },
+      "draft": {
+        "id": "H.R.11554",
+        "title": "Artificial Intelligence Data Center Energy and Water Transparency Act of 2026",
+        "primary": "Data Centers, Energy & Infrastructure",
+        "secondary": "AI Regulation & Governance",
+        "summary": "The bill would require reporting to the Energy Information Administration of energy and water consumption by artificial intelligence data centers.",
+        "summaryBasis": "Official bill text",
+        "sections": [
+          "§ 2 · Energy and water consumption reporting"
+        ],
+        "sources": [
+          "https://www.congress.gov/bill/119th-congress/house-bill/11554",
+          "https://www.govinfo.gov/content/pkg/BILLS-119hr11554ih/xml/BILLS-119hr11554ih.xml"
+        ],
+        "aiImpactRationale": "§ 2 — “…basis thereafter, each covered entity shall submit to the Administrator a report on energy consumption metrics of any artificial intelligence data center owned or operated by the covered entity.”"
+      },
+      "version": "Introduced in House",
+      "textHash": "8690a3ab2d1fcd79cef9598559099987c228fb46551b11c6d5ce0a40a7da5c25",
       "problem": "",
       "tracked": false,
       "reviewDecision": "",
-      "trackedRelations": []
+      "trackedRelations": [],
+      "revision": "98611830c174e42a3b76af041673aac95469befec5a0c12ba8f0be544fbdf611"
     },
     "119-hr-11541": {
       "key": "119-hr-11541",
@@ -10058,18 +10113,24 @@
     "119-hr-11558": {
       "key": "119-hr-11558",
       "id": "H.R.11558",
-      "title": "To require the National Institute of Standards and Technology to facilitate privacy-preserving age verification technology, and for other purposes.",
+      "title": "Privacy Standards for Online Safety Act",
       "introduced": "2026-12-17",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11558",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "needs review",
-      "evidence": null,
+      "evidence": {
+        "section": "§ 2",
+        "heading": "Guidelines to facilitate privacy-preserving age verification technology",
+        "passage": "…age verification and assurance for online platforms, digital services, and applications, including services that use artificial intelligence (as such term is defined in section 5002 of the National Artificial Intelligence Initiative Act of 2020 (15 U.S.C. 9401)).",
+        "basis": "Official bill text",
+        "score": 1
+      },
       "draft": null,
-      "version": "",
-      "textHash": "",
+      "version": "Introduced in House",
+      "textHash": "6c557536070ac850ccd05891e4a57cda0db9f0851718d61362ea73b17ec45e3d",
       "problem": "",
       "tracked": false,
       "reviewDecision": "",
@@ -10123,12 +10184,12 @@
     "119-hr-11570": {
       "key": "119-hr-11570",
       "id": "H.R.11570",
-      "title": "To amend the Securities Exchange Act of 1934 to require disclosures with respect to certain financial risks relating to the People's Republic of China, and for other purposes.",
+      "title": "China Risk Reporting Act",
       "introduced": "2026-12-17",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11570",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -10138,12 +10199,12 @@
     "119-hr-11542": {
       "key": "119-hr-11542",
       "id": "H.R.11542",
-      "title": "To establish a North American Grasslands Conservation Council, and for other purposes.",
+      "title": "North American Grasslands Conservation Act of 2026",
       "introduced": "2026-12-17",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11542",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -10258,12 +10319,12 @@
     "119-hr-11550": {
       "key": "119-hr-11550",
       "id": "H.R.11550",
-      "title": "To amend title 10, United States Code, to make certain improvements in the laws administered by the Secretary of Defense relating to the consideration of the human rights records of recipients of certain support, and for other purposes.",
+      "title": "Upholding Human Rights Abroad Act of 2026",
       "introduced": "2026-12-17",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11550",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -10273,12 +10334,12 @@
     "119-hr-11567": {
       "key": "119-hr-11567",
       "id": "H.R.11567",
-      "title": "To amend title XVIII of the Social Security Act to provide for waivers for certain rural emergency hospital requirements under the Medicare program.",
+      "title": "Rural Emergency Access Preservation Act of 2026",
       "introduced": "2026-12-17",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11567",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -10338,12 +10399,12 @@
     "119-hr-11539": {
       "key": "119-hr-11539",
       "id": "H.R.11539",
-      "title": "To amend the Internal Revenue Code of 1986 to provide a public safety wellness credit.",
+      "title": "Public Safety Wellness Tax Credit Act",
       "introduced": "2026-12-17",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11539",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -11087,12 +11148,12 @@
     "119-s-5952": {
       "key": "119-s-5952",
       "id": "S.5952",
-      "title": "A bill to amend the Investor Protection and Securities Reform Act of 2010 to index thresholds to increases in gross domestic product, and for other purposes.",
+      "title": "Community Bank Regulatory Tailoring Act",
       "introduced": "2026-12-14",
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5952",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -12271,12 +12332,12 @@
     "119-s-5946": {
       "key": "119-s-5946",
       "id": "S.5946",
-      "title": "A bill to award a Congressional Gold Medal to the 761st Tank Battalion, collectively, in recognition of their crucial role in the success of Allied forces in Europe and for the example they set as the first Black soldiers to go to war as part of an American armored unit.",
+      "title": "761st Tank Battalion Congressional Gold Medal Act",
       "introduced": "2026-12-11",
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5946",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -12647,12 +12708,12 @@
     "119-s-5920": {
       "key": "119-s-5920",
       "id": "S.5920",
-      "title": "A bill to amend the Securities Act of 1933 to address emerging growth companies, and for other purposes.",
+      "title": "Empowering Main Street in America Act of 2026",
       "introduced": "2026-12-10",
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5920",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -12677,12 +12738,12 @@
     "119-s-5924": {
       "key": "119-s-5924",
       "id": "S.5924",
-      "title": "A bill to establish the Global Climate Change Resilience Strategy, to authorize the admission of climate-displaced persons into the United States, and for other purposes.",
+      "title": "Global Climate-Displaced Persons Act of 2026",
       "introduced": "2026-12-10",
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5924",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -12692,12 +12753,12 @@
     "119-s-5916": {
       "key": "119-s-5916",
       "id": "S.5916",
-      "title": "A bill to establish a zero downpayment mortgage pilot program within the Federal Housing Administration, and for other purposes.",
+      "title": "Zero Downpayment Act",
       "introduced": "2026-12-10",
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5916",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -12831,14 +12892,25 @@
     "119-s-5918": {
       "key": "119-s-5918",
       "id": "S.5918",
-      "title": "A bill to prohibit vulture firms from acquiring veterinary entities, and for other purposes.",
+      "title": "Pets Over Profits Act",
       "introduced": "2026-12-10",
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5918",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
-      "disposition": "no signal",
+      "disposition": "needs review",
+      "evidence": {
+        "section": "§ 3",
+        "heading": "Prohibition on vulture acquisition of veterinary medicine",
+        "passage": "using an automated system, algorithm, software application, artificial intelligence, or comparable technology to dictate, constrain, override, grade, undermine, replicate, or replace the clinical judgment or any other aspect of the practice of veterinary medicine or the provision of licensed veterinary care;",
+        "basis": "Official bill text",
+        "score": 6
+      },
+      "draft": null,
+      "version": "Introduced in Senate",
+      "textHash": "6a64ef9b0444ac8141513d2daaee64b216517c00500fe66fc2afb0df61fa8004",
+      "problem": "",
       "tracked": false,
       "reviewDecision": "",
       "trackedRelations": []
@@ -12918,12 +12990,12 @@
     "119-s-5893": {
       "key": "119-s-5893",
       "id": "S.5893",
-      "title": "A bill to amend title 37, United States Code, to strengthen and expand restrictions on retired members and members of reserve components of the uniformed services accepting employment and compensation from foreign governments, and for other purposes.",
+      "title": "Retired Officers Conflict of Interest Act of 2026",
       "introduced": "2026-12-10",
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5893",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -13160,12 +13232,12 @@
     "119-s-5945": {
       "key": "119-s-5945",
       "id": "S.5945",
-      "title": "A bill to extend the authorities for funding and management of the joint Department of Defense-Department of Veterans Affairs Medical Facility Demonstration Fund for the Captain James A. Lovell Health Care Center in Illinois, and for other purposes.",
+      "title": "Extension of Captain James A. Lovell Federal Health Care Center Authority Act",
       "introduced": "2026-12-11",
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5945",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -13190,12 +13262,12 @@
     "119-s-5944": {
       "key": "119-s-5944",
       "id": "S.5944",
-      "title": "A bill to amend the Internal Revenue Code of 1986 and the Employee Retirement Income Security Act of 1974 to make technical corrections relating to the SECURE 2.0 Act of 2022, and for other purposes.",
+      "title": "SECURE 2.0 Technical Corrections Act of 2026",
       "introduced": "2026-12-11",
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5944",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -13315,32 +13387,56 @@
     "119-s-5953": {
       "key": "119-s-5953",
       "id": "S.5953",
-      "title": "A bill to require frontier model developers to provide information to the Secretary of Commerce about national security capabilities and emerging threats, and for other purposes.",
+      "title": "Frontier Model Visibility Act",
       "introduced": "2026-12-14",
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5953",
       "related": [],
-      "proposalMatches": [],
-      "textAvailable": false,
+      "proposalMatches": [
+        "Frontier Model Visibility Act"
+      ],
+      "textAvailable": true,
       "hasCrsSummary": false,
-      "disposition": "needs review",
-      "evidence": null,
-      "draft": null,
-      "version": "",
-      "textHash": "",
+      "disposition": "ready for review",
+      "evidence": {
+        "section": "§ 3",
+        "heading": "Information requirements",
+        "passage": "cybersecurity, insider threats, personnel security, access control, incident response, and other practices to safeguard model weights, training data, deployment environments, and other sensitive technical assets;",
+        "basis": "Official bill text",
+        "score": 6
+      },
+      "draft": {
+        "id": "S.5953",
+        "title": "Frontier Model Visibility Act",
+        "primary": "Cybersecurity",
+        "secondary": "",
+        "summary": "The bill would require frontier model developers to provide information to the Secretary of Commerce about national security capabilities and emerging threats.",
+        "summaryBasis": "Official bill text",
+        "sections": [
+          "§ 3 · Information requirements"
+        ],
+        "sources": [
+          "https://www.congress.gov/bill/119th-congress/senate-bill/5953",
+          "https://www.govinfo.gov/content/pkg/BILLS-119s5953is/xml/BILLS-119s5953is.xml"
+        ],
+        "aiImpactRationale": "§ 3 — “cybersecurity, insider threats, personnel security, access control, incident response, and other practices to safeguard model weights, training data, deployment environments, and other sensitive technical assets;”"
+      },
+      "version": "Introduced in Senate",
+      "textHash": "2277beea6ca1a58608abf5d9264aa719edb857375ead45fa195507191c32034d",
       "problem": "",
       "tracked": false,
       "reviewDecision": "",
-      "trackedRelations": []
+      "trackedRelations": [],
+      "revision": "08e78b2bbb3da1ef157340424a642f0ae8b25167e9eb9f8a48eb90a946950e24"
     },
     "119-s-5949": {
       "key": "119-s-5949",
       "id": "S.5949",
-      "title": "A bill to amend title XVIII of the Social Security Act to expedite coverage of certain breakthrough devices under the Medicare program.",
+      "title": "Ensuring Patient Access to Critical Breakthrough Products Act of 2026",
       "introduced": "2026-12-14",
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5949",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -13350,12 +13446,12 @@
     "119-s-5951": {
       "key": "119-s-5951",
       "id": "S.5951",
-      "title": "A bill to amend title XIX of the Social Security Act to provide for a State option to provide qualifying community-based mobile crisis intervention services under the Medicaid program.",
+      "title": "RESPOND Act",
       "introduced": "2026-12-14",
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5951",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -13485,12 +13581,12 @@
     "119-s-5975": {
       "key": "119-s-5975",
       "id": "S.5975",
-      "title": "A bill to amend title 41, United States Code, to build upon and strengthen the Committee for Purchase From People Who Are Blind or Severely Disabled to ensure that the Committee's program continues as an essential procurement and employment program, and for other purposes.",
+      "title": "American Procurement Improvement Act of 2026",
       "introduced": "2026-12-15",
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5975",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -13580,12 +13676,12 @@
     "119-s-5972": {
       "key": "119-s-5972",
       "id": "S.5972",
-      "title": "A bill to require the United States International Trade Commission to conduct an investigation into articles subject to additional duties and for which domestic supply is insufficient to meet demand in the United States.",
+      "title": "Know What We Make Act of 2026",
       "introduced": "2026-12-15",
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5972",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
