@@ -55,6 +55,17 @@
 .state-profile { border-left: 1px solid var(--line); }
 .state-page h2 { margin: 0 0 15px; font-size: 18px; font-weight: 600; }
 .state-page h3 { margin: 23px 0 12px; font-size: 17px; }
+/* Pair the copy action with the jurisdiction whose profile it shares. */
+.state-profile-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6px 12px;
+  margin: 20px 0 12px;
+}
+.state-profile-heading h3 { margin: 0; }
+#profile-link-status:not(:empty) { margin-bottom: 12px; }
 .state-page h4 { margin-bottom: 6px; }
 .state-page ul { margin: 0; padding-left: 18px; }
 .state-controls {
