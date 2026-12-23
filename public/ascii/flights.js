@@ -94,6 +94,17 @@ const lifetime = travel + ripple;
 
 function flightPoint(a, b, path, time) {
   const t = Math.min(1, time);
+  if (path.escape) {
+    // Peel away from the rotating origin towards a fixed point in the sky.
+    // Stay inside the overlay's 1.32-radius boundary, even during a drag.
+    const { nx, ny } = path;
+    const u = 1 - t;
+    return [
+      u*u*a[0] + 2*u*t*nx + t*t*path.escape[0],
+      u*u*a[1] + 2*u*t*ny + t*t*path.escape[1],
+      u*u*a[2] + t,
+    ];
+  }
   return arcPoint(a, b, path, t - .32 * Math.sin(2 * Math.PI * t) / (2 * Math.PI));
 }
 
@@ -119,15 +130,22 @@ function separation(path, flights, longitude, tilt) {
   return gap;
 }
 
-function launch(flights, longitude, tilt, compact) {
+function launch(flights, longitude, tilt, compact, escape) {
   // Keep the hemisphere draw independent of the spacing preference.
   const bits = new Uint32Array(1);
   let sides;
   do { sides = crypto.getRandomValues(bits)[0] & 3; } while (!sides);
+  if (escape) sides = 3; // Visible launch with a projected arc normal.
   let chosen, best = -1;
   for (let i = 0; i < 8; i++) {
     const path = randomRoute(longitude, tilt, sides);
     if (!path) continue;
+    if (escape) {
+      const { nx, ny } = path;
+      const [x, y] = camera(longitude, tilt)(path.start);
+      const turn = x * ny > y * nx ? .76 : -.76;
+      path.escape = [nx - turn * ny, ny + turn * nx];
+    }
     const gap = separation(path, flights, longitude, tilt);
     if (gap > best) {
       best = gap;
@@ -138,9 +156,10 @@ function launch(flights, longitude, tilt, compact) {
   if (chosen) flights.push({ path: chosen, elapsed: 0 });
 }
 
-export function createFlights(canvas, overlay, motion) {
+export function createFlights(canvas, overlay, motion, escapes = false) {
   const flights = [];
   let untilLaunch = 0;
+  let ordinaryFlightsLeft = 0;
 
   // A separate transparent layer lets the arc extend beyond the map without
   // enlarging the drag target. Draw it at the display's refresh rate.
@@ -176,6 +195,7 @@ export function createFlights(canvas, overlay, motion) {
     const age = (elapsed - travel) / ripple;
     const point = t => flightPoint(a, b, path, t);
     const head = point(time);
+    const fade = t => path.escape ? Math.max(0, Math.min(1, (1 - t) * 7)) : 1;
     // Space tail glyphs by projected distance so they don't pile up near the rim.
     const ramp = "..::++*";
     const tail = canvas.clientWidth < 310 ? .18 : .22;
@@ -187,15 +207,15 @@ export function createFlights(canvas, overlay, motion) {
       const pos = point(t);
       if (radius * Math.hypot(pos[0] - prev[0], pos[1] - prev[1]) < em * .64) continue;
       const strength = 1 - i / 65;
-      glyph(pos, ramp[Math.floor(strength * ramp.length)], strength * .88);
+      glyph(pos, ramp[Math.floor(strength * ramp.length)], strength * .88 * fade(t));
       prev = pos;
     }
 
-    if (age < 1) {
+    if (age < 1 && (!path.escape || time < 1)) {
       pen.font = 'bold ' + em * 1.2 + 'px "Courier New", monospace';
-      glyph(head, "@", Math.min(time * 12, 1 - age));
+      glyph(head, "@", Math.min(time * 12, 1 - age) * fade(time));
     }
-    if (age >= 0 && age < 1) {
+    if (!path.escape && age >= 0 && age < 1) {
       pen.font = 'bold ' + em * .85 + 'px "Courier New", monospace';
       for (const delay of [0, .24]) {
         const phase = (age - delay) / (1 - delay);
@@ -217,7 +237,9 @@ export function createFlights(canvas, overlay, motion) {
     // Include fading ripples in the cap. Never stack two impacts.
     if (untilLaunch <= 0 && flights.length < 3) {
       const compact = canvas.clientWidth < 310;
-      launch(flights, longitude, tilt, compact);
+      const escape = escapes && ordinaryFlightsLeft === 0;
+      launch(flights, longitude, tilt, compact, escape);
+      if (escapes) ordinaryFlightsLeft = escape ? 2 + Math.floor(Math.random() * 2) : ordinaryFlightsLeft - 1;
       untilLaunch = (compact ? 1.15 : 1) + Math.random() * .46;
     }
   }

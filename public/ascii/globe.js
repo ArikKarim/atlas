@@ -1,7 +1,7 @@
 import { camera, islandPoints, onLand, radians } from "./geography.js";
 import { createFlights, speed } from "./flights.js";
 
-export function mountGlobe(stage) {
+export function mountGlobe(stage, { escapes = false } = {}) {
   stage.innerHTML = `
     <canvas class="globe" tabindex="0" role="img"
       aria-label="ASCII globe. Drag or use arrow keys to rotate. Press space to pause or resume."></canvas>
@@ -12,7 +12,7 @@ export function mountGlobe(stage) {
   const ctx = canvas.getContext("2d");
   if (!ctx) return () => {};
   const motion = matchMedia("(prefers-reduced-motion: reduce)");
-  const flights = createFlights(canvas, overlay, motion);
+  const flights = createFlights(canvas, overlay, motion, escapes);
   let paused = motion.matches, longitude = -42, tilt = 19, velocity = speed;
   let drag, frame, last = 0, rows = [];
 

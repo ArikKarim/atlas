@@ -1,6 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { camera, onLand, unit } from "../public/ascii/geography.js";
+import { createFlights } from "../public/ascii/flights.js";
 import { mountLanding } from "../public/landing.js";
 
 test("globe projection keeps north above south and land aligned with the camera", () => {
@@ -78,4 +79,29 @@ test("password and landing globes share markup and release the animation on navi
   stop();
   assert.equal(nextFrame, null);
   assert.equal(canvas.onpointerdown, null);
+});
+
+test("the 404 flight clears the globe and fades without a phantom impact", t => {
+  const previous = globalThis.getComputedStyle;
+  t.after(() => {
+    if (previous) globalThis.getComputedStyle = previous;
+    else delete globalThis.getComputedStyle;
+  });
+  globalThis.getComputedStyle = () => ({ getPropertyValue: () => "red" });
+  const marks = [];
+  const pen = {
+    clearRect() { marks.length = 0; }, save() {}, translate() {}, restore() {},
+    fillText(char, x, y) { marks.push({ char, r: Math.hypot(x, y) }); },
+  };
+  const canvas = { width: 400, clientWidth: 400 };
+  const overlay = { width: 528, getContext: () => pen };
+  const flights = createFlights(canvas, overlay, { matches: false }, true);
+  flights.advance(0, -42, 19);
+  flights.advance(2.5, -42, 19);
+  flights.draw(-42, 19);
+  assert.ok(marks.some(m => m.char === "@" && m.r > 200));
+  assert.ok(marks.every(m => m.r < 264));
+  flights.advance(.45, -42, 19);
+  flights.draw(-42, 19);
+  assert.ok(!marks.some(m => m.char === "o"));
 });
