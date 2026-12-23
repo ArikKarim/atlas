@@ -35,7 +35,9 @@ test("every direct Pages URL has the gated entry point and resolves assets at th
       const html = await readFile(path.join(target,page,"index.html"),"utf8");
       assert.ok(html.includes('id="password-gate"'));
       assert.ok(html.includes("access.js?v="+version));
-      for (const [,ref] of html.matchAll(/(?:href|src)="([^"]+)"/g)) {
+      const credit = '<a class="atlas-credit" href="https://arikkarim.com/">© 2026 Arik Karim</a>';
+      assert.equal(html.split(credit).length - 1, 2);
+      for (const [,ref] of html.replaceAll(credit, "").matchAll(/(?:href|src)="([^"]+)"/g)) {
         const url = new URL(ref, "https://example.org/atlas/"+page);
         assert.ok(url.pathname.startsWith("/atlas/"));
         assert.equal(url.hash,"");
