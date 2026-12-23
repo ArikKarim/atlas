@@ -30,22 +30,46 @@ function unit([lon, lat]) {
 }
 const islandPoints = islands.map(unit);
 
-// Fix the outward direction at launch. The endpoints continue to rotate
-// with the sphere while the midpoint clears the silhouette by 16%.
+// For a far-side destination, follow an elevated great circle in 3D.
+// The projected arc is visible beyond the rim even when its depth is negative.
 function route(a, b) {
+  const start = a.xyz, end = b.xyz;
+  if (b.depth < 0) {
+    const angle = Math.acos(start.reduce((sum, v, i) => sum + v * end[i], 0));
+    return { start, end, angle };
+  }
   const dx = b.x - a.x, dy = b.y - a.y;
   const side = Math.sign(a.x * dy - a.y * dx) || 1;
   const length = Math.hypot(dx, dy);
-  return { start: a.xyz, end: b.xyz, nx: side * dy / length, ny: -side * dx / length };
+  return { start, end, nx: side * dy / length, ny: -side * dx / length };
 }
 
 function arcPoint(a, b, path, t) {
   const u = 1 - t;
+  if (path.angle) {
+    const height = 1 + .18 * Math.sin(Math.PI * t);
+    const scale = height / Math.sin(path.angle);
+    const from = scale * Math.sin(u * path.angle);
+    const to = scale * Math.sin(t * path.angle);
+    return a.map((v, i) => from * v + to * b[i]);
+  }
   const lift = 4 * t * u;
   return [
     u * a[0] + t * b[0] + lift * (1.16 * path.nx - (a[0] + b[0]) / 2),
     u * a[1] + t * b[1] + lift * (1.16 * path.ny - (a[1] + b[1]) / 2),
+    u * a[2] + t * b[2],
   ];
+}
+
+// Rotate a small circle on the sphere with its impact point. Each character
+// has its own depth, so a wave can pass partly across the horizon.
+function ringPoint([x, y, z], arc, bearing) {
+  const d = Math.hypot(x, y);
+  const c = d ? x / d : 1, s = d ? y / d : 0;
+  const along = Math.sin(arc) * Math.cos(bearing);
+  const across = Math.sin(arc) * Math.sin(bearing);
+  const radial = d * Math.cos(arc) + z * along;
+  return [c * radial - s * across, s * radial + c * across, z * Math.cos(arc) - d * along];
 }
 
 // Sample the same half-degree land mask used by the ASCII renderer.
@@ -60,26 +84,28 @@ const ripple = .85;
 
 function randomRoute(longitude, tilt) {
   const now = camera(longitude, tilt);
-  const arrival = camera(longitude + speed * (travel + ripple), tilt);
-  const candidates = [];
-  // Favor inland cells so the dot reads as landing on land even on a small grid.
-  for (let i = 0; i < 1800 && candidates.length < 36; i++) {
+  const arrival = camera(longitude + speed * travel, tilt);
+  const farSide = Math.random() < .4;
+  const starts = [], ends = [];
+  for (let i = 0; i < 1800 && (starts.length < 16 || ends.length < 16); i++) {
     const row = 16 + Math.floor(Math.random() * 328);
     const col = Math.floor(Math.random() * 720);
     if (!onLand(row, col) || !onLand(row - 4, col) || !onLand(row + 4, col) ||
         !onLand(row, col - 5) || !onLand(row, col + 5)) continue;
-    const point = [col / 2 - 179.75, 89.75 - row / 2];
-    const xyz = unit(point);
+    const xyz = unit([col / 2 - 179.75, 89.75 - row / 2]);
     const [x, y, z] = now(xyz);
-    if (z > .36 && arrival(xyz)[2] > .36) candidates.push({ xyz, x, y });
+    const depth = arrival(xyz)[2];
+    const candidate = { xyz, x, y, depth };
+    if (z > .36 && depth > .25) starts.push(candidate);
+    if (farSide ? depth < -.04 : depth > .36 && z > .25) ends.push(candidate);
   }
   let best = 0, pair;
-  for (const a of candidates) {
-    for (const b of candidates) {
+  for (const a of starts) {
+    for (const b of ends) {
       const distance = Math.hypot(a.x - b.x, a.y - b.y);
       const clearance = Math.abs(a.x * b.y - a.y * b.x);
       if (distance > .8 && distance < 1.5 && clearance > .35) return route(a, b);
-      if (distance > best) {
+      if (distance > best && clearance > .05) {
         best = distance;
         pair = [a, b];
       }
@@ -170,64 +196,58 @@ function animateGlobe(canvas, overlay) {
     if (!pen) return;
     const size = overlay.width, radius = canvas.width / 2;
     pen.clearRect(0, 0, size, size);
-    if (!path || motion.matches || drag) return;
+    if (!path || motion.matches) return;
     const view = camera(longitude, tilt);
     const a = view(path.start), b = view(path.end);
-    if (a[2] <= 0 || b[2] <= 0) return;
     const scale = canvas.width / canvas.clientWidth;
-    const dot = scale * Math.max(2.6, Math.min(3.8, canvas.clientWidth / 115));
-    const color = getComputedStyle(canvas).getPropertyValue("--trail").trim();
+    const em = scale * Math.max(9, Math.min(13, canvas.clientWidth / 34));
     pen.save();
     pen.translate(size / 2, size / 2);
-    pen.fillStyle = pen.strokeStyle = color;
-    pen.lineCap = "round";
+    pen.fillStyle = getComputedStyle(canvas).getPropertyValue("--trail").trim();
+    pen.textAlign = "center";
+    pen.textBaseline = "middle";
+    pen.font = 'bold ' + em + 'px "Courier New", monospace';
 
-    // Smooth acceleration at takeoff and a tapered wake that catches up
-    // with the head when it touches down.
-    const time = elapsed / travel;
-    const progress = t => t - .32 * Math.sin(2 * Math.PI * t) / (2 * Math.PI);
-    const point = t => arcPoint(a, b, path, progress(Math.max(0, Math.min(1, t))));
-    const [x, y] = point(time);
-    const age = (elapsed - travel) / ripple;
-    const alpha = Math.max(0, Math.min(1, time * 12, 1 - age));
-    if (time < 1.26) {
-      let previous = point(time - .26);
-      for (let i = 1; i <= 48; i++) {
-        const weight = i / 48;
-        const next = point(time - .26 * (1 - weight));
-        pen.globalAlpha = alpha * weight ** 1.5;
-        pen.lineWidth = dot * (.16 + .65 * weight);
-        pen.beginPath();
-        pen.moveTo(previous[0] * radius, previous[1] * radius);
-        pen.lineTo(next[0] * radius, next[1] * radius);
-        pen.stroke();
-        previous = next;
-      }
+    function glyph([x, y, z], char, opacity) {
+      // Only the part of a rear flight outside the globe's outline is visible.
+      if (z < 0 && x*x + y*y <= 1 + 1e-8) return;
+      pen.globalAlpha = Math.min(1, opacity);
+      pen.fillText(char, radius * x, radius * y);
     }
 
-    pen.translate(x * radius, y * radius);
-    pen.globalAlpha = alpha;
-    pen.shadowColor = color;
-    pen.shadowBlur = 2.4 * dot;
-    pen.beginPath();
-    pen.arc(0, 0, dot, 0, 2 * Math.PI);
-    pen.fill();
-    pen.shadowBlur = 0;
-    pen.fillStyle = "#fff";
-    pen.beginPath();
-    pen.arc(0, 0, dot * .42, 0, 2 * Math.PI);
-    pen.fill();
+    const time = elapsed / travel;
+    const age = (elapsed - travel) / ripple;
+    const point = t => arcPoint(a, b, path, t - .32 * Math.sin(2 * Math.PI * t) / (2 * Math.PI));
+    const head = point(Math.min(time, 1));
+    // Space tail glyphs by projected distance so they don't pile up near the rim.
+    const ramp = "..::++*";
+    let prev = head;
+    for (let i = 1; i <= 64; i++) {
+      const lag = .29 * i / 64, t = time - lag;
+      if (t < 0) break;
+      if (t > 1) continue;
+      const pos = point(t);
+      if (radius * Math.hypot(pos[0] - prev[0], pos[1] - prev[1]) < em * .64) continue;
+      const strength = 1 - i / 65;
+      glyph(pos, ramp[Math.floor(strength * ramp.length)], strength);
+      prev = pos;
+    }
 
+    if (age < 1) {
+      pen.font = 'bold ' + em * 1.2 + 'px "Courier New", monospace';
+      glyph(head, "@", Math.min(time * 12, 1 - age));
+    }
     if (age >= 0 && age < 1) {
-      pen.lineWidth = 1.4 * scale;
-      for (const delay of [0, .23]) {
+      pen.font = 'bold ' + em * .85 + 'px "Courier New", monospace';
+      for (const delay of [0, .24]) {
         const phase = (age - delay) / (1 - delay);
         if (phase < 0) continue;
-        const r = dot + radius * .14 * (1 - (1 - phase) ** 2);
-        pen.globalAlpha = .9 * (1 - phase);
-        pen.beginPath();
-        pen.ellipse(0, 0, r * b[2], r, Math.atan2(b[1], b[0]), 0, 2 * Math.PI);
-        pen.stroke();
+        const arc = em * .72 / radius + .15 * (1 - (1 - phase) ** 2);
+        const count = Math.max(6, Math.floor(2 * Math.PI * arc * radius / (em * .74)));
+        const char = phase < .28 ? "+" : phase < .62 ? "o" : ".";
+        for (let i = 0; i < count; i++) {
+          glyph(ringPoint(b, arc, i * 2 * Math.PI / count), char, 1 - phase);
+        }
       }
     }
     pen.restore();
@@ -308,7 +328,7 @@ function animateGlobe(canvas, overlay) {
     if (drag?.pointerId !== e.pointerId) return;
     if (e.timeStamp - drag.timeStamp > 100) velocity = speed;
     drag = null;
-    path = null;
+    // Continue the same flight after a drag, including a far-side impact.
     schedule();
   };
   canvas.onkeydown = e => {
