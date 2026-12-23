@@ -1750,10 +1750,6 @@ a.tag:hover {
   max-height: 340px;
 }
 
-.overview-grid .chart-panel:has(details[open]) .overview-plot {
-  max-height: 340px;
-}
-
 .overview-grid .chart-footer {
   display: flex;
   align-items: center;
