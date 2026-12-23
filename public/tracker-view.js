@@ -46,7 +46,7 @@ export function renderTracker({
   ].sort();
   const filterLabel = (id, label, choices) =>
     `<label>${label}<select id="${id}" aria-label="${label}">${options(choices, filters[id])}</select></label>`;
-  main.innerHTML = `<section class="page-heading"><div><h1>${drafts ? "Discussion drafts & proposals" : "119th Congress AI bills"}</h1><p>${drafts ? `2025–2026 · ${proposals.length} proposals` : `2025–2026 · ${bills.length} bills · ${bills.filter((b) => b.chamber === "House").length} House · ${bills.filter((b) => b.chamber === "Senate").length} Senate`}</p></div></section><div id="chart-return"></div><form class="toolbar expanded-toolbar" id="filters"><label class="search-field">Search bills, proposals and sponsors<input id="search" type="search" placeholder="Title, sponsor, number or text" value="${esc(filters.q)}"></label><button type="button" id="filter-toggle" class="plain" aria-expanded="false" aria-controls="filter-fields tracker-views">Filters (0)</button><div id="filter-fields">${filterLabel(
+  main.innerHTML = `<section class="page-heading"><div><h1>${drafts ? "Discussion drafts & proposals" : "119th Congress AI bills"}</h1><p>${drafts ? `2025–2026 · ${proposals.length} proposals` : `2025–2026 · ${bills.length} bills · ${bills.filter((b) => b.chamber === "House").length} House · ${bills.filter((b) => b.chamber === "Senate").length} Senate`}</p></div></section><div id="chart-return"></div><form class="toolbar expanded-toolbar" id="filters"><label class="search-field">Search<input aria-label="Search bills, proposals and sponsors" id="search" type="search" placeholder="Bill, proposal, sponsor or text" value="${esc(filters.q)}"></label><button type="button" id="filter-toggle" class="plain" aria-expanded="false" aria-controls="filter-fields tracker-views">Filters (0)</button><div id="filter-fields">${filterLabel(
     "chamber",
     "Chamber",
     [
@@ -54,7 +54,7 @@ export function renderTracker({
       ["House", "House"],
       ["Senate", "Senate"],
     ],
-  )}${filterLabel("topic", "Focus area", [["", "All focus areas"], ...topics.map((t) => [t, t])])}${filterLabel(
+  )}${filterLabel("topic", "Focus area", [["", "All focus areas"], ...topics.map((t) => [t, t])])}${filterLabel("sort", "Sort by", drafts ? [["", "Drafts first · newest first"], ["activity", "Newest release"], ["title", "Title A-Z"]] : sortOptions)}<div class="extra-filters">${filterLabel(
     "engagement",
     "SIIA engagement",
     [
@@ -73,7 +73,7 @@ export function renderTracker({
       ["30", "Past 30 days"],
       ["90", "Past 90 days"],
     ],
-  )}${drafts ? "" : filterLabel("introducedWithin", "Introduced", [["", "Any date"], ["7", "Past 7 days"], ["30", "Past 30 days"]])}${filterLabel("sort", "Sort by", drafts ? [["", "Drafts first · newest first"], ["activity", "Newest release"], ["title", "Title A-Z"]] : sortOptions)}</div></form><div class="tracker-tools" id="tracker-views"><div class="saved-views" role="group" aria-label="Quick views"><button class="plain" data-preset="all">All bills</button><button class="plain" id="drafts" aria-pressed="${drafts}">Drafts & proposals (${proposals.length})</button><button class="plain" data-preset="engaged">SIIA engagement</button><button class="plain" data-preset="introduced">Recently introduced</button><button class="plain" data-preset="recent">Recently active</button></div><label>View<select id="record-view" aria-label="Tracker view">${options(
+  )}${drafts ? "" : filterLabel("introducedWithin", "Introduced", [["", "Any date"], ["7", "Past 7 days"], ["30", "Past 30 days"]])}</div></div></form><div class="tracker-tools" id="tracker-views"><div class="saved-views" role="group" aria-label="Quick views"><button class="plain" data-preset="all">All bills</button><button class="plain" id="drafts" aria-pressed="${drafts}">Drafts & proposals (${proposals.length})</button><button class="plain" data-preset="engaged">SIIA engagement</button><button class="plain" data-preset="introduced">Recently introduced</button><button class="plain" data-preset="recent">Recently active</button></div><label>View<select id="record-view" aria-label="Tracker view">${options(
     [
       ["bills", "Bills"],
       ["proposals", "Drafts & proposals"],
@@ -94,7 +94,17 @@ export function renderTracker({
   };
   const sync = () => {
     const count = Object.entries(filters).filter(([k,v])=>v && !["q","view","size","sort","returnChart","returnChamber"].includes(k)).length;
-    toggle.textContent = "Filters (" + count + ")";
+    toggle.textContent = count ? "Filters (" + count + ")" : "Filters";
+    const standard = !drafts && filters.view !== "families" && !filters.q;
+    const activePreset = standard && (
+      count === 0 ? "all" :
+      count !== 1 ? null :
+      filters.engagement === "recorded" ? "engaged" :
+      filters.introducedWithin === "30" && filters.sort === "newest" ? "introduced" :
+      filters.recent === "30" && filters.sort === "activity" ? "recent" : null
+    );
+    for (const button of main.querySelectorAll("[data-preset]"))
+      button.setAttribute("aria-pressed", String(button.dataset.preset === activePreset));
     onState(filters, page);
     if (!preserveInitialUrl) history.replaceState(null, "", trackerHash(filters, page));
     preserveInitialUrl = false;
