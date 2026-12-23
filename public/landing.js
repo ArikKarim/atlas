@@ -30,11 +30,11 @@ function unit([lon, lat]) {
 }
 const islandPoints = islands.map(unit);
 
-// For a far-side destination, follow an elevated great circle in 3D.
+// For a far-side origin or destination, follow an elevated great circle in 3D.
 // The projected arc is visible beyond the rim even when its depth is negative.
 function route(a, b) {
   const start = a.xyz, end = b.xyz;
-  if (b.depth < 0) {
+  if (a.z < 0 || b.depth < 0) {
     const angle = Math.acos(start.reduce((sum, v, i) => sum + v * end[i], 0));
     return { start, end, angle };
   }
@@ -85,19 +85,35 @@ const ripple = .85;
 function randomRoute(longitude, tilt) {
   const now = camera(longitude, tilt);
   const arrival = camera(longitude + speed * travel, tilt);
-  const farSide = Math.random() < .4;
+  // Draw two independent hemisphere bits. Reject only the all-hidden case,
+  // giving near-near, near-far and far-near the same chance on each flight.
+  const pool = new Uint32Array(256);
+  let cursor = pool.length;
+  function next() {
+    if (cursor === pool.length) {
+      crypto.getRandomValues(pool);
+      cursor = 0;
+    }
+    return pool[cursor++];
+  }
+  let sides;
+  do { sides = next() & 3; } while (sides === 0);
+  const nearStart = sides & 1;
+  const nearEnd = sides & 2;
   const starts = [], ends = [];
   for (let i = 0; i < 1800 && (starts.length < 16 || ends.length < 16); i++) {
-    const row = 16 + Math.floor(Math.random() * 328);
-    const col = Math.floor(Math.random() * 720);
+    // Uniform spherical samples avoid overrepresenting polar land.
+    const row = Math.floor(Math.acos(2 * next() / 2 ** 32 - 1) / radians * 2);
+    const col = Math.floor(next() / 2 ** 32 * 720);
+    if (row < 4 || row >= 356) continue;
     if (!onLand(row, col) || !onLand(row - 4, col) || !onLand(row + 4, col) ||
         !onLand(row, col - 5) || !onLand(row, col + 5)) continue;
     const xyz = unit([col / 2 - 179.75, 89.75 - row / 2]);
     const [x, y, z] = now(xyz);
     const depth = arrival(xyz)[2];
-    const candidate = { xyz, x, y, depth };
-    if (z > .36 && depth > .25) starts.push(candidate);
-    if (farSide ? depth < -.04 : depth > .36 && z > .25) ends.push(candidate);
+    const candidate = { xyz, x, y, z, depth };
+    if (nearStart ? z > .36 && depth > .25 : z < -.15 && depth < 0) starts.push(candidate);
+    if (nearEnd ? depth > .36 && z > .25 : depth < -.04) ends.push(candidate);
   }
   let best = 0, pair;
   for (const a of starts) {
