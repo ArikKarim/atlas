@@ -183,7 +183,7 @@ function launch(flights, longitude, tilt, compact) {
   if (chosen) flights.push({ path: chosen, elapsed: 0 });
 }
 
-function animateGlobe(canvas, overlay) {
+export function animateGlobe(canvas, overlay) {
   const ctx = canvas.getContext("2d");
   if (!ctx) return () => {};
   const motion = matchMedia("(prefers-reduced-motion: reduce)");
