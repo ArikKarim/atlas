@@ -1,0 +1,150 @@
+#atlas-app > header {
+  gap: clamp(12px, 2vw, 40px);
+  padding: 0 max(4vw, (100% - 1480px) / 2);
+  min-height: clamp(76px, 7vw, 138px);
+  background: transparent;
+  border: 0;
+  flex-wrap: nowrap;
+  font-size: clamp(16px, 1.3vw, 25px);
+}
+#atlas-app .brand {
+  color: inherit;
+  white-space: nowrap;
+  font-weight: 400;
+  font-size: 1.05em;
+  letter-spacing: normal;
+  text-transform: uppercase;
+}
+#atlas-app .brand i {
+  font: italic 1.22em "Times New Roman", serif;
+  text-transform: none;
+}
+#atlas-app > header nav {
+  order: 0;
+  margin-left: auto;
+  flex: none;
+  align-items: center;
+  gap: clamp(10px, 2.4vw, 48px) !important;
+}
+#atlas-app > header nav button {
+  font: inherit;
+  padding: 10px 0 !important;
+  border: 0;
+  color: inherit;
+  background: transparent;
+}
+#atlas-app > header nav button:is(:hover, [aria-selected="true"]) {
+  text-decoration: underline;
+  text-underline-offset: .35em;
+  text-decoration-thickness: 1px;
+}
+#atlas-app > header .theme-toggle {
+  margin: 0;
+  width: 40px;
+  height: 40px;
+  color: inherit;
+}
+#atlas-app > header .theme-icon { width: 100%; height: 100%; max-width: 24px; }
+
+#atlas-app.is-home {
+  --header-height: clamp(84px, 8vw, 156px);
+  background: #f3f2ea;
+  color: #232626;
+  min-height: 100svh;
+}
+[data-theme="dark"] #atlas-app.is-home {
+  background: #181818;
+  color: #fafafa;
+}
+#atlas-app.is-home > header {
+  min-height: var(--header-height);
+  padding-inline: max(6vw, (100% - min(77vw, 1480px)) / 2);
+}
+.is-home > footer, .is-home > .notice { display: none; }
+.is-home main {
+  display: grid;
+  align-items: center;
+  width: min(77vw, 1480px);
+  min-height: calc(100svh - var(--header-height));
+  padding: 2rem 0 max(2rem, min(var(--header-height), 14svh));
+}
+.landing {
+  display: grid;
+  grid-template-columns: 1fr 33%;
+  align-items: center;
+  gap: 4%;
+  font-size: clamp(16px, 1.3vw, 25px);
+}
+.landing h1 {
+  font: italic clamp(100px, 8.5vw, 164px)/.9 "Times New Roman", serif;
+  letter-spacing: -.045em;
+  margin: 0 0 .4em -.045em;
+}
+.landing p { margin: 0; }
+.landing .tagline {
+  font-size: clamp(36px, 3.15vw, 61px);
+  line-height: 1.15;
+  margin-bottom: .58em;
+}
+.landing-links {
+  display: flex;
+  gap: 1em;
+  margin-top: 2.4em;
+}
+.landing-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .4em;
+  text-decoration: none;
+  text-transform: uppercase;
+  padding: 1.08em 1.36em;
+  background: #181818;
+  color: #fff;
+  border-radius: .32em;
+  white-space: nowrap;
+}
+.landing-links a + a { background: #cdccc6; color: #181818; }
+[data-theme="dark"] .landing-links a { background: #d9d9d9; color: #181818; }
+[data-theme="dark"] .landing-links a + a { background: #3c3c3c; color: #fff; }
+.landing-links a:hover { opacity: .8; }
+.globe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 32%, #00000003, #0000000a 58%, #00000018);
+  color: #484944;
+  touch-action: none;
+  cursor: grab;
+}
+[data-theme="dark"] .globe { color: #c6c6c3; background: #ffffff04; }
+.globe:active { cursor: grabbing; }
+@media (max-width: 1100px) {
+  #atlas-app.is-home > header { padding-inline: 6%; }
+  .is-home main { width: 88%; }
+  .landing-links { font-size: 14px; }
+}
+@media (max-width: 760px) {
+  #atlas-app .brand span { display: none; }
+  #atlas-app .brand i { font-size: 26px; }
+  #atlas-app > header { font-size: 15px; gap: 10px; }
+  #atlas-app > header nav { gap: 4vw !important; }
+  #atlas-app > header .theme-toggle { width: 32px; }
+  .landing {
+    grid-template-columns: 100%;
+    text-align: center;
+    gap: 40px;
+  }
+  .landing h1 { font-size: clamp(84px, 18vw, 110px); margin-bottom: .28em; }
+  .landing .tagline { font-size: clamp(28px, 7vw, 38px); }
+  .landing p { max-width: 25em; margin-inline: auto; }
+  .landing-links { justify-content: center; margin-top: 2em; gap: .7em; font-size: clamp(11px, 3.35vw, 15px); }
+  .landing-links a { padding: 1.2em .85em; }
+  .globe { width: min(68vw, 300px); margin: auto; }
+  .is-home main { padding-block: 2rem; }
+}
+@media (max-width: 355px) {
+  #atlas-app > header { font-size: 13px; gap: 6px; }
+  .landing-links a { padding-inline: .6em; }
+}
