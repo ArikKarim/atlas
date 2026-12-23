@@ -1745,9 +1745,9 @@ a.tag:hover {
 }
 
 .overview-grid .overview-plot {
-  padding-right: 4px;
-  scrollbar-gutter: stable;
-  max-height: 340px;
+  padding-right: 0;
+  scrollbar-gutter: auto;
+  flex: none;
 }
 
 .overview-grid .chart-footer {
@@ -1946,7 +1946,7 @@ a.tag:hover {
 
 .overview-grid .monthly-chart {
   height: auto;
-  min-width: 470px;
+  min-width: 0;
   max-height: 260px;
   aspect-ratio: 560 / 250;
   margin-top: 8px;
@@ -3472,4 +3472,30 @@ footer #changelog-link[aria-current="page"] {
 
 @media (max-width: 370px) {
   #filter-fields { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* Scale SVG labels with the available plot width, including split-screen cards. */
+#monthly-introductions .overview-plot { container-type: inline-size; }
+@container (max-width: 465px) {
+  .monthly-chart :is(.chart-month, .chart-axis) { font-size: 17px; }
+  .monthly-chart .chart-year { font-size: 18px; }
+}
+@container (max-width: 330px) {
+  .monthly-chart :is(.chart-month, .chart-axis) { font-size: 21px; }
+  .monthly-chart .chart-year { font-size: 22px; }
+  .monthly-chart .chart-axis { transform: translateX(4px); }
+}
+
+/* Keep rankings visible and use the same columns for sponsor bars and ticks. */
+.overview-grid .sponsor-bars, .overview-grid .engagement-topic-bars { gap: 10px; }
+.overview-grid .topic-bars { gap: 10px; }
+.overview-grid .topic-row { min-height: 24px; }
+.overview-grid .pair-row { min-height: 40px; }
+.overview-grid .sponsor-row > span { grid-column: auto; }
+@media (max-width: 380px) {
+  .overview-grid .status-row {
+    grid-template-columns: minmax(0, 1fr) 28px 36px;
+    gap: 5px 8px;
+  }
+  .overview-grid .status-row > :first-child { grid-column: 1 / -1; }
 }
