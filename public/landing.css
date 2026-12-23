@@ -112,8 +112,9 @@ html[data-theme="dark"]:has(#atlas-app.is-home) { background: #181818; }
 }
 
 #atlas-app.is-home {
-  /* Mirror the bottom of the nav text across the centered hero. */
-  --divider-offset: calc((var(--bar-height) - 1.45 * var(--nav-size)) / 2);
+  /* The globe is centered at 50svh. Mirror the visible nav baseline
+     (about .35em below center) instead of the full 1.45em line box. */
+  --divider-offset: calc(var(--bar-height) / 2 - .35 * var(--nav-size));
   overflow-x: clip;
   background: #f3f2ea;
   color: #232626;
@@ -126,7 +127,7 @@ html[data-theme="dark"]:has(#atlas-app.is-home) { background: #181818; }
 #atlas-app.is-home > footer {
   margin-top: var(--divider-offset);
   min-height: calc(var(--bar-height) - var(--divider-offset));
-  padding-block: 10px;
+  padding-block: 8px;
 }
 .is-home > .notice { display: none; }
 .is-home main {
