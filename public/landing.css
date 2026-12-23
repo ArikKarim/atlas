@@ -10,6 +10,7 @@
 html { scrollbar-gutter: stable; }
 
 #atlas-app {
+  --nav-size: clamp(16px, 1.18vw, 20px);
   --bar-height: clamp(68px, min(6.5vw, 11svh), 104px);
   --hero-space: clamp(24px, 6svh, 72px);
   --gutter: clamp(24px, 10vw - 96px, 84px);
@@ -34,7 +35,7 @@ html { scrollbar-gutter: stable; }
   background: transparent;
   border: 0;
   flex-wrap: nowrap;
-  font-size: clamp(16px, 1.18vw, 20px);
+  font-size: var(--nav-size);
 }
 
 #atlas-app .brand {
@@ -111,6 +112,8 @@ html[data-theme="dark"]:has(#atlas-app.is-home) { background: #181818; }
 }
 
 #atlas-app.is-home {
+  /* Mirror the bottom of the nav text across the centered hero. */
+  --divider-offset: calc((var(--bar-height) - 1.45 * var(--nav-size)) / 2);
   overflow-x: clip;
   background: #f3f2ea;
   color: #232626;
@@ -120,6 +123,11 @@ html[data-theme="dark"]:has(#atlas-app.is-home) { background: #181818; }
   color: #fafafa;
 }
 
+#atlas-app.is-home > footer {
+  margin-top: var(--divider-offset);
+  min-height: calc(var(--bar-height) - var(--divider-offset));
+  padding-block: 10px;
+}
 .is-home > .notice { display: none; }
 .is-home main {
   display: grid;
@@ -196,7 +204,8 @@ html[data-theme="dark"]:has(#atlas-app.is-home) { background: #181818; }
 @media (max-width: 760px) {
   #atlas-app { --page-width: 90%; --bar-height: 68px; }
   #atlas-app .brand i { font-size: 22px; }
-  #atlas-app > header { font-size: 15px; gap: 10px; min-height: 68px; }
+  #atlas-app { --nav-size: 15px; }
+  #atlas-app > header { gap: 10px; min-height: 68px; }
   #atlas-app > header nav { gap: 4vw !important; }
   #atlas-app > header .theme-toggle { padding: 6px; width: 32px; }
 }
@@ -219,7 +228,8 @@ html[data-theme="dark"]:has(#atlas-app.is-home) { background: #181818; }
   .landing-links .plain { min-width: min(44%, 150px); font-size: 14px; padding-inline: .8em; gap: .35em; }
 }
 @media (max-width: 370px) {
-  #atlas-app > header { font-size: 13px; gap: 6px; }
+  #atlas-app { --nav-size: 13px; }
+  #atlas-app > header { gap: 6px; }
   #atlas-app .brand i { font-size: 19px; }
   .landing-links .plain { font-size: 13px; padding-inline: .5em; }
 }
