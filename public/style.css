@@ -3424,7 +3424,7 @@ footer #changelog-link[aria-current="page"] {
   #filters.filters-open .extra-filters {
     display: grid;
     grid-column: 1 / -1;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr));
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 12px;
   }
 }
@@ -3454,11 +3454,17 @@ footer #changelog-link[aria-current="page"] {
   #results .table-wrap td { padding-block: 14px; }
   #results .table-wrap .sub { margin-top: 4px; }
 }
-@media (max-width: 900px) {
-  #tracker-views > label { margin-left: auto; }
+/* Give the search its own row before the primary selects start wrapping. */
+@media (min-width: 651px) and (max-width: 950px) {
+  #filters.expanded-toolbar { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  #filters .search-field { grid-column: 1 / -1; }
+  #filter-toggle { grid-row: 2; }
+  #tracker-views .saved-views { flex: 1 1 320px; }
 }
 @media (max-width: 650px) {
-  #filter-toggle { min-height: 42px; }
+  #filter-toggle, #filters input, #filter-fields select { min-height: 42px; }
+  #tracker-views > label { width: 100%; }
+  #tracker-views select { flex: 1; min-width: 0; }
   #filters .extra-filters { display: contents; }
   #filter-fields > label:has(#sort) { grid-column: 1 / -1; }
   #tracker-views { padding-top: 10px; }
@@ -3466,4 +3472,8 @@ footer #changelog-link[aria-current="page"] {
   #results .table-wrap .stage-label { font-size: 13px; color: var(--muted); }
   #results .table-wrap .bill-number { font-size: 13px; }
   #results .result-line .plain { padding-inline: 5px; }
+}
+
+@media (max-width: 370px) {
+  #filter-fields { grid-template-columns: minmax(0, 1fr); }
 }
