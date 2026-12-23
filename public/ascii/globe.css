@@ -23,6 +23,8 @@
   cursor: grab;
 }
 [data-theme="dark"] .globe { --trail: #75c4ff; color: #c6c6c3; background: #ffffff04; }
+.not-found .globe { --trail: #bf2832; }
+[data-theme="dark"] .not-found .globe { --trail: #ff7376; }
 .globe:active { cursor: grabbing; }
 
 .access-card .globe-stage {
