@@ -291,3 +291,16 @@
     font-weight: 600;
   }
 }
+
+/* Reserve space for longer topic labels when two cards share a row. */
+@media (min-width: 1001px) {
+  .state-trends-layout .state-bar {
+    grid-template-columns: minmax(12rem, 1fr) minmax(2rem, 1.3fr) 6ch;
+  }
+}
+@media (max-width: 520px) {
+  .state-trends-layout .state-reference .chart-table th:first-child { min-width: 8rem; }
+  .state-trends-layout .state-reference .chart-table :is(th, td) { padding-inline: 5px; }
+  .state-trends-layout .state-rank-table .chart-table :is(th, td) { min-width: 0; }
+  .state-trends-layout .state-rank-table .chart-table th:first-child { min-width: 0; }
+}
