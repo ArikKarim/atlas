@@ -3364,3 +3364,23 @@ footer #changelog-link[aria-current="page"] {
   .docs-features { gap: 18px; }
   .docs-question > h2 { padding-block: 4px 8px; }
 }
+
+/* Stack the focus-area labels and explanations before long words collide. */
+@media (max-width: 600px) {
+  #docs-focus .reference-table,
+  #docs-focus .reference-table :is(tbody, tr, th, td) {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+  #docs-focus .reference-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  #docs-focus .reference-table tbody th { border-bottom: 0; padding-bottom: 0; }
+  #docs-focus .reference-table tbody td { padding-top: 4px; }
+}

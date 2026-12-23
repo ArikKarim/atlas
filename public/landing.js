@@ -13,10 +13,13 @@ export function mountLanding(main) {
           <a class="plain" href="${pageUrl("state")}" data-view-link="state">Explore States <span aria-hidden="true">→</span></a>
         </div>
       </div>
-      <canvas class="globe" tabindex="0" role="img"
-        aria-label="ASCII globe. Drag or use arrow keys to rotate. Press space to pause or resume."></canvas>
+      <div class="globe-stage">
+        <canvas class="globe" tabindex="0" role="img"
+          aria-label="ASCII globe. Drag or use arrow keys to rotate. Press space to pause or resume."></canvas>
+        <canvas class="flight" aria-hidden="true"></canvas>
+      </div>
     </div>`;
-  return animateGlobe(main.querySelector("canvas"));
+  return animateGlobe(main.querySelector(".globe"), main.querySelector(".flight"));
 }
 
 // Unit vectors keep the island marks and traveling dots on the same sphere.
@@ -27,14 +30,22 @@ function unit([lon, lat]) {
 }
 const islandPoints = islands.map(unit);
 
-// The short great-circle path between two cities, sampled at equal angles.
-function route(from, to) {
-  const a = unit(from), b = unit(to);
-  const angle = Math.acos(a.reduce((sum, v, i) => sum + v * b[i], 0));
-  return Array.from({ length: 121 }, (_, i) => {
-    const t = angle * i / 120;
-    return a.map((v, j) => (v * Math.sin(angle - t) + b[j] * Math.sin(t)) / Math.sin(angle));
-  });
+// Fix the outward direction at launch. The endpoints continue to rotate
+// with the sphere while the midpoint clears the silhouette by 16%.
+function route(a, b) {
+  const dx = b.x - a.x, dy = b.y - a.y;
+  const side = Math.sign(a.x * dy - a.y * dx) || 1;
+  const length = Math.hypot(dx, dy);
+  return { start: a.xyz, end: b.xyz, nx: side * dy / length, ny: -side * dx / length };
+}
+
+function arcPoint(a, b, path, t) {
+  const u = 1 - t;
+  const lift = 4 * t * u;
+  return [
+    u * a[0] + t * b[0] + lift * (1.16 * path.nx - (a[0] + b[0]) / 2),
+    u * a[1] + t * b[1] + lift * (1.16 * path.ny - (a[1] + b[1]) / 2),
+  ];
 }
 
 // Sample the same half-degree land mask used by the ASCII renderer.
@@ -60,16 +71,17 @@ function randomRoute(longitude, tilt) {
     const point = [col / 2 - 179.75, 89.75 - row / 2];
     const xyz = unit(point);
     const [x, y, z] = now(xyz);
-    if (z > .36 && arrival(xyz)[2] > .36) candidates.push({ point, x, y });
+    if (z > .36 && arrival(xyz)[2] > .36) candidates.push({ xyz, x, y });
   }
   let best = 0, pair;
   for (const a of candidates) {
     for (const b of candidates) {
       const distance = Math.hypot(a.x - b.x, a.y - b.y);
-      if (distance > .7 && distance < 1.55) return route(a.point, b.point);
+      const clearance = Math.abs(a.x * b.y - a.y * b.x);
+      if (distance > .8 && distance < 1.5 && clearance > .35) return route(a, b);
       if (distance > best) {
         best = distance;
-        pair = [a.point, b.point];
+        pair = [a, b];
       }
     }
   }
@@ -85,7 +97,7 @@ function camera(longitude, tilt) {
   };
 }
 
-function animateGlobe(canvas) {
+function animateGlobe(canvas, overlay) {
   const ctx = canvas.getContext("2d");
   if (!ctx) return () => {};
   const motion = matchMedia("(prefers-reduced-motion: reduce)");
@@ -99,6 +111,8 @@ function animateGlobe(canvas) {
     if (!size) return;
     const pixels = Math.round(size * Math.min(devicePixelRatio, 2));
     if (canvas.width !== pixels) canvas.width = canvas.height = pixels;
+    const extent = Math.round(pixels * 1.32);
+    if (overlay.width !== extent) overlay.width = overlay.height = extent;
     const count = Math.max(30, Math.min(54, Math.round(size / 9)));
     const step = pixels / count;
     ctx.font = step + 'px "Courier New", monospace';
@@ -146,52 +160,82 @@ function animateGlobe(canvas) {
       if (z > 0) ctx.fillText(".", x * radius, y * radius + baseline);
     }
 
-    // Keep the trail and impact anchored to the rotating surface.
-    if (path && !motion.matches) {
-      ctx.fillStyle = ctx.strokeStyle = getComputedStyle(canvas).getPropertyValue("--trail");
-      const t = elapsed / travel;
-      const head = t * 120;
-      const dot = scale * Math.min(3.5, Math.max(2.5, canvas.clientWidth / 135));
-      for (let i = 12; i >= 0; i--) {
-        const index = head - i * 2.5;
-        if (index < 0 || index >= 120) continue;
-        const k = Math.floor(index);
-        const p = path[k].map((v, j) => v + (path[k + 1][j] - v) * (index - k));
-        const [x, y, z] = view(p);
-        if (z <= 0) continue;
-        const lift = 1 + .065 * Math.sin(Math.PI * index / 120);
-        ctx.globalAlpha = Math.min(1, t * 10, z * 6) * (1 - i / 13);
-        ctx.beginPath();
-        ctx.arc(x * radius * lift, y * radius * lift, i ? dot * .44 : dot, 0, 2 * Math.PI);
-        ctx.fill();
-      }
-      const age = (elapsed - travel) / ripple;
-      if (age >= 0 && age < 1) {
-        const [x, y, z] = view(path[120]);
-        if (z > 0) {
-          ctx.translate(x * radius, y * radius);
-          ctx.globalAlpha = 1 - age;
-          ctx.beginPath();
-          ctx.arc(0, 0, dot, 0, 2 * Math.PI);
-          ctx.fill();
-          ctx.lineWidth = 1.5 * scale;
-          for (const delay of [0, .23]) {
-            const phase = (age - delay) / (1 - delay);
-            if (phase < 0) continue;
-            const r = dot + radius * .14 * (1 - (1 - phase) ** 2);
-            ctx.globalAlpha = .9 * (1 - phase);
-            ctx.beginPath();
-            ctx.ellipse(0, 0, r * z, r, Math.atan2(y, x), 0, 2 * Math.PI);
-            ctx.stroke();
-          }
-        }
+    ctx.restore();
+  }
+
+  // A separate transparent layer lets the arc extend beyond the map without
+  // enlarging the drag target. Draw it at the display's refresh rate.
+  function drawFlight() {
+    const pen = overlay.getContext("2d");
+    if (!pen) return;
+    const size = overlay.width, radius = canvas.width / 2;
+    pen.clearRect(0, 0, size, size);
+    if (!path || motion.matches || drag) return;
+    const view = camera(longitude, tilt);
+    const a = view(path.start), b = view(path.end);
+    if (a[2] <= 0 || b[2] <= 0) return;
+    const scale = canvas.width / canvas.clientWidth;
+    const dot = scale * Math.max(2.6, Math.min(3.8, canvas.clientWidth / 115));
+    const color = getComputedStyle(canvas).getPropertyValue("--trail").trim();
+    pen.save();
+    pen.translate(size / 2, size / 2);
+    pen.fillStyle = pen.strokeStyle = color;
+    pen.lineCap = "round";
+
+    // Smooth acceleration at takeoff and a tapered wake that catches up
+    // with the head when it touches down.
+    const time = elapsed / travel;
+    const progress = t => t - .32 * Math.sin(2 * Math.PI * t) / (2 * Math.PI);
+    const point = t => arcPoint(a, b, path, progress(Math.max(0, Math.min(1, t))));
+    const [x, y] = point(time);
+    const age = (elapsed - travel) / ripple;
+    const alpha = Math.max(0, Math.min(1, time * 12, 1 - age));
+    if (time < 1.26) {
+      let previous = point(time - .26);
+      for (let i = 1; i <= 48; i++) {
+        const weight = i / 48;
+        const next = point(time - .26 * (1 - weight));
+        pen.globalAlpha = alpha * weight ** 1.5;
+        pen.lineWidth = dot * (.16 + .65 * weight);
+        pen.beginPath();
+        pen.moveTo(previous[0] * radius, previous[1] * radius);
+        pen.lineTo(next[0] * radius, next[1] * radius);
+        pen.stroke();
+        previous = next;
       }
     }
-    ctx.restore();
+
+    pen.translate(x * radius, y * radius);
+    pen.globalAlpha = alpha;
+    pen.shadowColor = color;
+    pen.shadowBlur = 2.4 * dot;
+    pen.beginPath();
+    pen.arc(0, 0, dot, 0, 2 * Math.PI);
+    pen.fill();
+    pen.shadowBlur = 0;
+    pen.fillStyle = "#fff";
+    pen.beginPath();
+    pen.arc(0, 0, dot * .42, 0, 2 * Math.PI);
+    pen.fill();
+
+    if (age >= 0 && age < 1) {
+      pen.lineWidth = 1.4 * scale;
+      for (const delay of [0, .23]) {
+        const phase = (age - delay) / (1 - delay);
+        if (phase < 0) continue;
+        const r = dot + radius * .14 * (1 - (1 - phase) ** 2);
+        pen.globalAlpha = .9 * (1 - phase);
+        pen.beginPath();
+        pen.ellipse(0, 0, r * b[2], r, Math.atan2(b[1], b[0]), 0, 2 * Math.PI);
+        pen.stroke();
+      }
+    }
+    pen.restore();
   }
 
   function advance(dt) {
     elapsed += dt;
+    if (Math.abs(velocity - speed) > 12) return;
     if (elapsed >= travel + ripple + .1 || !path) {
       elapsed = 0;
       path = randomRoute(longitude, tilt);
@@ -215,6 +259,7 @@ function animateGlobe(canvas) {
       ctx.fillText(continents, size / 2, y);
     }
     details(size);
+    drawFlight();
   }
 
   function rotate(dx, dy) {
@@ -224,14 +269,17 @@ function animateGlobe(canvas) {
       project();
     } else draw();
   }
+  let lastMap = 0;
   function tick(now) {
     const dt = Math.min(.08, (now - last) / 1000);
-    if (dt >= 1/30) {
-      velocity += (speed - velocity) * (1 - Math.exp(-3 * dt));
-      advance(dt);
-      rotate(velocity * dt, 0);
-      last = now;
-    }
+    last = now;
+    velocity += (speed - velocity) * (1 - Math.exp(-3 * dt));
+    longitude = (longitude + velocity * dt) % 360;
+    advance(dt);
+    if (now - lastMap >= 32) {
+      draw();
+      lastMap = now;
+    } else drawFlight();
     frame = requestAnimationFrame(tick);
   }
   function schedule() {
@@ -244,6 +292,7 @@ function animateGlobe(canvas) {
     if (drag || e.button !== 0) return;
     canvas.setPointerCapture(e.pointerId);
     drag = e;
+    drawFlight();
     velocity = speed;
     schedule();
   };
