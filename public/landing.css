@@ -62,14 +62,15 @@ html { scrollbar-gutter: stable; }
   align-items: center;
   gap: clamp(12px, 2.4vw, 40px) !important;
 }
-#atlas-app > header nav button {
+#atlas-app > header nav a { text-decoration: none; }
+#atlas-app > header nav :is(button, a) {
   font: inherit;
   padding: 10px 0 !important;
   border: 0;
   color: inherit;
   background: transparent;
 }
-#atlas-app > header nav button:is(:hover, [aria-selected="true"]) {
+#atlas-app > header nav :is(button, a):is(:hover, [aria-selected="true"]) {
   text-decoration: underline;
   text-underline-offset: .35em;
   text-decoration-thickness: 1px;

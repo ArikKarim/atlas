@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <base href="/atlas/" />
+    <meta name="robots" content="noindex" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Page not found · Atlas</title>
+    <link id="favicon" rel="icon" type="image/x-icon" href="./favicon.ico" />
+    <script>
+      try {
+        const t = localStorage.getItem("atlas-theme");
+        document.documentElement.dataset.theme =
+          t === "dark" || t === "light"
+            ? t
+            : matchMedia("(prefers-color-scheme: dark)").matches
+              ? "dark"
+              : "light";
+      } catch {
+        document.documentElement.dataset.theme = matchMedia(
+          "(prefers-color-scheme: dark)",
+        ).matches
+          ? "dark"
+          : "light";
+      }
+      document.getElementById("favicon").href =
+        document.documentElement.dataset.theme === "dark"
+          ? "./favicon-dark.ico"
+          : "./favicon.ico";
+    </script>
+    <link rel="preload" href="./fonts/LibreBaskerville-Italic.ttf" as="font" type="font/ttf" crossorigin />
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="./landing.css" />
+    <link rel="stylesheet" href="./ascii/globe.css" />
+  </head>
+  <body>
+    <div id="atlas-app" class="is-home">
+      <header>
+        <a class="brand" href="./" aria-label="Atlas home"><i>Atlas</i></a>
+        <nav class="view-tabs" aria-label="Atlas views">
+          <a href="./federal/">Federal</a>
+          <a href="./states/">State</a>
+          <a href="./docs/">Docs</a>
+        </nav>
+        <button
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-label="Toggle dark mode"
+          aria-pressed="false"
+        >
+          <svg
+            class="theme-icon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.7"
+            aria-hidden="true"
+          >
+            <path d="M20.5 13a8.5 8.5 0 0 1-9.5-9.5A8.5 8.5 0 1 0 20.5 13Z" />
+          </svg>
+        </button>
+      </header>
+      <main id="main">
+        <div class="landing">
+          <div>
+            <h1>404</h1>
+            <p class="tagline">Off the map.</p>
+            <p>We couldn’t find this page in Atlas.</p>
+            <div class="landing-links">
+              <a class="plain" href="./">Back to Atlas <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+          <div class="globe-stage" hidden></div>
+        </div>
+      </main>
+      <footer>
+        <a class="atlas-credit" href="https://arikkarim.com/">© 2026 Arik Karim</a>
+        <a id="changelog-link" href="./changelog/">Changelog</a>
+      </footer>
+    </div>
+    <script type="module">
+      import { initializeTheme } from "./theme.js";
+      import { mountGlobe } from "./ascii/globe.js";
+
+      initializeTheme();
+      mountGlobe(document.querySelector(".globe-stage"));
+    </script>
+  </body>
+</html>
