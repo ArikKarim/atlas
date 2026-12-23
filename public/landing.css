@@ -1,30 +1,54 @@
+@font-face {
+  font-family: "Libre Baskerville";
+  src: url("./fonts/LibreBaskerville-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Keep the same horizontal space when a tracker adds a scrollbar. */
+html { scrollbar-gutter: stable; }
+
+#atlas-app {
+  --page-width: min(86%, 1480px);
+}
+
 #atlas-app > header {
-  gap: clamp(12px, 2vw, 40px);
-  padding: 0 max(4vw, (100% - 1480px) / 2);
-  min-height: clamp(76px, 7vw, 138px);
+  width: var(--page-width);
+  margin-inline: auto;
+  padding: 0;
+  min-height: clamp(76px, 6.5vw, 112px);
+  gap: clamp(16px, 2vw, 36px);
   background: transparent;
   border: 0;
   flex-wrap: nowrap;
-  font-size: clamp(16px, 1.3vw, 25px);
+  font-size: clamp(16px, 1.18vw, 20px);
 }
+
 #atlas-app .brand {
   color: inherit;
   white-space: nowrap;
-  font-weight: 400;
-  font-size: 1.05em;
+  font: inherit;
   letter-spacing: normal;
   text-transform: uppercase;
 }
-#atlas-app .brand i {
-  font: italic 1.22em "Times New Roman", serif;
+
+#atlas-app .brand i,
+.landing h1,
+.access-card h1 {
+  font-family: "Libre Baskerville", Georgia, serif;
+  font-style: italic;
+  font-weight: 400;
   text-transform: none;
 }
+#atlas-app .brand i { font-size: 1.22em; }
+
 #atlas-app > header nav {
   order: 0;
   margin-left: auto;
   flex: none;
   align-items: center;
-  gap: clamp(10px, 2.4vw, 48px) !important;
+  gap: clamp(12px, 2.4vw, 40px) !important;
 }
 #atlas-app > header nav button {
   font: inherit;
@@ -38,76 +62,85 @@
   text-underline-offset: .35em;
   text-decoration-thickness: 1px;
 }
+
 #atlas-app > header .theme-toggle {
   margin: 0;
+  padding: 8px;
   width: 40px;
   height: 40px;
   color: inherit;
+  border: 0;
+  background: none;
 }
-#atlas-app > header .theme-icon { width: 100%; height: 100%; max-width: 24px; }
+#atlas-app > header .theme-toggle:hover { color: var(--muted); }
+#atlas-app > header .theme-icon { width: 1.2em; height: 1.2em; }
 
 #atlas-app.is-home {
-  --header-height: clamp(84px, 8vw, 156px);
+  display: flex;
+  flex-direction: column;
+  min-height: 100svh;
   background: #f3f2ea;
   color: #232626;
-  min-height: 100svh;
 }
 [data-theme="dark"] #atlas-app.is-home {
   background: #181818;
   color: #fafafa;
 }
-#atlas-app.is-home > header {
-  min-height: var(--header-height);
-  padding-inline: max(6vw, (100% - min(77vw, 1480px)) / 2);
-}
-.is-home > footer, .is-home > .notice { display: none; }
+
+.is-home > .notice { display: none; }
 .is-home main {
   display: grid;
   align-items: center;
-  width: min(77vw, 1480px);
-  min-height: calc(100svh - var(--header-height));
-  padding: 2rem 0 max(2rem, min(var(--header-height), 14svh));
+  flex: 1;
+  width: var(--page-width);
+  min-height: 0;
+  margin: 0 auto;
+  padding: clamp(32px, 6svh, 80px) 0 clamp(40px, 9svh, 112px);
 }
+.is-home > footer {
+  width: var(--page-width);
+  margin-inline: auto;
+  padding-inline: 0;
+}
+
 .landing {
   display: grid;
-  grid-template-columns: 1fr 33%;
+  grid-template-columns: minmax(0, 1fr) 34%;
   align-items: center;
-  gap: 4%;
-  font-size: clamp(16px, 1.3vw, 25px);
+  gap: 5%;
+  font-size: clamp(16px, 1.28vw, 22px);
 }
 .landing h1 {
-  font: italic clamp(100px, 8.5vw, 164px)/.9 "Times New Roman", serif;
+  font-size: clamp(84px, 7.6vw, 140px);
+  line-height: 1.1;
   letter-spacing: -.045em;
-  margin: 0 0 .4em -.045em;
+  margin: 0 0 .3em -.025em;
 }
 .landing p { margin: 0; }
 .landing .tagline {
-  font-size: clamp(36px, 3.15vw, 61px);
-  line-height: 1.15;
-  margin-bottom: .58em;
+  font-size: clamp(34px, 3vw, 54px);
+  line-height: 1.18;
+  margin-bottom: .45em;
 }
 .landing-links {
   display: flex;
-  gap: 1em;
-  margin-top: 2.4em;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: clamp(24px, 2.35vw, 40px);
 }
-.landing-links a {
+.landing-links .plain {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: .4em;
+  gap: .6em;
+  min-height: 44px;
+  padding: .72em 1.15em;
+  font-size: clamp(15px, 1vw, 17px);
+  font-weight: 500;
   text-decoration: none;
-  text-transform: uppercase;
-  padding: 1.08em 1.36em;
-  background: #181818;
-  color: #fff;
-  border-radius: .32em;
-  white-space: nowrap;
 }
-.landing-links a + a { background: #cdccc6; color: #181818; }
-[data-theme="dark"] .landing-links a { background: #d9d9d9; color: #181818; }
-[data-theme="dark"] .landing-links a + a { background: #3c3c3c; color: #fff; }
-.landing-links a:hover { opacity: .8; }
+.landing-links .plain span { font-size: 1.15em; line-height: 1; }
+
 .globe {
   display: block;
   width: 100%;
@@ -120,31 +153,29 @@
 }
 [data-theme="dark"] .globe { color: #c6c6c3; background: #ffffff04; }
 .globe:active { cursor: grabbing; }
-@media (max-width: 1100px) {
-  #atlas-app.is-home > header { padding-inline: 6%; }
-  .is-home main { width: 88%; }
-  .landing-links { font-size: 14px; }
-}
+
 @media (max-width: 760px) {
+  #atlas-app { --page-width: 90%; }
   #atlas-app .brand span { display: none; }
-  #atlas-app .brand i { font-size: 26px; }
-  #atlas-app > header { font-size: 15px; gap: 10px; }
+  #atlas-app .brand i { font-size: 22px; }
+  #atlas-app > header { font-size: 15px; gap: 10px; min-height: 68px; }
   #atlas-app > header nav { gap: 4vw !important; }
-  #atlas-app > header .theme-toggle { width: 32px; }
+  #atlas-app > header .theme-toggle { padding: 6px; width: 32px; }
+  .is-home main { padding-block: 28px 36px; }
   .landing {
     grid-template-columns: 100%;
     text-align: center;
-    gap: 40px;
+    gap: clamp(28px, 5svh, 48px);
   }
-  .landing h1 { font-size: clamp(84px, 18vw, 110px); margin-bottom: .28em; }
-  .landing .tagline { font-size: clamp(28px, 7vw, 38px); }
+  .landing h1 { font-size: clamp(72px, 17vw, 100px); margin-bottom: .25em; }
+  .landing .tagline { font-size: clamp(28px, 7vw, 36px); }
   .landing p { max-width: 25em; margin-inline: auto; }
-  .landing-links { justify-content: center; margin-top: 2em; gap: .7em; font-size: clamp(11px, 3.35vw, 15px); }
-  .landing-links a { padding: 1.2em .85em; }
-  .globe { width: min(68vw, 300px); margin: auto; }
-  .is-home main { padding-block: 2rem; }
+  .landing-links { justify-content: center; gap: 10px; }
+  .landing-links .plain { font-size: 14px; padding-inline: .8em; gap: .35em; }
+  .globe { width: min(66vw, 33svh, 300px); margin: auto; }
 }
-@media (max-width: 355px) {
+@media (max-width: 370px) {
   #atlas-app > header { font-size: 13px; gap: 6px; }
-  .landing-links a { padding-inline: .6em; }
+  #atlas-app .brand i { font-size: 19px; }
+  .landing-links .plain { font-size: 13px; padding-inline: .5em; }
 }
