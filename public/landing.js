@@ -37,20 +37,44 @@ function route(from, to) {
   });
 }
 
-const routes = [
-  route([-77,39], [-.13,51.5]),       // Washington to London
-  route([-43,-23], [3.4,6.5]),        // Rio to Lagos
-  route([-122.4,37.8], [-157.86,21.3]), // San Francisco to Honolulu
-  route([2.35,48.86], [55.3,25.2]),  // Paris to Dubai
-  route([-99.1,19.4], [-74,40.7]),   // Mexico City to New York
-  route([36.8,-1.3], [77.2,28.6]),   // Nairobi to Delhi
-  route([104,1.3], [151.2,-33.9]),   // Singapore to Sydney
-  route([139.7,35.7], [-157.86,21.3]), // Tokyo to Honolulu
-  route([-70.7,-33.4], [-74.1,4.7]), // Santiago to Bogotá
-  route([126.98,37.56], [100.5,13.75]), // Seoul to Bangkok
-  route([-18,14.7], [12.5,41.9]),    // Dakar to Rome
-  route([174.8,-36.8], [-171.8,-13.8]), // Auckland to Apia
-];
+// Sample the same half-degree land mask used by the ASCII renderer.
+function onLand(row, column) {
+  const bit = row * 720 + ((column + 720) % 720);
+  return Boolean(land.charCodeAt(bit >> 3) & (128 >> (bit & 7)));
+}
+
+const speed = 6;
+const travel = 2.6;
+const ripple = .85;
+
+function randomRoute(longitude, tilt) {
+  const now = camera(longitude, tilt);
+  const arrival = camera(longitude + speed * (travel + ripple), tilt);
+  const candidates = [];
+  // Favor inland cells so the dot reads as landing on land even on a small grid.
+  for (let i = 0; i < 1800 && candidates.length < 36; i++) {
+    const row = 16 + Math.floor(Math.random() * 328);
+    const col = Math.floor(Math.random() * 720);
+    if (!onLand(row, col) || !onLand(row - 4, col) || !onLand(row + 4, col) ||
+        !onLand(row, col - 5) || !onLand(row, col + 5)) continue;
+    const point = [col / 2 - 179.75, 89.75 - row / 2];
+    const xyz = unit(point);
+    const [x, y, z] = now(xyz);
+    if (z > .36 && arrival(xyz)[2] > .36) candidates.push({ point, x, y });
+  }
+  let best = 0, pair;
+  for (const a of candidates) {
+    for (const b of candidates) {
+      const distance = Math.hypot(a.x - b.x, a.y - b.y);
+      if (distance > .7 && distance < 1.55) return route(a.point, b.point);
+      if (distance > best) {
+        best = distance;
+        pair = [a.point, b.point];
+      }
+    }
+  }
+  return pair && route(...pair);
+}
 
 function camera(longitude, tilt) {
   const sin = Math.sin(longitude * radians), cos = Math.cos(longitude * radians);
@@ -65,7 +89,6 @@ function animateGlobe(canvas) {
   const ctx = canvas.getContext("2d");
   if (!ctx) return () => {};
   const motion = matchMedia("(prefers-reduced-motion: reduce)");
-  const speed = 5;
   let paused = motion.matches, longitude = -42, tilt = 19, velocity = speed;
   let drag, frame, last = 0, rows = [];
 
@@ -94,14 +117,14 @@ function animateGlobe(canvas) {
         const latitude = Math.asin(y*cos + z*sin) / radians;
         const offset = Math.atan2(x, z*cos - y*sin) / radians;
         const row = Math.max(0, Math.min(359, Math.floor(2 * (90 - latitude))));
-        cells.push({ row: row * 720, offset, glyph: z > .8 ? "@" : z > .52 ? "0" : z > .27 ? "o" : "+" });
+        cells.push({ row, offset, glyph: z > .8 ? "@" : z > .52 ? "0" : z > .27 ? "o" : "+" });
       }
       rows.push({ cells, y: (i + .5) * step });
     }
     draw();
   }
 
-  let elapsed = 0, active = 0;
+  let elapsed = 0, path = randomRoute(longitude, tilt);
 
   function details(size) {
     const view = camera(longitude, tilt);
@@ -123,26 +146,45 @@ function animateGlobe(canvas) {
       if (z > 0) ctx.fillText(".", x * radius, y * radius + baseline);
     }
 
-    // One quiet, fading trail at a time. Choose a visible route between passes.
-    const path = routes[active];
-    const phase = elapsed / 3.6;
-    if (phase < 1 && !motion.matches && view(path[0])[2] > 0 && view(path[120])[2] > 0) {
-      ctx.fillStyle = getComputedStyle(canvas).getPropertyValue("--trail");
-      const head = phase * 120;
-      const fade = Math.min(1, phase * 8, (1 - phase) * 8);
+    // Keep the trail and impact anchored to the rotating surface.
+    if (path && !motion.matches) {
+      ctx.fillStyle = ctx.strokeStyle = getComputedStyle(canvas).getPropertyValue("--trail");
+      const t = elapsed / travel;
+      const head = t * 120;
+      const dot = scale * Math.min(3.5, Math.max(2.5, canvas.clientWidth / 135));
       for (let i = 12; i >= 0; i--) {
         const index = head - i * 2.5;
-        if (index < 0) continue;
+        if (index < 0 || index >= 120) continue;
         const k = Math.floor(index);
-        const p = path[k].map((v, j) => v + (path[k+1][j] - v) * (index - k));
+        const p = path[k].map((v, j) => v + (path[k + 1][j] - v) * (index - k));
         const [x, y, z] = view(p);
         if (z <= 0) continue;
         const lift = 1 + .065 * Math.sin(Math.PI * index / 120);
-        const px = x * radius * lift, py = y * radius * lift;
-        ctx.globalAlpha = fade * Math.min(1, z * 6) * (1 - i / 13);
+        ctx.globalAlpha = Math.min(1, t * 10, z * 6) * (1 - i / 13);
         ctx.beginPath();
-        ctx.arc(px, py, scale * (i ? 1.3 : 3), 0, 2 * Math.PI);
+        ctx.arc(x * radius * lift, y * radius * lift, i ? dot * .44 : dot, 0, 2 * Math.PI);
         ctx.fill();
+      }
+      const age = (elapsed - travel) / ripple;
+      if (age >= 0 && age < 1) {
+        const [x, y, z] = view(path[120]);
+        if (z > 0) {
+          ctx.translate(x * radius, y * radius);
+          ctx.globalAlpha = 1 - age;
+          ctx.beginPath();
+          ctx.arc(0, 0, dot, 0, 2 * Math.PI);
+          ctx.fill();
+          ctx.lineWidth = 1.5 * scale;
+          for (const delay of [0, .23]) {
+            const phase = (age - delay) / (1 - delay);
+            if (phase < 0) continue;
+            const r = dot + radius * .14 * (1 - (1 - phase) ** 2);
+            ctx.globalAlpha = .9 * (1 - phase);
+            ctx.beginPath();
+            ctx.ellipse(0, 0, r * z, r, Math.atan2(y, x), 0, 2 * Math.PI);
+            ctx.stroke();
+          }
+        }
       }
     }
     ctx.restore();
@@ -150,16 +192,9 @@ function animateGlobe(canvas) {
 
   function advance(dt) {
     elapsed += dt;
-    if (elapsed < 4) return;
-    elapsed = 0;
-    const view = camera(longitude, tilt);
-    for (let i = 1; i <= routes.length; i++) {
-      const next = (active + i) % routes.length;
-      const path = routes[next];
-      if (view(path[0])[2] > .28 && view(path[120])[2] > .28) {
-        active = next;
-        return;
-      }
+    if (elapsed >= travel + ripple + .1 || !path) {
+      elapsed = 0;
+      path = randomRoute(longitude, tilt);
     }
   }
 
@@ -170,8 +205,7 @@ function animateGlobe(canvas) {
     for (const { cells, y } of rows) {
       let continents = "", ocean = "";
       for (const { row, offset, glyph } of cells) {
-        const bit = row + Math.floor(2 * ((longitude + offset + 540) % 360));
-        const solid = land.charCodeAt(bit >> 3) & (128 >> (bit & 7));
+        const solid = onLand(row, Math.floor(2 * ((longitude + offset + 540) % 360)));
         continents += solid ? glyph : " ";
         ocean += solid ? " " : ":";
       }
@@ -225,6 +259,7 @@ function animateGlobe(canvas) {
     if (drag?.pointerId !== e.pointerId) return;
     if (e.timeStamp - drag.timeStamp > 100) velocity = speed;
     drag = null;
+    path = null;
     schedule();
   };
   canvas.onkeydown = e => {

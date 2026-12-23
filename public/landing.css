@@ -10,6 +10,8 @@
 html { scrollbar-gutter: stable; }
 
 #atlas-app {
+  --bar-height: clamp(68px, min(6.5vw, 11svh), 104px);
+  --hero-space: clamp(24px, 6svh, 72px);
   --gutter: clamp(24px, 10vw - 96px, 84px);
   --page-width: min(1600px, 100% - 2 * var(--gutter));
 }
@@ -27,7 +29,7 @@ html { scrollbar-gutter: stable; }
 
 #atlas-app > header {
   padding: 0;
-  min-height: clamp(76px, 6.5vw, 112px);
+  min-height: var(--bar-height);
   gap: clamp(16px, 2vw, 36px);
   background: transparent;
   border: 0;
@@ -96,6 +98,8 @@ html { scrollbar-gutter: stable; }
   color: #fafafa;
 }
 
+/* Match the centers of the nav and footer text around the hero. */
+.is-home > footer { min-height: var(--bar-height); }
 .is-home > .notice { display: none; }
 .is-home main {
   display: grid;
@@ -103,12 +107,12 @@ html { scrollbar-gutter: stable; }
   flex: 1 0 auto;
   min-height: 0;
   margin-block: 0;
-  padding-block: clamp(32px, 6svh, 80px);
+  padding-block: var(--hero-space);
 }
 
 .landing {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) min(34%, 510px);
+  grid-template-columns: minmax(0, 1fr) min(34%, 510px, max(240px, 100svh - 2 * (var(--bar-height) + var(--hero-space))));
   align-items: center;
   gap: 5%;
   font-size: clamp(16px, 1.28vw, 22px);
@@ -117,7 +121,7 @@ html { scrollbar-gutter: stable; }
   font-size: clamp(84px, 7.6vw, 140px);
   line-height: 1.1;
   letter-spacing: -.045em;
-  margin: 0 0 .3em -.025em;
+  margin: 0 0 .3em .07em;
 }
 .landing p { margin: 0; }
 .landing .tagline {
@@ -159,7 +163,7 @@ html { scrollbar-gutter: stable; }
 .globe:active { cursor: grabbing; }
 
 @media (max-width: 760px) {
-  #atlas-app { --page-width: 90%; }
+  #atlas-app { --page-width: 90%; --bar-height: 68px; }
   #atlas-app .brand i { font-size: 22px; }
   #atlas-app > header { font-size: 15px; gap: 10px; min-height: 68px; }
   #atlas-app > header nav { gap: 4vw !important; }
@@ -170,11 +174,11 @@ html { scrollbar-gutter: stable; }
     text-align: center;
     gap: clamp(28px, 5svh, 48px);
   }
-  .landing h1 { font-size: clamp(72px, 17vw, 100px); margin-bottom: .25em; }
+  .landing h1 { font-size: clamp(72px, 17vw, 100px); margin: 0 0 .25em; }
   .landing .tagline { font-size: clamp(28px, 7vw, 36px); }
   .landing p { max-width: 25em; margin-inline: auto; }
   .landing-links { justify-content: center; gap: 10px; }
-  .landing-links .plain { font-size: 14px; padding-inline: .8em; gap: .35em; }
+  .landing-links .plain { min-width: min(44%, 150px); font-size: 14px; padding-inline: .8em; gap: .35em; }
   .globe { width: min(66vw, 33svh, 300px); margin: auto; }
 }
 @media (max-width: 370px) {
