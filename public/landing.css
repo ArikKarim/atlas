@@ -102,6 +102,16 @@ html[data-theme="dark"]:has(#atlas-app.is-home) { background: #181818; }
   min-height: 0;
   margin-block: 0;
 }
+/* On tablets, reserve the gap above the divider once, even when
+   a trends grid is nested inside a state page. */
+@media (min-width: 600px) and (max-width: 1199px) {
+  #atlas-app:not(.is-home) > main { padding-bottom: 30px; }
+  #atlas-app > main :is(.pager, .state-page, .docs-layout, .changelog) {
+    padding-bottom: 0;
+  }
+  #atlas-app > main .overview-grid { margin-bottom: 0; }
+}
+
 #atlas-app > footer,
 .password-gate .access-credit {
   width: var(--page-width);
