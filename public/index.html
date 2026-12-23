@@ -32,6 +32,7 @@
           : "./favicon.ico";
     </script>
     <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="./landing.css" />
     <link rel="stylesheet" href="./state.css" />
   </head>
   <body>
@@ -68,8 +69,8 @@
     </section>
     <div id="atlas-app" hidden>
       <header>
-        <a class="brand" href="./" aria-label="Atlas home"
-          ><span>Atlas</span></a
+        <a class="brand" data-view-link="home" href="./" aria-label="Atlas home"
+          ><i>Atlas</i><span> / Policy Intelligence</span></a
         >
         <nav class="view-tabs" role="tablist" aria-label="Atlas views">
           <button id="federal-tab" role="tab" aria-controls="federal-panel" aria-selected="true" data-view="federal">Federal</button>

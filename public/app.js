@@ -1,3 +1,4 @@
+import { mountLanding } from "./landing.js";
 import {copyLink} from "./copy-link.js";
 import { billUrl, pageUrl } from "./routes.js";
 import { engagementKind } from "./model.js";
@@ -6,7 +7,7 @@ import { renderTracker } from "./tracker-view.js";
 import { stateChartHash, routeState, trackerHash } from "./explore.js";
 import { changelogPage } from "./changelog.js";
 import { docsPage, mountDocs } from "./docs.js";
-let disposeDocs = () => {};
+let disposeView = () => {};
 import { companionStats } from "./companions.js";
 import { patternsHash } from "./chart-export.js";
 import { engagementUrl, engagementDescription } from "./engagement.js";
@@ -123,8 +124,8 @@ function charts() {
   });
 }
 function showView(view, state, push = false) {
-  disposeDocs();
-  disposeDocs = () => {};
+  disposeView();
+  disposeView = () => {};
   if (state) {
     if (view === "tracker") {
       filters = { ...(state.filters || {}) };
@@ -135,6 +136,8 @@ function showView(view, state, push = false) {
     }
   }
 
+  const home = view === "home";
+  $("#atlas-app").classList.toggle("is-home", home);
   const federal = view === "tracker" || view === "charts";
   const stateView = view === "state" || view === "state-trends";
   $("#state-panel").hidden = !stateView;
@@ -143,13 +146,23 @@ function showView(view, state, push = false) {
     const selected = button.dataset.view === view || (federal && button.dataset.view === "federal") || (stateView && button.dataset.view === "states");
     button.setAttribute("aria-selected", String(selected));
     button.tabIndex =
-      selected || (view === "changelog" && button.dataset.view === "federal")
+      selected || ((home || view === "changelog") && button.dataset.view === "federal")
         ? 0
         : -1;
   });
   const changelogLink = document.getElementById("changelog-link");
   if (view === "changelog") changelogLink.setAttribute("aria-current", "page");
   else changelogLink.removeAttribute("aria-current");
+  if (home) {
+    main.removeAttribute("role");
+    main.setAttribute("aria-labelledby", "landing-title");
+    const root = $(".brand").href;
+    if (location.href !== root)
+      history[push ? "pushState" : "replaceState"](null, "", root);
+    disposeView = mountLanding(main);
+    window.scrollTo({ top: 0 });
+    return;
+  }
   main.setAttribute("role", view === "changelog" ? "region" : "tabpanel");
   main.setAttribute(
     "aria-labelledby",
@@ -179,7 +192,7 @@ function showView(view, state, push = false) {
   } else if (view === "docs") {
     main.innerHTML = docsPage({ research, sourceDates });
     if (!state?.section) window.scrollTo({ top: 0 });
-    disposeDocs = mountDocs(main, state?.section);
+    disposeView = mountDocs(main, state?.section);
   } else if (view === "changelog")
     main.innerHTML = changelogPage({
       research,
@@ -220,7 +233,10 @@ for (const button of document.querySelectorAll("[data-view]")) {
 }
 const restore = () => {
   if (dialog.open) dialog.close();
-  const state = routeState(location.href);
+  const root = new URL("./", import.meta.url);
+  const home = !location.hash && !location.search &&
+    (location.pathname === root.pathname || location.pathname === root.pathname + "index.html");
+  const state = home ? { view: "home" } : routeState(location.href);
   const previous = history.state;
   showView(state.view, state);
   if (!state.bill && previous?.atlasFocus) {
