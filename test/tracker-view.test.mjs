@@ -13,7 +13,10 @@ const families = companionStats(bills).families;
 // Minimal view host: replaces child controls on each full render, as the DOM does.
 function trackerHost() {
   let nodes = new Map();
-  const presets = ["all", "engaged", "recent"].map((type) => ({ dataset: { preset: type } }));
+  const presets = ["all", "engaged", "recent", "introduced"].map((type) => ({
+    dataset: { preset: type },
+    setAttribute(key, value) { this[key] = value; },
+  }));
   return {
     set innerHTML(html) { this.html = html; nodes = new Map(); },
     querySelector(selector) {
@@ -67,11 +70,13 @@ test("quick views rebuild the tracker after a Trends selection", (t) => {
   const previous = globalThis.history;
   globalThis.history = { replaceState() {} };
   t.after(() => { if (previous === undefined) delete globalThis.history; else globalThis.history = previous; });
-  for (const [index, expected] of [[0, { size: "50" }], [1, { size: "50", engagement: "recorded" }], [2, { size: "50", recent: "30", sort: "activity" }]]) {
+  for (const [index, expected] of [[0, { size: "50" }], [1, { size: "50", engagement: "recorded" }], [2, { size: "50", recent: "30", sort: "activity" }], [3, { size: "50", introducedWithin: "30", sort: "newest" }]]) {
     const main = trackerHost();
     let state, page;
     renderTracker({ main, bills, families, filters: { sponsor: "Young (R-IN)", chamber: "Senate", returnChart: "senate-sponsors", size: "50" }, badge: () => "", onState: (value, number) => { state = { ...value }; page = number; }, onChart() {} });
+    assert.ok(main.presets.every(button => button["aria-pressed"] === "false"));
     main.presets[index].onclick();
+    main.presets.forEach((button, i) => assert.equal(button["aria-pressed"], String(i === index)));
     assert.deepEqual(state, expected);
     assert.equal(page, 1);
     assert.equal(main.querySelector("#chart-return").innerHTML, "");
