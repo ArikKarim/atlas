@@ -255,7 +255,6 @@ function animateGlobe(canvas, overlay) {
 
   function advance(dt) {
     elapsed += dt;
-    if (Math.abs(velocity - speed) > 12) return;
     if (elapsed >= travel + ripple + .1 || !path) {
       elapsed = 0;
       path = randomRoute(longitude, tilt);
@@ -293,10 +292,13 @@ function animateGlobe(canvas, overlay) {
   function tick(now) {
     const dt = Math.min(.08, (now - last) / 1000);
     last = now;
-    velocity += (speed - velocity) * (1 - Math.exp(-3 * dt));
-    longitude = (longitude + velocity * dt) % 360;
+    // Dragging controls the map, but the flight and ripple keep their clock.
+    if (!drag) {
+      velocity += (speed - velocity) * (1 - Math.exp(-3 * dt));
+      longitude = (longitude + velocity * dt) % 360;
+    }
     advance(dt);
-    if (now - lastMap >= 32) {
+    if (!drag && now - lastMap >= 32) {
       draw();
       lastMap = now;
     } else drawFlight();
@@ -304,7 +306,7 @@ function animateGlobe(canvas, overlay) {
   }
   function schedule() {
     cancelAnimationFrame(frame);
-    if (paused || drag || document.hidden) return;
+    if (paused || document.hidden) return;
     last = performance.now();
     frame = requestAnimationFrame(tick);
   }
@@ -312,9 +314,7 @@ function animateGlobe(canvas, overlay) {
     if (drag || e.button !== 0) return;
     canvas.setPointerCapture(e.pointerId);
     drag = e;
-    drawFlight();
     velocity = speed;
-    schedule();
   };
   canvas.onpointermove = e => {
     if (drag?.pointerId !== e.pointerId) return;
@@ -328,8 +328,6 @@ function animateGlobe(canvas, overlay) {
     if (drag?.pointerId !== e.pointerId) return;
     if (e.timeStamp - drag.timeStamp > 100) velocity = speed;
     drag = null;
-    // Continue the same flight after a drag, including a far-side impact.
-    schedule();
   };
   canvas.onkeydown = e => {
     if (e.key === " ") {
