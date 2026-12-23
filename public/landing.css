@@ -288,6 +288,8 @@ html[data-theme="dark"]:has(#atlas-app.is-home) { background: #181818; }
   border-color: var(--accent);
   box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 12%, transparent);
 }
+.access-entry:has([aria-invalid="true"]) + .access-error { color: #b42318; }
+[data-theme="dark"] .access-entry:has([aria-invalid="true"]) + .access-error { color: #ff8585; }
 .access-entry > svg { flex: none; }
 .access-entry input {
   min-width: 0;
