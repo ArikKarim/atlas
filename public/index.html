@@ -34,6 +34,7 @@
     <link rel="preload" href="./fonts/LibreBaskerville-Italic.ttf" as="font" type="font/ttf" crossorigin />
     <link rel="stylesheet" href="./style.css" />
     <link rel="stylesheet" href="./landing.css" />
+    <link rel="stylesheet" href="./ascii/globe.css" />
     <link rel="stylesheet" href="./state.css" />
   </head>
   <body>
@@ -43,11 +44,7 @@
       aria-labelledby="access-title"
     >
       <div class="access-card">
-        <div class="globe-stage" hidden>
-          <canvas class="globe" tabindex="0" role="img"
-            aria-label="ASCII globe. Drag or use arrow keys to rotate. Press space to pause or resume."></canvas>
-          <canvas class="flight" aria-hidden="true"></canvas>
-        </div>
+        <div class="globe-stage" hidden></div>
         <h1 id="access-title">Atlas</h1>
 
         <form id="access-form">
@@ -162,6 +159,6 @@
       </dialog>
     </div>
     <script type="module" src="./access.js"></script>
-    <script type="module" src="./gate-globe.js"></script>
+    <script type="module" src="./ascii/gate.js"></script>
   </body>
 </html>

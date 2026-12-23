@@ -10,7 +10,7 @@ import { fileURLToPath } from "node:url";
 
 test("all browser modules parse before publication", async () => {
   const directory = fileURLToPath(new URL("../public/", import.meta.url));
-  for (const file of (await readdir(directory)).filter((name) =>
+  for (const file of (await readdir(directory, { recursive: true })).filter((name) =>
     name.endsWith(".js"),
   )) {
     await promisify(execFile)(process.execPath, [
@@ -24,17 +24,14 @@ test("production asset versions cover the whole module graph and leave bill data
   const target = await mkdtemp(path.join(tmpdir(), "atlas-build-"));
   try {
     const result = await build({ target });
-    for (const name of await readdir(target)) {
+    for (const name of await readdir(target, { recursive: true })) {
       if (!/\.(js|html)$/.test(name)) continue;
       const text = await readFile(path.join(target, name), "utf8");
       for (const match of text.matchAll(
         /['"]\.\/([^'"?]+\.(?:js|css))\?v=([^'"]+)['"]/g,
       )) {
         assert.equal(match[2], result.version, name);
-        assert.ok(
-          (await readdir(target)).includes(match[1]),
-          name + ": " + match[1],
-        );
+        await readFile(path.resolve(target, path.dirname(name), match[1]));
       }
       assert.ok(!/['"]\.\/[^'"?]+\.(?:js|css)['"]/.test(text), name);
     }
@@ -55,19 +52,19 @@ test("changing a dependency invalidates entry points and nested module imports t
     target = path.join(temp, "output");
   const { mkdir } = await import("node:fs/promises");
   try {
-    await mkdir(source);
+    await mkdir(path.join(source, "nested"), { recursive: true });
     await writeFile(
       path.join(source, "index.html"),
       '<script type="module" src="./app.js"></script>',
     );
-    await writeFile(path.join(source, "app.js"), "import './dependency.js';");
+    await writeFile(path.join(source, "app.js"), "import './nested/dependency.js';");
     await writeFile(
-      path.join(source, "dependency.js"),
+      path.join(source, "nested", "dependency.js"),
       "export const value=1;",
     );
     const first = await build({ source, target });
     await writeFile(
-      path.join(source, "dependency.js"),
+      path.join(source, "nested", "dependency.js"),
       "export const value=2;",
     );
     const second = await build({ source, target });

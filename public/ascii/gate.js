@@ -1,11 +1,9 @@
-import { animateGlobe } from "./landing.js";
+import { mountGlobe } from "./globe.js";
 
 // Keep the decoration independent of password validation and session restoration.
 const gate = document.getElementById("password-gate");
 if (gate) {
-  const stage = gate.querySelector(".globe-stage");
-  stage.hidden = false;
-  const stop = animateGlobe(stage.querySelector(".globe"), stage.querySelector(".flight"));
+  const stop = mountGlobe(gate.querySelector(".globe-stage"));
   const removal = new MutationObserver(() => {
     if (gate.isConnected) return;
     removal.disconnect();
