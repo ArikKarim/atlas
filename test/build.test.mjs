@@ -39,6 +39,10 @@ test("production asset versions cover the whole module graph and leave bill data
       await readFile(path.join(target, "bills.json"), "utf8"),
       await readFile(new URL("../public/bills.json", import.meta.url), "utf8"),
     );
+    const missing = await readFile(path.join(target, "404.html"), "utf8");
+    assert.match(missing, /<base href="\/atlas\/"\s*\/>/);
+    assert.ok(missing.includes(`"./ascii/globe.js?v=${result.version}"`));
+    assert.doesNotMatch(missing, /bills\.json|access\.js|app\.js/);
     const again = await build({ target });
     assert.equal(again.version, result.version);
   } finally {
