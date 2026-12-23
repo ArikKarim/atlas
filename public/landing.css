@@ -175,33 +175,6 @@ html[data-theme="dark"]:has(#atlas-app.is-home) { background: #181818; }
 }
 .landing-links .plain span { font-size: 1.15em; line-height: 1; }
 
-.globe-stage {
-  position: relative;
-  /* Center the globe in its column even when height limits its diameter. */
-  width: min(81%, 510px, max(180px, 100svh - 2 * (var(--bar-height) + var(--hero-space))));
-  justify-self: center;
-}
-.flight {
-  position: absolute;
-  inset: -16%;
-  width: 132%;
-  height: 132%;
-  pointer-events: none;
-}
-.globe {
-  --trail: #1563ad;
-  display: block;
-  width: 100%;
-  aspect-ratio: 1;
-  border-radius: 50%;
-  background: radial-gradient(circle at 35% 32%, #00000003, #0000000a 58%, #00000018);
-  color: #484944;
-  touch-action: none;
-  cursor: grab;
-}
-[data-theme="dark"] .globe { --trail: #75c4ff; color: #c6c6c3; background: #ffffff04; }
-.globe:active { cursor: grabbing; }
-
 @media (max-width: 760px) {
   #atlas-app { --page-width: 90%; --bar-height: 68px; }
   #atlas-app .brand i { font-size: 22px; }
@@ -223,7 +196,6 @@ html[data-theme="dark"]:has(#atlas-app.is-home) { background: #181818; }
   .landing .tagline { font-size: clamp(28px, 7vw, 36px); }
   .landing p { max-width: 30em; margin-inline: auto; }
   .landing-links { justify-content: center; gap: 10px; }
-  .globe-stage { width: min(68vw, 36svh, 460px); }
 }
 @media (max-width: 760px) {
   .landing-links .plain { min-width: min(44%, 150px); font-size: 14px; padding-inline: .8em; gap: .35em; }
@@ -241,7 +213,6 @@ html[data-theme="dark"]:has(#atlas-app.is-home) { background: #181818; }
   .landing h1 { font-size: clamp(52px, 10svh, 72px); margin-bottom: .18em; }
   .landing .tagline { font-size: 26px; margin-bottom: .3em; }
   .landing-links { margin-top: 16px; }
-  .globe-stage { width: min(68vw, clamp(150px, 74svh - 268px, 35svh)); }
 }
 
 /* Keep the two columns on landscape phones. */
@@ -268,10 +239,6 @@ html[data-theme="dark"]:has(#atlas-app.is-home) { background: #181818; }
   border: none;
   background: transparent;
   text-align: center;
-}
-.access-card .globe-stage {
-  width: min(65vw, clamp(145px, 32svh, 310px));
-  margin: 0 auto clamp(28px, 5svh, 52px);
 }
 .access-card h1 {
   font-size: clamp(56px, min(17vw, 9svh), 90px);
@@ -331,11 +298,6 @@ html[data-theme="dark"]:has(#atlas-app.is-home) { background: #181818; }
     max-width: 680px;
     grid-template-columns: 35% 1fr;
     column-gap: 8%;
-  }
-  .access-card .globe-stage {
-    width: min(100%, 52svh);
-    grid-row: 1 / 3;
-    margin: auto;
   }
   .access-card h1 { align-self: end; }
 }

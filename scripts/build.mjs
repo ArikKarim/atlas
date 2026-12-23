@@ -10,7 +10,10 @@ export async function build({
 } = {}) {
   const input = source instanceof URL ? fileURLToPath(source) : source;
   const output = target instanceof URL ? fileURLToPath(target) : target;
-  const names = (await readdir(input)).sort();
+  // Keep nested imports in the same cache version on Windows and Linux.
+  const names = (await readdir(input, { recursive: true }))
+    .map(name => name.split(path.sep).join("/"))
+    .sort();
   const assets = [];
   const hash = createHash("sha256");
   for (const name of names.filter((name) => /\.(js|css|html)$/.test(name))) {
