@@ -250,3 +250,17 @@
 @media (max-width: 1000px) {
   .state-trends-layout.overview-grid { columns: 1; }
 }
+
+/* Keep both dropdowns readable and avoid a nested scroll area on phones. */
+@media (max-width: 440px) {
+  .state-map-panel .state-controls { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 760px) {
+  .state-trends-layout.overview-grid > .chart-panel > .overview-plot {
+    max-height: none;
+    scrollbar-gutter: auto;
+    padding-right: 0;
+  }
+  .trends-card .state-controls { margin-top: 0; }
+  .state-trends-layout .chart-heading { margin-bottom: 12px; }
+}
