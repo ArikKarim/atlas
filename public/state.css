@@ -304,3 +304,22 @@
   .state-trends-layout .state-rank-table .chart-table :is(th, td) { min-width: 0; }
   .state-trends-layout .state-rank-table .chart-table th:first-child { min-width: 0; }
 }
+
+/* Balance the map with the adjacent profile while keeping the controls aligned. */
+.state-map-panel { display: flex; flex-direction: column; container-type: inline-size; }
+.state-map-panel .state-controls { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-bottom: 20px; }
+.state-map-panel .state-controls label { min-width: 0; }
+.state-map-panel .state-map { margin-block: auto; }
+.state-map-panel .state-legend { margin-top: 10px; }
+@container (max-width: 350px) {
+  .state-map-panel .state-controls { grid-template-columns: minmax(0, 1fr); }
+  .state-legend:has(> :nth-child(6)) {
+    display: grid;
+    grid-template-columns: repeat(3, max-content);
+    gap: 8px 20px;
+  }
+}
+@media (max-width: 650px) {
+  .state-explorer select { min-height: 42px; }
+  .state-profile .chart-table :is(th, td) { padding-inline: 5px; }
+}
