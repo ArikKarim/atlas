@@ -9,8 +9,8 @@ export function mountLanding(main) {
         <p class="tagline">AI policy, in focus.</p>
         <p>Federal AI bills and technology legislation across all 50 states.</p>
         <div class="landing-links">
-          <a href="${pageUrl("federal")}" data-view-link="tracker">Explore federal <span aria-hidden="true">→</span></a>
-          <a href="${pageUrl("state")}" data-view-link="state">Explore states <span aria-hidden="true">→</span></a>
+          <a class="plain" href="${pageUrl("federal")}" data-view-link="tracker">Explore Federal <span aria-hidden="true">→</span></a>
+          <a class="plain" href="${pageUrl("state")}" data-view-link="state">Explore States <span aria-hidden="true">→</span></a>
         </div>
       </div>
       <canvas class="globe" tabindex="0" role="img"
