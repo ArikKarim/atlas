@@ -151,6 +151,8 @@ html[data-theme="dark"]:has(#atlas-app.is-home) { background: #181818; }
   letter-spacing: -.045em;
   margin: 0 0 .3em .07em;
 }
+/* The numerals do not have the Atlas wordmark's italic overhang. */
+.not-found h1 { margin-left: 0; margin-bottom: .16em; }
 .landing p { margin: 0; text-wrap: balance; }
 .landing .tagline {
   font-size: clamp(34px, 3vw, 54px);
@@ -194,6 +196,7 @@ html[data-theme="dark"]:has(#atlas-app.is-home) { background: #181818; }
     gap: clamp(28px, 5.5svh, 72px);
   }
   .landing h1 { font-size: clamp(72px, 17vw, 100px); margin: 0 0 .25em; }
+  .not-found h1 { margin-bottom: .15em; }
   .landing .tagline { font-size: clamp(28px, 7vw, 36px); }
   .landing p { max-width: 30em; margin-inline: auto; }
   .landing-links { justify-content: center; gap: 10px; }
