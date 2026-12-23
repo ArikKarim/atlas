@@ -90,6 +90,7 @@ html { scrollbar-gutter: stable; }
   display: flex;
   flex-direction: column;
   min-height: 100svh;
+  overflow-x: clip;
   background: #f3f2ea;
   color: #232626;
 }
@@ -148,8 +149,23 @@ html { scrollbar-gutter: stable; }
 }
 .landing-links .plain span { font-size: 1.15em; line-height: 1; }
 
+.globe-stage {
+  position: relative;
+  width: 100%;
+  justify-self: center;
+}
+.flight {
+  position: absolute;
+  inset: -16%;
+  width: 132%;
+  height: 132%;
+  pointer-events: none;
+}
+@media (min-width: 761px) {
+  .globe-stage { right: 6%; }
+}
 .globe {
-  --trail: #175788;
+  --trail: #1563ad;
   display: block;
   width: 100%;
   aspect-ratio: 1;
@@ -159,7 +175,7 @@ html { scrollbar-gutter: stable; }
   touch-action: none;
   cursor: grab;
 }
-[data-theme="dark"] .globe { --trail: #9acdf5; color: #c6c6c3; background: #ffffff04; }
+[data-theme="dark"] .globe { --trail: #75c4ff; color: #c6c6c3; background: #ffffff04; }
 .globe:active { cursor: grabbing; }
 
 @media (max-width: 760px) {
@@ -179,7 +195,7 @@ html { scrollbar-gutter: stable; }
   .landing p { max-width: 25em; margin-inline: auto; }
   .landing-links { justify-content: center; gap: 10px; }
   .landing-links .plain { min-width: min(44%, 150px); font-size: 14px; padding-inline: .8em; gap: .35em; }
-  .globe { width: min(66vw, 33svh, 300px); margin: auto; }
+  .globe-stage { width: min(66vw, 33svh, 300px); margin: auto; }
 }
 @media (max-width: 370px) {
   #atlas-app > header { font-size: 13px; gap: 6px; }
