@@ -80,9 +80,17 @@ function trendPanels() {
   const categories = [...new Set(dashboardTopics.map(row => row[0]))];
   const subcategoryControls = `<div class="state-controls">${select("subcategory-topic", "Policy topic", categories)}${select("subcategory-measure", "Measure", [...metrics, "Enactment rate"])}</div>`;
   return [
+    panel("state-subcategories", "Policy subcategories",
+      subcategoryControls + '<div class="subcategory-plot"></div>',
+      '<div class="subcategory-detail"></div>'),
     panel("state-enactment", "Enactment rate by state",
       bars(states.map(([name, [bills, laws]]) => [name, bills ? laws / bills : null]), true, 10),
       disclosure("View state-by-state figures", ["State", ...stateHeaders, "Enactment rate", "AI share"], stateRows, "Top 10 by share of introduced bills enacted. A dash means no introductions.")),
+    panel("state-ai-share", "AI share of introduced bills by state",
+      bars(states.map(([name, [introduced], , [ai]]) => [name, introduced ? ai / introduced : null]), true, 10),
+      disclosure("View AI shares for all states", ["State", "AI bills introduced", "All bills introduced", "AI share"],
+        states.map(([name, [introduced], , [ai]]) => [name, ai, introduced, percent(introduced ? ai / introduced : null)]),
+        "Top 10 by AI bills as a share of all tracked technology bills introduced in each state. A dash means no introductions.")),
     panel("state-topics", "Bills by policy topic",
       bars(topicSummary.map(([name, introduced]) => [name, introduced])),
       comparison + disclosure("View original worksheet counts", countHeaders, policyRows(policyCounts), "Raw Data uses different AI and chatbot totals from the map. Maryland-style enactments come from Analysis Dashboard. A dash means unavailable.")),
@@ -92,17 +100,9 @@ function trendPanels() {
     panel("state-topic-rates", "Enactment rate by policy topic",
       bars(topicSummary.map(([name,,, enacted]) => [name, enacted]), true),
       comparison + disclosure("View original worksheet rates", rateHeaders, policyRows(policyRates, true), "Analysis uses its own topic totals. A dash marks missing data or a broken California/NY Model formula.")),
-    panel("state-subcategories", "Policy subcategories",
-      subcategoryControls + '<div class="subcategory-plot"></div>',
-      '<div class="subcategory-detail"></div>'),
     panel("state-trifectas", "Legislative trifectas",
       bars([["Blue trifectas", enactedByTrifecta[1]], ["Red trifectas", enactedByTrifecta[2]]]),
       disclosure("View trifecta comparisons", ["Measure", "Blue states", "Red states", "Difference (blue − red)"], trifectas, "Blue and red indicate Democratic and Republican trifectas.")),
-    panel("state-ai-share", "AI share of introduced bills by state",
-      bars(states.map(([name, [introduced], , [ai]]) => [name, introduced ? ai / introduced : null]), true, 10),
-      disclosure("View AI shares for all states", ["State", "AI bills introduced", "All bills introduced", "AI share"],
-        states.map(([name, [introduced], , [ai]]) => [name, ai, introduced, percent(introduced ? ai / introduced : null)]),
-        "Top 10 by AI bills as a share of all tracked technology bills introduced in each state. A dash means no introductions.")),
   ].join("");
 }
 
