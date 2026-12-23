@@ -82,11 +82,9 @@ const speed = 6;
 const travel = 2.6;
 const ripple = .85;
 
-function randomRoute(longitude, tilt) {
+function randomRoute(longitude, tilt, sides) {
   const now = camera(longitude, tilt);
   const arrival = camera(longitude + speed * travel, tilt);
-  // Draw two independent hemisphere bits. Reject only the all-hidden case,
-  // giving near-near, near-far and far-near the same chance on each flight.
   const pool = new Uint32Array(256);
   let cursor = pool.length;
   function next() {
@@ -96,8 +94,6 @@ function randomRoute(longitude, tilt) {
     }
     return pool[cursor++];
   }
-  let sides;
-  do { sides = next() & 3; } while (sides === 0);
   const nearStart = sides & 1;
   const nearEnd = sides & 2;
   const starts = [], ends = [];
@@ -137,6 +133,54 @@ function camera(longitude, tilt) {
     const depth = z * cos + x * sin;
     return [x * cos - z * sin, depth * up - y * front, depth * front + y * up];
   };
+}
+
+const lifetime = travel + ripple;
+
+function flightPoint(a, b, path, time) {
+  const t = Math.min(1, time);
+  return arcPoint(a, b, path, t - .32 * Math.sin(2 * Math.PI * t) / (2 * Math.PI));
+}
+
+// Compare the projected heads and wakes during the time the flights overlap.
+// A drag can change that projection, so this is a preference at launch.
+function separation(path, flights, longitude, tilt) {
+  let gap = Infinity;
+  for (const other of flights) {
+    for (let dt = 0; dt < lifetime - other.elapsed; dt += .12) {
+      const view = camera(longitude + speed * dt, tilt);
+      const positions = (p, age) => {
+        const a = view(p.start), b = view(p.end);
+        return [0, .11, .22].map(lag =>
+          flightPoint(a, b, p, Math.max(0, age / travel - lag)));
+      };
+      const next = positions(path, dt);
+      const current = positions(other.path, other.elapsed + dt);
+      for (const [x, y] of next) {
+        for (const [u, v] of current) gap = Math.min(gap, Math.hypot(x - u, y - v));
+      }
+    }
+  }
+  return gap;
+}
+
+function launch(flights, longitude, tilt, compact) {
+  // Keep the hemisphere draw independent of the spacing preference.
+  const bits = new Uint32Array(1);
+  let sides;
+  do { sides = crypto.getRandomValues(bits)[0] & 3; } while (!sides);
+  let chosen, best = -1;
+  for (let i = 0; i < 8; i++) {
+    const path = randomRoute(longitude, tilt, sides);
+    if (!path) continue;
+    const gap = separation(path, flights, longitude, tilt);
+    if (gap > best) {
+      best = gap;
+      chosen = path;
+    }
+    if (best >= (compact ? .38 : .3)) break;
+  }
+  if (chosen) flights.push({ path: chosen, elapsed: 0 });
 }
 
 function animateGlobe(canvas, overlay) {
@@ -180,7 +224,8 @@ function animateGlobe(canvas, overlay) {
     draw();
   }
 
-  let elapsed = 0, path = randomRoute(longitude, tilt);
+  const flights = [];
+  let untilLaunch = 0;
 
   function details(size) {
     const view = camera(longitude, tilt);
@@ -212,9 +257,8 @@ function animateGlobe(canvas, overlay) {
     if (!pen) return;
     const size = overlay.width, radius = canvas.width / 2;
     pen.clearRect(0, 0, size, size);
-    if (!path || motion.matches) return;
+    if (motion.matches || !flights.length) return;
     const view = camera(longitude, tilt);
-    const a = view(path.start), b = view(path.end);
     const scale = canvas.width / canvas.clientWidth;
     const em = scale * Math.max(9, Math.min(13, canvas.clientWidth / 34));
     pen.save();
@@ -222,8 +266,13 @@ function animateGlobe(canvas, overlay) {
     pen.fillStyle = getComputedStyle(canvas).getPropertyValue("--trail").trim();
     pen.textAlign = "center";
     pen.textBaseline = "middle";
-    pen.font = 'bold ' + em + 'px "Courier New", monospace';
+    for (const flight of flights) drawStreak(pen, flight, view, radius, em);
+    pen.restore();
+  }
 
+  function drawStreak(pen, { path, elapsed }, view, radius, em) {
+    const a = view(path.start), b = view(path.end);
+    pen.font = 'bold ' + em + 'px "Courier New", monospace';
     function glyph([x, y, z], char, opacity) {
       // Only the part of a rear flight outside the globe's outline is visible.
       if (z < 0 && x*x + y*y <= 1 + 1e-8) return;
@@ -233,19 +282,20 @@ function animateGlobe(canvas, overlay) {
 
     const time = elapsed / travel;
     const age = (elapsed - travel) / ripple;
-    const point = t => arcPoint(a, b, path, t - .32 * Math.sin(2 * Math.PI * t) / (2 * Math.PI));
-    const head = point(Math.min(time, 1));
+    const point = t => flightPoint(a, b, path, t);
+    const head = point(time);
     // Space tail glyphs by projected distance so they don't pile up near the rim.
     const ramp = "..::++*";
+    const tail = canvas.clientWidth < 310 ? .18 : .22;
     let prev = head;
     for (let i = 1; i <= 64; i++) {
-      const lag = .29 * i / 64, t = time - lag;
+      const lag = tail * i / 64, t = time - lag;
       if (t < 0) break;
       if (t > 1) continue;
       const pos = point(t);
       if (radius * Math.hypot(pos[0] - prev[0], pos[1] - prev[1]) < em * .64) continue;
       const strength = 1 - i / 65;
-      glyph(pos, ramp[Math.floor(strength * ramp.length)], strength);
+      glyph(pos, ramp[Math.floor(strength * ramp.length)], strength * .88);
       prev = pos;
     }
 
@@ -258,7 +308,7 @@ function animateGlobe(canvas, overlay) {
       for (const delay of [0, .24]) {
         const phase = (age - delay) / (1 - delay);
         if (phase < 0) continue;
-        const arc = em * .72 / radius + .15 * (1 - (1 - phase) ** 2);
+        const arc = em * .72 / radius + .12 * (1 - (1 - phase) ** 2);
         const count = Math.max(6, Math.floor(2 * Math.PI * arc * radius / (em * .74)));
         const char = phase < .28 ? "+" : phase < .62 ? "o" : ".";
         for (let i = 0; i < count; i++) {
@@ -266,14 +316,17 @@ function animateGlobe(canvas, overlay) {
         }
       }
     }
-    pen.restore();
   }
 
   function advance(dt) {
-    elapsed += dt;
-    if (elapsed >= travel + ripple + .1 || !path) {
-      elapsed = 0;
-      path = randomRoute(longitude, tilt);
+    for (const flight of flights) flight.elapsed += dt;
+    while (flights.length && flights[0].elapsed >= lifetime) flights.shift();
+    untilLaunch -= dt;
+    // Include fading ripples in the cap. Never stack two impacts.
+    if (untilLaunch <= 0 && flights.length < 3) {
+      const compact = canvas.clientWidth < 310;
+      launch(flights, longitude, tilt, compact);
+      untilLaunch = (compact ? 1.15 : 1) + Math.random() * .46;
     }
   }
 
