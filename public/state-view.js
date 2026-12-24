@@ -10,6 +10,13 @@ import { escapeHtml as esc } from "./format.js";
 const number = (value) => value.toLocaleString("en-US");
 const percent = (value) => typeof value === "number"
   ? value.toLocaleString("en-US", { style: "percent", maximumFractionDigits: 1 }) : "—";
+// Normalize worksheet labels only. Preserve acronyms, place names and source keys.
+export function policyLabel(value) {
+  const label = value.replace(/[A-Za-z]+/g, word =>
+    /^(?:[A-Z]+|Maryland|California)$/.test(word) ? word : word.toLowerCase());
+  return label.replace(/[a-zA-Z]/, first => first.toUpperCase());
+}
+
 const metrics = ["Introduced bills", "Enacted laws"];
 const totals = topics.map((_, index) => states.reduce(
   ([introduced, enacted], row) => [introduced + row[index + 1][0], enacted + row[index + 1][1]], [0, 0]));
@@ -44,7 +51,7 @@ function policyRows(data, rates = false) {
   let group = "";
   return data.filter(([topic, subtopic]) => topic || subtopic).map(([topic, subtopic, ...values]) => {
     if (topic && !subtopic) group = topic;
-    const label = subtopic ? [group, topic, subtopic].filter(Boolean).join(" / ") : topic;
+    const label = (subtopic ? [group, topic, subtopic] : [topic]).filter(Boolean).map(policyLabel).join(" / ");
     return [label, ...values.map(v => rates ? percent(v) : v)];
   });
 }
@@ -64,7 +71,9 @@ function panel(id, title, plot, details) {
   return `<section id="${id}" class="trends-card state-plot-card"><div class="state-chart-body"><h2>${title}</h2>${plot}</div><div class="state-chart-footer">${details}</div></section>`;
 }
 
+const categories = [...new Set(dashboardTopics.map(row => row[0]))];
 function trendPanels() {
+  const summary = topicSummary.map(([name, ...values]) => [policyLabel(name), ...values]);
   const stateHeaders = topics.flatMap(name => [name + " introduced", name + " enacted"]);
   const stateRows = states.map(([name, ...counts]) => {
     const [introduced, enacted] = counts[0];
@@ -72,13 +81,12 @@ function trendPanels() {
       percent(introduced ? counts[2][0] / introduced : null)];
   });
   const comparison = disclosure("Compare topic totals", ["Topic", "Introduced", "Enacted", "Enactment rate", "States introducing", "States enacting"],
-    topicSummary.map(([name, bills, laws, rate, ...reach]) => [name, bills, laws, percent(rate), ...reach]),
+    summary.map(([name, bills, laws, rate, ...reach]) => [name, bills, laws, percent(rate), ...reach]),
     "AI and chatbot totals use State by State. Other topics use Raw Data. Topics overlap.");
   const countHeaders = ["Topic or provision", "Introduced", "Moved", "Enacted", "Majority introduced", "Majority enacted", "Democratic bills", "Republican bills", "States introduced", "States enacted"];
   const rateHeaders = ["Topic or provision", "Moved", "Enacted", "Majority introduced", "States with bills", "States with laws"];
   const enactedByTrifecta = trifectas.find(([measure]) => measure === "Overall Laws Enacted");
-  const categories = [...new Set(dashboardTopics.map(row => row[0]))];
-  const subcategoryControls = `<div class="state-controls">${select("subcategory-topic", "Policy topic", categories)}${select("subcategory-measure", "Measure", [...metrics, "Enactment rate"])}</div>`;
+  const subcategoryControls = `<div class="state-controls">${select("subcategory-topic", "Policy topic", categories.map(policyLabel))}${select("subcategory-measure", "Measure", [...metrics, "Enactment rate"])}</div>`;
   return [
     panel("state-subcategories", "Policy subcategories",
       subcategoryControls + '<div class="subcategory-plot"></div>',
@@ -92,17 +100,17 @@ function trendPanels() {
         states.map(([name, [introduced], , [ai]]) => [name, ai, introduced, percent(introduced ? ai / introduced : null)]),
         "Top 10 by AI bills as a share of all tracked technology bills introduced in each state. A dash means no introductions.")),
     panel("state-topics", "Bills by policy topic",
-      bars(topicSummary.map(([name, introduced]) => [name, introduced])),
+      bars(summary.map(([name, introduced]) => [name, introduced])),
       comparison + disclosure("View original worksheet counts", countHeaders, policyRows(policyCounts), "Raw Data uses different AI and chatbot totals from the map. Maryland-style enactments come from Analysis Dashboard. A dash means unavailable.")),
     panel("state-topic-reach", "States introducing bills by topic",
-      bars(topicSummary.map(row => [row[0], row[4]])),
-      disclosure("View state counts by topic", ["Policy topic", "States introducing bills", "States enacting laws"], topicSummary.map(row => [row[0], row[4], row[5]]), "Each state counts once per topic. AI and chatbots use State by State. Other topics use Raw Data.")),
+      bars(summary.map(row => [row[0], row[4]])),
+      disclosure("View state counts by topic", ["Policy topic", "States introducing bills", "States enacting laws"], summary.map(row => [row[0], row[4], row[5]]), "Each state counts once per topic. AI and chatbots use State by State. Other topics use Raw Data.")),
     panel("state-topic-rates", "Enactment rate by policy topic",
-      bars(topicSummary.map(([name,,, enacted]) => [name, enacted]), true),
-      comparison + disclosure("View original worksheet rates", rateHeaders, policyRows(policyRates, true), "Analysis uses its own topic totals. A dash marks missing data or a broken California/NY Model formula.")),
+      bars(summary.map(([name,,, enacted]) => [name, enacted]), true),
+      comparison + disclosure("View original worksheet rates", rateHeaders, policyRows(policyRates, true), "Analysis uses its own topic totals. A dash marks missing data or a broken California/NY model formula.")),
     panel("state-trifectas", "Legislative trifectas",
       bars([["Blue trifectas", enactedByTrifecta[1]], ["Red trifectas", enactedByTrifecta[2]]]),
-      disclosure("View trifecta comparisons", ["Measure", "Blue states", "Red states", "Difference (blue − red)"], trifectas, "Blue and red indicate Democratic and Republican trifectas.")),
+      disclosure("View trifecta comparisons", ["Measure", "Blue states", "Red states", "Difference (blue − red)"], trifectas.map(([name, ...values]) => [policyLabel(name), ...values]), "Blue and red indicate Democratic and Republican trifectas.")),
   ].join("");
 }
 
@@ -110,13 +118,13 @@ function mountSubcategories(main) {
   const category = main.querySelector("#subcategory-topic");
   const measure = main.querySelector("#subcategory-measure");
   function update() {
-    const rows = dashboardTopics.filter(row => row[0] === category.selectedOptions[0].textContent);
+    const rows = dashboardTopics.filter(row => row[0] === categories[Number(category.value)]);
     const metric = Number(measure.value);
-    main.querySelector(".subcategory-plot").innerHTML = bars(rows.map(row => [row[1], row[2 + metric]]), metric === 2);
+    main.querySelector(".subcategory-plot").innerHTML = bars(rows.map(row => [policyLabel(row[1]), row[2 + metric]]), metric === 2);
     const detail = main.querySelector(".subcategory-detail");
     const open = detail.querySelector("details")?.open;
     detail.innerHTML = disclosure("View subcategory counts and rates", ["Subcategory", "Introduced", "Enacted", "Enactment rate"],
-      rows.map(([,name,bills,laws,rate]) => [name, bills, laws, percent(rate)]), "Provenance figures use Raw Data and Analysis (4 of 17 enacted).");
+      rows.map(([,name,bills,laws,rate]) => [policyLabel(name), bills, laws, percent(rate)]), "Provenance figures use Raw Data and Analysis (4 of 17 enacted).");
     detail.querySelector("details").open = Boolean(open);
   }
   category.onchange = measure.onchange = update;
@@ -134,7 +142,7 @@ function mountSharing(main, route) {
     const [topic, measure] = card.querySelectorAll("select");
     if (route?.chart === id && topic) {
       for (const [control, label] of [[topic, route.topic], [measure, route.measure]]) {
-        const option = [...control.options].find(option => option.textContent === label);
+        const option = [...control.options].find(option => option.textContent.toLowerCase() === label?.toLowerCase());
         if (option) control.value = option.value;
       }
       measure.dispatchEvent(new Event("change"));
