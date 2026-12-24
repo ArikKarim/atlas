@@ -109,13 +109,23 @@ const keys = [
   "returnChart",
   "returnChamber",
 ];
+export const billColumns = [
+  { key: "bill-number", label: "Bill", value: b => b.id },
+  { key: "title", label: "Title", value: b => b.title },
+  { key: "focus", label: "Focus area", value: b => b.primary },
+  { key: "sponsor", label: "Lead sponsors", value: b => b.sponsor },
+  { key: "stage", label: "Status / last action", value: b => b.stage },
+  { key: "engagement", label: "SIIA engagement", value: b => b.engagement || "No engagement recorded" },
+];
+const alphabetical = new Intl.Collator("en", { sensitivity: "base", numeric: true });
 export const sortOptions = [
-  ["bill-number", "Bill number"],
+  ...billColumns.flatMap(({ key, label }) => key === "bill-number"
+    ? [[key, "Bill number"], [key + "-desc", "Bill number: descending"]]
+    : [[key, label + ": A–Z"], [key + "-desc", label + ": Z–A"]]),
   ["cosponsors", "Cosponsors: most first"],
   ["newest", "Introduction date: newest to oldest"],
   ["oldest", "Introduction date: oldest to newest"],
   ["activity", "Last action: newest to oldest"],
-  ["title", "Title: A–Z"],
 ];
 const allowedSorts = sortOptions.map(([value]) => value);
 export function trackerHash(filters = {}, page = 1) {
@@ -261,23 +271,27 @@ export function matchingBills(bills, filters = {}, today = new Date()) {
 }
 export function sortedBills(rows, sort = "bill-number", query = "") {
   const exact = canonicalBillId(query);
+  const column = billColumns.find(c => c.key === sort.replace(/-desc$/, ""));
+  const direction = sort.endsWith("-desc") ? -1 : 1;
   return [...rows].sort((a, b) => {
     if (exact && (a.id === exact || b.id === exact)) return Number(b.id === exact) - Number(a.id === exact);
-    return sort === "newest"
-      ? (b.introduced || b.released).localeCompare(a.introduced || a.released) ||
-        a.id.localeCompare(b.id, "en", { numeric: true })
-      : sort === "oldest"
-        ? (a.introduced || a.released).localeCompare(b.introduced || b.released) ||
-          a.id.localeCompare(b.id, "en", { numeric: true })
-        : sort === "title"
-          ? a.title.localeCompare(b.title)
-          : sort === "cosponsors"
-            ? Number(b.cosponsorCount) - Number(a.cosponsorCount) ||
-              a.id.localeCompare(b.id, "en", { numeric: true })
-            : sort === "activity"
-              ? b.lastActionDate.localeCompare(a.lastActionDate) ||
-                a.id.localeCompare(b.id, "en", { numeric: true })
-              : a.id.localeCompare(b.id, "en", { numeric: true });
+    const byId = () => alphabetical.compare(a.id, b.id);
+    if (column) {
+      const order = alphabetical.compare(column.value(a) || "", column.value(b) || "");
+      if (order) return direction * order;
+      if (column.key === "stage") {
+        const latest = (b.lastActionDate || "").localeCompare(a.lastActionDate || "");
+        if (latest) return latest;
+      }
+    } else if (sort === "newest" || sort === "oldest") {
+      const date = (a.introduced || a.released).localeCompare(b.introduced || b.released);
+      return (sort === "newest" ? -date : date) || byId();
+    } else if (sort === "cosponsors") {
+      return Number(b.cosponsorCount) - Number(a.cosponsorCount) || byId();
+    } else if (sort === "activity") {
+      return b.lastActionDate.localeCompare(a.lastActionDate) || byId();
+    }
+    return byId();
   });
 }
 export function familyMatches(family, matchingIds, gap = "") {
