@@ -3337,7 +3337,8 @@ footer #changelog-link[aria-current="page"] {
   #filters:not(.filters-open) + #tracker-views { display: none; }
   #results .table-wrap { max-height: none; overflow: visible; border: 0; }
   #results .table-wrap table, #results .table-wrap tbody { display: block; width: 100%; min-width: 0; }
-  #results .table-wrap thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  /* Mobile cards use the same sort choices in the filters menu. */
+  #results .table-wrap thead { display: none; }
   #results .table-wrap tr {
     display: grid; gap: .35rem; padding: .85rem 0; border-top: 1px solid var(--line);
   }
@@ -3440,7 +3441,23 @@ footer #changelog-link[aria-current="page"] {
 #results .result-line { padding: 8px 0; gap: 6px; }
 #results .result-line > div { gap: 2px; }
 #results .result-line strong, #results .table-wrap th { font-weight: 500; }
-#results .table-wrap th { color: var(--muted); }
+#results .table-wrap th { color: var(--muted); padding: 0; }
+.column-sort {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  width: 100%;
+  padding: 12px 14px;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  white-space: nowrap;
+  outline-offset: -3px;
+}
+.column-sort span { opacity: .65; }
+.column-sort:is(:hover, :focus-visible), th[aria-sort] .column-sort { color: var(--ink); }
+th[aria-sort] .column-sort span { opacity: 1; color: var(--accent); }
 #results .stage-label, #results .tag { font-weight: 400; }
 #results .table-wrap .bill-title { font-weight: 500; margin: 0; }
 #results .table-wrap .bill-title:hover { text-decoration: underline; text-underline-offset: 3px; }

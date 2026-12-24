@@ -4,7 +4,7 @@ import { readFile } from "node:fs/promises";
 import { renderTracker } from "../public/tracker-view.js";
 import { buildBills } from "../public/data.js";
 import { companionStats } from "../public/companions.js";
-import { matchingBills, trackerHash } from "../public/explore.js";
+import { matchingBills, trackerHash, routeState, sortedBills } from "../public/explore.js";
 
 const read = async (file) => JSON.parse(await readFile(new URL("../public/" + file, import.meta.url), "utf8"));
 const bills = buildBills(await read("bills.json"), await read("congress-data.json"), await read("lifecycle.json"));
@@ -82,5 +82,51 @@ test("quick views rebuild the tracker after a Trends selection", (t) => {
     assert.equal(main.querySelector("#chart-return").innerHTML, "");
     assert.equal(main.querySelector("#active-selection").innerHTML, "");
     assert.equal(typeof main.querySelector("#search").oninput, "function");
+  }
+});
+
+test("each bill header toggles the full filtered list and syncs the menu and link", t => {
+  const previous = globalThis.history;
+  let url, page;
+  globalThis.history = { replaceState: (_, __, value) => { url = value; } };
+  t.after(() => { if (previous === undefined) delete globalThis.history; else globalThis.history = previous; });
+  const main = trackerHost();
+  const filters = { chamber: "House", size: "50", sort: "activity" };
+  renderTracker({ main, bills, families, filters, page: 2, badge: () => "",
+    onState: (_, number) => { page = number; } });
+  const results = main.querySelector("#results");
+  const wrap = main.querySelector(".table-wrap");
+  wrap.scrollLeft = 185;
+  for (const key of ["bill-number", "title", "focus", "sponsor", "stage", "engagement"]) {
+    const button = main.querySelector("#sort-" + key);
+    let focused = false;
+    button.focus = () => { focused = true; };
+    for (const suffix of ["", "-desc"]) {
+      button.onclick();
+      const sort = key + suffix;
+      assert.equal(page, 1);
+      assert.equal(main.querySelector("#sort").value, sort);
+      assert.equal(wrap.scrollLeft, 185);
+      assert.ok(focused);
+      assert.equal(results.innerHTML.match(/aria-sort=/g).length, 1);
+      assert.ok(results.innerHTML.includes('aria-sort="' + (suffix ? "descending" : "ascending") + '"'));
+      const restored = routeState(url).filters;
+      assert.equal(restored.sort || "bill-number", sort);
+      assert.equal(restored.chamber, "House");
+      assert.equal(restored.size, "50");
+      const first = sortedBills(matchingBills(bills, filters), sort)[0];
+      assert.equal(results.innerHTML.match(/data-bill="([^"]+)"/)[1], first.id);
+    }
+  }
+});
+
+test("bill columns use natural numbers, text order and the displayed engagement fallback", () => {
+  const rows = [
+    { id: "S.10", title: "alpha", primary: "B", sponsor: "Zed", stage: "Enacted", engagement: "" },
+    { id: "S.2", title: "Beta", primary: "A", sponsor: "Ann", stage: "Introduced", engagement: "Endorsed" },
+  ];
+  for (const [key, first] of Object.entries({ "bill-number": 1, title: 0, focus: 1, sponsor: 1, stage: 0, engagement: 1 })) {
+    assert.equal(sortedBills(rows, key)[0], rows[first]);
+    assert.equal(sortedBills(rows, key + "-desc")[0], rows[1 - first]);
   }
 });
