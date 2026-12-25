@@ -2,8 +2,12 @@
   "screeningVersion": 1,
   "congress": 119,
   "since": "2026-11-22",
-  "through": "2026-12-24",
+  "through": "2026-12-25",
   "inventory": {
+    "119-hr-11577": {
+      "stamp": "0b1c900812aa6d41ccd783ef3294715fd891c93c8b649ec9fbcb072de022436e",
+      "introduced": "2026-12-17"
+    },
     "119-hr-11292": {
       "stamp": "f8f612a6985d676164fd5f03565d34757a08e449cfd32e4389829e2c77148565",
       "introduced": "2026-12-09"
@@ -208,6 +212,10 @@
       "stamp": "c16750a3ed665c7c650afe4a42536487031bbff5dca79a21bbca6fed7f9f41b9",
       "introduced": "2026-12-02"
     },
+    "119-hr-11402": {
+      "stamp": "a78d1b023fdfba38204859a712ac9cfbb1353c82eb8e514e695045bfec7cc643",
+      "introduced": "2026-12-14"
+    },
     "119-hr-11250": {
       "stamp": "ff5d9a7e3d35a300bd2685a2b57c8f168dc74e44673f42430f069324c371a3cf",
       "introduced": "2026-12-08"
@@ -227,6 +235,14 @@
     "119-hr-11373": {
       "stamp": "640eb2aeed2f732620cbec0f71f5c4fda055af02d4cf6e696d8aeef747ec3486",
       "introduced": "2026-12-11"
+    },
+    "119-hr-11270": {
+      "stamp": "41869eaba01f4dd320ad045acfdb5ea6177db187d34157be9e9f1664aec3c9ed",
+      "introduced": "2026-12-09"
+    },
+    "119-hr-11399": {
+      "stamp": "bbf2e6fceb62df3bfe988325ecd263c0c557c256379ca767124d674e5ce47e27",
+      "introduced": "2026-12-14"
     },
     "119-hr-11205": {
       "stamp": "f21f28eb0fae5d7c60290a26c1b7a29764f6baefdb2d9108f8de2b1e40804603",
@@ -945,7 +961,7 @@
       "introduced": "2026-12-10"
     },
     "119-hr-11500": {
-      "stamp": "4162861d9ad5a2e4e729a303b569ce9871eaf505ff23f1772b6d7b4f25f375ac",
+      "stamp": "c507536708a86c2e948f83990301f0b1b7588da17ddbe94a662b6a1f83bf9bc8",
       "introduced": "2026-12-16"
     },
     "119-hr-11361": {
@@ -1019,10 +1035,6 @@
     "119-hr-11519": {
       "stamp": "7ff721e86aad74b3fe33acb02c53b20ba99a4cabb445ae17342337d531bfcae0",
       "introduced": "2026-12-16"
-    },
-    "119-hr-11270": {
-      "stamp": "667c866ed94fc1d4ae859504bf98350a5a9a098d3482a9a2b310b79386c3f3f4",
-      "introduced": "2026-12-09"
     },
     "119-hr-11319": {
       "stamp": "ffcbbc0f91f31c33a3fd9b66cbbf1985072f0f9049323a28958818623ca08d93",
@@ -1136,9 +1148,9 @@
       "stamp": "e5a194442cef3dd48a329ae4a3ce2cabadc391845a3037521d956ebf82a9aa8e",
       "introduced": "2026-12-14"
     },
-    "119-hr-11399": {
-      "stamp": "d7324f1da9271629b56fba7c057d63057c63ab4c03e3d2f64daef964c113e769",
-      "introduced": "2026-12-14"
+    "119-hr-11476": {
+      "stamp": "ac7109a1e6fcef1c3adebb43fae120f1b3815c60dbe53b0d653ecccbb942f1e8",
+      "introduced": "2026-12-16"
     },
     "119-hr-11397": {
       "stamp": "728fde97931d3e634d29784764efaa271a92e3b8307aa778385967ec005c0f5b",
@@ -1161,7 +1173,7 @@
       "introduced": "2026-12-15"
     },
     "119-hr-11400": {
-      "stamp": "3362e29af96f0209b6de51caedda98403700abf5cd91d2e0e046f00f1d287f16",
+      "stamp": "12089bda2ef8b8db7d88259ba18a6d01f6e0fe142cf982cbf5f39f7d3205eebf",
       "introduced": "2026-12-14"
     },
     "119-hr-11403": {
@@ -1180,9 +1192,9 @@
       "stamp": "b0658124a837ad2b3b1095b6561c087e325292f46915ec5d3525177485db6471",
       "introduced": "2026-12-14"
     },
-    "119-hr-11402": {
-      "stamp": "3e6351ec36f0073025720efe769400dedad169dc082b4426d6675e9cd9eb7742",
-      "introduced": "2026-12-14"
+    "119-hr-11469": {
+      "stamp": "c366d301363f70ad481f9c4c06d8fc08b78a066829853c2f80262614f73bc12c",
+      "introduced": "2026-12-16"
     },
     "119-hr-11396": {
       "stamp": "34cd88349cdb52e42b89dfa90b9efea958deba05b6f0eb762d91c452a512a517",
@@ -1217,7 +1229,7 @@
       "introduced": "2026-12-14"
     },
     "119-hr-11420": {
-      "stamp": "96a5e2650e0df560c0606179fc0adcbc96f56e115aed4c1ef9555e36ef389ec1",
+      "stamp": "e9a815fe7d6d004380947a38fd6572604face6d37f0bf1cc02f3921ce197861b",
       "introduced": "2026-12-14"
     },
     "119-hr-11333": {
@@ -1277,7 +1289,7 @@
       "introduced": "2026-12-15"
     },
     "119-hr-11470": {
-      "stamp": "e9316a76eb048ce83d39310d5647a87ea3478841d72c9c667870f60e98052ad1",
+      "stamp": "f7b97843dedd74050a65ee8e8c7f7d822118ef0cb20149db3ff75dcd1adcdaf4",
       "introduced": "2026-12-16"
     },
     "119-hr-11465": {
@@ -1365,7 +1377,7 @@
       "introduced": "2026-12-15"
     },
     "119-hr-11488": {
-      "stamp": "de47d6df6e2ebaea3e668fd6c306f2b04989b8485061ec263f81b0e1f7802e9a",
+      "stamp": "2f936696348f45813146aac061c65417c1dfe0fa1f51dfd71440e23f76c22a41",
       "introduced": "2026-12-16"
     },
     "119-hr-11245": {
@@ -1389,15 +1401,15 @@
       "introduced": "2026-12-16"
     },
     "119-hr-11528": {
-      "stamp": "9cf6d3fd2d6eae3a17a9352ccef7911134af407ce335e92d6436d538e00e6ab6",
+      "stamp": "e2aaa58ad209ea80a8da93629bf4773fc342bb79e21914054a2f9a55ba969e67",
       "introduced": "2026-12-16"
     },
     "119-hr-11489": {
-      "stamp": "54f9bac21d804f7cf8075ffaf8257d80bd374045f406cf376ee12067190947fe",
+      "stamp": "e31bc816b0cd738492ecd6e06bb256acf1658893053240645fb586ee5c91bf28",
       "introduced": "2026-12-16"
     },
     "119-hr-11472": {
-      "stamp": "4697d94aa7275f4f86dc198aabbb7f74f410f1831285799ce8acf022afba3cc5",
+      "stamp": "1f6356adab7bb55adc2429924dab2f79d58f9847eb6938f4d7f46b691dd29980",
       "introduced": "2026-12-16"
     },
     "119-hr-11518": {
@@ -1417,7 +1429,7 @@
       "introduced": "2026-12-16"
     },
     "119-hr-11486": {
-      "stamp": "2894642ca309f62279a9a834ad96a67a1fe9183d035d5163d53918c89ec8a413",
+      "stamp": "3f6bfe3ce89bdc36eea3bdea62b0f7dde8cefd14a75c6849269b5760de6f029b",
       "introduced": "2026-12-16"
     },
     "119-hr-11501": {
@@ -1433,16 +1445,16 @@
       "introduced": "2026-12-16"
     },
     "119-hr-11480": {
-      "stamp": "9aed548f72450b584a308d6df8c61088b09c07945bf3dd41ecefa5bb99cb39b8",
+      "stamp": "2636032c1e9099eb534d7eed259dec0f7cbe1b280269978e48fb299557dab313",
       "introduced": "2026-12-16"
     },
     "119-hr-11536": {
       "stamp": "a0999920df7b114b0cd15be17e194a663f414030123ad4fb0934d2fa2188a907",
       "introduced": "2026-12-17"
     },
-    "119-hr-11469": {
-      "stamp": "c624f867f7f9fd507c56b3434227b9f9ec0b27265fdb6073788410396fc660ff",
-      "introduced": "2026-12-16"
+    "119-hr-11592": {
+      "stamp": "d1538e4d177b7d543c5f33d36bb89a96a351b9d6769425ee6b934741a89797ce",
+      "introduced": "2026-12-21"
     },
     "119-hr-11510": {
       "stamp": "39acf2b03034671b8dfa4352f771faa71801950b9d3cc6b1739ce59bdf122818",
@@ -1465,20 +1477,20 @@
       "introduced": "2026-12-16"
     },
     "119-hr-11483": {
-      "stamp": "7dee6c1c96b2937090015830db7a0aed39b2ae99bc63c9dced66ebd1393bbe81",
+      "stamp": "b241f6c77761906bd42d6758bf1e02a853bc8a766560c2a0083ec32ff6c9f990",
       "introduced": "2026-12-16"
     },
     "119-hr-11481": {
-      "stamp": "c266135bbe6b61a3e89e7df8e86be0b576a92bc7b44bce92bf415f95fb8702c2",
+      "stamp": "dab5548257c805388b8b94a9135ad2ac0591b3c1d7174a21c31b051eee6d059f",
       "introduced": "2026-12-16"
     },
     "119-hr-11497": {
       "stamp": "cae5ac6b19df054aed66bc8d75d22de6c7b2e60376a0f6c3166361b0f63a8aaf",
       "introduced": "2026-12-16"
     },
-    "119-hr-11476": {
-      "stamp": "c90640f68fc14971d61389158291ae3da30a7256c1263f0138b3eb905a5685e7",
-      "introduced": "2026-12-16"
+    "119-hr-11579": {
+      "stamp": "14ef10fdbac3fa4c36dc35725529214fd30ac395dfa73adb9b598081a37e5b05",
+      "introduced": "2026-12-21"
     },
     "119-hr-11506": {
       "stamp": "c360c654b6a19eadf23dad7b08b368cd4c3f79568a14c688b679cf3882afcb72",
@@ -1541,7 +1553,7 @@
       "introduced": "2026-12-16"
     },
     "119-hr-11484": {
-      "stamp": "ef0f34ce27e853e35d67e17fb85a80bdd6629eeb55a68bd07461d1fa9da72175",
+      "stamp": "444eaa9e952ab3f3d9e02e341cd8467ec86c6aa948b6e77b913d69c777c5b39f",
       "introduced": "2026-12-16"
     },
     "119-hr-11516": {
@@ -1569,7 +1581,7 @@
       "introduced": "2026-12-16"
     },
     "119-hr-11512": {
-      "stamp": "5722dd9571db24524877559e717f9b26b4e5e30579fb2f2913bbc3aab54b722d",
+      "stamp": "d752e6e00923f034689090a2ef3941bd01ea93d9beed0944b36d1d4b94444232",
       "introduced": "2026-12-16"
     },
     "119-hr-11487": {
@@ -1577,7 +1589,7 @@
       "introduced": "2026-12-16"
     },
     "119-hr-11517": {
-      "stamp": "aea2c6b8cb5891061fc8cb1d2b85ab543d771e3369f53766b6a4088330f7d79e",
+      "stamp": "e156aa73ddf75ec944b8a679ce1f4637dc8f813b7e90e00cbaf73ce3403f31e2",
       "introduced": "2026-12-16"
     },
     "119-hr-11526": {
@@ -1597,7 +1609,7 @@
       "introduced": "2026-12-17"
     },
     "119-hr-11473": {
-      "stamp": "8154aecfe42217a16931f08e72b42b03afeb4baf39fa8ab18468d563a740a8a5",
+      "stamp": "8fbe751aea3406e4c3f08ff8e0de4b1caedde31768b060b26f7899c9e78c1c4a",
       "introduced": "2026-12-16"
     },
     "119-hr-11568": {
@@ -1612,8 +1624,8 @@
       "stamp": "17f6313b26ee13a8a95fae6d567e229cc61dd9d290883dff6d6d8f585a4737a6",
       "introduced": "2026-12-17"
     },
-    "119-hr-11577": {
-      "stamp": "45fb46c6808b6c62e76de1a3bba0a40d121a71feb323bfce2eaa756fecb92ff0",
+    "119-hr-11534": {
+      "stamp": "c2056863cef74a08a5b15d3250f4e74c2095a12e0b32bb645e7266ec5867cdd2",
       "introduced": "2026-12-17"
     },
     "119-hr-11544": {
@@ -1632,8 +1644,8 @@
       "stamp": "afc56684aa9800264c0dde3f5a0984e4a9342d09e5402b12e1168ee4d0283af2",
       "introduced": "2026-12-17"
     },
-    "119-hr-11534": {
-      "stamp": "89ae534835ef513653fcb58e9d8efb05814017afc1dcbd03a09183fab9f41448",
+    "119-hr-11545": {
+      "stamp": "c974a2ec4a7a5361670f66404ea45a95e74efae683da662f0b77ca01ad0dd4c3",
       "introduced": "2026-12-17"
     },
     "119-hr-11538": {
@@ -1678,10 +1690,6 @@
     },
     "119-hr-11550": {
       "stamp": "d7be2d6ef242955e35a88a497bba610f24576c726b03d0bfa41108e2d35d220e",
-      "introduced": "2026-12-17"
-    },
-    "119-hr-11545": {
-      "stamp": "2231cde3c782023bfd4e104366e778d07c8a873158d86e3705fd13968b5bc238",
       "introduced": "2026-12-17"
     },
     "119-hr-11552": {
@@ -1800,10 +1808,6 @@
       "stamp": "ea4cd37f2772147c7ce29a8ce3bcbb5c5a973cc965b5a685c60d81b31f7e764f",
       "introduced": "2026-12-21"
     },
-    "119-hr-11579": {
-      "stamp": "e2b3c25d7fd73fd2c2d5b8a598156bdd79b3db7b8a5c663a5dce9576ed3f59c3",
-      "introduced": "2026-12-21"
-    },
     "119-hr-11607": {
       "stamp": "9d6632e9395777ca09facabc29c43d75812a123557fb4ad3439761cec800d24c",
       "introduced": "2026-12-21"
@@ -1814,10 +1818,6 @@
     },
     "119-hr-11582": {
       "stamp": "6a8c9574fdfbdffbcd105f8f153387c3261c86027795d39ce127129114d2e979",
-      "introduced": "2026-12-21"
-    },
-    "119-hr-11592": {
-      "stamp": "0f68c370e6ccb7048457fb65819a19e912c00f9d13b7fb083c35f14317693520",
       "introduced": "2026-12-21"
     },
     "119-hr-11606": {
@@ -7347,12 +7347,12 @@
     "119-hr-11500": {
       "key": "119-hr-11500",
       "id": "H.R.11500",
-      "title": "To prohibit the obligation of certain Federal funds, licenses, and benefits to certain providers of satellite communications services to Ukraine pending an independent review of any restriction of such services by such provider, and for other purposes.",
+      "title": "Ukraine Satellite Communications Accountability Act",
       "introduced": "2026-12-16",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11500",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -8174,12 +8174,12 @@
     "119-hr-11399": {
       "key": "119-hr-11399",
       "id": "H.R.11399",
-      "title": "To amend Federal law to create an expungement mechanism and a process to petition for expungement for low-level violations of the Controlled Substances Act as it relates to marijuana, to study the impact of expungements issued, and for other purposes.",
+      "title": "Marijuana Misdemeanor Expungement Act",
       "introduced": "2026-12-14",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11399",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -8302,12 +8302,12 @@
     "119-hr-11400": {
       "key": "119-hr-11400",
       "id": "H.R.11400",
-      "title": "To amend the Internal Revenue Code of 1986 to impose a tax on the net value of assets of a taxpayer, and for other purposes.",
+      "title": "Five and Dime Wealth Tax Act of 2026",
       "introduced": "2026-12-14",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11400",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -8387,7 +8387,7 @@
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11402",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -8539,12 +8539,12 @@
     "119-hr-11420": {
       "key": "119-hr-11420",
       "id": "H.R.11420",
-      "title": "To provide for the eradication and control of the gold-spotted oak borer.",
+      "title": "Gold-Spotted Oak Borer Eradication and Control Act of 2026",
       "introduced": "2026-12-14",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11420",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -8833,12 +8833,12 @@
     "119-hr-11470": {
       "key": "119-hr-11470",
       "id": "H.R.11470",
-      "title": "To amend the Bretton Woods Agreements Act to authorize the United States portion of the 16th quota increase at the International Monetary Fund, and for other purposes.",
+      "title": "IMF 16th Quota Increase Authorization Act",
       "introduced": "2026-12-16",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11470",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -9236,12 +9236,12 @@
     "119-hr-11488": {
       "key": "119-hr-11488",
       "id": "H.R.11488",
-      "title": "To amend the Public Health Service Act to authorize a grant program to provide surge capacity for providers faced with increased unmet need for contraceptive care.",
+      "title": "Strengthening Access to Contraceptive Care Act",
       "introduced": "2026-12-16",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11488",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -9369,12 +9369,12 @@
     "119-hr-11528": {
       "key": "119-hr-11528",
       "id": "H.R.11528",
-      "title": "To establish the Global Climate Change Resilience Strategy, to authorize the admission of climate-displaced persons into the United States, and for other purposes.",
+      "title": "Global Climate Displaced Persons Act of 2026",
       "introduced": "2026-12-16",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11528",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -9384,12 +9384,12 @@
     "119-hr-11489": {
       "key": "119-hr-11489",
       "id": "H.R.11489",
-      "title": "To establish a green transportation infrastructure grant program, and for other purposes.",
+      "title": "BUILD GREEN Infrastructure and Jobs Act",
       "introduced": "2026-12-16",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11489",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -9414,12 +9414,12 @@
     "119-hr-11472": {
       "key": "119-hr-11472",
       "id": "H.R.11472",
-      "title": "To expand and improve the programs and activities of the Department of Health and Human Services for awareness, education, research, surveillance, diagnosis, and treatment concerning rare diseases and conditions.",
+      "title": "RARE Act of 2026",
       "introduced": "2026-12-16",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11472",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -9496,12 +9496,12 @@
     "119-hr-11486": {
       "key": "119-hr-11486",
       "id": "H.R.11486",
-      "title": "To amend the Energy Policy Act of 2005 to modify the treatment of certain structures and Federal arrangements relating to loan guarantees, and for other purposes.",
+      "title": "FUEL Act of 2026",
       "introduced": "2026-12-16",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11486",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -9561,12 +9561,12 @@
     "119-hr-11480": {
       "key": "119-hr-11480",
       "id": "H.R.11480",
-      "title": "To amend title XIX of the Social Security Act to make permanent the State option to extend protection against spousal impoverishment for recipients of home and community-based services under Medicaid.",
+      "title": "Protecting Married Seniors from Impoverishment Act of 2026",
       "introduced": "2026-12-16",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11480",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -9692,12 +9692,12 @@
     "119-hr-11483": {
       "key": "119-hr-11483",
       "id": "H.R.11483",
-      "title": "To assign responsibility for maintenance of the Curtis Creek branch channel of the project for navigation, Baltimore Harbor and Channels, Maryland to the Secretary of the Army, and for other purposes.",
+      "title": "Curtis Creek Navigational Certainty Act",
       "introduced": "2026-12-16",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11483",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -9707,12 +9707,12 @@
     "119-hr-11481": {
       "key": "119-hr-11481",
       "id": "H.R.11481",
-      "title": "To amend the Deficit Reduction Act of 2005 to make permanent the Money Follows the Person rebalancing demonstration.",
+      "title": "Money Follows the Person Permanency Act of 2026",
       "introduced": "2026-12-16",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11481",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -9764,18 +9764,18 @@
     "119-hr-11476": {
       "key": "119-hr-11476",
       "id": "H.R.11476",
-      "title": "To amend the National Defense Authorization Act for Fiscal Year 2021 to reauthorize the Center for Artificial Intelligence of the National Oceanic and Atmospheric Administration, and for other purposes.",
+      "title": "TIDE Act",
       "introduced": "2026-12-16",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11476",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "needs review",
       "evidence": null,
       "draft": null,
-      "version": "",
-      "textHash": "",
+      "version": "Introduced in House",
+      "textHash": "5d3629da08c40a80d74b3ee8a633087ff010de7e7f0ef9083075078319410781",
       "problem": "",
       "tracked": false,
       "reviewDecision": "",
@@ -10028,12 +10028,12 @@
     "119-hr-11484": {
       "key": "119-hr-11484",
       "id": "H.R.11484",
-      "title": "To require the Secretary of the Navy and the Commandant of the Coast Guard submit recurring maritime workforce and capacity plans, and for other purposes.",
+      "title": "Developing a Workforce and Capacity Coordination Plan for the Navy and Coast Guard Act",
       "introduced": "2026-12-16",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11484",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -10140,12 +10140,12 @@
     "119-hr-11512": {
       "key": "119-hr-11512",
       "id": "H.R.11512",
-      "title": "To establish a program for the Export-Import Bank of the United States to share risks associated with the provision of guarantees, insurance, or credit, or the participation in the extension of credit, and for other purposes.",
+      "title": "EXIM Risk-Sharing Program Act",
       "introduced": "2026-12-16",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11512",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -10175,12 +10175,12 @@
     "119-hr-11517": {
       "key": "119-hr-11517",
       "id": "H.R.11517",
-      "title": "To amend title XI of the Social Security Act to provide for additional requirements for disclosing entities relating to the quality of care furnished at covered nursing facilities, and for other purposes.",
+      "title": "LINHQ Act",
       "introduced": "2026-12-16",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11517",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -10220,12 +10220,12 @@
     "119-hr-11469": {
       "key": "119-hr-11469",
       "id": "H.R.11469",
-      "title": "To authorize the Director of the Centers for Disease Control and Prevention to carry out a Social Determinants of Health Program, and for other purposes.",
+      "title": "Improving Social Determinants of Health Act of 2026",
       "introduced": "2026-12-16",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11469",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -10265,12 +10265,12 @@
     "119-hr-11473": {
       "key": "119-hr-11473",
       "id": "H.R.11473",
-      "title": "To amend title 5, United States Code, to establish Eid Days as Federal holidays, and for other purposes.",
+      "title": "Eid Days Act",
       "introduced": "2026-12-16",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11473",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -10357,22 +10357,44 @@
     "119-hr-11577": {
       "key": "119-hr-11577",
       "id": "H.R.11577",
-      "title": "To provide wage insurance and transition support to workers displaced by AI-related workforce reductions, primarily funded by royalties on AI model revenue, and for other purposes.",
+      "title": "AI Wage Insurance and Worker Transition Act",
       "introduced": "2026-12-17",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11577",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
-      "disposition": "needs review",
-      "evidence": null,
-      "draft": null,
-      "version": "",
-      "textHash": "",
+      "disposition": "ready for review",
+      "evidence": {
+        "section": "§ 2",
+        "heading": "Providing wage insurance to working- and middle-class Americans facing income loss from AI-related job displacement",
+        "passage": "The Secretary of Labor shall provide to individuals described in paragraph (2) an artificial intelligence wage insurance benefit during the benefit period of the individual.",
+        "basis": "Official bill text",
+        "score": 11
+      },
+      "draft": {
+        "id": "H.R.11577",
+        "title": "AI Wage Insurance and Worker Transition Act",
+        "primary": "AI Regulation & Governance",
+        "secondary": "",
+        "summary": "The bill would provide wage insurance and transition support to workers displaced by AI-related workforce reductions, primarily funded by royalties on AI model revenue.",
+        "summaryBasis": "Official bill text",
+        "sections": [
+          "§ 2 · Providing wage insurance to working- and middle-class Americans facing income loss from AI-related job displacement"
+        ],
+        "sources": [
+          "https://www.congress.gov/bill/119th-congress/house-bill/11577",
+          "https://www.govinfo.gov/content/pkg/BILLS-119hr11577ih/xml/BILLS-119hr11577ih.xml"
+        ],
+        "aiImpactRationale": "§ 2 — “The Secretary of Labor shall provide to individuals described in paragraph (2) an artificial intelligence wage insurance benefit during the benefit period of the individual.”"
+      },
+      "version": "Introduced in House",
+      "textHash": "98d01219eab2710bb10f9d29c9c72b4844aee3eeddf15a4a98c1c38c1df7505b",
       "problem": "",
       "tracked": false,
       "reviewDecision": "",
-      "trackedRelations": []
+      "trackedRelations": [],
+      "revision": "4a102229432f2794615fc5864f210ec78e672fc3586509c339faa8a5ee20eeb7"
     },
     "119-hr-11544": {
       "key": "119-hr-11544",
@@ -10437,12 +10459,12 @@
     "119-hr-11534": {
       "key": "119-hr-11534",
       "id": "H.R.11534",
-      "title": "To combat loneliness and increase social connection, and for other purposes.",
+      "title": "Combating Loneliness Act",
       "introduced": "2026-12-17",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11534",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -10660,12 +10682,12 @@
     "119-hr-11545": {
       "key": "119-hr-11545",
       "id": "H.R.11545",
-      "title": "To direct the Assistant Secretary of Defense for Nuclear Deterrence, Chemical, and Biological Defense, Policy and Programs, the Deputy Administrator for Defense Nuclear Nonproliferation at the National Nuclear Security Administration, and the Under Secretary of State for Arms Control and International Security to jointly carry out a program for arms control and nuclear risk reduction, and for other purposes.",
+      "title": "Future Framework Act",
       "introduced": "2026-12-17",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11545",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -16257,12 +16279,12 @@
     "119-hr-11579": {
       "key": "119-hr-11579",
       "id": "H.R.11579",
-      "title": "To amend the Epstein Files Transparency Act to protect victims, witnesses, innocent individuals, and Federal law enforcement personnel, and for other purposes.",
+      "title": "Epstein Files Victim and Witness Protection Act of 2026",
       "introduced": "2026-12-21",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11579",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -16322,12 +16344,12 @@
     "119-hr-11592": {
       "key": "119-hr-11592",
       "id": "H.R.11592",
-      "title": "To make permanent the program titled \"Assessing the Security and Quality of the U.S. Military Health System Pharmaceutical Supply Chain\", to direct the Secretary of Defense to prioritize purchasing medicines with a National Drug Code categorized as low-risk on the Department Essential Medicine list, and for other purposes.",
+      "title": "TraQ Pharma Act of 2026",
       "introduced": "2026-12-21",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11592",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,

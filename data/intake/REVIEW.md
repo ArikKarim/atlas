@@ -1,15 +1,16 @@
 # Federal intake review
 
-Congress 119 · Introductions from 2026-11-22 through 2026-12-24 · 754 screened.
+Congress 119 · Introductions from 2026-11-22 through 2026-12-25 · 754 screened.
 
 Open the [GitHub review checklists](https://github.com/ArikKarim/atlas/issues?q=is%3Aissue+is%3Aopen+in%3Atitle+%22Federal+intake+review%22). Check **Publish** beside a bill to approve the displayed entry.
 
-## Prepared for approval (23)
+## Prepared for approval (24)
 
 | Bill | Introduced | Title | Evidence |
 |---|---|---|---|
 | [H.R.11554](https://www.congress.gov/bill/119th-congress/house-bill/11554) | 2026-12-17 | Artificial Intelligence Data Center Energy and Water Transparency Act of 2026 | § 2 · Energy and water consumption reporting |
 | [H.R.11568](https://www.congress.gov/bill/119th-congress/house-bill/11568) | 2026-12-17 | Data Center Tax Accountability and Disclosure Act of 2026 | § 2 · Exempting AI data centers from bonus depreciation |
+| [H.R.11577](https://www.congress.gov/bill/119th-congress/house-bill/11577) | 2026-12-17 | AI Wage Insurance and Worker Transition Act | § 2 · Providing wage insurance to working- and middle-class Americans facing income loss from AI-related job displacement |
 | [H.R.11497](https://www.congress.gov/bill/119th-congress/house-bill/11497) | 2026-12-16 | Federal AI Regulator Act | § 3 · Registration of general purpose AI models with Commission |
 | [H.R.11453](https://www.congress.gov/bill/119th-congress/house-bill/11453) | 2026-12-15 | AI Safety Commission Act | § 101 · Establishment and membership |
 | [H.R.11462](https://www.congress.gov/bill/119th-congress/house-bill/11462) | 2026-12-15 | Tax AI Data Centers Act | § 2 · Excise tax on energy usage by artificial intelligence data centers |
@@ -32,7 +33,7 @@ Open the [GitHub review checklists](https://github.com/ArikKarim/atlas/issues?q=
 | [S.5889](https://www.congress.gov/bill/119th-congress/senate-bill/5889) | 2026-12-09 | Moratorium on AI Data Centers Act | § 3 · Moratorium |
 | [H.R.11157](https://www.congress.gov/bill/119th-congress/house-bill/11157) | 2026-11-24 | RSI Safety Act of 2026 | § 2 · Automation of Frontier AI Research and Development Disclosure Program |
 
-## Needs editorial review (172)
+## Needs editorial review (171)
 
 | Bill | Introduced | Title | Evidence |
 |---|---|---|---|
@@ -47,7 +48,6 @@ Open the [GitHub review checklists](https://github.com/ArikKarim/atlas/issues?q=
 | [H.R.11558](https://www.congress.gov/bill/119th-congress/house-bill/11558) | 2026-12-17 | Privacy Standards for Online Safety Act | § 2 · Guidelines to facilitate privacy-preserving age verification technology |
 | [H.R.11563](https://www.congress.gov/bill/119th-congress/house-bill/11563) | 2026-12-17 | Funding for AI Evaluations Act | § 2 · Authorization of appropriations for Center for AI Standards and Innovation |
 | [H.R.11575](https://www.congress.gov/bill/119th-congress/house-bill/11575) | 2026-12-17 | Guaranteeing Universal Access to Cybersecurity Act | Check official text and material AI effect |
-| [H.R.11577](https://www.congress.gov/bill/119th-congress/house-bill/11577) | 2026-12-17 | To provide wage insurance and transition support to workers displaced by AI-related workforce reductions, primarily funded by royalties on AI model revenue, and for other purposes. | Check official text and material AI effect |
 | [S.6032](https://www.congress.gov/bill/119th-congress/senate-bill/6032) | 2026-12-17 | A bill to require reporting to the Energy Information Administration of energy and water consumption by artificial intelligence data centers, and for other purposes. | Check official text and material AI effect |
 | [S.6035](https://www.congress.gov/bill/119th-congress/senate-bill/6035) | 2026-12-17 | A bill to amend the Worker Adjustment and Retraining Notification Act to support workers who are subject to an employment loss and increase visibility of the impact of artificial intelligence on employment, and for other purposes. | Check official text and material AI effect |
 | [S.6045](https://www.congress.gov/bill/119th-congress/senate-bill/6045) | 2026-12-17 | A bill to amend title 17, United States Code, to reform the proceedings of the Copyright Claims Board established by the CASE Act of 2020. | Check official text and material AI effect |
@@ -56,7 +56,7 @@ Open the [GitHub review checklists](https://github.com/ArikKarim/atlas/issues?q=
 | [H.R.11467](https://www.congress.gov/bill/119th-congress/house-bill/11467) | 2026-12-16 | To extend the authority of the Export-Import Bank of the United States, and for other purposes. | Check official text and material AI effect |
 | [H.R.11468](https://www.congress.gov/bill/119th-congress/house-bill/11468) | 2026-12-16 | CTEP Reauthorization and Critical Minerals Act | Check official text and material AI effect |
 | [H.R.11474](https://www.congress.gov/bill/119th-congress/house-bill/11474) | 2026-12-16 | To establish certain requirements with respect to AI-generated content and to establish the Commission on Artificial Intelligence Transparency, and for other purposes. | Check official text and material AI effect |
-| [H.R.11476](https://www.congress.gov/bill/119th-congress/house-bill/11476) | 2026-12-16 | To amend the National Defense Authorization Act for Fiscal Year 2021 to reauthorize the Center for Artificial Intelligence of the National Oceanic and Atmospheric Administration, and for other purposes. | Check official text and material AI effect |
+| [H.R.11476](https://www.congress.gov/bill/119th-congress/house-bill/11476) | 2026-12-16 | TIDE Act | Check official text and material AI effect |
 | [H.R.11477](https://www.congress.gov/bill/119th-congress/house-bill/11477) | 2026-12-16 | Russian Satellite Threat Assessment and Sanctions Act of 2026 | § 7 · Imposition of sanctions with respect to Rassvet satellite communications network |
 | [H.R.11482](https://www.congress.gov/bill/119th-congress/house-bill/11482) | 2026-12-16 | WINGS Act | Check official text and material AI effect |
 | [H.R.11485](https://www.congress.gov/bill/119th-congress/house-bill/11485) | 2026-12-16 | Quantum-GUARD Act of 2026 | Check official text and material AI effect |
