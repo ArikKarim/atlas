@@ -27,28 +27,11 @@
   border-color: var(--line);
   color: var(--ink);
 }
-.state-page {
-  --band0: var(--soft);
-  --band1: #c6dfef;
-  --band2: #91bcd9;
-  --band3: #6098c1;
-  --band4: #3c719f;
-  --band5: #204d7c;
-  padding-bottom: 28px;
-}
-[data-theme="dark"] .state-page {
-  --band1: #334d65;
-  --band2: #466e90;
-  --band3: #6193ba;
-  --band4: #8fbad8;
-  --band5: #c5e1f3;
-}
-.state-page [data-band="0"] { --band: var(--band0); }
-.state-page [data-band="1"] { --band: var(--band1); }
-.state-page [data-band="2"] { --band: var(--band2); }
-.state-page [data-band="3"] { --band: var(--band3); }
-.state-page [data-band="4"] { --band: var(--band4); }
-.state-page [data-band="5"] { --band: var(--band5); }
+.state-page { padding-bottom: 28px; }
+.state-page [data-band] { --band: var(--band-light); }
+[data-theme="dark"] .state-page [data-band] { --band: var(--band-dark); }
+.state-page .state-bar i { background: var(--bar-light); }
+[data-theme="dark"] .state-page .state-bar i { background: var(--bar-dark); }
 .state-explorer {
   display: grid;
   grid-template-columns: minmax(0, 1.8fr) minmax(310px, 1fr);
