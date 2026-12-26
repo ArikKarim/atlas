@@ -1,8 +1,6 @@
-// The state views use color for the measured quantity, not a state's party.
+// All nonpartisan State Trends bars share one color; only trifectas use party colors.
 export const stateChartColors = {
-  introduced: { light: "#416b9b", dark: "#91bce9" },
-  enacted: { light: "#19745f", dark: "#65cbb0" },
-  aiShare: { light: "#7953a2", dark: "#c2a4e5" },
+  activity: { light: "#416b9b", dark: "#91bce9" },
   democratic: { light: "#2563b8", dark: "#86baff" },
   republican: { light: "#b34145", dark: "#f08a8c" },
 };
@@ -22,10 +20,6 @@ export const stateMapScales = {
     ["#cce8de", "#8dcaba", "#4ba58f", "#19745f"],
     ["#35574d", "#438475", "#65cbb0", "#a8e4d2"]),
 };
-
-export function stateMeasureColor(metric) {
-  return ["introduced", "enacted", "enacted"][metric];
-}
 
 export function stateMapBand(scale, value) {
   return scale.findLastIndex(({min}) => value >= min);
