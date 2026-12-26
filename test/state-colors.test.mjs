@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { states } from "../public/state-counts.js";
-import { stateChartColors, stateMapScales, stateMeasureColor, stateMapBand, stateMapLabel } from "../public/state-colors.js";
+import { stateChartColors, stateMapScales, stateMapBand, stateMapLabel } from "../public/state-colors.js";
 import { chartSvg } from "../public/chart-export.js";
 
 test("Map scales have stable thresholds, a neutral zero, and ordered contrast in both themes", () => {
@@ -29,12 +29,10 @@ test("Map scales have stable thresholds, a neutral zero, and ordered contrast in
   assert.equal(stateMapLabel(stateMapScales.enacted, 4), "10+");
 });
 
-test("Introduction, enactment, AI share and party bars retain their colors in chart exports", () => {
-  assert.equal(stateMeasureColor(0), "introduced");
-  assert.equal(stateMeasureColor(1), "enacted");
-  assert.equal(stateMeasureColor(2), "enacted");
+test("The one activity color and two party colors are preserved in both export themes", () => {
+  assert.deepEqual(Object.keys(stateChartColors), ["activity", "democratic", "republican"]);
   const rows = Object.entries(stateChartColors).map(([label, {light}]) => ({ label, values: [1], color: light }));
-  const spec = { title: "State trends", scope: "All states", series: [{ label: "Bills", color: stateChartColors.introduced.light }], rows };
+  const spec = { title: "State trends", scope: "All states", series: [{ label: "Bills", color: stateChartColors.activity.light }], rows };
   assert.equal(new Set(rows.map(row => row.color)).size, rows.length);
   for (const theme of ["light", "dark"]) {
     const svg = chartSvg(spec, theme);
@@ -93,23 +91,28 @@ test("State Tracker and Trends apply the palette to actual map, legend and bar m
   }
   const trends = host(true);
   renderState(trends, true);
-  for (const [id, color] of [["state-enactment","enacted"], ["state-ai-share","aiShare"],
-    ["state-topics","introduced"], ["state-topic-reach","introduced"], ["state-topic-rates","enacted"]]) {
+  const barColors = markup => [...markup.matchAll(/data-color="([^"]+)"/g)].map(match => match[1]);
+  const assertActivity = markup => {
+    const colors = barColors(markup);
+    assert.ok(colors.length > 0);
+    assert.deepEqual([...new Set(colors)], ["activity"]);
+  };
+  for (const id of ["state-enactment", "state-ai-share", "state-topics", "state-topic-reach", "state-topic-rates"]) {
     const panel = trends.html.split(`id="${id}"`)[1].split("</section>")[0];
-    assert.ok(panel.includes(`data-color="${color}"`));
+    assertActivity(panel);
   }
-  assert.ok(trends.html.includes('data-color="democratic"'));
-  assert.ok(trends.html.includes('data-color="republican"'));
-  for (const [metric, key] of ["introduced", "enacted", "enacted"].entries()) {
+  const trifectas = trends.html.split('id="state-trifectas"')[1].split("</section>")[0];
+  assert.deepEqual(barColors(trifectas).sort(), ["democratic", "republican"]);
+  for (const metric of [0, 1, 2]) {
     const control = trends.querySelector("#subcategory-measure");
     control.value = String(metric);
     control.onchange();
-    assert.ok(trends.querySelector(".subcategory-plot").innerHTML.includes(`data-color="${key}"`));
+    assertActivity(trends.querySelector(".subcategory-plot").innerHTML);
   }
-  for (const [metric, key] of ["introduced", "enacted"].entries()) {
+  for (const metric of [0, 1]) {
     const control = trends.querySelector("#state-measure");
     control.value = String(metric);
     control.onchange();
-    assert.ok(trends.querySelector(".state-ranking").innerHTML.includes(`data-color="${key}"`));
+    assertActivity(trends.querySelector(".state-ranking").innerHTML);
   }
 });
