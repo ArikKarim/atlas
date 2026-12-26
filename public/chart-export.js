@@ -1,6 +1,7 @@
 export { chartSpecs } from "./chart-data.js";
 import { csvRows } from "./format.js";
 import { chamberColors } from "./chamber-colors.js";
+import { stateChartColors } from "./state-colors.js";
 const xml = (value) =>
   String(value ?? "").replace(
     /[&<>"']/g,
@@ -35,7 +36,7 @@ export function chartSvg(spec, theme = "light") {
   const colors = dark
     ? {
         ...Object.fromEntries(
-          Object.values(chamberColors).map(({ light, dark }) => [light, dark]),
+          [...Object.values(chamberColors), ...Object.values(stateChartColors)].map(({ light, dark }) => [light, dark]),
         ),
         "#64748b": "#9baabd",
       }
