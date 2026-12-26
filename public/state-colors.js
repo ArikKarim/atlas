@@ -1,6 +1,7 @@
 // All nonpartisan State Trends bars share one color; only trifectas use party colors.
 export const stateChartColors = {
-  activity: { light: "#416b9b", dark: "#91bce9" },
+  // Match the neutral slate used by Federal Trends, leaving saturated blue for Democrats.
+  activity: { light: "#64748b", dark: "#9baabd" },
   democratic: { light: "#2563b8", dark: "#86baff" },
   republican: { light: "#b34145", dark: "#f08a8c" },
 };
