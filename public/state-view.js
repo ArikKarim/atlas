@@ -6,7 +6,7 @@ import { states, topics } from "./state-counts.js";
 import { boundaries } from "./state-boundaries.js";
 import { officials, policyCounts, policyRates, dashboardTopics, trifectas } from "./state-policy-data.js";
 import { escapeHtml as esc } from "./format.js";
-import { stateChartColors, stateMapScales, stateMeasureColor, stateMapBand, stateMapLabel } from "./state-colors.js";
+import { stateChartColors, stateMapScales, stateMapBand, stateMapLabel } from "./state-colors.js";
 
 const number = (value) => value.toLocaleString("en-US");
 const percent = (value) => typeof value === "number"
@@ -64,12 +64,12 @@ function barStyle({light, dark}) {
   return `--bar-light:${light};--bar-dark:${dark}`;
 }
 
-function bars(rows, rate = false, limit = rows.length, color = "introduced") {
+function bars(rows, rate = false, limit = rows.length) {
   const ranked = rows.filter(([, value]) => Number.isFinite(value))
     .sort(([a, x], [b, y]) => y - x || a.localeCompare(b));
   const maximum = rate ? 1 : ranked[0]?.[1] || 1;
   return ranked.slice(0, limit).map(([name, value, rowColor]) => {
-    const key = rowColor || color;
+    const key = rowColor || "activity";
     return `<div class="state-bar" data-value="${value}" data-color="${key}" style="${barStyle(stateChartColors[key])}"><span>${esc(name)}</span><div aria-hidden="true"><i style="width:${100 * value / maximum}%"></i></div><strong>${rate ? percent(value) : number(value)}</strong></div>`;
   }).join("");
 }
@@ -99,10 +99,10 @@ function trendPanels() {
       subcategoryControls + '<div class="subcategory-plot"></div>',
       '<div class="subcategory-detail"></div>'),
     panel("state-enactment", "Enactment rate by state",
-      bars(states.map(([name, [bills, laws]]) => [name, bills ? laws / bills : null]), true, 10, "enacted"),
+      bars(states.map(([name, [bills, laws]]) => [name, bills ? laws / bills : null]), true, 10),
       disclosure("View state-by-state figures", ["State", ...stateHeaders, "Enactment rate", "AI share"], stateRows, "Top 10 by share of introduced bills enacted. A dash means no introductions.")),
     panel("state-ai-share", "AI share of introduced bills by state",
-      bars(states.map(([name, [introduced], , [ai]]) => [name, introduced ? ai / introduced : null]), true, 10, "aiShare"),
+      bars(states.map(([name, [introduced], , [ai]]) => [name, introduced ? ai / introduced : null]), true, 10),
       disclosure("View AI shares for all states", ["State", "AI bills introduced", "All bills introduced", "AI share"],
         states.map(([name, [introduced], , [ai]]) => [name, ai, introduced, percent(introduced ? ai / introduced : null)]),
         "Top 10 by AI bills as a share of all tracked technology bills introduced in each state. A dash means no introductions.")),
@@ -113,7 +113,7 @@ function trendPanels() {
       bars(summary.map(row => [row[0], row[4]])),
       disclosure("View state counts by topic", ["Policy topic", "States introducing bills", "States enacting laws"], summary.map(row => [row[0], row[4], row[5]]), "Each state counts once per topic. AI and chatbots use State by State. Other topics use Raw Data.")),
     panel("state-topic-rates", "Enactment rate by policy topic",
-      bars(summary.map(([name,,, enacted]) => [name, enacted]), true, summary.length, "enacted"),
+      bars(summary.map(([name,,, enacted]) => [name, enacted]), true),
       comparison + disclosure("View original worksheet rates", rateHeaders, policyRows(policyRates, true), "Analysis uses its own topic totals. A dash marks missing data or a broken California/NY model formula.")),
     panel("state-trifectas", "Legislative trifectas",
       bars([["Blue trifectas", enactedByTrifecta[1], "democratic"], ["Red trifectas", enactedByTrifecta[2], "republican"]]),
@@ -127,7 +127,7 @@ function mountSubcategories(main) {
   function update() {
     const rows = dashboardTopics.filter(row => row[0] === categories[Number(category.value)]);
     const metric = Number(measure.value);
-    main.querySelector(".subcategory-plot").innerHTML = bars(rows.map(row => [policyLabel(row[1]), row[2 + metric]]), metric === 2, rows.length, stateMeasureColor(metric));
+    main.querySelector(".subcategory-plot").innerHTML = bars(rows.map(row => [policyLabel(row[1]), row[2 + metric]]), metric === 2);
     const detail = main.querySelector(".subcategory-detail");
     const open = detail.querySelector("details")?.open;
     detail.innerHTML = disclosure("View subcategory counts and rates", ["Subcategory", "Introduced", "Enacted", "Enactment rate"],
@@ -170,7 +170,7 @@ function mountSharing(main, route) {
       const unit = isRate ? metric + " (%)" : metric;
       return {id, title, scope: topicName || (id === "state-trifectas" ? "Trifecta states" : "All states"), note: metric + " · " + worksheet(id),
         edition: "STATE LEGISLATION · 2026", unit, percentage: isRate, rows,
-        series: [{label: unit, color: rows[0]?.color || stateChartColors.introduced.light}], csvHeaders: ["Category", unit],
+        series: [{label: unit, color: rows[0]?.color || stateChartColors.activity.light}], csvHeaders: ["Category", unit],
         filename: [id, topicName, metric].filter(Boolean).join("-").toLowerCase().replace(/[^a-z0-9]+/g, "-"),
         shareHash: stateChartHash({chart: id, topic: topicName, measure: measure ? metric : null})};
     }
@@ -255,7 +255,7 @@ export function renderState(main, trends = false, route = null) {
     for (const path of paths) path.setAttribute("aria-pressed", String(path.dataset.index === String(Number(place.value) - 1)));
   }
   function updateMap(metric, column) {
-    const scale = stateMapScales[stateMeasureColor(metric)];
+    const scale = stateMapScales[metric ? "enacted" : "introduced"];
     const bandStyle = ({light, dark}) => `--band-light:${light};--band-dark:${dark}`;
     for (const [index, path] of paths.entries()) {
       const [name] = states[index], value = states[index][column][metric];
@@ -273,7 +273,7 @@ export function renderState(main, trends = false, route = null) {
     const ranked = states.map(row => [row[0], ...row[column]]).sort((a,b) =>
       b[metric+1]-a[metric+1] || a[0].localeCompare(b[0]));
     find(".state-ranking").innerHTML = bars(ranked.map(([name, ...counts]) =>
-      [name, counts[metric]]), false, 10, stateMeasureColor(metric));
+      [name, counts[metric]]), false, 10);
     find(".state-rank-table").innerHTML = table(["State","Introduced","Enacted"], ranked);
   }
   for (const path of paths) {
