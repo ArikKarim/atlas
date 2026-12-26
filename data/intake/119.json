@@ -244,6 +244,10 @@
       "stamp": "bbf2e6fceb62df3bfe988325ecd263c0c557c256379ca767124d674e5ce47e27",
       "introduced": "2026-12-14"
     },
+    "119-hr-11621": {
+      "stamp": "2a28e0c3fedb25b9c7600147fdf63c0c438ca60fe9b3b43083263ea3d92ebbb7",
+      "introduced": "2026-12-24"
+    },
     "119-hr-11205": {
       "stamp": "f21f28eb0fae5d7c60290a26c1b7a29764f6baefdb2d9108f8de2b1e40804603",
       "introduced": "2026-12-03"
@@ -1465,7 +1469,7 @@
       "introduced": "2026-12-16"
     },
     "119-hr-11493": {
-      "stamp": "f188b3501c8ddf4086487ee8f1b4efbb5aa51b3702617eea39d7dc8549a3b634",
+      "stamp": "58793f3882da6bb34b8b84bb7402ee28c8ad007389d57e6eea3c0412eb674c52",
       "introduced": "2026-12-16"
     },
     "119-hr-11282": {
@@ -1764,6 +1768,10 @@
       "stamp": "44bfd3578870ff9b82365c7359ff1abb050d15c7ec1cffc5d74d032148d6d9ca",
       "introduced": "2026-12-17"
     },
+    "119-hr-11614": {
+      "stamp": "b414289d76bc454ad61f9ad7e78bd867879b42c3cc3c35a4dbfc9ce78a30c347",
+      "introduced": "2026-12-24"
+    },
     "119-hr-11583": {
       "stamp": "f0e3055eb49077bf9ddf310b958cfc3753dc2b69b4d4d45c9adc1bea7f7788ee",
       "introduced": "2026-12-21"
@@ -1883,6 +1891,46 @@
     "119-hr-11599": {
       "stamp": "e177c1387ad2e8f5e8af349d05becb9b4f9a5b69d9ea8e8ffe0382c7c2ede034",
       "introduced": "2026-12-21"
+    },
+    "119-hr-11620": {
+      "stamp": "ed757ecd21f8cf0ebda4448aa8033dfc9b7016ff6740149bed749cebfc5d24f7",
+      "introduced": "2026-12-24"
+    },
+    "119-hr-11613": {
+      "stamp": "9f8cc7b0481d34c3fe1162d2327907472c252e1309487e1721364999ed8644bf",
+      "introduced": "2026-12-24"
+    },
+    "119-hr-11615": {
+      "stamp": "6c82fb4ca935d4c36d303b012d7d98835779ae3214664d6d970ad6656785e834",
+      "introduced": "2026-12-24"
+    },
+    "119-hr-11612": {
+      "stamp": "26527e9d574f37299f841781b9087332a471ed84b66aaada0cb65719ee973a96",
+      "introduced": "2026-12-24"
+    },
+    "119-hr-11616": {
+      "stamp": "d6156a0b94fa9310a6d531ccfcf5cb8a5e1a8017aea414b95a1c0117f8ffe168",
+      "introduced": "2026-12-24"
+    },
+    "119-hr-11623": {
+      "stamp": "7caca0bf6efea2e192607523b3d53107f80502fe5f36bf8e9785096db553a80a",
+      "introduced": "2026-12-24"
+    },
+    "119-hr-11617": {
+      "stamp": "b796ed184dd3314553f8fc745e13ef47a4c324df90e8ed9ebc6441b5f567de76",
+      "introduced": "2026-12-24"
+    },
+    "119-hr-11622": {
+      "stamp": "76ff77036af61011440b78159bbcce5ede01e608f7d8c127f5991b642b424ddb",
+      "introduced": "2026-12-24"
+    },
+    "119-hr-11619": {
+      "stamp": "316e76488a5a986b0c8813743073f4509dbf5b42e156cbccad9c22ee174348d5",
+      "introduced": "2026-12-24"
+    },
+    "119-hr-11618": {
+      "stamp": "1f8bc0ee5b8db27b97773513c15907310a12b85f5aee12116876b155895f9bf4",
+      "introduced": "2026-12-24"
     },
     "119-s-5858": {
       "stamp": "cb6b001052e3817b313f2e5b867c576d0b8f0592a6605064f232c61ef13d985c",
@@ -16592,6 +16640,191 @@
       "title": "Empowering States to Serve Veterans Act",
       "introduced": "2026-12-21",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11599",
+      "related": [],
+      "proposalMatches": [],
+      "textAvailable": true,
+      "hasCrsSummary": false,
+      "disposition": "no signal",
+      "tracked": false,
+      "reviewDecision": "",
+      "trackedRelations": []
+    },
+    "119-hr-11621": {
+      "key": "119-hr-11621",
+      "id": "H.R.11621",
+      "title": "To amend the National Environmental Policy Act of 1969 and the Bipartisan American Affordability and Jobs Act of 2026 to ensure that immigration detention, processing, and housing facilities are subject to environmental review, to prohibit the use of categorical exclusions for such facilities, to preserve judicial review of Federal authorizations relating to such facilities, and for other purposes.",
+      "introduced": "2026-12-24",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11621",
+      "related": [],
+      "proposalMatches": [],
+      "textAvailable": false,
+      "hasCrsSummary": false,
+      "disposition": "no signal",
+      "tracked": false,
+      "reviewDecision": "",
+      "trackedRelations": []
+    },
+    "119-hr-11614": {
+      "key": "119-hr-11614",
+      "id": "H.R.11614",
+      "title": "To direct the Secretary of Health and Human Services, for the purpose of addressing public health crises, to require the manufacturers of covered products to develop, maintain, and update a plan to mitigate the effects of such products on public health, and for other purposes.",
+      "introduced": "2026-12-24",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11614",
+      "related": [],
+      "proposalMatches": [],
+      "textAvailable": false,
+      "hasCrsSummary": false,
+      "disposition": "no signal",
+      "tracked": false,
+      "reviewDecision": "",
+      "trackedRelations": []
+    },
+    "119-hr-11620": {
+      "key": "119-hr-11620",
+      "id": "H.R.11620",
+      "title": "To amend the Internal Revenue Code of 1986 to provide an above-the-line deduction for flood insurance premiums.",
+      "introduced": "2026-12-24",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11620",
+      "related": [],
+      "proposalMatches": [],
+      "textAvailable": false,
+      "hasCrsSummary": false,
+      "disposition": "no signal",
+      "tracked": false,
+      "reviewDecision": "",
+      "trackedRelations": []
+    },
+    "119-hr-11613": {
+      "key": "119-hr-11613",
+      "id": "H.R.11613",
+      "title": "To amend the Internal Revenue Code of 1986 to impose an additional 1,000 percent excise tax on the sale of large capacity ammunition feeding devices and semiautomatic assault weapons, and for other purposes.",
+      "introduced": "2026-12-24",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11613",
+      "related": [],
+      "proposalMatches": [],
+      "textAvailable": false,
+      "hasCrsSummary": false,
+      "disposition": "no signal",
+      "tracked": false,
+      "reviewDecision": "",
+      "trackedRelations": []
+    },
+    "119-hr-11615": {
+      "key": "119-hr-11615",
+      "id": "H.R.11615",
+      "title": "To support the behavioral needs of students and youth, invest in the school-based behavioral health workforce, and ensure access to mental health and substance use disorder benefits.",
+      "introduced": "2026-12-24",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11615",
+      "related": [],
+      "proposalMatches": [],
+      "textAvailable": false,
+      "hasCrsSummary": false,
+      "disposition": "no signal",
+      "tracked": false,
+      "reviewDecision": "",
+      "trackedRelations": []
+    },
+    "119-hr-11612": {
+      "key": "119-hr-11612",
+      "id": "H.R.11612",
+      "title": "To direct the Secretary of Veterans Affairs to establish and maintain national, evidence-based clinical standards for testosterone therapy for veterans who are women, and for other purposes.",
+      "introduced": "2026-12-24",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11612",
+      "related": [],
+      "proposalMatches": [],
+      "textAvailable": false,
+      "hasCrsSummary": false,
+      "disposition": "no signal",
+      "tracked": false,
+      "reviewDecision": "",
+      "trackedRelations": []
+    },
+    "119-hr-11616": {
+      "key": "119-hr-11616",
+      "id": "H.R.11616",
+      "title": "Drive Down Your Bill Act",
+      "introduced": "2026-12-24",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11616",
+      "related": [],
+      "proposalMatches": [],
+      "textAvailable": true,
+      "hasCrsSummary": false,
+      "disposition": "no signal",
+      "tracked": false,
+      "reviewDecision": "",
+      "trackedRelations": []
+    },
+    "119-hr-11623": {
+      "key": "119-hr-11623",
+      "id": "H.R.11623",
+      "title": "To direct the Secretary of Veterans Affairs to establish a pilot program to provide appropriate emergency backup power equipment to certain veterans, and for other purposes.",
+      "introduced": "2026-12-24",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11623",
+      "related": [],
+      "proposalMatches": [],
+      "textAvailable": false,
+      "hasCrsSummary": false,
+      "disposition": "no signal",
+      "tracked": false,
+      "reviewDecision": "",
+      "trackedRelations": []
+    },
+    "119-hr-11617": {
+      "key": "119-hr-11617",
+      "id": "H.R.11617",
+      "title": "Mandatory Groundstop Transparency Act",
+      "introduced": "2026-12-24",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11617",
+      "related": [],
+      "proposalMatches": [],
+      "textAvailable": true,
+      "hasCrsSummary": false,
+      "disposition": "no signal",
+      "tracked": false,
+      "reviewDecision": "",
+      "trackedRelations": []
+    },
+    "119-hr-11622": {
+      "key": "119-hr-11622",
+      "id": "H.R.11622",
+      "title": "Identifying Vulnerabilities in Surveillance Technologies Act",
+      "introduced": "2026-12-24",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11622",
+      "related": [],
+      "proposalMatches": [],
+      "textAvailable": true,
+      "hasCrsSummary": false,
+      "disposition": "needs review",
+      "evidence": null,
+      "draft": null,
+      "version": "Introduced in House",
+      "textHash": "072d1310f2276bf061bebc2aad3b0ce965b42a24366fb87417d7347e815a97a6",
+      "problem": "",
+      "tracked": false,
+      "reviewDecision": "",
+      "trackedRelations": []
+    },
+    "119-hr-11619": {
+      "key": "119-hr-11619",
+      "id": "H.R.11619",
+      "title": "PAID Act",
+      "introduced": "2026-12-24",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11619",
+      "related": [],
+      "proposalMatches": [],
+      "textAvailable": true,
+      "hasCrsSummary": false,
+      "disposition": "no signal",
+      "tracked": false,
+      "reviewDecision": "",
+      "trackedRelations": []
+    },
+    "119-hr-11618": {
+      "key": "119-hr-11618",
+      "id": "H.R.11618",
+      "title": "PLATE Act",
+      "introduced": "2026-12-24",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11618",
       "related": [],
       "proposalMatches": [],
       "textAvailable": true,

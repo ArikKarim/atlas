@@ -1,6 +1,6 @@
 # Federal intake review
 
-Congress 119 · Introductions from 2026-11-22 through 2026-12-26 · 754 screened.
+Congress 119 · Introductions from 2026-11-22 through 2026-12-26 · 766 screened.
 
 Open the [GitHub review checklists](https://github.com/ArikKarim/atlas/issues?q=is%3Aissue+is%3Aopen+in%3Atitle+%22Federal+intake+review%22). Check **Publish** beside a bill to approve the displayed entry.
 
@@ -33,10 +33,11 @@ Open the [GitHub review checklists](https://github.com/ArikKarim/atlas/issues?q=
 | [S.5889](https://www.congress.gov/bill/119th-congress/senate-bill/5889) | 2026-12-09 | Moratorium on AI Data Centers Act | § 3 · Moratorium |
 | [H.R.11157](https://www.congress.gov/bill/119th-congress/house-bill/11157) | 2026-11-24 | RSI Safety Act of 2026 | § 2 · Automation of Frontier AI Research and Development Disclosure Program |
 
-## Needs editorial review (171)
+## Needs editorial review (172)
 
 | Bill | Introduced | Title | Evidence |
 |---|---|---|---|
+| [H.R.11622](https://www.congress.gov/bill/119th-congress/house-bill/11622) | 2026-12-24 | Identifying Vulnerabilities in Surveillance Technologies Act | Check official text and material AI effect |
 | [H.R.11580](https://www.congress.gov/bill/119th-congress/house-bill/11580) | 2026-12-21 | To prevent foreign adversaries from threatening the national security of the United States by extracting key technical features of closed-source, American-owned artificial intelligence models, and for other purposes. | Check official text and material AI effect |
 | [H.R.11598](https://www.congress.gov/bill/119th-congress/house-bill/11598) | 2026-12-21 | Grid Resiliency Tax Credit Act | Check official text and material AI effect |
 | [H.R.11604](https://www.congress.gov/bill/119th-congress/house-bill/11604) | 2026-12-21 | To provide for the retraining and support of workers displaced by automation technologies or artificial intelligence, to require Federal action during periods of elevated unemployment, and for other purposes. | Check official text and material AI effect |
