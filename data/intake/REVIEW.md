@@ -1,6 +1,6 @@
 # Federal intake review
 
-Congress 119 · Introductions from 2026-11-22 through 2026-12-29 · 766 screened.
+Congress 119 · Introductions from 2026-11-22 through 2026-12-30 · 767 screened.
 
 Open the [GitHub review checklists](https://github.com/ArikKarim/atlas/issues?q=is%3Aissue+is%3Aopen+in%3Atitle+%22Federal+intake+review%22). Check **Publish** beside a bill to approve the displayed entry.
 
@@ -34,13 +34,14 @@ Open the [GitHub review checklists](https://github.com/ArikKarim/atlas/issues?q=
 | [S.5889](https://www.congress.gov/bill/119th-congress/senate-bill/5889) | 2026-12-09 | Moratorium on AI Data Centers Act | § 3 · Moratorium |
 | [H.R.11157](https://www.congress.gov/bill/119th-congress/house-bill/11157) | 2026-11-24 | RSI Safety Act of 2026 | § 2 · Automation of Frontier AI Research and Development Disclosure Program |
 
-## Needs editorial review (177)
+## Needs editorial review (182)
 
 | Bill | Introduced | Title | Evidence |
 |---|---|---|---|
 | [H.R.11622](https://www.congress.gov/bill/119th-congress/house-bill/11622) | 2026-12-24 | Identifying Vulnerabilities in Surveillance Technologies Act | Check official text and material AI effect |
 | [H.R.11580](https://www.congress.gov/bill/119th-congress/house-bill/11580) | 2026-12-21 | To prevent foreign adversaries from threatening the national security of the United States by extracting key technical features of closed-source, American-owned artificial intelligence models, and for other purposes. | Check official text and material AI effect |
 | [H.R.11598](https://www.congress.gov/bill/119th-congress/house-bill/11598) | 2026-12-21 | Grid Resiliency Tax Credit Act | Check official text and material AI effect |
+| [H.R.11602](https://www.congress.gov/bill/119th-congress/house-bill/11602) | 2026-12-21 | Gun Violence Prevention and Community Safety Act of 2026 | Check official text and material AI effect |
 | [H.R.11604](https://www.congress.gov/bill/119th-congress/house-bill/11604) | 2026-12-21 | To provide for the retraining and support of workers displaced by automation technologies or artificial intelligence, to require Federal action during periods of elevated unemployment, and for other purposes. | Check official text and material AI effect |
 | [H.R.11607](https://www.congress.gov/bill/119th-congress/house-bill/11607) | 2026-12-21 | To require agencies to disclose to grant applicants if the agency uses artificial intelligence, to provide a human review if requested, and for other purposes. | Check official text and material AI effect |
 | [S.6075](https://www.congress.gov/bill/119th-congress/senate-bill/6075) | 2026-12-18 | A bill to reauthorize the Cybersecurity Act of 2015. | Check official text and material AI effect |
@@ -105,15 +106,19 @@ Open the [GitHub review checklists](https://github.com/ArikKarim/atlas/issues?q=
 | [H.R.11321](https://www.congress.gov/bill/119th-congress/house-bill/11321) | 2026-12-10 | Health Care Extenders and Improvement Act | § 222 · Establishing requirements with respect to the use of prior authorization under Medicare Advantage plans |
 | [H.R.11322](https://www.congress.gov/bill/119th-congress/house-bill/11322) | 2026-12-10 | 1890s Advancing and Building Leadership and Excellence Opportunity Act of 2026 | Check official text and material AI effect |
 | [H.R.11328](https://www.congress.gov/bill/119th-congress/house-bill/11328) | 2026-12-10 | Disaster Communications Coordination and Preparedness Act | Check official text and material AI effect |
+| [H.R.11331](https://www.congress.gov/bill/119th-congress/house-bill/11331) | 2026-12-10 | Federal Public Defense Commission Act of 2026 | Check official text and material AI effect |
 | [H.R.11332](https://www.congress.gov/bill/119th-congress/house-bill/11332) | 2026-12-10 | Skilled Workforce Act | Check official text and material AI effect |
 | [H.R.11334](https://www.congress.gov/bill/119th-congress/house-bill/11334) | 2026-12-10 | Department of Defense Civilian Protection Enhancement Act | § 6 · Improving civilian harm and mitigation assessment and investigation processes |
 | [H.R.11336](https://www.congress.gov/bill/119th-congress/house-bill/11336) | 2026-12-10 | Pets Over Profits Act | § 3 · Prohibition on vulture acquisition of veterinary medicine |
+| [H.R.11341](https://www.congress.gov/bill/119th-congress/house-bill/11341) | 2026-12-10 | Home by 30 Act of 2026 | Check official text and material AI effect |
 | [H.R.11351](https://www.congress.gov/bill/119th-congress/house-bill/11351) | 2026-12-10 | FAIR Scoring Act | Check official text and material AI effect |
 | [H.R.11356](https://www.congress.gov/bill/119th-congress/house-bill/11356) | 2026-12-10 | Build and Benefit Act | Check official text and material AI effect |
 | [H.R.11359](https://www.congress.gov/bill/119th-congress/house-bill/11359) | 2026-12-10 | American Seed and Restoration Center Establishment Act | Check official text and material AI effect |
 | [H.R.11364](https://www.congress.gov/bill/119th-congress/house-bill/11364) | 2026-12-10 | SCREEN Act | Check official text and material AI effect |
 | [H.R.11372](https://www.congress.gov/bill/119th-congress/house-bill/11372) | 2026-12-10 | Investment and Workforce for a Modernized Electrical Grid Act | Check official text and material AI effect |
+| [S.5898](https://www.congress.gov/bill/119th-congress/senate-bill/5898) | 2026-12-10 | Home by 30 Act of 2026 | Check official text and material AI effect |
 | [S.5899](https://www.congress.gov/bill/119th-congress/senate-bill/5899) | 2026-12-10 | Department of Defense Civilian Protection Enhancement Act | § 6 · Improving civilian harm and mitigation assessment and investigation processes |
+| [S.5904](https://www.congress.gov/bill/119th-congress/senate-bill/5904) | 2026-12-10 | Federal Public Defense Commission Act of 2026 | Check official text and material AI effect |
 | [S.5909](https://www.congress.gov/bill/119th-congress/senate-bill/5909) | 2026-12-10 | American Seed and Restoration Center Establishment Act | Check official text and material AI effect |
 | [S.5915](https://www.congress.gov/bill/119th-congress/senate-bill/5915) | 2026-12-10 | FAIR Scoring Act | Check official text and material AI effect |
 | [S.5918](https://www.congress.gov/bill/119th-congress/senate-bill/5918) | 2026-12-10 | Pets Over Profits Act | § 3 · Prohibition on vulture acquisition of veterinary medicine |
