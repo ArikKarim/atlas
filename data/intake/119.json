@@ -2,10 +2,10 @@
   "screeningVersion": 1,
   "congress": 119,
   "since": "2026-11-22",
-  "through": "2026-12-30",
+  "through": "2026-12-31",
   "inventory": {
     "119-hr-11577": {
-      "stamp": "0b1c900812aa6d41ccd783ef3294715fd891c93c8b649ec9fbcb072de022436e",
+      "stamp": "3a4528390cd8d4150c9d7d566a353292e867cdc23464cb419d0da2f2aff55662",
       "introduced": "2026-12-17"
     },
     "119-hr-11292": {
@@ -33,8 +33,12 @@
       "introduced": "2026-12-10"
     },
     "119-hr-11229": {
-      "stamp": "a0dd66715fdc62af3af8cae49928267a5b9bd38fbd20a8eb7710e411e72931a8",
+      "stamp": "0554dcc3df90ee159db8a2fa113a645e5b86012f52787b61c9f9146c9bb2e6aa",
       "introduced": "2026-12-03"
+    },
+    "119-hr-11334": {
+      "stamp": "af1d44992785592bac618f66459b7d30e3033cc31acc018f4960b7999ba4d186",
+      "introduced": "2026-12-10"
     },
     "119-hr-11377": {
       "stamp": "0a4289a5b2f768c24a860a217801453fdd236f09a3bc7e85205510dddd24270a",
@@ -47,6 +51,10 @@
     "119-hr-11430": {
       "stamp": "4e972add893d88803d967a10612ef6f8ffc0e32863dd238565208abee3450864",
       "introduced": "2026-12-15"
+    },
+    "119-hr-11528": {
+      "stamp": "54f8ec7c8555b8a64f3da9889d2bda76ac02eeb500b69aca4aa443e93af6cdf4",
+      "introduced": "2026-12-16"
     },
     "119-hr-11194": {
       "stamp": "dcf5a082aff3ada125e43dd873d3381ccb10dca01a9547f9baaf08242820a3d0",
@@ -89,7 +97,7 @@
       "introduced": "2026-11-24"
     },
     "119-hr-11244": {
-      "stamp": "2ca0ff555d170db711c3ea08f7bb21f9c9757515e0154b3734de207dd94e8c95",
+      "stamp": "2dbddf9a275076c090459d3ba4b6db68ee8ba9a301a2c022961b87168010d38b",
       "introduced": "2026-12-08"
     },
     "119-hr-11228": {
@@ -120,9 +128,17 @@
       "stamp": "371c8865a8510b551e5b3cc3b7055bb6b731b59001ba2b9e259dce1abbfcd4f2",
       "introduced": "2026-12-02"
     },
+    "119-hr-11474": {
+      "stamp": "dad096d8172af31507889b43581f8d986ba98fa469d5b8a04ab9512a0f28fe46",
+      "introduced": "2026-12-16"
+    },
     "119-hr-11310": {
       "stamp": "2f974e0270d9927d38c50bd56f5654e8c700a0852baf517bf4a1786f588d48b3",
       "introduced": "2026-12-09"
+    },
+    "119-hr-11473": {
+      "stamp": "e537e801e865d70d15e2483fc041e816c1c4420fd8f5903d429b2ca5613da773",
+      "introduced": "2026-12-16"
     },
     "119-hr-11378": {
       "stamp": "b3ea1f8ee04fe54915d519bcd3e105fa2f3e23149a34005a3f6d2997e18b75f0",
@@ -169,7 +185,7 @@
       "introduced": "2026-12-01"
     },
     "119-hr-11270": {
-      "stamp": "98ce0ea60027d8f9ae836a16aaf5815b41b88d1b624ac6ecca0aa62881afa3a7",
+      "stamp": "05a3ed40b1aa02a17ea5eb007ed9a39c8a097990599fba6a1b72dcafba68326e",
       "introduced": "2026-12-09"
     },
     "119-hr-11162": {
@@ -241,8 +257,12 @@
       "introduced": "2026-12-02"
     },
     "119-hr-11402": {
-      "stamp": "a78d1b023fdfba38204859a712ac9cfbb1353c82eb8e514e695045bfec7cc643",
+      "stamp": "71c4539684533dd8f7d3a9f0ab578b700b6566e73a1c9aa1ed6dc414769fe1d2",
       "introduced": "2026-12-14"
+    },
+    "119-hr-11486": {
+      "stamp": "16e354063f0625c89aadee33cfcc9f7030ffa4d154547300dd92a85b2a664e3c",
+      "introduced": "2026-12-16"
     },
     "119-hr-11250": {
       "stamp": "ff5d9a7e3d35a300bd2685a2b57c8f168dc74e44673f42430f069324c371a3cf",
@@ -259,6 +279,10 @@
     "119-hr-11220": {
       "stamp": "a2ece85bb36ee86afdbc312a19e1393092a324fdfb199bbef14b9e4eaf415563",
       "introduced": "2026-12-03"
+    },
+    "119-hr-11574": {
+      "stamp": "fd4615fe1528802b66441dcfc29b0c663edb1e752e23c374b74cf381726cce61",
+      "introduced": "2026-12-17"
     },
     "119-hr-11373": {
       "stamp": "640eb2aeed2f732620cbec0f71f5c4fda055af02d4cf6e696d8aeef747ec3486",
@@ -528,6 +552,10 @@
       "stamp": "a4f964d9bd20e7c335bbdfdf9bbe009e90a3acd99c5ab825a130809ac743f956",
       "introduced": "2026-12-02"
     },
+    "119-hr-11419": {
+      "stamp": "e6bb49baf1216502e9b05f6d86969021f0e8296efb6d59c23db599b48db44c66",
+      "introduced": "2026-12-14"
+    },
     "119-hr-11173": {
       "stamp": "63470a34a86290eb5c069e81809aed73e4cea39fbb9b74b7de27633ae3fbb9c7",
       "introduced": "2026-12-01"
@@ -581,7 +609,7 @@
       "introduced": "2026-12-02"
     },
     "119-hr-11216": {
-      "stamp": "f4d84e26a7eabaed94b1720a8f93791c368b441f3caeda54cca77a683bf83387",
+      "stamp": "ec61de09cdcce3ce59d4cb74f9e61edbee1a75a0472ccf2aa363a0a2bb1fa541",
       "introduced": "2026-12-03"
     },
     "119-hr-11214": {
@@ -641,7 +669,7 @@
       "introduced": "2026-12-03"
     },
     "119-hr-11231": {
-      "stamp": "b49fc2bf7d4512d7b2d2521707b3e8838ca803f180b86135ac6ebca1552373ba",
+      "stamp": "8c6f4e721e95ce85cc8b57f11506fde61c4ac202d02456d98e045a65a28e1c65",
       "introduced": "2026-12-03"
     },
     "119-hr-11503": {
@@ -905,7 +933,7 @@
       "introduced": "2026-12-14"
     },
     "119-hr-11424": {
-      "stamp": "b0af911344d0a162a5375709951ae37a79dbce39ceae4ab4455a3d0b57aad9a8",
+      "stamp": "a522291ce1a5464acf1110081dd0f4aaaba6a809c11a8b7ca07577755fa9a48a",
       "introduced": "2026-12-15"
     },
     "119-hr-11340": {
@@ -1084,9 +1112,9 @@
       "stamp": "57774c4ab6c0ba6044bb40b3c4e64f92f9a810cae95740c8a496030f7efcb215",
       "introduced": "2026-12-10"
     },
-    "119-hr-11334": {
-      "stamp": "393eeccf7ed2590324615ff0c18b882c3b1e26f54e0efdefe06f530579f39555",
-      "introduced": "2026-12-10"
+    "119-hr-11484": {
+      "stamp": "4ae3d1dd42d033ab3f53c12567e69cf6cc0affc901aadfb7f51cf36be7aaa194",
+      "introduced": "2026-12-16"
     },
     "119-hr-11369": {
       "stamp": "2b331d2e1542e23197574636382a5c29af9959283b9d844a99437b6bf105ede7",
@@ -1145,7 +1173,7 @@
       "introduced": "2026-12-17"
     },
     "119-hr-11409": {
-      "stamp": "414ba1628bcdf6786f0e62b8ed2d0a0b173c059b3c4f2e41f3fd5b62752bdc57",
+      "stamp": "74f1f589e1b7aec1303ae30aa32d6ad834b3b2d8b281276ead475a24ac349218",
       "introduced": "2026-12-14"
     },
     "119-hr-11389": {
@@ -1177,7 +1205,7 @@
       "introduced": "2026-12-14"
     },
     "119-hr-11476": {
-      "stamp": "ac7109a1e6fcef1c3adebb43fae120f1b3815c60dbe53b0d653ecccbb942f1e8",
+      "stamp": "155c663581a0bc410c53dcd7b9749d719027ec9790e11956f68d7c239f28c029",
       "introduced": "2026-12-16"
     },
     "119-hr-11397": {
@@ -1185,24 +1213,24 @@
       "introduced": "2026-12-14"
     },
     "119-hr-11406": {
-      "stamp": "48964dad7369afee18269561931d96cbc322ddfab0e402694b390a497a8b0d8c",
+      "stamp": "cd90790468d2ba36de1cfe0d0b0a5bbaeea8f859de15f3c0dc16790cb2a0369d",
       "introduced": "2026-12-14"
     },
-    "119-hr-11419": {
-      "stamp": "0c9c92efb5e259337c005b96c8b0788501eb1f139f47ca24dbe0bb5233aa9bec",
+    "119-hr-11400": {
+      "stamp": "6e1f65ad4e782543a7b30deec1c9d24e866172d6a2ec5491afe803604487c1fd",
       "introduced": "2026-12-14"
     },
     "119-hr-11416": {
-      "stamp": "bd66120b73f4da5e6bff4ed87b717399ac8de69f40cf3d17c04c0a92691f58f6",
+      "stamp": "fb5387d71957e0a24d02114c88f3b6dc4bbe8db674eac9c6f8e4b827cd8b5dd2",
       "introduced": "2026-12-14"
     },
     "119-hr-11425": {
       "stamp": "8ff39070f912a384bc683d6f906f0ba55e5b4f9cec22f3211e780aedfed5f5cd",
       "introduced": "2026-12-15"
     },
-    "119-hr-11400": {
-      "stamp": "12089bda2ef8b8db7d88259ba18a6d01f6e0fe142cf982cbf5f39f7d3205eebf",
-      "introduced": "2026-12-14"
+    "119-hr-11483": {
+      "stamp": "bcb2fb31f86bede5c03d6ec8df268b61700e4e8157ce624a00e9c61f70abcad0",
+      "introduced": "2026-12-16"
     },
     "119-hr-11403": {
       "stamp": "9a44938ddc65f50959e5e90d96b78f6e80f05666e7265fe62e53c18c0b175354",
@@ -1213,11 +1241,11 @@
       "introduced": "2026-12-14"
     },
     "119-hr-11417": {
-      "stamp": "680e796d1b6213ff26a34e1ce23a62728dc2fbc58d28a44019a444e90ed5a48f",
+      "stamp": "0707584997332666ac21fb278e326f709b388ad9d5745605b50c7f7637709646",
       "introduced": "2026-12-14"
     },
     "119-hr-11414": {
-      "stamp": "b0658124a837ad2b3b1095b6561c087e325292f46915ec5d3525177485db6471",
+      "stamp": "8b5fe385e8bb522adbd5520cafc01155e8d17e54196ff6219cfbc406327d5397",
       "introduced": "2026-12-14"
     },
     "119-hr-11469": {
@@ -1241,7 +1269,7 @@
       "introduced": "2026-12-14"
     },
     "119-hr-11408": {
-      "stamp": "fb20aba3cdc51be35334426349ff62a89c1690a5124d2d7b3082ffb71955d85e",
+      "stamp": "529acc3cc1b09ed81bd2b979b8c273d6063f3d3a149142bffd4ff8b16a902015",
       "introduced": "2026-12-14"
     },
     "119-hr-11412": {
@@ -1253,7 +1281,7 @@
       "introduced": "2026-12-14"
     },
     "119-hr-11418": {
-      "stamp": "41a16c07f06f2420b94444a173c04405a5f943b6da83c490fbf982e859b2ab21",
+      "stamp": "65a32d7f62c771e69e62e05190223f830617220c872cbb584db439769fd5b832",
       "introduced": "2026-12-14"
     },
     "119-hr-11420": {
@@ -1273,7 +1301,7 @@
       "introduced": "2026-12-15"
     },
     "119-hr-11462": {
-      "stamp": "23b308103e8787ab9bec16b3c4029ed1fe172bc16b1f101c7057af1a4a04354d",
+      "stamp": "86791c67e4a34267ebb2bbb8151acf783350b926235722f86eba01b79006fbd4",
       "introduced": "2026-12-15"
     },
     "119-hr-11423": {
@@ -1321,7 +1349,7 @@
       "introduced": "2026-12-16"
     },
     "119-hr-11465": {
-      "stamp": "2c32d3bdbeb8679b52e90ce2ef256810dfd9c9d110b729015e9adf3e431e9900",
+      "stamp": "bee7646afea382652f3da91f35be0556d63e290b9adc80bcf9d8b11cf1e80ed1",
       "introduced": "2026-12-15"
     },
     "119-hr-11442": {
@@ -1333,7 +1361,7 @@
       "introduced": "2026-12-15"
     },
     "119-hr-11461": {
-      "stamp": "29e1f9b2caba52ce69ec4a067ca7832f68a159c128b3a37cd453a52a674a3d4f",
+      "stamp": "56a18f50a8e606dc06b1372c8297831e7bd2f735a7b4ffd3a41a34495e5c4076",
       "introduced": "2026-12-15"
     },
     "119-hr-11551": {
@@ -1417,7 +1445,7 @@
       "introduced": "2026-12-17"
     },
     "119-hr-11522": {
-      "stamp": "8c141af70cb9cef8f6d4849ed28d9899c8f88342730a0ab3c5aad2e6b06dfc9d",
+      "stamp": "39f786ee9aaebdd9ce5d4a11fc9c3a283a811006223fa38ed9af21af46adae5f",
       "introduced": "2026-12-16"
     },
     "119-hr-11363": {
@@ -1428,8 +1456,8 @@
       "stamp": "99a00d0e84089c248cb4e2e3fdbc525a9ca1346a35bb3af55af122b603a67fa6",
       "introduced": "2026-12-16"
     },
-    "119-hr-11528": {
-      "stamp": "e2aaa58ad209ea80a8da93629bf4773fc342bb79e21914054a2f9a55ba969e67",
+    "119-hr-11525": {
+      "stamp": "bdde1e3f6824395ae251f8df8dde3621fa39eb97fa07280d571639e1df1e6a27",
       "introduced": "2026-12-16"
     },
     "119-hr-11579": {
@@ -1449,15 +1477,11 @@
       "introduced": "2026-12-16"
     },
     "119-hr-11523": {
-      "stamp": "91cef49671fa2a99b9d7b3b1d6ac796f4a976522478917ffe0ecad6faabd52b6",
+      "stamp": "4787c59d7ea705da9839a33bd4033fc3bc4b2040306a34669d7828470a61eeed",
       "introduced": "2026-12-16"
     },
     "119-hr-11513": {
       "stamp": "993482af441c71f3399762ee94a0dddb92161c1387b5dc5f0ad6fefbc816abd2",
-      "introduced": "2026-12-16"
-    },
-    "119-hr-11486": {
-      "stamp": "3f6bfe3ce89bdc36eea3bdea62b0f7dde8cefd14a75c6849269b5760de6f029b",
       "introduced": "2026-12-16"
     },
     "119-hr-11501": {
@@ -1465,7 +1489,7 @@
       "introduced": "2026-12-16"
     },
     "119-hr-11485": {
-      "stamp": "9bcc9ff729df626da468f5b96e6b4a85f5dd3562b4bc731131acf53dbfed6e94",
+      "stamp": "e3fab9f468c3a54f9564d32734967f5ab6e420908d45ebbb7308ac97ce9294df",
       "introduced": "2026-12-16"
     },
     "119-hr-11471": {
@@ -1481,7 +1505,7 @@
       "introduced": "2026-12-17"
     },
     "119-hr-11592": {
-      "stamp": "d1538e4d177b7d543c5f33d36bb89a96a351b9d6769425ee6b934741a89797ce",
+      "stamp": "6a4f0704649ef2f1f8b71d799aa3c8cf075e30a11969c1683ed9ebcd9841f207",
       "introduced": "2026-12-21"
     },
     "119-hr-11510": {
@@ -1489,7 +1513,7 @@
       "introduced": "2026-12-16"
     },
     "119-hr-11467": {
-      "stamp": "208df07f7632b6279a2a7e6dbf2d01da92128bc11bb1d85fab7cd3e6b75a6a3e",
+      "stamp": "7d17ebf62972c61a15fd287925643f109c10609e2dca11e8d626ee49cdd56c62",
       "introduced": "2026-12-16"
     },
     "119-hr-11282": {
@@ -1498,10 +1522,6 @@
     },
     "119-hr-11529": {
       "stamp": "e5b47779a7cdcf4bef09ea5c97586440634c77ef5bcd48e185a0307ee69c4fdd",
-      "introduced": "2026-12-16"
-    },
-    "119-hr-11483": {
-      "stamp": "b241f6c77761906bd42d6758bf1e02a853bc8a766560c2a0083ec32ff6c9f990",
       "introduced": "2026-12-16"
     },
     "119-hr-11481": {
@@ -1540,28 +1560,24 @@
       "stamp": "a13f574941945f5deab6ac95fb80e59942e90bf21bc0dd989cbcca5325f96798",
       "introduced": "2026-12-16"
     },
-    "119-hr-11525": {
-      "stamp": "fbd53bb92eca7a071945d5b721f1c6934d190efa425ec106a7238f5d8217958f",
-      "introduced": "2026-12-16"
+    "119-hr-11598": {
+      "stamp": "d02950f266998d17900246f8278bb66d8090234bb75e92521412c4376fb3a72d",
+      "introduced": "2026-12-21"
     },
     "119-hr-11511": {
-      "stamp": "3b01d4253753a8ff774716bde97bb0514d357f80aa5f14a431cb9f1e3fce0330",
+      "stamp": "f5e3c5e26d28c12e639f0bcd875de7273a8f8a7fea2103fa83a3ce634df573db",
       "introduced": "2026-12-16"
     },
     "119-hr-11532": {
       "stamp": "0e8f60fe09e1ab504a561b2867ded5f2f7cf29072981e22e685b662638f9d459",
       "introduced": "2026-12-16"
     },
-    "119-hr-11474": {
-      "stamp": "9a5a592a1b2c677c33fb50708cf8006d0de75f7953549b2c27df44c3b02e0259",
-      "introduced": "2026-12-16"
-    },
     "119-hr-11490": {
-      "stamp": "501832aa113f882fdc5ce532b0c4dbfcf8275e169e55810dd3c9227305fb47fc",
+      "stamp": "b48e5c3ce870bafdfe791b4ca263a851d7e54111ef1927644ad17c9b04907591",
       "introduced": "2026-12-16"
     },
     "119-hr-11479": {
-      "stamp": "ca677c0c630df336e1a364ee8ee0365267b58ac6986abd71f70356b5b0828cb9",
+      "stamp": "b737f431e76378f65713dcf9fb65f027e33c0e683bfb801ad889a8b7dae58cd2",
       "introduced": "2026-12-16"
     },
     "119-hr-11494": {
@@ -1570,10 +1586,6 @@
     },
     "119-hr-11505": {
       "stamp": "d6badd353e1191289dc1b83a25b07c6cacfd1abc2457eaf72b57899029b9b8bc",
-      "introduced": "2026-12-16"
-    },
-    "119-hr-11484": {
-      "stamp": "444eaa9e952ab3f3d9e02e341cd8467ec86c6aa948b6e77b913d69c777c5b39f",
       "introduced": "2026-12-16"
     },
     "119-hr-11516": {
@@ -1585,7 +1597,7 @@
       "introduced": "2026-12-16"
     },
     "119-hr-11524": {
-      "stamp": "68c0583b1a7af0249d0263086e2c5a5d81221e0c76606ffd0ef57ce3e4f36069",
+      "stamp": "6a62e1e4f15105c4b0a0fa675901f18b990481d5e608259fe1a69d70c218c230",
       "introduced": "2026-12-16"
     },
     "119-hr-11527": {
@@ -1601,7 +1613,7 @@
       "introduced": "2026-12-16"
     },
     "119-hr-11512": {
-      "stamp": "d752e6e00923f034689090a2ef3941bd01ea93d9beed0944b36d1d4b94444232",
+      "stamp": "3fc9ef4374bba1722b35174b0de78fd6fec2bdaa1aee41e8a116b24fd307dd1c",
       "introduced": "2026-12-16"
     },
     "119-hr-11487": {
@@ -1617,7 +1629,7 @@
       "introduced": "2026-12-16"
     },
     "119-hr-11478": {
-      "stamp": "afc15307f6575704db523560ddef582865d5e0a3d32c774091ebe4dfff40b47d",
+      "stamp": "eba8a86f3fae9dbef83315d8c7f60cd324a586300cc179476a23ae61be1db58b",
       "introduced": "2026-12-16"
     },
     "119-hr-11475": {
@@ -1628,12 +1640,8 @@
       "stamp": "71dc49a8c7825659603deca9aef2071c465259c702bde9a98b7ceccabe57b34a",
       "introduced": "2026-12-17"
     },
-    "119-hr-11473": {
-      "stamp": "8fbe751aea3406e4c3f08ff8e0de4b1caedde31768b060b26f7899c9e78c1c4a",
-      "introduced": "2026-12-16"
-    },
     "119-hr-11568": {
-      "stamp": "31eb5216b03c1e3303b07bb58e69846cbaf95b5a9a0a899169fbfa34b7840828",
+      "stamp": "a79eea9f6de68841d0cb9af97b9db4afd10726219f892375cef77581d38d1559",
       "introduced": "2026-12-17"
     },
     "119-hr-11572": {
@@ -1653,7 +1661,7 @@
       "introduced": "2026-12-17"
     },
     "119-hr-11543": {
-      "stamp": "8516c9ed4fc3028e4ff70b46f5df000a4a55deb7a641a4f731fcbbc1393b6aa4",
+      "stamp": "20bbb72857d183f3e2e4d130e0c2fcf14c117e7228a42c10849f713043a43933",
       "introduced": "2026-12-17"
     },
     "119-hr-11573": {
@@ -1669,7 +1677,7 @@
       "introduced": "2026-12-17"
     },
     "119-hr-11538": {
-      "stamp": "eef6f47abff358271ef15ec320031c5c6730f88adbc36bb1e743a3b981608090",
+      "stamp": "7dff9928551cad3d54897a6c1ba1611fa98f0996a3d1039a27a4d19d49811f98",
       "introduced": "2026-12-17"
     },
     "119-hr-11549": {
@@ -1685,7 +1693,7 @@
       "introduced": "2026-12-17"
     },
     "119-hr-11558": {
-      "stamp": "5307d9372b7054731e5283ca0b073b88f0406b010a15cf52f330a64697101db1",
+      "stamp": "046942d1d4bb5df3065c1e7d5fb051923c24c5136fe24c7a3f9a9c1919a9a1e2",
       "introduced": "2026-12-17"
     },
     "119-hr-11571": {
@@ -1701,7 +1709,7 @@
       "introduced": "2026-12-17"
     },
     "119-hr-11542": {
-      "stamp": "c2243095224ad600e58bf05ce24d1e1c9b7c872e3a798791a5b86763ad9c177b",
+      "stamp": "d761238cc620fd682ab3cb6beedebe99b1a8c76134cf191b269dfe2dfe3a81ed",
       "introduced": "2026-12-17"
     },
     "119-hr-11550": {
@@ -1733,7 +1741,7 @@
       "introduced": "2026-12-17"
     },
     "119-hr-11539": {
-      "stamp": "4dea11cb3647b09d5d453e5f70b4ac5696e14f2d698c03bc23b00a0e8cacb092",
+      "stamp": "7c2cbdf654ed17d5b422ee031dd24f11be601eb5b63428650eddece89672ecab",
       "introduced": "2026-12-17"
     },
     "119-hr-11567": {
@@ -1741,16 +1749,20 @@
       "introduced": "2026-12-17"
     },
     "119-hr-11557": {
-      "stamp": "4c92a77c737ea46694c39f03fba899c53fc554eee21d7207380352a609ddae11",
+      "stamp": "6ee3bbd10f2ca246b7877b864f991188143a0cfdc7dba81bca54834dee2fa0b5",
       "introduced": "2026-12-17"
     },
     "119-hr-11565": {
-      "stamp": "e0ca2b685303a5bc69022bd02c0de8e5fe1ba767746d3a9778240373d1746869",
+      "stamp": "645303ee0125911417b848883cc19db7f85a05ef2bc9def89c9f6775818d12c2",
       "introduced": "2026-12-17"
     },
     "119-hr-11563": {
       "stamp": "d8ebb183225d29d30d40969bd35638b12d22dc2f29dad2d7cba6b7beccc404c4",
       "introduced": "2026-12-17"
+    },
+    "119-hr-11622": {
+      "stamp": "0002c0d7eef36673c510456f9eba39a29f10d61c1c3f043897dbdea963341cec",
+      "introduced": "2026-12-24"
     },
     "119-hr-11566": {
       "stamp": "2041258fad7c1690a77abb5b1a23f9a370e97459c37a5467cc4f3fd00dae687f",
@@ -1766,10 +1778,6 @@
     },
     "119-hr-11562": {
       "stamp": "29e9f985e490b3b57ff5a451e7a8503f915de9522f9633ac3a9cd0dade293e26",
-      "introduced": "2026-12-17"
-    },
-    "119-hr-11574": {
-      "stamp": "ea603b2202f0a04197432aaee2250bec21064b36fc1adef1fd0f3ee98b8f8547",
       "introduced": "2026-12-17"
     },
     "119-hr-11540": {
@@ -1793,7 +1801,7 @@
       "introduced": "2026-12-21"
     },
     "119-hr-11611": {
-      "stamp": "f4cfa36c497b5eef265a611f4983779bf85a9a27cbb4ea4aea4ac649a0ebd269",
+      "stamp": "c1dcbb63e7d289d8e2dda1eeaecdfb4844c1b65c82f7c5fe526a77c7d69ca0cd",
       "introduced": "2026-12-21"
     },
     "119-hr-11584": {
@@ -1801,7 +1809,7 @@
       "introduced": "2026-12-21"
     },
     "119-hr-11608": {
-      "stamp": "63b28eb47d7b5088b7065349ecd0e35ddd355c30c780bdab8fc52a0eab79a00a",
+      "stamp": "7a6ff21bb9d9ca31eeb82fef7a45a13fb92aee6d9499885be4e3c3644aad698e",
       "introduced": "2026-12-21"
     },
     "119-hr-11586": {
@@ -1833,7 +1841,7 @@
       "introduced": "2026-12-21"
     },
     "119-hr-11607": {
-      "stamp": "9d6632e9395777ca09facabc29c43d75812a123557fb4ad3439761cec800d24c",
+      "stamp": "86d6094d104dea2813a83e2dbff5fa6b221cd404a653684d02b22477d06df380",
       "introduced": "2026-12-21"
     },
     "119-hr-11597": {
@@ -1845,7 +1853,7 @@
       "introduced": "2026-12-21"
     },
     "119-hr-11606": {
-      "stamp": "02f682b60b9b81fc0f7294a0aae0a4fbfd2723118539dab315ada4ef50502d17",
+      "stamp": "63c008d0b45ba610a25ad57a8ff5b809795c54c3130f49ac2a77be10fab481b3",
       "introduced": "2026-12-21"
     },
     "119-hr-11581": {
@@ -1892,10 +1900,6 @@
       "stamp": "24d830aced3f7b513f92302249c6969602e8fd3a3abd230263d42fef7e67f6c6",
       "introduced": "2026-12-21"
     },
-    "119-hr-11598": {
-      "stamp": "99bcaf66c30e89685fdbc24006f08fef04aa35da9453cb47b1e7e6c30a20670b",
-      "introduced": "2026-12-21"
-    },
     "119-hr-11599": {
       "stamp": "e177c1387ad2e8f5e8af349d05becb9b4f9a5b69d9ea8e8ffe0382c7c2ede034",
       "introduced": "2026-12-21"
@@ -1928,10 +1932,6 @@
       "stamp": "b796ed184dd3314553f8fc745e13ef47a4c324df90e8ed9ebc6441b5f567de76",
       "introduced": "2026-12-24"
     },
-    "119-hr-11622": {
-      "stamp": "76ff77036af61011440b78159bbcce5ede01e608f7d8c127f5991b642b424ddb",
-      "introduced": "2026-12-24"
-    },
     "119-hr-11619": {
       "stamp": "316e76488a5a986b0c8813743073f4509dbf5b42e156cbccad9c22ee174348d5",
       "introduced": "2026-12-24"
@@ -1944,8 +1944,8 @@
       "stamp": "0a4d67c316c527d07046ec4b060417bdc45ed403d87eaca9eb13ef105ecb5ca3",
       "introduced": "2026-12-15"
     },
-    "119-s-3": {
-      "stamp": "7d9bc301383f5d2552d50d63655b37da2146ba9b7c483aea7b8bb89cc2145617",
+    "119-s-7": {
+      "stamp": "558fd6450793ff65ef34c0bdb6d81838231037f752db707f391b9751fe54c196",
       "introduced": "2026-12-20"
     },
     "119-s-16": {
@@ -1956,13 +1956,13 @@
       "stamp": "375156a8d5694f2ea26dcd143adf70517408c2b174d7a62f8281dfbeeb1de3b1",
       "introduced": "2026-12-08"
     },
-    "119-s-5828": {
-      "stamp": "73f30e590a05a0a4daf81125aca99d735eee31a4956bb4a202c1ec7fe64b79be",
-      "introduced": "2026-11-30"
-    },
     "119-s-5851": {
       "stamp": "a5ccf724fdb3371cb865e13ce6ca682e9ccdbf99bf293e2b37a2fa7cf139e2f5",
       "introduced": "2026-12-03"
+    },
+    "119-s-6014": {
+      "stamp": "ec236323dba2b8f66f9c8e7ae732adb72dc65be995c428f036292a572648cfc1",
+      "introduced": "2026-12-16"
     },
     "119-s-19": {
       "stamp": "4ff17ade5363dfd820b910cfc72c45a41cf29a49e316791a6d16a90edd42292c",
@@ -1976,6 +1976,10 @@
       "stamp": "23d8f2912a1deae2ea63e49bbc8801329a54aaa5150d0849902d311fe8e810c4",
       "introduced": "2026-12-10"
     },
+    "119-s-5899": {
+      "stamp": "ac934dbec4806618943c0420e76ad515b0c48b47222a8357683812de8964e914",
+      "introduced": "2026-12-10"
+    },
     "119-s-17": {
       "stamp": "0cd867194249dbb47e53d92a007d3474e6911d050b3d32ed16df94cb1acd3579",
       "introduced": "2026-12-08"
@@ -1983,6 +1987,10 @@
     "119-s-6021": {
       "stamp": "22080d3ee40debe4ce044ce68fbd00ff895cd6570c85bf4771ae8756d893ad23",
       "introduced": "2026-12-16"
+    },
+    "119-s-6034": {
+      "stamp": "f95f8a49e544a6b8d1aca36f54c94777b4b5b7cf3874f6ed80f39c1e684757d9",
+      "introduced": "2026-12-17"
     },
     "119-s-5867": {
       "stamp": "c1e06ebfdafe07e120612e40c76bc8341682eec6886bd360411e587b7adedc26",
@@ -2025,11 +2033,11 @@
       "introduced": "2026-12-01"
     },
     "119-s-5948": {
-      "stamp": "8d1259af0280c44fa5cfebe9955aad66d6c609bc1c85155d4350e12c434531f2",
+      "stamp": "a716c2d2284dcdc88deb23c07bf8d7cfafb713aad558087acafbfecdb1ee6667",
       "introduced": "2026-12-11"
     },
-    "119-s-6088": {
-      "stamp": "b713820e804835ad4e46babbe4b455e9b54710c837769871eef04b2d1717390f",
+    "119-s-3": {
+      "stamp": "58bee454d3b29f77bf6e34c50a3c9bf4692ba589780a84f4180757828b716423",
       "introduced": "2026-12-20"
     },
     "119-s-5915": {
@@ -2039,10 +2047,6 @@
     "119-s-5933": {
       "stamp": "04204254fdb9c64e8971f1152b7e240b3dfb2efe846f008dbc3eeeef2782d589",
       "introduced": "2026-12-11"
-    },
-    "119-s-6019": {
-      "stamp": "704c02f234ce6bf8dd7078e438e4578414e506d8399571825f7d110d709bc025",
-      "introduced": "2026-12-16"
     },
     "119-s-5914": {
       "stamp": "4d55af20cffaeae62cf1d41957502a720342bec5ab42a9ce115a3dcb1109db43",
@@ -2063,6 +2067,10 @@
     "119-s-5856": {
       "stamp": "81483db28bede596d14a49d3f17bbbb08628d925410895ece6b0d055b61385f8",
       "introduced": "2026-12-03"
+    },
+    "119-s-5991": {
+      "stamp": "f1c1e3ef32a722e8c6a07cca2df0fb1198d92f5876b0ea313ee1774b3c001f47",
+      "introduced": "2026-12-16"
     },
     "119-s-5926": {
       "stamp": "cf9eb4efa32c224f81bcc9d54e6bb5dbe1c692ccdf90321ae3085fefba5a5e6a",
@@ -2096,6 +2104,10 @@
       "stamp": "6fe4c0271e50021cc9e26a28f38aab94249ef314fab197c63b22fefb774807bd",
       "introduced": "2026-12-15"
     },
+    "119-s-5902": {
+      "stamp": "379daad6f12e77f0141d10a894703233b34b0fab49bf47c899914e0d70b0a84b",
+      "introduced": "2026-12-10"
+    },
     "119-s-5919": {
       "stamp": "272c660136596ea4b472dd5aac7ee173aa7f958639fe384dc16dea50b8c6f4c4",
       "introduced": "2026-12-10"
@@ -2124,6 +2136,10 @@
       "stamp": "597dc264d341c9bf16dc7ff047be2b59a2ca00e00763d16a58fcde66be140ca9",
       "introduced": "2026-12-11"
     },
+    "119-s-8": {
+      "stamp": "ee7066822be009ade46ed579778e6ca21bc91b6b3cf0949795e0c995c3a8866b",
+      "introduced": "2026-12-20"
+    },
     "119-s-5822": {
       "stamp": "78175206018bc210c2f341ee3309bbb32750104f58612a82c4206f534d604037",
       "introduced": "2026-11-30"
@@ -2133,7 +2149,7 @@
       "introduced": "2026-12-17"
     },
     "119-s-5941": {
-      "stamp": "7b145203b199100becdb3fa0290e1806fcfd9df7f4cf6279ca0b6cb58340a0fe",
+      "stamp": "444a3e58a85e49312b02af89455e5a5c78ecdbed8ba85d1ebbcc6fb1f5c15e92",
       "introduced": "2026-12-11"
     },
     "119-s-5834": {
@@ -2145,7 +2161,7 @@
       "introduced": "2026-12-02"
     },
     "119-s-6006": {
-      "stamp": "fc7538221d17b0432c30a3ad2b6701e8b2203b9671f89700084d90d6744aabe8",
+      "stamp": "61c8303162be986067cc6e7708fcc3a31ae7de98551b2922b222c342d04d7ccd",
       "introduced": "2026-12-16"
     },
     "119-s-5985": {
@@ -2276,6 +2292,10 @@
       "stamp": "943814f01927a39a13b292314a6769e0011894b2aa7944373825b34ba15c8b80",
       "introduced": "2026-12-07"
     },
+    "119-s-6019": {
+      "stamp": "eeec0616b02224cecb319ae9f8e18607897f3d9dc8f3c89d2faf8b01083331ae",
+      "introduced": "2026-12-16"
+    },
     "119-s-5850": {
       "stamp": "c07bc43845689a2ad1306e12def2ac33dab050a276be3016f79dee7ca953bf30",
       "introduced": "2026-12-03"
@@ -2288,8 +2308,8 @@
       "stamp": "acc843e4a14512dd5742f128b8e7fa63efe3ee62ed66a37a1a4997dcef1ef26c",
       "introduced": "2026-12-09"
     },
-    "119-s-8": {
-      "stamp": "b11dea6d190428f2a295aa17385ebb620e496db8d0d7fc194295819bc2cb5db2",
+    "119-s-6088": {
+      "stamp": "c9fe4c8777600d7db82bc3b840c50749f7bd31525fece8294c99a4da81ae7942",
       "introduced": "2026-12-20"
     },
     "119-s-5854": {
@@ -2365,7 +2385,7 @@
       "introduced": "2026-12-08"
     },
     "119-s-1": {
-      "stamp": "44cb59345ae1c7b817a951bd53478e2571a9c423a4f17377cd87440a160de564",
+      "stamp": "857f7e8ba46966313fed2e7149ed75a79d66f6944b78aba578d9360151bff2d6",
       "introduced": "2026-12-20"
     },
     "119-s-5963": {
@@ -2404,14 +2424,6 @@
       "stamp": "04343834fe9eb3185772a3efa6aa18ec638f511961e005fdfc92f5821b7b763a",
       "introduced": "2026-12-17"
     },
-    "119-s-5902": {
-      "stamp": "00cafcf89e691e442c2857447f3e1faaea96a5195c2f13ea539cb873c7d290be",
-      "introduced": "2026-12-10"
-    },
-    "119-s-5899": {
-      "stamp": "84e07253d73dbf57b0a83826d9a755e8b8c3773246ce996bacaa5a1b7c9ac1ce",
-      "introduced": "2026-12-10"
-    },
     "119-s-5908": {
       "stamp": "89d64a919bf3a4e7aa128308432d2a5908006fa02a4529ebaa3026686135248b",
       "introduced": "2026-12-10"
@@ -2449,7 +2461,7 @@
       "introduced": "2026-12-10"
     },
     "119-s-5924": {
-      "stamp": "eb362cadb7a7e46878f817bebce9a755b59db33e9a9ee658bb53aec10d840918",
+      "stamp": "549ea102366775c0cb24a2709c283f194f6d43eea73f02561dc4abfbe9e4971f",
       "introduced": "2026-12-10"
     },
     "119-s-5916": {
@@ -2465,7 +2477,7 @@
       "introduced": "2026-12-15"
     },
     "119-s-5962": {
-      "stamp": "12aa6931ca24ebedcba96f1df20d635f82c561f8def24b931642dd3b02368135",
+      "stamp": "4d54581e2d19b85c4ee85a54c37b71e23ac0c5976f7f989f2f0e732fa3dcc626",
       "introduced": "2026-12-15"
     },
     "119-s-5903": {
@@ -2480,9 +2492,9 @@
       "stamp": "b4ccbdf2cae696d10e9c5052e11c676131ffff4f9562e193ff44fe4f55e0817d",
       "introduced": "2026-12-10"
     },
-    "119-s-5905": {
-      "stamp": "4319be04d72efbb5740a0be237db0466ddffe522639bbda1310cc95ba4a0b7d7",
-      "introduced": "2026-12-10"
+    "119-s-5828": {
+      "stamp": "8019bee4730bf32cd11ce455534147cc30c6cd219c7ea3fcf43218c8402c4cca",
+      "introduced": "2026-11-30"
     },
     "119-s-5932": {
       "stamp": "2179863f5b20fd59e2dc2867ce26ce57a80d70c81815325ab285a9af6d17ce70",
@@ -2557,7 +2569,7 @@
       "introduced": "2026-12-11"
     },
     "119-s-5959": {
-      "stamp": "f6b06778956f52f5c0c8713fc7b1f97d9d46ac92d6503e633197d67a1cb1b4c0",
+      "stamp": "61a016deac5b64b50843d1dc4907a77da11cbe8e6b4d7877b0e9ae8fc5f29304",
       "introduced": "2026-12-15"
     },
     "119-s-5939": {
@@ -2664,8 +2676,8 @@
       "stamp": "bd414d94986f87acd38d71cff67c074ec0c86b7b7b3de087a7f0042526fbd8fa",
       "introduced": "2026-12-11"
     },
-    "119-s-6010": {
-      "stamp": "127f3caaba6758dd204a6e5bd7b6a6b2597690eced94530c4cfe1731a7749ad3",
+    "119-s-6017": {
+      "stamp": "d2136320f13740224159cb80d789d9817e902aa7db3fe51b5b6dc932f54aa515",
       "introduced": "2026-12-16"
     },
     "119-s-5987": {
@@ -2680,8 +2692,8 @@
       "stamp": "3bf7927cf673f10d7f73cd013449a13f97bc7ecf253ac670b1470a837f7849fe",
       "introduced": "2026-12-16"
     },
-    "119-s-6004": {
-      "stamp": "86a81cbe597900e98466ebc68f695a1a661e24c70f1a778b0be63bf200880ff6",
+    "119-s-6010": {
+      "stamp": "ae2dbb924c5784ab1016df570ac502dec87eb2945bbe01f99cf22bd64fa4f25a",
       "introduced": "2026-12-16"
     },
     "119-s-6022": {
@@ -2689,7 +2701,7 @@
       "introduced": "2026-12-16"
     },
     "119-s-6009": {
-      "stamp": "b9024b09cc4931e34bc67a594427b6b129a21f452c03a37a217660d2de866210",
+      "stamp": "fb9457f1d92f843408b34e87351425f86f57e6719ca97ebe3021b166cf818ce8",
       "introduced": "2026-12-16"
     },
     "119-s-5998": {
@@ -2708,16 +2720,12 @@
       "stamp": "156246c42f4ac4281588a825a981137816e9b8e321acce982902044426ee3138",
       "introduced": "2026-12-16"
     },
-    "119-s-6017": {
-      "stamp": "212ba60f221797392cf39e91b9746fc8a98e3d4dbb4bcfebb3ce80f96f06d9a6",
-      "introduced": "2026-12-16"
+    "119-s-5905": {
+      "stamp": "651a11ead5577d286b2f7c91fabe87fb26ab492c0de163b0f1130dc76652bf3b",
+      "introduced": "2026-12-10"
     },
     "119-s-5986": {
       "stamp": "38234cbf1025ddf8d9a18cbed346d364653a2b2016704649b8a065c25c4ba972",
-      "introduced": "2026-12-16"
-    },
-    "119-s-5991": {
-      "stamp": "85392d1862cf8988df17bb3b3b0ce5a359a5cbe615e57367543f2f1701342170",
       "introduced": "2026-12-16"
     },
     "119-s-6024": {
@@ -2736,8 +2744,8 @@
       "stamp": "cdc17f819e208b7cc3121ab4c8fc0156b4e7b4ec0961b3daaf38bf1dda38c957",
       "introduced": "2026-12-16"
     },
-    "119-s-6008": {
-      "stamp": "34500dedb894e23ab18cb50c4c5b523b26cb8500219ec03af71b758840578be1",
+    "119-s-6004": {
+      "stamp": "a68aa7311c9bf322c721bf81cc6329612a6c261b21b286d053d0183df0e817a8",
       "introduced": "2026-12-16"
     },
     "119-s-6023": {
@@ -2757,7 +2765,7 @@
       "introduced": "2026-12-16"
     },
     "119-s-6007": {
-      "stamp": "a2d7157f41fb246438075589230adc157e4c766564a4e53475f901bb7cdeafe8",
+      "stamp": "dac9346bfaa38b0db3606c46dfe8aa158b7c16fe6ed59122bfeb484fb980a0c4",
       "introduced": "2026-12-16"
     },
     "119-s-5997": {
@@ -2769,11 +2777,11 @@
       "introduced": "2026-12-16"
     },
     "119-s-6015": {
-      "stamp": "1384c45b1890378bf24ebcdc6a1aaae3d6e94024f8eddd603e6246b80c88762e",
+      "stamp": "0ad1fbed1d4dff4dc7260d3527af88958f7d694cdf4c7bd77fd7074b38e7ab6f",
       "introduced": "2026-12-16"
     },
-    "119-s-6014": {
-      "stamp": "ef3483b0be8a698dae4d0e4fa7c66ac2a932e6acc9c5906c0d66e1ced4e5a973",
+    "119-s-6008": {
+      "stamp": "8d9cc34fd3eb8f8a5857916eec9a5ec78531377b2370f1d379b9121f5afa351b",
       "introduced": "2026-12-16"
     },
     "119-s-5993": {
@@ -2781,7 +2789,7 @@
       "introduced": "2026-12-16"
     },
     "119-s-6005": {
-      "stamp": "da6810f8f4dc5f3d0e2668497d245f776fc62f26f5488411e9933141781ba790",
+      "stamp": "c61699d810bb820c44c336479309b6d86d850355e0a8b83b0b0906bd91faf521",
       "introduced": "2026-12-16"
     },
     "119-s-5996": {
@@ -2821,7 +2829,7 @@
       "introduced": "2026-12-16"
     },
     "119-s-6012": {
-      "stamp": "89293086668d56f4d3aa3c15a0dad3de03567930a7e28834f98b49aebe3f90c1",
+      "stamp": "f4d62349c9e039404d071f01afc7284c6f17310df52bb44ac9492c0962c89a47",
       "introduced": "2026-12-16"
     },
     "119-s-6020": {
@@ -2846,10 +2854,6 @@
     },
     "119-s-6040": {
       "stamp": "13b7b3ea7e735b5678ea8811f5dcc4b73f997dc3462f033b031baf810fd2d95f",
-      "introduced": "2026-12-17"
-    },
-    "119-s-6034": {
-      "stamp": "9e8fce0b64af6b5b8835033cb91d4fbc9209684212c2080494f342a3e3fd8e87",
       "introduced": "2026-12-17"
     },
     "119-s-6025": {
@@ -2907,10 +2911,6 @@
     "119-s-5964": {
       "stamp": "c3f6ce4da74f07a547aa1824fc21cb10f2ef02d0081d561d987c787527f81415",
       "introduced": "2026-12-15"
-    },
-    "119-s-6061": {
-      "stamp": "463d7375514b1d9925bf2daee67ab509f190f5f16a1907ce8870d07fe035e44b",
-      "introduced": "2026-12-17"
     },
     "119-s-6060": {
       "stamp": "eb44c2591e1062ca23421e2a832969384ef87a30d54edcb41034e47f83e03289",
@@ -3040,6 +3040,10 @@
       "stamp": "31335b37d09420b2977c91d118f538f481d60c9e6f9cbda68f067e3426695b23",
       "introduced": "2026-12-18"
     },
+    "119-s-10": {
+      "stamp": "f15a86e9fc5ff6f14ab46df19962cec17e56d867e3e9fbd32673f0f123afc82d",
+      "introduced": "2026-12-20"
+    },
     "119-s-6063": {
       "stamp": "d95157065f1a0ce59c0a29f437074805778e96ff3ef97c89ce7791b4b9b975e5",
       "introduced": "2026-12-18"
@@ -3048,29 +3052,25 @@
       "stamp": "56afc3888dc4ac4821b1c85d8acbe0cf1730c3a7460510676a11fb2028335c4b",
       "introduced": "2026-12-18"
     },
+    "119-s-6086": {
+      "stamp": "5b50e1855998ff3b917a5250634863b68f63d151257d2dec444e1c67b67005cd",
+      "introduced": "2026-12-19"
+    },
     "119-s-4": {
-      "stamp": "41495b583908e7102d7c5164f564f2706293ca22c813bb3d384e5374b8e87fcb",
-      "introduced": "2026-12-20"
-    },
-    "119-s-7": {
-      "stamp": "90c64a5c1efba5c314aa107d73e426aabb4c90e7b7e2484bd442e7743d2b7fbe",
-      "introduced": "2026-12-20"
-    },
-    "119-s-10": {
-      "stamp": "3c2596809cc7803e90a4e6bb973c28a1d864e9b048fbd1d888c835df8c2e3838",
+      "stamp": "dffce82901df497280b18cd4f783827b4a6b375d3f0ba915a7e32ba9d2489d8e",
       "introduced": "2026-12-20"
     },
     "119-s-6087": {
-      "stamp": "7f8986ee94f4bcbf8f23258c4fd0f0e62af6b1beabbb7a2cee21b9c0771af738",
+      "stamp": "6b89e257fd91c869b54611f237ddd8dc52e58cf6f9c42468772737c2faaa076b",
       "introduced": "2026-12-19"
+    },
+    "119-s-6061": {
+      "stamp": "bfccecf9fda5f4734e1d146cb044ac8f71b691940cbc837a022f4da21371eb4d",
+      "introduced": "2026-12-17"
     },
     "119-s-5884": {
       "stamp": "654d1e75dbe0c7a28976d6af05f8eed73e43ab6716a3bdeb8ffaad86b060281e",
       "introduced": "2026-12-09"
-    },
-    "119-s-6086": {
-      "stamp": "8fc72e90738333459db862b7244144ba63895915669c82c17614f57fcb4b4821",
-      "introduced": "2026-12-19"
     }
   },
   "retry": [],
@@ -3181,14 +3181,23 @@
       "title": "Innovative Cancer Care for Troops Act",
       "introduced": "2026-12-03",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11229",
-      "related": [],
+      "related": [
+        "H.R.8800"
+      ],
       "proposalMatches": [],
       "textAvailable": true,
       "hasCrsSummary": false,
-      "disposition": "no signal",
+      "disposition": "needs review",
+      "evidence": null,
+      "draft": null,
+      "version": "Introduced in House",
+      "textHash": "bd002028338e4438aa79ee92a1b37d459d303e44b4b7caeed3d21382e26a3caf",
+      "problem": "",
       "tracked": false,
       "reviewDecision": "",
-      "trackedRelations": []
+      "trackedRelations": [
+        "H.R.8800"
+      ]
     },
     "119-hr-11377": {
       "key": "119-hr-11377",
@@ -3357,15 +3366,18 @@
         "S.5892",
         "S.5943",
         "S.5937",
+        "S.5941",
         "S.5940",
         "S.5936",
         "H.R.11468",
         "H.R.11305",
         "H.R.11467",
         "H.R.8800",
+        "H.R.11484",
         "S.351",
         "S.861",
         "H.R.11424",
+        "H.R.11483",
         "S.1130",
         "H.R.2457",
         "H.R.2853",
@@ -3975,79 +3987,86 @@
         "H.R.9425",
         "S.3236",
         "S.1050",
-        "H.R.8472",
-        "H.R.10992",
+        "S.231",
+        "S.783",
+        "H.R.2518",
+        "S.1217",
+        "S.2395",
+        "H.R.3125",
+        "H.R.3465",
+        "H.R.6070",
+        "S.4385",
+        "S.4842",
+        "H.R.985",
+        "S.4072",
+        "S.184",
+        "S.1662",
+        "H.R.3361",
+        "S.2282",
+        "S.1107",
+        "H.R.1230",
+        "H.R.1394",
+        "S.1019",
+        "H.R.3009",
+        "H.R.3553",
+        "H.R.4400",
+        "H.R.4550",
+        "H.R.5468",
+        "H.R.5614",
+        "H.R.5781",
+        "H.R.5854",
+        "H.R.6385",
+        "S.3580",
+        "H.R.7851",
+        "S.4730",
+        "S.4841",
+        "S.4904",
+        "S.4893",
+        "S.4951",
+        "H.R.9968",
+        "S.5218",
+        "S.5439",
+        "H.R.11077",
+        "S.5740",
         "H.R.10993",
-        "H.R.10994",
+        "H.R.10992",
         "H.R.10995",
-        "H.R.10996",
+        "H.R.10999",
         "H.R.10997",
+        "H.R.10996",
+        "H.R.5037",
+        "H.R.8472",
+        "H.R.10994",
         "H.R.2812",
         "H.R.10998",
-        "H.R.10999",
         "H.R.8723",
         "H.R.2203",
         "S.3427",
-        "S.4842",
         "S.4652",
         "S.1906",
         "H.R.6593",
         "S.593",
-        "H.R.7851",
-        "H.R.11077",
         "S.1788",
-        "S.5439",
-        "S.231",
-        "H.R.4550",
-        "H.R.9968",
-        "S.4951",
-        "H.R.1230",
         "H.R.1346",
         "H.R.8533",
         "H.R.8104",
-        "H.R.3125",
         "S.1769",
         "H.R.6944",
-        "S.3580",
         "S.4152",
-        "S.4730",
-        "H.R.3361",
-        "H.R.5781",
         "H.R.1613",
-        "H.R.5468",
-        "S.5740",
         "H.R.7530",
-        "S.783",
-        "H.R.3009",
-        "H.R.3465",
-        "H.R.3553",
-        "S.1019",
-        "S.4904",
-        "S.1662",
-        "S.1107",
-        "H.R.6385",
-        "S.4893",
         "S.1398",
         "H.R.291",
-        "S.184",
-        "H.R.1394",
         "H.R.9423",
         "S.3936",
-        "H.R.4400",
         "H.R.1213",
         "S.517",
         "S.835",
-        "S.4072",
-        "H.R.2518",
-        "S.1217",
-        "S.5218",
         "H.R.4721",
         "H.R.6192",
         "S.2808",
         "S.2436",
         "S.4651",
-        "H.R.6070",
-        "S.4385",
         "S.4096",
         "S.2221",
         "H.R.6277",
@@ -4065,13 +4084,7 @@
         "S.3620",
         "H.R.5010",
         "H.R.204",
-        "S.581",
-        "H.R.985",
-        "S.2282",
-        "S.2395",
-        "H.R.5614",
-        "H.R.5854",
-        "S.4841"
+        "S.581"
       ],
       "proposalMatches": [],
       "textAvailable": true,
@@ -5536,6 +5549,7 @@
       "introduced": "2026-12-03",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11216",
       "related": [
+        "S.4683",
         "S.4784"
       ],
       "proposalMatches": [],
@@ -5760,14 +5774,23 @@
       "title": "Child Care for Troops Act of 2026",
       "introduced": "2026-12-03",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11231",
-      "related": [],
+      "related": [
+        "H.R.8800"
+      ],
       "proposalMatches": [],
       "textAvailable": true,
       "hasCrsSummary": false,
-      "disposition": "no signal",
+      "disposition": "needs review",
+      "evidence": null,
+      "draft": null,
+      "version": "Introduced in House",
+      "textHash": "f28dcf246194bbcec59f939ed4ceb5ec63bdb598a04192f330be3c5575354ecc",
+      "problem": "",
       "tracked": false,
       "reviewDecision": "",
-      "trackedRelations": []
+      "trackedRelations": [
+        "H.R.8800"
+      ]
     },
     "119-hr-11503": {
       "key": "119-hr-11503",
@@ -6945,6 +6968,7 @@
         "H.R.10383",
         "H.R.10382",
         "H.R.11244",
+        "H.R.11483",
         "H.R.10388",
         "H.R.10386",
         "H.R.10385",
@@ -7875,7 +7899,9 @@
       "title": "Department of Defense Civilian Protection Enhancement Act",
       "introduced": "2026-12-10",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11334",
-      "related": [],
+      "related": [
+        "S.5899"
+      ],
       "proposalMatches": [],
       "textAvailable": true,
       "hasCrsSummary": false,
@@ -8125,11 +8151,18 @@
       "title": "China Wrongful Detention Accountability Act",
       "introduced": "2026-12-14",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11409",
-      "related": [],
+      "related": [
+        "S.5959"
+      ],
       "proposalMatches": [],
       "textAvailable": true,
       "hasCrsSummary": false,
-      "disposition": "no signal",
+      "disposition": "needs review",
+      "evidence": null,
+      "draft": null,
+      "version": "Introduced in House",
+      "textHash": "73b7b3ae9be9004888124d222e9e49d3a5be3e9dcf4986a95c1741f4a6c86cf6",
+      "problem": "",
       "tracked": false,
       "reviewDecision": "",
       "trackedRelations": []
@@ -8363,12 +8396,12 @@
     "119-hr-11416": {
       "key": "119-hr-11416",
       "id": "H.R.11416",
-      "title": "To direct certain heads of agencies to award grants to provide training on working with individuals with developmental and intellectual disabilities, and for other purposes.",
+      "title": "Lily’s Act",
       "introduced": "2026-12-14",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11416",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -8407,11 +8440,19 @@
       "title": "Five and Dime Wealth Tax Act of 2026",
       "introduced": "2026-12-14",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11400",
-      "related": [],
+      "related": [
+        "H.R.8085",
+        "S.4246"
+      ],
       "proposalMatches": [],
       "textAvailable": true,
       "hasCrsSummary": false,
-      "disposition": "no signal",
+      "disposition": "needs review",
+      "evidence": null,
+      "draft": null,
+      "version": "Introduced in House",
+      "textHash": "f0ebf26f7eb850437e50d4cb49cce93aba81c639a677a0cb09723c8505ed56bf",
+      "problem": "",
       "tracked": false,
       "reviewDecision": "",
       "trackedRelations": []
@@ -8449,12 +8490,12 @@
     "119-hr-11417": {
       "key": "119-hr-11417",
       "id": "H.R.11417",
-      "title": "To amend title XIX of the Social Security Act to provide for a State option to provide qualifying community-based mobile crisis intervention services under the Medicaid program.",
+      "title": "RESPOND Act",
       "introduced": "2026-12-14",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11417",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -8467,7 +8508,11 @@
       "title": "Expanding Support for United States Business Act",
       "introduced": "2026-12-14",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11414",
-      "related": [],
+      "related": [
+        "H.R.11244",
+        "S.5985",
+        "H.R.11467"
+      ],
       "proposalMatches": [],
       "textAvailable": true,
       "hasCrsSummary": false,
@@ -8626,12 +8671,12 @@
     "119-hr-11418": {
       "key": "119-hr-11418",
       "id": "H.R.11418",
-      "title": "To establish grants to provide education on guardianship alternatives for older adults and people with disabilities to health care workers, educators, family members, and court workers and court-related personnel.",
+      "title": "Alternatives to Guardianship Education Act",
       "introduced": "2026-12-14",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11418",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -8719,7 +8764,9 @@
       "title": "Tax AI Data Centers Act",
       "introduced": "2026-12-15",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11462",
-      "related": [],
+      "related": [
+        "S.5962"
+      ],
       "proposalMatches": [],
       "textAvailable": true,
       "hasCrsSummary": false,
@@ -8953,11 +9000,18 @@
       "title": "Renewable Chemicals Act of 2026",
       "introduced": "2026-12-15",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11465",
-      "related": [],
+      "related": [
+        "S.3632"
+      ],
       "proposalMatches": [],
       "textAvailable": true,
       "hasCrsSummary": false,
-      "disposition": "no signal",
+      "disposition": "needs review",
+      "evidence": null,
+      "draft": null,
+      "version": "Introduced in House",
+      "textHash": "e95204dcc9c216d72998d3d6ee519eb6d969509122d56ad1f7ac8b6faa203183",
+      "problem": "",
       "tracked": false,
       "reviewDecision": "",
       "trackedRelations": []
@@ -9483,11 +9537,18 @@
       "title": "Global Climate Displaced Persons Act of 2026",
       "introduced": "2026-12-16",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11528",
-      "related": [],
+      "related": [
+        "S.5924"
+      ],
       "proposalMatches": [],
       "textAvailable": true,
       "hasCrsSummary": false,
-      "disposition": "no signal",
+      "disposition": "needs review",
+      "evidence": null,
+      "draft": null,
+      "version": "Introduced in House",
+      "textHash": "5b1080192efa555abdb4d1a7d36144b776c291213705877a58d49ee1aee56d24",
+      "problem": "",
       "tracked": false,
       "reviewDecision": "",
       "trackedRelations": []
@@ -9640,7 +9701,9 @@
       "title": "Quantum-GUARD Act of 2026",
       "introduced": "2026-12-16",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11485",
-      "related": [],
+      "related": [
+        "S.5313"
+      ],
       "proposalMatches": [],
       "textAvailable": true,
       "hasCrsSummary": false,
@@ -9736,7 +9799,10 @@
         "H.R.11290",
         "H.R.11279",
         "H.R.11289",
-        "S.5985"
+        "S.5985",
+        "H.R.11414",
+        "H.R.11512",
+        "H.R.11450"
       ],
       "proposalMatches": [],
       "textAvailable": true,
@@ -9813,11 +9879,19 @@
       "title": "Curtis Creek Navigational Certainty Act",
       "introduced": "2026-12-16",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11483",
-      "related": [],
+      "related": [
+        "H.R.11244",
+        "H.R.11424"
+      ],
       "proposalMatches": [],
       "textAvailable": true,
       "hasCrsSummary": false,
-      "disposition": "no signal",
+      "disposition": "needs review",
+      "evidence": null,
+      "draft": null,
+      "version": "Introduced in House",
+      "textHash": "987b151adf9b19dbbfb46e35d469a1fd7c33ce83574c0e2c3102f88865449ad1",
+      "problem": "",
       "tracked": false,
       "reviewDecision": "",
       "trackedRelations": []
@@ -10046,32 +10120,54 @@
     "119-hr-11474": {
       "key": "119-hr-11474",
       "id": "H.R.11474",
-      "title": "To establish certain requirements with respect to AI-generated content and to establish the Commission on Artificial Intelligence Transparency, and for other purposes.",
+      "title": "REVEAL Act",
       "introduced": "2026-12-16",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11474",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
-      "disposition": "needs review",
-      "evidence": null,
-      "draft": null,
-      "version": "",
-      "textHash": "",
+      "disposition": "ready for review",
+      "evidence": {
+        "section": "§ 10",
+        "heading": "Commission on Artificial Intelligence Transparency",
+        "passage": "There is established in the legislative branch a commission to be known as the Commission on Artificial Intelligence Transparency (referred to in this section as the Commission).",
+        "basis": "Official bill text",
+        "score": 8
+      },
+      "draft": {
+        "id": "H.R.11474",
+        "title": "REVEAL Act",
+        "primary": "Synthetic Media & Content",
+        "secondary": "AI Regulation & Governance",
+        "summary": "The bill would establish certain requirements with respect to AI-generated content and to establish the Commission on Artificial Intelligence Transparency.",
+        "summaryBasis": "Official bill text",
+        "sections": [
+          "§ 10 · Commission on Artificial Intelligence Transparency"
+        ],
+        "sources": [
+          "https://www.congress.gov/bill/119th-congress/house-bill/11474",
+          "https://www.govinfo.gov/content/pkg/BILLS-119hr11474ih/xml/BILLS-119hr11474ih.xml"
+        ],
+        "aiImpactRationale": "§ 10 — “There is established in the legislative branch a commission to be known as the Commission on Artificial Intelligence Transparency (referred to in this section as the Commission).”"
+      },
+      "version": "Introduced in House",
+      "textHash": "6900858452df069f28ad3d0c3ac1a8b057d3f659f16ceba5ee67b6682dd87332",
       "problem": "",
       "tracked": false,
       "reviewDecision": "",
-      "trackedRelations": []
+      "trackedRelations": [],
+      "revision": "54dd258182d5873abbb208443ea6736d7c87149cec085c1fef382b605ea39fa5"
     },
     "119-hr-11490": {
       "key": "119-hr-11490",
       "id": "H.R.11490",
-      "title": "To help local educational agencies reduce chronic absenteeism and create safe learning environments in public elementary schools and secondary schools, and for other purposes.",
+      "title": "Keep Kids in School Act",
       "introduced": "2026-12-16",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11490",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -10081,12 +10177,12 @@
     "119-hr-11479": {
       "key": "119-hr-11479",
       "id": "H.R.11479",
-      "title": "To regulate beef production, and for other purposes.",
+      "title": "BEEF Act",
       "introduced": "2026-12-16",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11479",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -10149,11 +10245,18 @@
       "title": "Developing a Workforce and Capacity Coordination Plan for the Navy and Coast Guard Act",
       "introduced": "2026-12-16",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11484",
-      "related": [],
+      "related": [
+        "H.R.11244"
+      ],
       "proposalMatches": [],
       "textAvailable": true,
       "hasCrsSummary": false,
-      "disposition": "no signal",
+      "disposition": "needs review",
+      "evidence": null,
+      "draft": null,
+      "version": "Introduced in House",
+      "textHash": "f920774d571ab50891f02231e2e2ccd0621e28da4e4617e345e542df3c67a418",
+      "problem": "",
       "tracked": false,
       "reviewDecision": "",
       "trackedRelations": []
@@ -10261,11 +10364,20 @@
       "title": "EXIM Risk-Sharing Program Act",
       "introduced": "2026-12-16",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11512",
-      "related": [],
+      "related": [
+        "H.R.11244",
+        "S.5985",
+        "H.R.11467"
+      ],
       "proposalMatches": [],
       "textAvailable": true,
       "hasCrsSummary": false,
-      "disposition": "no signal",
+      "disposition": "needs review",
+      "evidence": null,
+      "draft": null,
+      "version": "Introduced in House",
+      "textHash": "c9f34756cf8d3cd7bbd1aa6570fd51c24cc8f18c788cff94d112104371035a06",
+      "problem": "",
       "tracked": false,
       "reviewDecision": "",
       "trackedRelations": []
@@ -10345,12 +10457,12 @@
     "119-hr-11478": {
       "key": "119-hr-11478",
       "id": "H.R.11478",
-      "title": "To authorize the Secretary of Education to make grants to support educational programs in civics and history, and for other purposes.",
+      "title": "Strengthening Civics Education Act",
       "introduced": "2026-12-16",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11478",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -10423,7 +10535,9 @@
       "title": "Data Center Tax Accountability and Disclosure Act of 2026",
       "introduced": "2026-12-17",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11568",
-      "related": [],
+      "related": [
+        "S.5054"
+      ],
       "proposalMatches": [],
       "textAvailable": true,
       "hasCrsSummary": false,
@@ -10456,7 +10570,9 @@
       "problem": "",
       "tracked": false,
       "reviewDecision": "",
-      "trackedRelations": [],
+      "trackedRelations": [
+        "S.5054"
+      ],
       "revision": "84615fd0c00aa6f8ed335acfe0a1c30f5da722ab07b82ced8d9f2d850d9cb76e"
     },
     "119-hr-11572": {
@@ -11920,11 +12036,18 @@
       "title": "Defense Workforce Changes Transparency Act",
       "introduced": "2026-12-11",
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5941",
-      "related": [],
+      "related": [
+        "H.R.11244"
+      ],
       "proposalMatches": [],
       "textAvailable": true,
       "hasCrsSummary": false,
-      "disposition": "no signal",
+      "disposition": "needs review",
+      "evidence": null,
+      "draft": null,
+      "version": "Introduced in Senate",
+      "textHash": "138c0074bfed01ca4e9d72c6741ba312c7216f1e4e14bb7f9a06f7add1da5e36",
+      "problem": "",
       "tracked": false,
       "reviewDecision": "",
       "trackedRelations": []
@@ -11980,12 +12103,12 @@
     "119-s-6006": {
       "key": "119-s-6006",
       "id": "S.6006",
-      "title": "A bill to require the Secretary of the Army to carry out a pilot program to evaluate the effectiveness of different health care assessment methods for members of the Army serving on active duty, as compared to the periodic health assessment of the Army, and for other purposes.",
+      "title": "SPC Joey Lenz Health Assessment Act of 2026",
       "introduced": "2026-12-16",
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6006",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -12263,14 +12386,23 @@
       "title": "OPSEC Act",
       "introduced": "2026-11-30",
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5828",
-      "related": [],
+      "related": [
+        "S.4784"
+      ],
       "proposalMatches": [],
       "textAvailable": true,
       "hasCrsSummary": false,
-      "disposition": "no signal",
+      "disposition": "needs review",
+      "evidence": null,
+      "draft": null,
+      "version": "Introduced in Senate",
+      "textHash": "a8a0a9d5273222e052ecda088fb971b93a1aa979e94ee9d773d6ca26667b2461",
+      "problem": "",
       "tracked": false,
       "reviewDecision": "",
-      "trackedRelations": []
+      "trackedRelations": [
+        "S.4784"
+      ]
     },
     "119-s-5832": {
       "key": "119-s-5832",
@@ -13287,7 +13419,9 @@
       "title": "Department of Defense Civilian Protection Enhancement Act",
       "introduced": "2026-12-10",
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5899",
-      "related": [],
+      "related": [
+        "H.R.11334"
+      ],
       "proposalMatches": [],
       "textAvailable": true,
       "hasCrsSummary": false,
@@ -13470,11 +13604,18 @@
       "title": "Global Climate-Displaced Persons Act of 2026",
       "introduced": "2026-12-10",
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5924",
-      "related": [],
+      "related": [
+        "H.R.11528"
+      ],
       "proposalMatches": [],
       "textAvailable": true,
       "hasCrsSummary": false,
-      "disposition": "no signal",
+      "disposition": "needs review",
+      "evidence": null,
+      "draft": null,
+      "version": "Introduced in Senate",
+      "textHash": "2b1b028bc71de559663d9e4d0e0306d0a09923d3342275033320278020b8f69c",
+      "problem": "",
       "tracked": false,
       "reviewDecision": "",
       "trackedRelations": []
@@ -13530,7 +13671,9 @@
       "title": "Tax AI Data Centers Act",
       "introduced": "2026-12-15",
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5962",
-      "related": [],
+      "related": [
+        "H.R.11462"
+      ],
       "proposalMatches": [],
       "textAvailable": true,
       "hasCrsSummary": false,
@@ -13654,12 +13797,12 @@
     "119-s-5905": {
       "key": "119-s-5905",
       "id": "S.5905",
-      "title": "A bill to amend the Public Health Service Act with respect to the National Vaccine Injury Compensation Program, and for other purposes.",
+      "title": "Vaccine Injury Protection Act",
       "introduced": "2026-12-10",
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5905",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -14072,11 +14215,18 @@
       "title": "China Wrongful Detention Accountability Act",
       "introduced": "2026-12-15",
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5959",
-      "related": [],
+      "related": [
+        "H.R.11409"
+      ],
       "proposalMatches": [],
       "textAvailable": true,
       "hasCrsSummary": false,
-      "disposition": "no signal",
+      "disposition": "needs review",
+      "evidence": null,
+      "draft": null,
+      "version": "Introduced in Senate",
+      "textHash": "41f3e728e2c96df9c9043c0bfbe15702f0e5410187accb6bf25a2bb38bb6b605",
+      "problem": "",
       "tracked": false,
       "reviewDecision": "",
       "trackedRelations": []
@@ -14581,12 +14731,12 @@
     "119-s-6010": {
       "key": "119-s-6010",
       "id": "S.6010",
-      "title": "A bill to amend title 49, United States Code, to require automatic emergency braking system-equipped and similar crash avoidance technology-equipped light vehicles to detect and respond in a wider range of circumstances, and for other purposes.",
+      "title": "Magnus White and Safe Streets for Everyone Act of 2026",
       "introduced": "2026-12-16",
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6010",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -14656,22 +14806,44 @@
     "119-s-6004": {
       "key": "119-s-6004",
       "id": "S.6004",
-      "title": "A bill to establish a Federal examination program for certain developers of frontier artificial intelligence models to identify, assess, and monitor risks to the national security of the United States, and for other purposes.",
+      "title": "Independent Artificial Intelligence Examiner Act",
       "introduced": "2026-12-16",
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6004",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
-      "disposition": "needs review",
-      "evidence": null,
-      "draft": null,
-      "version": "",
-      "textHash": "",
+      "disposition": "ready for review",
+      "evidence": {
+        "section": "§ 3",
+        "heading": "National security examination program",
+        "passage": "Any developer of an artificial intelligence model that meets the definition of a covered developer shall submit to the Under Secretary a notice described in paragraph (2) not later than the later of—",
+        "basis": "Official bill text",
+        "score": 9
+      },
+      "draft": {
+        "id": "S.6004",
+        "title": "Independent Artificial Intelligence Examiner Act",
+        "primary": "AI Regulation & Governance",
+        "secondary": "",
+        "summary": "The bill would establish a Federal examination program for certain developers of frontier artificial intelligence models to identify, assess, and monitor risks to the national security of the United States.",
+        "summaryBasis": "Official bill text",
+        "sections": [
+          "§ 3 · National security examination program"
+        ],
+        "sources": [
+          "https://www.congress.gov/bill/119th-congress/senate-bill/6004",
+          "https://www.govinfo.gov/content/pkg/BILLS-119s6004is/xml/BILLS-119s6004is.xml"
+        ],
+        "aiImpactRationale": "§ 3 — “Any developer of an artificial intelligence model that meets the definition of a covered developer shall submit to the Under Secretary a notice described in paragraph (2) not later than the later of—”"
+      },
+      "version": "Introduced in Senate",
+      "textHash": "1d9d9c4036bdc5b6d8bf5c23caeb46c2bf37638336ac3ef90285fce11cc49a5a",
       "problem": "",
       "tracked": false,
       "reviewDecision": "",
-      "trackedRelations": []
+      "trackedRelations": [],
+      "revision": "32acf8e9bcf57d84ecf58c647d5419deb77f9f57c58fd82caf422ea268d887e5"
     },
     "119-s-6022": {
       "key": "119-s-6022",
@@ -14706,12 +14878,12 @@
     "119-s-6009": {
       "key": "119-s-6009",
       "id": "S.6009",
-      "title": "A bill to amend the Native American Graves Protection and Repatriation Act to make improvements to that Act, and for other purposes.",
+      "title": "Native American Graves Protection and Repatriation Improvement Act of 2026",
       "introduced": "2026-12-16",
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6009",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -14786,12 +14958,12 @@
     "119-s-6017": {
       "key": "119-s-6017",
       "id": "S.6017",
-      "title": "A bill to strengthen and enhance the congressional power of the purse, and for other purposes.",
+      "title": "Stop Illegal Impoundments Act",
       "introduced": "2026-12-16",
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6017",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -14816,14 +14988,25 @@
     "119-s-5991": {
       "key": "119-s-5991",
       "id": "S.5991",
-      "title": "A bill to amend titles XVIII and XIX of the Social Security Act to reform and improve mental health and substance use care under the Medicare and Medicaid programs, and for other purposes.",
+      "title": "Better Mental Health Care for Americans Act",
       "introduced": "2026-12-16",
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5991",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
-      "disposition": "no signal",
+      "disposition": "needs review",
+      "evidence": {
+        "section": "§ 201",
+        "heading": "Parity in mental health and substance use disorder benefits under Medicare Advantage and prescription drug plans",
+        "passage": "…every factor shall be defined, and any other source or evidence, including utilization of decision support technology, artificial intelligence technology, machine-learning technology, clinical decision-making technology, or any other technology specified by the Secretary, relied upon to design and apply the NQTLs to mental health or substance use disorder benefits and medical benefits.",
+        "basis": "Official bill text",
+        "score": 9
+      },
+      "draft": null,
+      "version": "Introduced in Senate",
+      "textHash": "3e5cb98bca02e4a32c4ba239e070546f40dc5b1b7d1ba1d7e17b206e2344448b",
+      "problem": "",
       "tracked": false,
       "reviewDecision": "",
       "trackedRelations": []
@@ -14891,12 +15074,12 @@
     "119-s-6008": {
       "key": "119-s-6008",
       "id": "S.6008",
-      "title": "A bill to require accountability by requiring reporting on the efforts of relevant Federal departments and agencies to implement Federal laws promoting the advancement of gender equality and the empowerment of women and girls globally, and for other purposes.",
+      "title": "Advancing Women and Girls Through United States Foreign Policy Accountability Act",
       "introduced": "2026-12-16",
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6008",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -14991,12 +15174,12 @@
     "119-s-6007": {
       "key": "119-s-6007",
       "id": "S.6007",
-      "title": "A bill to amend title 18, United States Code, to extend to matter left for collection by any common carrier moving in interstate or foreign commerce the same protections as matter carried throughout the country as interstate or foreign commerce.",
+      "title": "Protecting Home Deliveries Act of 2026",
       "introduced": "2026-12-16",
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6007",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -15036,12 +15219,12 @@
     "119-s-6015": {
       "key": "119-s-6015",
       "id": "S.6015",
-      "title": "A bill to require entities holding individuals in Federal custody under a contract with the Federal Government to make the same information available to the public that Federal prisons, correctional facilities, and detention centers are required to make available.",
+      "title": "Private Prison Information Act of 2026",
       "introduced": "2026-12-16",
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6015",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -15051,12 +15234,12 @@
     "119-s-6014": {
       "key": "119-s-6014",
       "id": "S.6014",
-      "title": "A bill to amend the Housing and Community Development Act of 1974 to authorize grants to assist in redeveloping abandoned shopping centers, and for other purposes.",
+      "title": "GREATER Revitalization of Shopping Centers Act of 2026",
       "introduced": "2026-12-16",
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6014",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -15081,12 +15264,12 @@
     "119-s-6005": {
       "key": "119-s-6005",
       "id": "S.6005",
-      "title": "A bill to amend the Federal Land Policy and Management Act of 1976 to modify certain provisions relating to liability for vegetation management, facility inspection, and operation and maintenance activities relating to electric transmission and distribution facility rights-of-way.",
+      "title": "Forest Protection and Electric Reliability Act",
       "introduced": "2026-12-16",
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6005",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -15251,12 +15434,12 @@
     "119-s-6012": {
       "key": "119-s-6012",
       "id": "S.6012",
-      "title": "A bill to provide for vehicular access to a privately owned parcel of land in Rabun County, Georgia, by directing the Secretary of Agriculture to grant a permanent easement across National Forest System land, and for other purposes.",
+      "title": "Rabun County Parcel 041-023 Access Act",
       "introduced": "2026-12-16",
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6012",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -15356,12 +15539,12 @@
     "119-s-6034": {
       "key": "119-s-6034",
       "id": "S.6034",
-      "title": "A bill to amend the Congressional Budget Act of 1974 to address the scoring of measures reducing improper payments and fraud and require a review of scoring.",
+      "title": "TRUE SCORES Act",
       "introduced": "2026-12-17",
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6034",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -16313,12 +16496,12 @@
     "119-hr-11611": {
       "key": "119-hr-11611",
       "id": "H.R.11611",
-      "title": "To amend title 38, United States Code, to establish a deadline for the Secretary of Veterans Affairs to furnish to a veteran a copy of the medical records of such veteran.",
+      "title": "Fast Records for Veterans Act",
       "introduced": "2026-12-21",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11611",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -16343,12 +16526,12 @@
     "119-hr-11608": {
       "key": "119-hr-11608",
       "id": "H.R.11608",
-      "title": "To amend title XVIII of the Social Security Act to extend the Medicare work geographic index floor.",
+      "title": "Keep Physicians Serving Patients Act",
       "introduced": "2026-12-21",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11608",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -16468,22 +16651,44 @@
     "119-hr-11607": {
       "key": "119-hr-11607",
       "id": "H.R.11607",
-      "title": "To require agencies to disclose to grant applicants if the agency uses artificial intelligence, to provide a human review if requested, and for other purposes.",
+      "title": "Transparency in Grant Review Act",
       "introduced": "2026-12-21",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11607",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
-      "disposition": "needs review",
-      "evidence": null,
-      "draft": null,
-      "version": "",
-      "textHash": "",
+      "disposition": "ready for review",
+      "evidence": {
+        "section": "§ 2",
+        "heading": "Use of AI in grant applications",
+        "passage": "For a case in which a Federal employee or contractor used artificial intelligence in the review or evaluation of an application for a Federal competitive grant, such officer, employee, or contractor shall provide an applicant with—",
+        "basis": "Official bill text",
+        "score": 11
+      },
+      "draft": {
+        "id": "H.R.11607",
+        "title": "Transparency in Grant Review Act",
+        "primary": "AI Regulation & Governance",
+        "secondary": "",
+        "summary": "The bill would require agencies to disclose to grant applicants if the agency uses artificial intelligence, to provide a human review if requested.",
+        "summaryBasis": "Official bill text",
+        "sections": [
+          "§ 2 · Use of AI in grant applications"
+        ],
+        "sources": [
+          "https://www.congress.gov/bill/119th-congress/house-bill/11607",
+          "https://www.govinfo.gov/content/pkg/BILLS-119hr11607ih/xml/BILLS-119hr11607ih.xml"
+        ],
+        "aiImpactRationale": "§ 2 — “For a case in which a Federal employee or contractor used artificial intelligence in the review or evaluation of an application for a Federal competitive grant, such officer, employee, or contractor shall provide an applicant with—”"
+      },
+      "version": "Introduced in House",
+      "textHash": "98e66fab9eeb4f0ff8c6359b0d1de17d3a6e7a09c403dee86aa86874ddd1a154",
       "problem": "",
       "tracked": false,
       "reviewDecision": "",
-      "trackedRelations": []
+      "trackedRelations": [],
+      "revision": "c27c888cadd052e3e33293bf7693ffa47523243e962a12003c69df4bfb74c04a"
     },
     "119-hr-11595": {
       "key": "119-hr-11595",
@@ -16538,7 +16743,7 @@
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11606",
       "related": [],
       "proposalMatches": [],
-      "textAvailable": false,
+      "textAvailable": true,
       "hasCrsSummary": false,
       "disposition": "no signal",
       "tracked": false,
@@ -16758,7 +16963,9 @@
       "title": "Grid Resiliency Tax Credit Act",
       "introduced": "2026-12-21",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11598",
-      "related": [],
+      "related": [
+        "S.5453"
+      ],
       "proposalMatches": [],
       "textAvailable": true,
       "hasCrsSummary": false,
