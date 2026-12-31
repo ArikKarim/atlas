@@ -4,17 +4,23 @@ Congress 119 · Introductions from 2026-11-22 through 2026-12-31 · 767 screened
 
 Open the [GitHub review checklists](https://github.com/ArikKarim/atlas/issues?q=is%3Aissue+is%3Aopen+in%3Atitle+%22Federal+intake+review%22). Check **Publish** beside a bill to approve the displayed entry.
 
-## Prepared for approval (28)
+## Prepared for approval (34)
 
 | Bill | Introduced | Title | Evidence |
 |---|---|---|---|
+| [H.R.11580](https://www.congress.gov/bill/119th-congress/house-bill/11580) | 2026-12-21 | BLADE Act | § 2 · Blocking Large-Scale Adversarial Distillation Efforts |
 | [H.R.11607](https://www.congress.gov/bill/119th-congress/house-bill/11607) | 2026-12-21 | Transparency in Grant Review Act | § 2 · Use of AI in grant applications |
 | [H.R.11554](https://www.congress.gov/bill/119th-congress/house-bill/11554) | 2026-12-17 | Artificial Intelligence Data Center Energy and Water Transparency Act of 2026 | § 2 · Energy and water consumption reporting |
 | [H.R.11568](https://www.congress.gov/bill/119th-congress/house-bill/11568) | 2026-12-17 | Data Center Tax Accountability and Disclosure Act of 2026 | § 2 · Exempting AI data centers from bonus depreciation |
 | [H.R.11577](https://www.congress.gov/bill/119th-congress/house-bill/11577) | 2026-12-17 | AI Wage Insurance and Worker Transition Act | § 2 · Providing wage insurance to working- and middle-class Americans facing income loss from AI-related job displacement |
+| [S.6035](https://www.congress.gov/bill/119th-congress/senate-bill/6035) | 2026-12-17 | Fair Warning Act of 2026 | § 4 · Administration and enforcement of requirements |
+| [S.6062](https://www.congress.gov/bill/119th-congress/senate-bill/6062) | 2026-12-17 | Doctors Not AI Act | § 2 · Amendments to the Public Health Service Act |
 | [H.R.11474](https://www.congress.gov/bill/119th-congress/house-bill/11474) | 2026-12-16 | REVEAL Act | § 10 · Commission on Artificial Intelligence Transparency |
 | [H.R.11487](https://www.congress.gov/bill/119th-congress/house-bill/11487) | 2026-12-16 | SAFE GRID Act | § 2 · Guidance on artificial intelligence and electric utility cybersecurity |
 | [H.R.11497](https://www.congress.gov/bill/119th-congress/house-bill/11497) | 2026-12-16 | Federal AI Regulator Act | § 3 · Registration of general purpose AI models with Commission |
+| [S.5981](https://www.congress.gov/bill/119th-congress/senate-bill/5981) | 2026-12-16 | Artificial Intelligence Cybersecurity Defense Act of 2026 | § 7 · Federal cause of action and defense concerning an artificial intelligence cyberattack |
+| [S.5995](https://www.congress.gov/bill/119th-congress/senate-bill/5995) | 2026-12-16 | Artificial Intelligence Risk Assessment and Safety Act | § 3 · Joint AI Safety Council |
+| [S.5996](https://www.congress.gov/bill/119th-congress/senate-bill/5996) | 2026-12-16 | Defense AI Accountability Act of 2026 | § 3 · Safety case requirement for high-risk defense artificial intelligence |
 | [S.6004](https://www.congress.gov/bill/119th-congress/senate-bill/6004) | 2026-12-16 | Independent Artificial Intelligence Examiner Act | § 3 · National security examination program |
 | [H.R.11453](https://www.congress.gov/bill/119th-congress/house-bill/11453) | 2026-12-15 | AI Safety Commission Act | § 101 · Establishment and membership |
 | [H.R.11462](https://www.congress.gov/bill/119th-congress/house-bill/11462) | 2026-12-15 | Tax AI Data Centers Act | § 2 · Excise tax on energy usage by artificial intelligence data centers |
@@ -37,27 +43,29 @@ Open the [GitHub review checklists](https://github.com/ArikKarim/atlas/issues?q=
 | [S.5889](https://www.congress.gov/bill/119th-congress/senate-bill/5889) | 2026-12-09 | Moratorium on AI Data Centers Act | § 3 · Moratorium |
 | [H.R.11157](https://www.congress.gov/bill/119th-congress/house-bill/11157) | 2026-11-24 | RSI Safety Act of 2026 | § 2 · Automation of Frontier AI Research and Development Disclosure Program |
 
-## Needs editorial review (193)
+## Needs editorial review (207)
 
 | Bill | Introduced | Title | Evidence |
 |---|---|---|---|
 | [H.R.11622](https://www.congress.gov/bill/119th-congress/house-bill/11622) | 2026-12-24 | Identifying Vulnerabilities in Surveillance Technologies Act | Check official text and material AI effect |
-| [H.R.11580](https://www.congress.gov/bill/119th-congress/house-bill/11580) | 2026-12-21 | To prevent foreign adversaries from threatening the national security of the United States by extracting key technical features of closed-source, American-owned artificial intelligence models, and for other purposes. | Check official text and material AI effect |
 | [H.R.11598](https://www.congress.gov/bill/119th-congress/house-bill/11598) | 2026-12-21 | Grid Resiliency Tax Credit Act | Check official text and material AI effect |
+| [H.R.11599](https://www.congress.gov/bill/119th-congress/house-bill/11599) | 2026-12-21 | Empowering States to Serve Veterans Act | Check official text and material AI effect |
 | [H.R.11602](https://www.congress.gov/bill/119th-congress/house-bill/11602) | 2026-12-21 | Gun Violence Prevention and Community Safety Act of 2026 | Check official text and material AI effect |
 | [H.R.11604](https://www.congress.gov/bill/119th-congress/house-bill/11604) | 2026-12-21 | To provide for the retraining and support of workers displaced by automation technologies or artificial intelligence, to require Federal action during periods of elevated unemployment, and for other purposes. | Check official text and material AI effect |
+| [S.6066](https://www.congress.gov/bill/119th-congress/senate-bill/6066) | 2026-12-18 | Russian Satellite Threat Assessment and Sanctions Act of 2026 | § 7 · Imposition of sanctions with respect to Rassvet satellite communications network |
 | [S.6075](https://www.congress.gov/bill/119th-congress/senate-bill/6075) | 2026-12-18 | A bill to reauthorize the Cybersecurity Act of 2015. | Check official text and material AI effect |
 | [S.6084](https://www.congress.gov/bill/119th-congress/senate-bill/6084) | 2026-12-18 | Space Ready Let's Go Act | Check official text and material AI effect |
 | [H.R.11537](https://www.congress.gov/bill/119th-congress/house-bill/11537) | 2026-12-17 | Preventing AI Weapons in Policing Act of 2026 | Check official text and material AI effect |
+| [H.R.11544](https://www.congress.gov/bill/119th-congress/house-bill/11544) | 2026-12-17 | Expanding Additive and Advanced Manufacturing for Naval Shipbuilding Act | Check official text and material AI effect |
 | [H.R.11551](https://www.congress.gov/bill/119th-congress/house-bill/11551) | 2026-12-17 | Commission on the American Workforce Act | § 2 · American Workforce Commission |
+| [H.R.11553](https://www.congress.gov/bill/119th-congress/house-bill/11553) | 2026-12-17 | Register America to Vote Act of 2026 | Check official text and material AI effect |
 | [H.R.11558](https://www.congress.gov/bill/119th-congress/house-bill/11558) | 2026-12-17 | Privacy Standards for Online Safety Act | § 2 · Guidelines to facilitate privacy-preserving age verification technology |
 | [H.R.11563](https://www.congress.gov/bill/119th-congress/house-bill/11563) | 2026-12-17 | Funding for AI Evaluations Act | § 2 · Authorization of appropriations for Center for AI Standards and Innovation |
 | [H.R.11575](https://www.congress.gov/bill/119th-congress/house-bill/11575) | 2026-12-17 | Guaranteeing Universal Access to Cybersecurity Act | Check official text and material AI effect |
+| [H.R.11576](https://www.congress.gov/bill/119th-congress/house-bill/11576) | 2026-12-17 | Fix Our Forests Act | Check official text and material AI effect |
 | [S.6032](https://www.congress.gov/bill/119th-congress/senate-bill/6032) | 2026-12-17 | A bill to require reporting to the Energy Information Administration of energy and water consumption by artificial intelligence data centers, and for other purposes. | Check official text and material AI effect |
-| [S.6035](https://www.congress.gov/bill/119th-congress/senate-bill/6035) | 2026-12-17 | A bill to amend the Worker Adjustment and Retraining Notification Act to support workers who are subject to an employment loss and increase visibility of the impact of artificial intelligence on employment, and for other purposes. | Check official text and material AI effect |
-| [S.6045](https://www.congress.gov/bill/119th-congress/senate-bill/6045) | 2026-12-17 | A bill to amend title 17, United States Code, to reform the proceedings of the Copyright Claims Board established by the CASE Act of 2020. | Check official text and material AI effect |
+| [S.6045](https://www.congress.gov/bill/119th-congress/senate-bill/6045) | 2026-12-17 | Copyright Claims Board Reform Act | Check official text and material AI effect |
 | [S.6061](https://www.congress.gov/bill/119th-congress/senate-bill/6061) | 2026-12-17 | A bill to amend the Export Control Reform Act of 2018 to require that entities majority-owned by entities on the Entity List or the Military End-User List be subject to the same export restrictions, and for other purposes. | Check official text and material AI effect |
-| [S.6062](https://www.congress.gov/bill/119th-congress/senate-bill/6062) | 2026-12-17 | A bill to require private health insurance plans to ensure that licensed health care professionals make adverse benefit determinations using their independent clinical judgment and that such determinations are not issued by, or dictated or determined by the output of, an artificial intelligence system, and for other purposes. | Check official text and material AI effect |
 | [H.R.11467](https://www.congress.gov/bill/119th-congress/house-bill/11467) | 2026-12-16 | To extend the authority of the Export-Import Bank of the United States, and for other purposes. | Check official text and material AI effect |
 | [H.R.11468](https://www.congress.gov/bill/119th-congress/house-bill/11468) | 2026-12-16 | CTEP Reauthorization and Critical Minerals Act | Check official text and material AI effect |
 | [H.R.11476](https://www.congress.gov/bill/119th-congress/house-bill/11476) | 2026-12-16 | TIDE Act | Check official text and material AI effect |
@@ -71,15 +79,20 @@ Open the [GitHub review checklists](https://github.com/ArikKarim/atlas/issues?q=
 | [H.R.11509](https://www.congress.gov/bill/119th-congress/house-bill/11509) | 2026-12-16 | Protect Our Prosecutors and Judges Act of 2026 | Check official text and material AI effect |
 | [H.R.11512](https://www.congress.gov/bill/119th-congress/house-bill/11512) | 2026-12-16 | EXIM Risk-Sharing Program Act | Check official text and material AI effect |
 | [H.R.11514](https://www.congress.gov/bill/119th-congress/house-bill/11514) | 2026-12-16 | To prohibit the U.S. Army Corps of Engineers from excluding certain measures from consideration in carrying out the study for ecosystem restoration, Imperial Streams Salton Sea, California, and for other purposes. | Check official text and material AI effect |
+| [H.R.11527](https://www.congress.gov/bill/119th-congress/house-bill/11527) | 2026-12-16 | EXIM Commercial Maritime Vessels Strategy Act | Check official text and material AI effect |
 | [H.R.11528](https://www.congress.gov/bill/119th-congress/house-bill/11528) | 2026-12-16 | Global Climate Displaced Persons Act of 2026 | Check official text and material AI effect |
-| [S.5981](https://www.congress.gov/bill/119th-congress/senate-bill/5981) | 2026-12-16 | A bill to require the Secretary of Homeland Security to partner with artificial intelligence cybersecurity defense providers, to reauthorize the State and Local Cybersecurity Grant Program, to establish a Federal cause of action and an affirmative defense regarding frontier artificial intelligence developers, to establish the Critical Infrastructure Cyber Recovery Fund, to authorize the National Laboratories to develop open-source artificial intelligence models, and for other purposes. | Check official text and material AI effect |
+| [H.R.11530](https://www.congress.gov/bill/119th-congress/house-bill/11530) | 2026-12-16 | Boosting EXIM In Sub-Saharan Africa Act | Check official text and material AI effect |
+| [H.R.11531](https://www.congress.gov/bill/119th-congress/house-bill/11531) | 2026-12-16 | EXIM Bank Reauthorization Act of 2026 | Check official text and material AI effect |
 | [S.5985](https://www.congress.gov/bill/119th-congress/senate-bill/5985) | 2026-12-16 | A bill to extend the authority of the Export-Import Bank of the United States, and for other purposes. | Check official text and material AI effect |
 | [S.5991](https://www.congress.gov/bill/119th-congress/senate-bill/5991) | 2026-12-16 | Better Mental Health Care for Americans Act | § 201 · Parity in mental health and substance use disorder benefits under Medicare Advantage and prescription drug plans |
-| [S.5995](https://www.congress.gov/bill/119th-congress/senate-bill/5995) | 2026-12-16 | A bill to develop, validate, and maintain a Federal artificial intelligence risk assessment and safety framework for artificial intelligence applications across consequential domains. | Check official text and material AI effect |
-| [S.5996](https://www.congress.gov/bill/119th-congress/senate-bill/5996) | 2026-12-16 | A bill to require evidence-based safety cases for artificial intelligence systems used in high-risk military missions, establish requirements for approval of specific operational uses, ensure disclosure of material hazards, and provide accountability for undisclosed risks, and for other purposes. | Check official text and material AI effect |
+| [S.6018](https://www.congress.gov/bill/119th-congress/senate-bill/6018) | 2026-12-16 | Taxpayer Advocate Participation Act | Check official text and material AI effect |
 | [S.6019](https://www.congress.gov/bill/119th-congress/senate-bill/6019) | 2026-12-16 | James T. Woods Act | Check official text and material AI effect |
 | [H.R.11424](https://www.congress.gov/bill/119th-congress/house-bill/11424) | 2026-12-15 | Sam Graves Water Resources Development Act of 2026 | § 2308 · Water Resources Research Act amendments |
+| [H.R.11438](https://www.congress.gov/bill/119th-congress/house-bill/11438) | 2026-12-15 | Expanding Access to Commissaries Act | Check official text and material AI effect |
+| [H.R.11447](https://www.congress.gov/bill/119th-congress/house-bill/11447) | 2026-12-15 | Empower Act of 2026 | Check official text and material AI effect |
+| [H.R.11450](https://www.congress.gov/bill/119th-congress/house-bill/11450) | 2026-12-15 | Tightening EXIM Oversight Act | Check official text and material AI effect |
 | [H.R.11455](https://www.congress.gov/bill/119th-congress/house-bill/11455) | 2026-12-15 | No Trojan Robots Act of 2026 | Check official text and material AI effect |
+| [H.R.11458](https://www.congress.gov/bill/119th-congress/house-bill/11458) | 2026-12-15 | Polar Shield Act | Check official text and material AI effect |
 | [H.R.11459](https://www.congress.gov/bill/119th-congress/house-bill/11459) | 2026-12-15 | STRIDE Act | § 2 · Office of global competition analysis |
 | [H.R.11460](https://www.congress.gov/bill/119th-congress/house-bill/11460) | 2026-12-15 | CONNECT Act of 2026 | Check official text and material AI effect |
 | [H.R.11465](https://www.congress.gov/bill/119th-congress/house-bill/11465) | 2026-12-15 | Renewable Chemicals Act of 2026 | Check official text and material AI effect |
@@ -88,11 +101,13 @@ Open the [GitHub review checklists](https://github.com/ArikKarim/atlas/issues?q=
 | [S.5958](https://www.congress.gov/bill/119th-congress/senate-bill/5958) | 2026-12-15 | Pakistan Freedom and Accountability Act | Check official text and material AI effect |
 | [S.5959](https://www.congress.gov/bill/119th-congress/senate-bill/5959) | 2026-12-15 | China Wrongful Detention Accountability Act | Check official text and material AI effect |
 | [S.5969](https://www.congress.gov/bill/119th-congress/senate-bill/5969) | 2026-12-15 | Biotechnology Workforce Alignment Act of 2026 | Check official text and material AI effect |
+| [S.5975](https://www.congress.gov/bill/119th-congress/senate-bill/5975) | 2026-12-15 | American Procurement Improvement Act of 2026 | Check official text and material AI effect |
 | [S.5976](https://www.congress.gov/bill/119th-congress/senate-bill/5976) | 2026-12-15 | Regulatory Tailoring and Capital Access Act | § 401 · Task Force for Recognizing and Averting Payment Scams |
 | [H.R.11395](https://www.congress.gov/bill/119th-congress/house-bill/11395) | 2026-12-14 | To amend title 10, United States Code, to authorize the extension of the course of instruction of a cadet or midshipman at a military service academy, and for other purposes. | Check official text and material AI effect |
 | [H.R.11397](https://www.congress.gov/bill/119th-congress/house-bill/11397) | 2026-12-14 | Young Fishermen’s Development Program Reauthorization Act | Check official text and material AI effect |
 | [H.R.11400](https://www.congress.gov/bill/119th-congress/house-bill/11400) | 2026-12-14 | Five and Dime Wealth Tax Act of 2026 | Check official text and material AI effect |
 | [H.R.11404](https://www.congress.gov/bill/119th-congress/house-bill/11404) | 2026-12-14 | Preventing Tax Fraud and Identity Theft Act | Check official text and material AI effect |
+| [H.R.11405](https://www.congress.gov/bill/119th-congress/house-bill/11405) | 2026-12-14 | To amend the Internal Revenue Code of 1986 to authorize the redisclosure of certain tax information related to education loans to the Congressional Budget Office, and for other purposes. | Check official text and material AI effect |
 | [H.R.11409](https://www.congress.gov/bill/119th-congress/house-bill/11409) | 2026-12-14 | China Wrongful Detention Accountability Act | Check official text and material AI effect |
 | [H.R.11410](https://www.congress.gov/bill/119th-congress/house-bill/11410) | 2026-12-14 | Bolstering Our Electronics Act of 2026 | § 2 · Duties on display components and fabrication |
 | [H.R.11414](https://www.congress.gov/bill/119th-congress/house-bill/11414) | 2026-12-14 | Expanding Support for United States Business Act | Check official text and material AI effect |
@@ -110,6 +125,9 @@ Open the [GitHub review checklists](https://github.com/ArikKarim/atlas/issues?q=
 | [S.5940](https://www.congress.gov/bill/119th-congress/senate-bill/5940) | 2026-12-11 | Procurement Authority of Medical Countermeasures for Radiation Emergencies Act | Check official text and material AI effect |
 | [S.5941](https://www.congress.gov/bill/119th-congress/senate-bill/5941) | 2026-12-11 | Defense Workforce Changes Transparency Act | Check official text and material AI effect |
 | [S.5943](https://www.congress.gov/bill/119th-congress/senate-bill/5943) | 2026-12-11 | Building Indo-Pacific Partner Capacity on Asymmetric Experimentation Act | Check official text and material AI effect |
+| [S.5944](https://www.congress.gov/bill/119th-congress/senate-bill/5944) | 2026-12-11 | SECURE 2.0 Technical Corrections Act of 2026 | Check official text and material AI effect |
+| [S.5945](https://www.congress.gov/bill/119th-congress/senate-bill/5945) | 2026-12-11 | Extension of Captain James A. Lovell Federal Health Care Center Authority Act | Check official text and material AI effect |
+| [S.5947](https://www.congress.gov/bill/119th-congress/senate-bill/5947) | 2026-12-11 | International Military Medical Exchange Authority Act | Check official text and material AI effect |
 | [S.5948](https://www.congress.gov/bill/119th-congress/senate-bill/5948) | 2026-12-11 | A bill to amend the Toxic Substances Control Act to extend the fee authority, and for other purposes. | Check official text and material AI effect |
 | [H.R.11318](https://www.congress.gov/bill/119th-congress/house-bill/11318) | 2026-12-10 | Money Out of Politics and Book Advance Accountability Act of 2026 | Check official text and material AI effect |
 | [H.R.11319](https://www.congress.gov/bill/119th-congress/house-bill/11319) | 2026-12-10 | Get Toxic Substances Out of Schools Act of 2026 | Check official text and material AI effect |
@@ -130,6 +148,7 @@ Open the [GitHub review checklists](https://github.com/ArikKarim/atlas/issues?q=
 | [S.5899](https://www.congress.gov/bill/119th-congress/senate-bill/5899) | 2026-12-10 | Department of Defense Civilian Protection Enhancement Act | § 6 · Improving civilian harm and mitigation assessment and investigation processes |
 | [S.5904](https://www.congress.gov/bill/119th-congress/senate-bill/5904) | 2026-12-10 | Federal Public Defense Commission Act of 2026 | Check official text and material AI effect |
 | [S.5909](https://www.congress.gov/bill/119th-congress/senate-bill/5909) | 2026-12-10 | American Seed and Restoration Center Establishment Act | Check official text and material AI effect |
+| [S.5911](https://www.congress.gov/bill/119th-congress/senate-bill/5911) | 2026-12-10 | Health Care Extenders and Improvement Act | § 222 · Establishing requirements with respect to the use of prior authorization under Medicare Advantage plans |
 | [S.5915](https://www.congress.gov/bill/119th-congress/senate-bill/5915) | 2026-12-10 | FAIR Scoring Act | Check official text and material AI effect |
 | [S.5918](https://www.congress.gov/bill/119th-congress/senate-bill/5918) | 2026-12-10 | Pets Over Profits Act | § 3 · Prohibition on vulture acquisition of veterinary medicine |
 | [S.5921](https://www.congress.gov/bill/119th-congress/senate-bill/5921) | 2026-12-10 | Get Toxic Substances Out of Schools Act of 2026 | Check official text and material AI effect |
@@ -194,6 +213,7 @@ Open the [GitHub review checklists](https://github.com/ArikKarim/atlas/issues?q=
 | [H.R.11233](https://www.congress.gov/bill/119th-congress/house-bill/11233) | 2026-12-03 | OIB for Legacy Aircraft Readiness Act of 2026 | Check official text and material AI effect |
 | [S.5848](https://www.congress.gov/bill/119th-congress/senate-bill/5848) | 2026-12-03 | A bill to make technical changes to the Bipartisan American Affordability and Jobs Act of 2026 and the amendments made by that Act, and for other purposes. | CRS summary · Official CRS summary |
 | [S.5852](https://www.congress.gov/bill/119th-congress/senate-bill/5852) | 2026-12-03 | National Flood Insurance Program Reauthorization and Reform Act of 2026 | Check official text and material AI effect |
+| [S.5853](https://www.congress.gov/bill/119th-congress/senate-bill/5853) | 2026-12-03 | A bill to designate the facility of the United States Postal Service located at 1225 Kempsville Road in Virginia Beach, Virginia, as the "Colonel Edward Shames Post Office Building". | Check official text and material AI effect |
 | [S.5857](https://www.congress.gov/bill/119th-congress/senate-bill/5857) | 2026-12-03 | Post-Disaster Protection Act | Check official text and material AI effect |
 | [S.5860](https://www.congress.gov/bill/119th-congress/senate-bill/5860) | 2026-12-03 | KiND Care at VA Act | Check official text and material AI effect |
 | [S.5861](https://www.congress.gov/bill/119th-congress/senate-bill/5861) | 2026-12-03 | Innovation Hubs for America Act | § 2 · Advanced Industries Financing Fund and Program Office |
