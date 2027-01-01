@@ -1,14 +1,15 @@
 # Federal intake review
 
-Congress 119 · Introductions from 2026-11-22 through 2027-01-01 · 767 screened.
+Congress 119 · Introductions from 2026-11-22 through 2027-01-01 · 794 screened.
 
 Open the [GitHub review checklists](https://github.com/ArikKarim/atlas/issues?q=is%3Aissue+is%3Aopen+in%3Atitle+%22Federal+intake+review%22). Check **Publish** beside a bill to approve the displayed entry.
 
-## Prepared for approval (34)
+## Prepared for approval (35)
 
 | Bill | Introduced | Title | Evidence |
 |---|---|---|---|
 | [H.R.11580](https://www.congress.gov/bill/119th-congress/house-bill/11580) | 2026-12-21 | BLADE Act | § 2 · Blocking Large-Scale Adversarial Distillation Efforts |
+| [H.R.11604](https://www.congress.gov/bill/119th-congress/house-bill/11604) | 2026-12-21 | FUTURE of Workers Act | § 11 · Excise tax on artificial intelligence services; worker adaptation trust fund |
 | [H.R.11607](https://www.congress.gov/bill/119th-congress/house-bill/11607) | 2026-12-21 | Transparency in Grant Review Act | § 2 · Use of AI in grant applications |
 | [H.R.11554](https://www.congress.gov/bill/119th-congress/house-bill/11554) | 2026-12-17 | Artificial Intelligence Data Center Energy and Water Transparency Act of 2026 | § 2 · Energy and water consumption reporting |
 | [H.R.11568](https://www.congress.gov/bill/119th-congress/house-bill/11568) | 2026-12-17 | Data Center Tax Accountability and Disclosure Act of 2026 | § 2 · Exempting AI data centers from bonus depreciation |
@@ -43,15 +44,16 @@ Open the [GitHub review checklists](https://github.com/ArikKarim/atlas/issues?q=
 | [S.5889](https://www.congress.gov/bill/119th-congress/senate-bill/5889) | 2026-12-09 | Moratorium on AI Data Centers Act | § 3 · Moratorium |
 | [H.R.11157](https://www.congress.gov/bill/119th-congress/house-bill/11157) | 2026-11-24 | RSI Safety Act of 2026 | § 2 · Automation of Frontier AI Research and Development Disclosure Program |
 
-## Needs editorial review (207)
+## Needs editorial review (208)
 
 | Bill | Introduced | Title | Evidence |
 |---|---|---|---|
+| [H.R.11627](https://www.congress.gov/bill/119th-congress/house-bill/11627) | 2026-12-31 | To prohibit use of remote biometric surveillance technology on any data acquired by body-worn or mobile cameras of law enforcement officers, and for other purposes. | Check official text and material AI effect |
+| [H.R.11639](https://www.congress.gov/bill/119th-congress/house-bill/11639) | 2026-12-31 | To improve access to technology, artificial intelligence literacy, and workforce training for individuals affected by arrest, detention, or incarceration, ensure nondigital access to reentry assistance, and for other purposes. | Check official text and material AI effect |
 | [H.R.11622](https://www.congress.gov/bill/119th-congress/house-bill/11622) | 2026-12-24 | Identifying Vulnerabilities in Surveillance Technologies Act | Check official text and material AI effect |
 | [H.R.11598](https://www.congress.gov/bill/119th-congress/house-bill/11598) | 2026-12-21 | Grid Resiliency Tax Credit Act | Check official text and material AI effect |
 | [H.R.11599](https://www.congress.gov/bill/119th-congress/house-bill/11599) | 2026-12-21 | Empowering States to Serve Veterans Act | Check official text and material AI effect |
 | [H.R.11602](https://www.congress.gov/bill/119th-congress/house-bill/11602) | 2026-12-21 | Gun Violence Prevention and Community Safety Act of 2026 | Check official text and material AI effect |
-| [H.R.11604](https://www.congress.gov/bill/119th-congress/house-bill/11604) | 2026-12-21 | To provide for the retraining and support of workers displaced by automation technologies or artificial intelligence, to require Federal action during periods of elevated unemployment, and for other purposes. | Check official text and material AI effect |
 | [S.6066](https://www.congress.gov/bill/119th-congress/senate-bill/6066) | 2026-12-18 | Russian Satellite Threat Assessment and Sanctions Act of 2026 | § 7 · Imposition of sanctions with respect to Rassvet satellite communications network |
 | [S.6075](https://www.congress.gov/bill/119th-congress/senate-bill/6075) | 2026-12-18 | A bill to reauthorize the Cybersecurity Act of 2015. | Check official text and material AI effect |
 | [S.6084](https://www.congress.gov/bill/119th-congress/senate-bill/6084) | 2026-12-18 | Space Ready Let's Go Act | Check official text and material AI effect |
