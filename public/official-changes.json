@@ -672,6 +672,155 @@
           }
         }
       ]
+    },
+    {
+      "date": "2027-01-01T18:57:20.976Z",
+      "changes": [
+        {
+          "id": "H.R.8915",
+          "fields": [
+            "cosponsors",
+            "cosponsorCount"
+          ],
+          "before": {
+            "cosponsors": "Balint (D-VT); Bonamici (D-OR); Casar (D-TX); Chu (D-CA); Cleaver (D-MO); Cohen (D-TN); Courtney (D-CT); Dean (D-PA); Friedman (D-CA); Hayes (D-CT); Kamlager-Dove (D-CA); Latimer (D-NY); Lawler (R-NY); Lee (D-NV); Lee (R-FL); Magaziner (D-RI); McGarvey (D-KY); Moran (R-TX); Morelle (D-NY); Moskowitz (D-FL); Norcross (D-NJ); Patronis (R-FL); Sherman (D-CA); Soto (D-FL); Subramanyam (D-VA); Thompson (R-PA); Vindman (D-VA); Wasserman Schultz (D-FL); Whitesides (D-CA); Williams (D-GA); Williams (R-TX); Wittman (R-VA)",
+            "cosponsorCount": 32
+          },
+          "after": {
+            "cosponsors": "Balint (D-VT); Bonamici (D-OR); Casar (D-TX); Chu (D-CA); Cleaver (D-MO); Cohen (D-TN); Courtney (D-CT); Dean (D-PA); Friedman (D-CA); Grijalva (D-AZ); Hayes (D-CT); Kamlager-Dove (D-CA); Latimer (D-NY); Lawler (R-NY); Lee (D-NV); Lee (R-FL); Magaziner (D-RI); McGarvey (D-KY); Meuser (R-PA); Moran (R-TX); Morelle (D-NY); Moskowitz (D-FL); Norcross (D-NJ); Patronis (R-FL); Sherman (D-CA); Smucker (R-PA); Soto (D-FL); Subramanyam (D-VA); Thompson (R-PA); Vindman (D-VA); Wasserman Schultz (D-FL); Whitesides (D-CA); Williams (D-GA); Williams (R-TX); Wittman (R-VA)",
+            "cosponsorCount": 35
+          }
+        },
+        {
+          "id": "H.R.3562",
+          "fields": [
+            "cosponsors",
+            "cosponsorCount"
+          ],
+          "before": {
+            "cosponsors": "Ansari (D-AZ); Auchincloss (D-MA); Baird (R-IN); Balint (D-VT); Bost (R-IL); Bresnahan (R-PA); Buchanan (R-FL); Cammack (R-FL); Carey (R-OH); Carter (R-GA); Correa (D-CA); Costa (D-CA); Crockett (D-TX); Davis (D-NC); Dean (D-PA); De La Cruz (R-TX); DelBene (D-WA); Deluzio (D-PA); Dexter (D-OR); Dingell (D-MI); Edwards (R-NC); Elfreth (D-MD); Evans (D-PA); Fitzpatrick (R-PA); Fleischmann (R-TN); Foushee (D-NC); Fry (R-SC); Fuller (R-GA); Garbarino (R-NY); Gooden (R-TX); Gottheimer (D-NJ); Grijalva (D-AZ); Harder (D-CA); Harshbarger (R-TN); Houchin (R-IN); Joyce (R-OH); Kean (R-NJ); Khanna (D-CA); LaLota (R-NY); Landsman (D-OH); Langworthy (R-NY); Lawler (R-NY); Lee (R-FL); Letlow (R-LA); Liccardo (D-CA); Lieu (D-CA); Luna (R-FL); Mace (R-SC); Malliotakis (R-NY); McBride (D-DE); McGarvey (D-KY); Meng (D-NY); Miller (R-OH); Miller (R-WV); Miller-Meeks (R-IA); Moolenaar (R-MI); Moore (R-UT); Moran (R-TX); Moskowitz (D-FL); Neguse (D-CO); Norton (D-DC); Omar (D-MN); Panetta (D-CA); Pettersen (D-CO); Raskin (D-MD); Ross (D-NC); Salazar (R-FL); Soto (D-FL); Steube (R-FL); Subramanyam (D-VA); Suozzi (D-NY); Sykes (D-OH); Tenney (R-NY); Timmons (R-SC); Titus (D-NV); Tlaib (D-MI); Turner (R-OH); Van Drew (R-NJ); Velázquez (D-NY); Wagner (R-MO); Watson Coleman (D-NJ); Wilson (D-FL); Wilson (R-SC)",
+            "cosponsorCount": 83
+          },
+          "after": {
+            "cosponsors": "Ansari (D-AZ); Auchincloss (D-MA); Baird (R-IN); Balint (D-VT); Bost (R-IL); Bresnahan (R-PA); Brownley (D-CA); Buchanan (R-FL); Bynum (D-OR); Cammack (R-FL); Carey (R-OH); Carter (R-GA); Correa (D-CA); Costa (D-CA); Crockett (D-TX); Davis (D-NC); Dean (D-PA); De La Cruz (R-TX); DelBene (D-WA); Deluzio (D-PA); Dexter (D-OR); Dingell (D-MI); Edwards (R-NC); Elfreth (D-MD); Evans (D-PA); Fitzpatrick (R-PA); Fleischmann (R-TN); Fletcher (D-TX); Foushee (D-NC); Fry (R-SC); Fuller (R-GA); Garbarino (R-NY); Gooden (R-TX); Gottheimer (D-NJ); Grijalva (D-AZ); Harder (D-CA); Harshbarger (R-TN); Houchin (R-IN); Joyce (R-OH); Kean (R-NJ); Khanna (D-CA); LaLota (R-NY); Landsman (D-OH); Langworthy (R-NY); Larson (D-CT); Lawler (R-NY); Lee (R-FL); Letlow (R-LA); Liccardo (D-CA); Lieu (D-CA); Luna (R-FL); Mace (R-SC); Malliotakis (R-NY); Mannion (D-NY); McBride (D-DE); McGarvey (D-KY); Meng (D-NY); Miller (R-OH); Miller (R-WV); Miller-Meeks (R-IA); Moolenaar (R-MI); Moore (R-UT); Moran (R-TX); Morelle (D-NY); Moskowitz (D-FL); Moulton (D-MA); Neguse (D-CO); Norton (D-DC); Omar (D-MN); Panetta (D-CA); Pettersen (D-CO); Pressley (D-MA); Randall (D-WA); Raskin (D-MD); Ross (D-NC); Salazar (R-FL); Soto (D-FL); Steube (R-FL); Subramanyam (D-VA); Suozzi (D-NY); Sykes (D-OH); Tenney (R-NY); Timmons (R-SC); Titus (D-NV); Tlaib (D-MI); Tokuda (D-HI); Turner (R-OH); Van Drew (R-NJ); Velázquez (D-NY); Wagner (R-MO); Walkinshaw (D-VA); Watson Coleman (D-NJ); Williams (D-GA); Wilson (D-FL); Wilson (R-SC)",
+            "cosponsorCount": 95
+          }
+        },
+        {
+          "id": "H.R.8747",
+          "fields": [
+            "action"
+          ],
+          "before": {
+            "action": "Ordered to be Reported (Amended) by the Yeas and Nays: 18 - 15. (2026-07-21)"
+          },
+          "after": {
+            "action": "Placed on the Union Calendar, Calendar No. 823. (2026-12-21)"
+          }
+        },
+        {
+          "id": "H.R.10044",
+          "fields": [
+            "cosponsors",
+            "cosponsorCount"
+          ],
+          "before": {
+            "cosponsors": "Foushee (D-NC); Frost (D-FL); Hoyle (D-OR); Jacobs (D-CA); Khanna (D-CA)",
+            "cosponsorCount": 5
+          },
+          "after": {
+            "cosponsors": "Foushee (D-NC); Frost (D-FL); Hoyle (D-OR); Jacobs (D-CA); Khanna (D-CA); Stansbury (D-NM)",
+            "cosponsorCount": 6
+          }
+        },
+        {
+          "id": "H.R.10768",
+          "fields": [
+            "action"
+          ],
+          "before": {
+            "action": "Referred to the House Committee on Energy and Commerce. (2026-10-09)"
+          },
+          "after": {
+            "action": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on Science, Space, and Technology, Foreign Affairs, and Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned. (2026-10-09)"
+          }
+        },
+        {
+          "id": "H.R.11046",
+          "fields": [
+            "officialTitle"
+          ],
+          "before": {
+            "officialTitle": "To amend the Homeland Security Act of 2002 to establish within the Cybersecurity and Infrastructure Security Agency the National Cyber and AI Investigations Board to investigate significant cyber incidents, cyber incidents involving terrorism, and cyber incidents involving artificial intelligence, to determine root causes and develop recommendations to prevent similar incidents and address terrorism threats to the United States, including threats relating to the malicious use of information systems or artificial intelligence by covered foreign adversaries, including terrorist organizations, and for other purposes."
+          },
+          "after": {
+            "officialTitle": "ROOT CAUSE Act"
+          }
+        },
+        {
+          "id": "H.R.11055",
+          "fields": [
+            "cosponsors",
+            "cosponsorCount"
+          ],
+          "before": {
+            "cosponsors": "Gottheimer (D-NJ)",
+            "cosponsorCount": 1
+          },
+          "after": {
+            "cosponsors": "Gottheimer (D-NJ); Lieu (D-CA); Obernolte (R-CA)",
+            "cosponsorCount": 3
+          }
+        },
+        {
+          "id": "H.R.2480",
+          "fields": [
+            "action"
+          ],
+          "before": {
+            "action": "Message on Senate action sent to the House. (2026-12-15)"
+          },
+          "after": {
+            "action": "Signed by President. (2026-12-30)"
+          }
+        },
+        {
+          "id": "H.R.6207",
+          "fields": [
+            "action"
+          ],
+          "before": {
+            "action": "Message on Senate action sent to the House. (2026-12-16)"
+          },
+          "after": {
+            "action": "Presented to President. (2026-12-22)"
+          }
+        },
+        {
+          "id": "S.4784",
+          "fields": [
+            "action"
+          ],
+          "before": {
+            "action": "Motion to proceed to consideration of measure made in Senate. (CR S4276) (2026-07-27)"
+          },
+          "after": {
+            "action": "Upon reconsideration, cloture on the motion to proceed to the measure not invoked in Senate by Yea-Nay Vote. 56 - 42. Record Vote Number: 340. (2026-12-20)"
+          }
+        },
+        {
+          "id": "S.6088",
+          "fields": [
+            "action"
+          ],
+          "before": {
+            "action": "Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent. (2026-12-20)"
+          },
+          "after": {
+            "action": "Presented to President. (2026-12-21)"
+          }
+        }
+      ]
     }
   ]
 }
