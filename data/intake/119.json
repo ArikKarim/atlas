@@ -2,7 +2,7 @@
   "screeningVersion": 1,
   "congress": 119,
   "since": "2026-11-22",
-  "through": "2026-12-31",
+  "through": "2027-01-01",
   "inventory": {
     "119-hr-11240": {
       "stamp": "7b15f548d1c1cef8ad63f9e375586b5f51c408b00f1139279866c420fcb9e396",
@@ -707,6 +707,10 @@
     "119-hr-11241": {
       "stamp": "d38ba6800ff0f41237c1076476e8acfa60c0eb5584d643dd7e5554ce84db0542",
       "introduced": "2026-12-04"
+    },
+    "119-hr-11600": {
+      "stamp": "c4a03620f469262074ccb2feb5f1905304f9d8fe3453c50cb7d0946976166115",
+      "introduced": "2026-12-21"
     },
     "119-hr-11200": {
       "stamp": "c34d99e26179e9adad1c551cbfc2ab3a05e4ae8949f410f6f343598c1dac4651",
@@ -1888,9 +1892,9 @@
       "stamp": "45b790f82c075d51aff7a0926202f76f80c2791f8fb90a8ae3fb223824d04da8",
       "introduced": "2026-12-21"
     },
-    "119-hr-11600": {
-      "stamp": "c4a03620f469262074ccb2feb5f1905304f9d8fe3453c50cb7d0946976166115",
-      "introduced": "2026-12-21"
+    "119-hr-11466": {
+      "stamp": "01fba7ab80781f5db631973cbc6fad48da74fd0688fd908706fc4346a0e6b041",
+      "introduced": "2026-12-15"
     },
     "119-hr-11585": {
       "stamp": "f6747cdcc1ce6e21d928a6a0b4271db6d2200b70025b17f23b1563f251d591d7",
@@ -1903,10 +1907,6 @@
     "119-hr-11596": {
       "stamp": "470b85443fe3133c3da45b5784da123548aaee227dfa14f9b6da31e0e6998c40",
       "introduced": "2026-12-21"
-    },
-    "119-hr-11466": {
-      "stamp": "01fba7ab80781f5db631973cbc6fad48da74fd0688fd908706fc4346a0e6b041",
-      "introduced": "2026-12-15"
     },
     "119-hr-11598": {
       "stamp": "d02950f266998d17900246f8278bb66d8090234bb75e92521412c4376fb3a72d",
@@ -1984,6 +1984,10 @@
       "stamp": "1c407ac11528e504cca0a9722ad31a7526e3c2488a74ff1772e7c308dacd4a95",
       "introduced": "2026-12-07"
     },
+    "119-s-6018": {
+      "stamp": "08647a140fbecf38387bc754c96eb56ce09c03f68b29636fb968e2a86b438044",
+      "introduced": "2026-12-16"
+    },
     "119-s-19": {
       "stamp": "4ff17ade5363dfd820b910cfc72c45a41cf29a49e316791a6d16a90edd42292c",
       "introduced": "2026-12-08"
@@ -2044,8 +2048,8 @@
       "stamp": "d00346c0bbeb479972ce40480df8bde5347dc43a4caed859081cbf3ce8894600",
       "introduced": "2026-12-16"
     },
-    "119-s-6041": {
-      "stamp": "f404650a916584f27502a80d2ed83fde6148b4fd3867a4a7f08fba9ca75dcd5d",
+    "119-s-6025": {
+      "stamp": "83fb6d36bbf3b59b815500dd471a0670f3fec7b082e68e14f4d2e315d7c523de",
       "introduced": "2026-12-17"
     },
     "119-s-5848": {
@@ -2084,6 +2088,10 @@
       "stamp": "efc5eeb30adeb0b0ea0f6d52f309439dc1178e45719c4c8878b94f14d89e4dce",
       "introduced": "2026-12-01"
     },
+    "119-s-5975": {
+      "stamp": "ea5a94f8711f37a9fb349e4b743cc8b31ccf8fa99cd03b9e13b98a38da518106",
+      "introduced": "2026-12-15"
+    },
     "119-s-5862": {
       "stamp": "5009f0d002119212cdf0007f0b9dff8277cdd8d562e8e10376f6a49521bc049b",
       "introduced": "2026-12-03"
@@ -2107,10 +2115,6 @@
     "119-s-5846": {
       "stamp": "23976bab12571efc1f17f65ae3501b5d4870e19cd63153faa8abff2b4854e5bb",
       "introduced": "2026-12-02"
-    },
-    "119-s-5924": {
-      "stamp": "98ec8722bb0ac88c4c8fb4c99785bddaf6f4cbd58e9b32652981369097460eb9",
-      "introduced": "2026-12-10"
     },
     "119-s-5843": {
       "stamp": "1f3d6ff1e8e3c22b4b05a575279d7483d9ba0ac1be3988220d5648ff4e1cf8fd",
@@ -2218,10 +2222,6 @@
     },
     "119-s-5859": {
       "stamp": "78b038966c39b658b4e68ebbb8f24708b87eb715633c054686530ca86d1c3402",
-      "introduced": "2026-12-03"
-    },
-    "119-s-5853": {
-      "stamp": "407aa7b4a52c9be83000c3453343c0bd56ff9b65a9f7c948547597b51d906d99",
       "introduced": "2026-12-03"
     },
     "119-s-5855": {
@@ -2628,9 +2628,9 @@
       "stamp": "4727d7dc4714a4ed0e2babacfb29ccc995c1b4c12dc1876f95e53c02a68becae",
       "introduced": "2026-12-16"
     },
-    "119-s-5975": {
-      "stamp": "ea5a94f8711f37a9fb349e4b743cc8b31ccf8fa99cd03b9e13b98a38da518106",
-      "introduced": "2026-12-15"
+    "119-s-5985": {
+      "stamp": "c0d310f6ac62a44abe4855fa54881edf427f245b28df0bf9845790c166e1ca56",
+      "introduced": "2026-12-16"
     },
     "119-s-5962": {
       "stamp": "4d54581e2d19b85c4ee85a54c37b71e23ac0c5976f7f989f2f0e732fa3dcc626",
@@ -2640,9 +2640,9 @@
       "stamp": "3648a1d979ccd522f9cadc366479491dcefcc109cd52341b6307f5bf737568f6",
       "introduced": "2026-12-15"
     },
-    "119-s-5985": {
-      "stamp": "c0d310f6ac62a44abe4855fa54881edf427f245b28df0bf9845790c166e1ca56",
-      "introduced": "2026-12-16"
+    "119-s-5924": {
+      "stamp": "98ec8722bb0ac88c4c8fb4c99785bddaf6f4cbd58e9b32652981369097460eb9",
+      "introduced": "2026-12-10"
     },
     "119-s-5969": {
       "stamp": "48be0e451c3bc461be4d65c335ce97a33fa1047e9e5415987e6c208cce2a2e25",
@@ -2752,9 +2752,9 @@
       "stamp": "42c5fb44564ee74757cd30ea6d822e72840ea7b0695ab1860c51626728b6d4d3",
       "introduced": "2026-12-16"
     },
-    "119-s-6018": {
-      "stamp": "08647a140fbecf38387bc754c96eb56ce09c03f68b29636fb968e2a86b438044",
-      "introduced": "2026-12-16"
+    "119-s-5853": {
+      "stamp": "407aa7b4a52c9be83000c3453343c0bd56ff9b65a9f7c948547597b51d906d99",
+      "introduced": "2026-12-03"
     },
     "119-s-6045": {
       "stamp": "112a0487d9a6cfbe0bc4fe507bcc88ea51c1594f20d9a3695e5539ca0b2a140a",
@@ -2792,9 +2792,9 @@
       "stamp": "c61699d810bb820c44c336479309b6d86d850355e0a8b83b0b0906bd91faf521",
       "introduced": "2026-12-16"
     },
-    "119-s-6025": {
-      "stamp": "83fb6d36bbf3b59b815500dd471a0670f3fec7b082e68e14f4d2e315d7c523de",
-      "introduced": "2026-12-17"
+    "119-s-6065": {
+      "stamp": "7264e94de523f276051bc2a3207bd2eb9f2d6a37d29644d859d9011eb2f464ea",
+      "introduced": "2026-12-18"
     },
     "119-s-5984": {
       "stamp": "a481e751db129b77a010f52efd6816e4bc61b28d548c627a66ce0acc3c4aebae",
@@ -2960,17 +2960,13 @@
       "stamp": "0821a4e8301cc5dec9c2ab0400694e7b345dc43c248646d1e15b4f2de1e617ae",
       "introduced": "2026-12-17"
     },
-    "119-s-6065": {
-      "stamp": "7264e94de523f276051bc2a3207bd2eb9f2d6a37d29644d859d9011eb2f464ea",
-      "introduced": "2026-12-18"
-    },
     "119-s-6076": {
       "stamp": "4a84164ef0cecde7c527e5aa7530af8f0e9a3ff344a6c5cd1cfc3aa28b21f83d",
       "introduced": "2026-12-18"
     },
-    "119-s-6074": {
-      "stamp": "ac9fd2bd6adb7f48f3d123da22656ff4089b50131e4cf785533ca11ce89912cd",
-      "introduced": "2026-12-18"
+    "119-s-6029": {
+      "stamp": "9338c980d60794379acc825a7dd4cb6147e91835fe1d2985ee0144f5b44ba149",
+      "introduced": "2026-12-17"
     },
     "119-s-6082": {
       "stamp": "ac501b1114204f9a34b58abba0d3164036cb0a00fb94740444aa1a323a33f4ad",
@@ -3000,17 +2996,17 @@
       "stamp": "9708d96f5b44986696c49c7adf30374c8b041a4a085aaaa9a66427f118c1c3ae",
       "introduced": "2026-12-18"
     },
-    "119-s-6029": {
-      "stamp": "9338c980d60794379acc825a7dd4cb6147e91835fe1d2985ee0144f5b44ba149",
-      "introduced": "2026-12-17"
+    "119-s-6066": {
+      "stamp": "5a805d808f1fbd7a5a427518460e4eb7844911b728c821808f5d52d39944cc03",
+      "introduced": "2026-12-18"
     },
     "119-s-6063": {
       "stamp": "d95157065f1a0ce59c0a29f437074805778e96ff3ef97c89ce7791b4b9b975e5",
       "introduced": "2026-12-18"
     },
-    "119-s-6066": {
-      "stamp": "5a805d808f1fbd7a5a427518460e4eb7844911b728c821808f5d52d39944cc03",
-      "introduced": "2026-12-18"
+    "119-s-6041": {
+      "stamp": "f404650a916584f27502a80d2ed83fde6148b4fd3867a4a7f08fba9ca75dcd5d",
+      "introduced": "2026-12-17"
     },
     "119-s-6068": {
       "stamp": "bc1e145b87dee222e4a60dd44b53850058d3dce9daa43c1c1f9b64f997e61279",
@@ -3067,6 +3063,10 @@
     "119-s-6087": {
       "stamp": "6b89e257fd91c869b54611f237ddd8dc52e58cf6f9c42468772737c2faaa076b",
       "introduced": "2026-12-19"
+    },
+    "119-s-6074": {
+      "stamp": "ac9fd2bd6adb7f48f3d123da22656ff4089b50131e4cf785533ca11ce89912cd",
+      "introduced": "2026-12-18"
     },
     "119-s-5884": {
       "stamp": "654d1e75dbe0c7a28976d6af05f8eed73e43ab6716a3bdeb8ffaad86b060281e",
